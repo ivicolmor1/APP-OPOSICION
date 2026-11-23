@@ -67761,6 +67761,11622 @@ const TEMAS = [
         "id": "tema-32-q175"
       }
     ]
+  },
+  {
+    "id": "tema-33",
+    "bloque": "Bloque II. Derecho Administrativo",
+    "titulo": "Tema 33. Expropiación por razón de la defensa nacional y seguridad del estado.",
+    "preguntas": [
+      {
+        "enunciado": "¿Qué capítulo de la Ley de Expropiación Forzosa (LEF) regula la expropiación por razón de la defensa nacional y seguridad del estado?",
+        "opciones": [
+          "El Capítulo VIII del Título III",
+          "El Capítulo V del Título II",
+          "El Capítulo III del Título IV",
+          "El Capítulo VI del Título I"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: no es el Capítulo V del Título II ni otro similar; es el Capítulo VIII del Título III de la LEF el que desarrolla este procedimiento, remitiendo en su artículo 100 a la regulación militar específica.",
+        "parte": 1,
+        "id": "tema-33-q1"
+      },
+      {
+        "enunciado": "Dentro de ese Capítulo VIII, ¿qué artículos se ocupan específicamente del estudio y aplicación de las requisas militares?",
+        "opciones": [
+          "Los artículos 101 a 107",
+          "Los artículos 95 a 100",
+          "Los artículos 108 a 114",
+          "Los artículos 90 a 96"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no son los artículos 95 a 100 (el 100 remite a la normativa militar, no regula requisas directamente); son los artículos 101 a 107 de la LEF los que regulan las requisas militares.",
+        "parte": 1,
+        "id": "tema-33-q2"
+      },
+      {
+        "enunciado": "¿En qué ramos administrativos se encuentran los antecedentes históricos que dispusieron normas especiales para expropiar la zona militar de costas y fronteras?",
+        "opciones": [
+          "Ramo de Guerra de 1902 y Ramo de Marina de 1915",
+          "Ramo de Hacienda de 1900 y Ramo de Fomento de 1910",
+          "Ramo de Gobernación de 1905 y Ramo de Guerra de 1920",
+          "Ramo de Marina de 1898 y Ramo de Guerra de 1912"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: no son el Ramo de Hacienda ni el de Fomento; son el Ramo de Guerra de 1902 y el Ramo de Marina de 1915 los que dispusieron estas normas especiales para la zona militar de costas y fronteras.",
+        "parte": 1,
+        "id": "tema-33-q3"
+      },
+      {
+        "enunciado": "¿En qué norma se reguló por primera vez este procedimiento con carácter de urgencia?",
+        "opciones": [
+          "En la extinta LEF de 1939",
+          "En la LEF de 1954",
+          "En el Reglamento de 1957",
+          "En la Ley 8/1975"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no fue la LEF de 1954 la primera en regularlo (esta solo lo reconoce después); fue la extinta LEF de 1939 la que, por primera vez, reguló este procedimiento como de urgencia.",
+        "parte": 1,
+        "id": "tema-33-q4"
+      },
+      {
+        "enunciado": "Según el artículo 52 de la LEF de 1954, ¿quién declara la urgencia en estas expropiaciones?",
+        "opciones": [
+          "El Consejo de Ministros, mediante Real Decreto",
+          "El Ministro de Defensa, mediante Orden Ministerial",
+          "El Consejo de Estado, mediante Dictamen",
+          "El Presidente del Gobierno, mediante Decreto-ley"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: no es una Orden Ministerial ni un Dictamen del Consejo de Estado; el artículo 52 LEF dispone que la urgencia se declara por Real Decreto del Consejo de Ministros.",
+        "parte": 1,
+        "id": "tema-33-q5"
+      },
+      {
+        "enunciado": "Según el artículo 52 LEF, ¿qué efecto produce la declaración de urgencia en la tramitación?",
+        "opciones": [
+          "Acorta los plazos y formalidades del procedimiento",
+          "Suprime por completo el pago del justiprecio",
+          "Traslada la competencia a los tribunales civiles",
+          "Exige informe previo y vinculante de las Cortes"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: la urgencia no suprime el justiprecio (se determina después) ni traslada la competencia a los tribunales; simplemente acorta los plazos y formalidades de la tramitación.",
+        "parte": 1,
+        "id": "tema-33-q6"
+      },
+      {
+        "enunciado": "En el procedimiento de urgencia aplicado a estas expropiaciones, ¿cuál es el orden correcto de las fases?",
+        "opciones": [
+          "Primero se ocupa el bien por razones de Defensa y después se determina el justiprecio",
+          "Primero se determina el justiprecio y después se ocupa el bien",
+          "Ambas fases se realizan simultáneamente por mandato judicial",
+          "Primero se publica en el BOE y después se declara la urgencia"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: no se espera a fijar el justiprecio para ocupar; el bien se ocupa primero por razones justificadas de Defensa y, posteriormente, se procede a la determinación del justiprecio.",
+        "parte": 1,
+        "id": "tema-33-q7"
+      },
+      {
+        "enunciado": "¿Qué tipo de zona fue objeto de las normas especiales de expropiación dictadas por los Ramos de Guerra y Marina a comienzos del siglo XX?",
+        "opciones": [
+          "La zona militar de costas y fronteras",
+          "La zona de interés turístico nacional",
+          "La zona de reserva forestal estatal",
+          "La zona de dominio público hidráulico"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no se trataba de zonas forestales ni hidráulicas; las normas del Ramo de Guerra de 1902 y del Ramo de Marina de 1915 se referían a la zona militar de costas y fronteras.",
+        "parte": 1,
+        "id": "tema-33-q8"
+      },
+      {
+        "enunciado": "¿Qué dispone el artículo 100 de la LEF respecto de los inmuebles sitos en zona militar de costas y fronteras?",
+        "opciones": [
+          "Que su expropiación se realiza conforme a lo dispuesto en los artículos 52 y 53 de la LEF",
+          "Que su expropiación requiere siempre ley singular aprobada por las Cortes",
+          "Que su expropiación queda excluida del ámbito de la LEF",
+          "Que su expropiación se tramita exclusivamente por la jurisdicción contencioso-administrativa"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: no se exige ley singular ni se excluye de la LEF; el artículo 100 remite expresamente a lo dispuesto en los artículos 52 y 53 de la propia LEF.",
+        "parte": 1,
+        "id": "tema-33-q9"
+      },
+      {
+        "enunciado": "Según el artículo 100 LEF, ¿qué Administración tramita el expediente de estas expropiaciones?",
+        "opciones": [
+          "La Administración militar correspondiente al ejército a cuyos servicios queden afectados los bienes",
+          "La Administración civil del Ministerio de Hacienda y Administraciones Públicas",
+          "La Administración autonómica de la comunidad donde se ubiquen los bienes afectados",
+          "La Administración local del ayuntamiento donde radiquen los bienes ocupados"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no es la Administración civil, autonómica ni local; el artículo 100 atribuye la tramitación a la Administración militar correspondiente en relación con el ejército al que queden afectados los bienes.",
+        "parte": 1,
+        "id": "tema-33-q10"
+      },
+      {
+        "enunciado": "¿Qué órgano debe dictar el reglamento especial a que se refiere el artículo 107 de la LEF?",
+        "opciones": [
+          "La Presidencia del Gobierno",
+          "El Ministerio de Defensa",
+          "El Consejo de Estado",
+          "Las Cortes Generales"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: el reglamento especial no lo dicta el Ministerio de Defensa ni el Consejo de Estado (que solo informa); según el artículo 107, lo dicta la Presidencia del Gobierno.",
+        "parte": 1,
+        "id": "tema-33-q11"
+      },
+      {
+        "enunciado": "Para dictar el reglamento especial del artículo 107 LEF, ¿qué trámite previo se exige?",
+        "opciones": [
+          "Informe previo del Consejo de Estado",
+          "Informe previo de las Cortes Generales",
+          "Dictamen previo del Tribunal Supremo",
+          "Audiencia previa de las Comunidades Autónomas"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no se exige informe de las Cortes ni dictamen del Tribunal Supremo; el artículo 107 requiere previo informe del Consejo de Estado.",
+        "parte": 1,
+        "id": "tema-33-q12"
+      },
+      {
+        "enunciado": "¿Qué establece el artículo 124 del Reglamento general de 1957 respecto a las expropiaciones y requisas militares?",
+        "opciones": [
+          "Que se regularán por el reglamento especial previsto en el artículo 107 de la LEF",
+          "Que quedan íntegramente reguladas por el propio Reglamento general",
+          "Que se remiten al Código Civil en materia de propiedad",
+          "Que corresponden en exclusiva a la jurisdicción militar"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: el Reglamento general de 1957 no asume la regulación, sino que se desentiende de la materia remitiéndose, en su artículo 124, al reglamento especial previsto en el artículo 107 de la LEF.",
+        "parte": 1,
+        "id": "tema-33-q13"
+      },
+      {
+        "enunciado": "Dado que ninguno de los dos reglamentos (general y especial) aborda realmente la materia, ¿por qué procedimiento se tramitan en la práctica las expropiaciones militares?",
+        "opciones": [
+          "Por el procedimiento de urgencia",
+          "Por el procedimiento ordinario con jurado de expropiación",
+          "Por el procedimiento de tasación conjunta",
+          "Por el procedimiento de mutuo acuerdo exclusivamente"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no se emplea el procedimiento ordinario ni el de tasación conjunta; ante la falta de desarrollo reglamentario, las expropiaciones militares se tramitan por el procedimiento de urgencia, práctica que algunos consideran abusiva.",
+        "parte": 1,
+        "id": "tema-33-q14"
+      },
+      {
+        "enunciado": "¿Qué Ley, carente de desarrollo reglamentario, trata sobre Zonas e instalaciones militares de interés para la defensa nacional?",
+        "opciones": [
+          "La Ley 8/1975",
+          "La Ley 52/1954",
+          "La Ley 30/1992",
+          "La Ley 6/1957"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: no se trata de la propia LEF ni de otra ley de procedimiento; es la Ley 8/1975, de Zonas e instalaciones militares de interés para la defensa nacional, la que carece de desarrollo.",
+        "parte": 1,
+        "id": "tema-33-q15"
+      },
+      {
+        "enunciado": "Ante la falta de un Reglamento especial y del desarrollo de la Ley 8/1975, ¿qué disposición sigue teóricamente en vigor para determinar el contenido de la zona militar de costas y fronteras?",
+        "opciones": [
+          "Un Decreto de 15 de febrero de 1933",
+          "Una Orden Ministerial de 10 de marzo de 1945",
+          "Una Ley de 20 de julio de 1960",
+          "Un Real Decreto de 5 de mayo de 1950"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no es una Orden de 1945 ni una Ley de 1960; la disposición que teóricamente sigue en vigor es el Decreto de 15 de febrero de 1933.",
+        "parte": 1,
+        "id": "tema-33-q16"
+      },
+      {
+        "enunciado": "¿Qué sectores señala el Decreto de 15 de febrero de 1933 como integrantes de la zona militar de costas y fronteras?",
+        "opciones": [
+          "Pirineo o frontera norte, frontera portuguesa, costa norte, de levante y mediodía",
+          "Costa cantábrica, frontera francesa, archipiélago balear y canario",
+          "Frontera andorrana, costa gallega, costa catalana y Ceuta-Melilla",
+          "Pirineo oriental, costa vasca, frontera gibraltareña y Baleares"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: el Decreto de 1933 no menciona Baleares ni Ceuta-Melilla como sectores; señala los sectores del Pirineo o frontera norte, frontera portuguesa, costa norte, de levante y mediodía.",
+        "parte": 1,
+        "id": "tema-33-q17"
+      },
+      {
+        "enunciado": "Los sectores señalados por el Decreto de 1933 ya habían sido declarados previamente por otra disposición. ¿Cuál?",
+        "opciones": [
+          "Un Real Decreto de 1891",
+          "Una Ley de 1900",
+          "Un Decreto de 1920",
+          "Una Orden de 1910"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no fue una Ley de 1900 ni una Orden de 1910; esos sectores ya habían sido declarados por un Real Decreto de 1891, que el Decreto de 1933 vino a confirmar.",
+        "parte": 1,
+        "id": "tema-33-q18"
+      },
+      {
+        "enunciado": "En virtud de los Reales Decretos de 1881 y 1928, ¿qué terrenos se consideran susceptibles de expropiación para el Ejército de Tierra?",
+        "opciones": [
+          "Cuarteles, hospitales, almacenes, campos de instrucción, líneas telegráficas y ferrocarriles",
+          "Aeródromos, aeropuertos, hangares y ayudas de navegación aérea",
+          "Baterías, arsenales, astilleros, varaderos, diques y muelles",
+          "Polvorines, academias militares, cementerios y campos de tiro navales"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: los aeródromos son del Ejército del Aire y las baterías o astilleros de la Armada; para el Ejército de Tierra, los RD de 1881 y 1928 señalan cuarteles, hospitales, almacenes, campos de instrucción, líneas telegráficas y ferrocarriles.",
+        "parte": 1,
+        "id": "tema-33-q19"
+      },
+      {
+        "enunciado": "¿Qué terrenos señala el Real Decreto de 1891 como necesarios para la Armada?",
+        "opciones": [
+          "Baterías, arsenales, astilleros, varaderos, diques o muelles",
+          "Cuarteles, hospitales, almacenes y campos de instrucción",
+          "Aeródromos y ayudas de navegación aérea",
+          "Campos de instrucción y líneas telegráficas"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: cuarteles y hospitales son del Ejército de Tierra y los aeródromos del Ejército del Aire; el RD de 1891 señala para la Armada las baterías, arsenales, astilleros, varaderos, diques o muelles.",
+        "parte": 1,
+        "id": "tema-33-q20"
+      },
+      {
+        "enunciado": "Respecto al Ejército del Aire, ¿qué tipo de terrenos se consideran necesarios según el texto?",
+        "opciones": [
+          "Los destinados a aeródromos, aeropuertos y ayuda de navegación aérea",
+          "Los destinados a arsenales, astilleros y diques",
+          "Los destinados a cuarteles y campos de instrucción",
+          "Los destinados a varaderos, diques y muelles de la armada"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: arsenales y astilleros son de la Armada, cuarteles y campos de instrucción del Ejército de Tierra; al Ejército del Aire corresponden los aeródromos, aeropuertos y ayuda de navegación aérea.",
+        "parte": 1,
+        "id": "tema-33-q21"
+      },
+      {
+        "enunciado": "¿Cuál de las siguientes afirmaciones sobre los reglamentos de desarrollo de la LEF en esta materia NO es correcta?",
+        "opciones": [
+          "El Reglamento especial del artículo 107 ha sido desarrollado íntegramente y regula con detalle estas expropiaciones",
+          "El Reglamento general de 1957 se desentiende de la materia en su artículo 124",
+          "Ninguno de los dos reglamentos, ni el general ni el especial, aborda realmente el asunto",
+          "El artículo 107 encomienda ese reglamento especial a la Presidencia del Gobierno"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: es justo al revés. Ni el Reglamento general de 1957 ni el especial del artículo 107 abordan la materia; el general se desentiende remitiendo al especial, que nunca llegó a desarrollarse.",
+        "parte": 1,
+        "id": "tema-33-q22"
+      },
+      {
+        "enunciado": "¿Qué consecuencia práctica se deriva de la ausencia de desarrollo reglamentario en materia de expropiaciones militares?",
+        "opciones": [
+          "Se hace necesaria una prolija labor de compilación de disposiciones antiguas",
+          "Se aplica directamente el Código Civil en materia de propiedad",
+          "Se suspende la posibilidad de expropiar por necesidades militares",
+          "Se traslada la competencia a los tribunales internacionales"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: no se suspenden las expropiaciones ni se recurre al Código Civil; ante la ausencia del Reglamento, se hace necesaria una prolija labor de compilación de numerosas y antiquísimas disposiciones.",
+        "parte": 1,
+        "id": "tema-33-q23"
+      },
+      {
+        "enunciado": "¿Qué autor afirma que la requisa es una figura tan antigua como la misma guerra?",
+        "opciones": [
+          "Rodríguez Román",
+          "García de Enterría",
+          "Parada Vázquez",
+          "Garrido Falla"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no es García de Enterría ni Parada Vázquez (citados más adelante sobre la naturaleza jurídica); quien afirma que la requisa es tan antigua como la guerra es Rodríguez Román.",
+        "parte": 1,
+        "id": "tema-33-q24"
+      },
+      {
+        "enunciado": "¿Qué exigían las legiones romanas en los territorios ocupados en concepto de requisa?",
+        "opciones": [
+          "Tributos de guerra en metálico, alojamiento y trigo",
+          "Esclavos, armas y caballos exclusivamente",
+          "Tierras de cultivo y ganado vacuno",
+          "Oro, plata y documentos públicos"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: el texto no habla de esclavos ni de ganado vacuno; Roma exigía a sus legiones en los territorios ocupados tributos de guerra en metálico, alojamiento y trigo.",
+        "parte": 1,
+        "id": "tema-33-q25"
+      },
+      {
+        "enunciado": "¿En qué texto jurídico se contemplan las requisas con indemnización efectuadas por los visigodos?",
+        "opciones": [
+          "El Fuero Juzgo",
+          "El Fuero Real",
+          "La Novísima Recopilación",
+          "El Ordenamiento de Alcalá"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no es el Fuero Real ni la Novísima Recopilación; las requisas visigodas con indemnización se contemplan en el Fuero Juzgo.",
+        "parte": 1,
+        "id": "tema-33-q26"
+      },
+      {
+        "enunciado": "¿Qué es el Fuero Juzgo, según el texto?",
+        "opciones": [
+          "La traducción romance del Liber Iudiciorum o Lex gothica",
+          "Una recopilación de ordenanzas militares de Felipe V",
+          "El código penal militar de la Edad Moderna",
+          "Una compilación de fueros municipales castellanos"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: no se trata de ordenanzas de Felipe V ni de fueros municipales; el Fuero Juzgo es la traducción romance del Liber Iudiciorum o Lex gothica.",
+        "parte": 1,
+        "id": "tema-33-q27"
+      },
+      {
+        "enunciado": "¿Qué tres disposiciones medievales se refieren expresamente a la requisa de alojamientos y alimentos?",
+        "opciones": [
+          "El Fuero viejo de Castilla, las Partidas y las Leyes de Toro",
+          "El Fuero Juzgo, el Fuero Real y el Ordenamiento de Alcalá",
+          "Las Ordenanzas de Felipe V, las de Carlos III y el Reglamento de 1882",
+          "El Reglamento de 1921, la Ley de 1918 y el RD de 1917"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: las Ordenanzas de Felipe V y Carlos III son de la Edad Moderna, no medievales; las disposiciones medievales citadas son el Fuero viejo de Castilla, las Partidas y las Leyes de Toro.",
+        "parte": 1,
+        "id": "tema-33-q28"
+      },
+      {
+        "enunciado": "¿De qué año es el Fuero viejo de Castilla, citado entre los antecedentes de la requisa?",
+        "opciones": [
+          "1248",
+          "1263",
+          "1371",
+          "1718"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: 1263 corresponde a las Partidas, 1371 a las Leyes de Toro y 1718 a las Ordenanzas de Felipe V; el Fuero viejo de Castilla es de 1248.",
+        "parte": 1,
+        "id": "tema-33-q29"
+      },
+      {
+        "enunciado": "¿De qué año son las Partidas, citadas entre las disposiciones medievales sobre la requisa?",
+        "opciones": [
+          "1263",
+          "1248",
+          "1371",
+          "1768"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: 1248 es el Fuero viejo de Castilla y 1371 las Leyes de Toro; las Partidas datan de 1263.",
+        "parte": 1,
+        "id": "tema-33-q30"
+      },
+      {
+        "enunciado": "Las Leyes de Toro de 1371 fueron confirmadas por determinados monarcas. ¿Cuáles?",
+        "opciones": [
+          "Los Reyes Católicos, Fernando e Isabel",
+          "Los antiguos Reyes Visigodos de Toledo",
+          "El rey Carlos III de Borbón",
+          "El rey Felipe V de Borbón"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: no fueron confirmadas por Carlos III ni por Felipe V, muy posteriores; las Leyes de Toro de 1371 fueron confirmadas por los Reyes Católicos.",
+        "parte": 1,
+        "id": "tema-33-q31"
+      },
+      {
+        "enunciado": "¿Qué disposición de 1718 habilitaba a los Intendentes para llevar a cabo las requisiciones?",
+        "opciones": [
+          "Las Ordenanzas de los Intendentes de Felipe V",
+          "Las Reales Ordenanzas de Carlos III",
+          "El Reglamento para el Servicio de Campaña",
+          "El Fuero viejo de Castilla de 1248"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: las Reales Ordenanzas de Carlos III son de 1768, no de 1718; la disposición de 1718 que habilitaba a los Intendentes son las Ordenanzas de los Intendentes de Felipe V.",
+        "parte": 1,
+        "id": "tema-33-q32"
+      },
+      {
+        "enunciado": "¿De qué año son las Reales Ordenanzas de Carlos III, también citadas entre los antecedentes de la requisa?",
+        "opciones": [
+          "1768",
+          "1718",
+          "1882",
+          "1371"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: 1718 corresponde a las Ordenanzas de Felipe V y 1882 al Reglamento del Servicio de Campaña; las Reales Ordenanzas de Carlos III son de 1768.",
+        "parte": 1,
+        "id": "tema-33-q33"
+      },
+      {
+        "enunciado": "Según el texto, ¿cuál era la explicación de la gran movilidad del ejército napoleónico?",
+        "opciones": [
+          "Vivir exclusivamente de los recursos del terreno y de las requisas locales",
+          "Disponer de una red ferroviaria propia en los territorios ocupados",
+          "Contar con indemnizaciones previas pactadas con los gobiernos locales",
+          "Utilizar exclusivamente suministros transportados desde Francia"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no se trata de ferrocarriles ni de suministros traídos desde Francia; la clave de la movilidad del ejército de Napoleón era vivir de los recursos del terreno y de las requisas locales que practicaba.",
+        "parte": 1,
+        "id": "tema-33-q34"
+      },
+      {
+        "enunciado": "¿En qué fecha exacta se dictó el Reglamento para el Servicio de Campaña que recoge en su artículo 882 la requisición militar?",
+        "opciones": [
+          "5 de enero de 1882",
+          "15 de febrero de 1933",
+          "1 de diciembre de 1917",
+          "13 de enero de 1921"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: 15 de febrero de 1933 es el Decreto de zona militar, 1 de diciembre de 1917 el RD sobre Requisa y Estadística y 13 de enero de 1921 el Reglamento de Estadística y Requisición; el de Servicio de Campaña es de 5 de enero de 1882.",
+        "parte": 1,
+        "id": "tema-33-q35"
+      },
+      {
+        "enunciado": "Según el artículo 882 del Reglamento de 1882, ¿qué debía entregar el conquistador al proveerse de víveres, caballos o carros mediante requisición?",
+        "opciones": [
+          "Bonos, recibos o documentos que dieran derecho a reclamar indemnización",
+          "Un pagaré bancario con aval del gobierno ocupante",
+          "Nada, pues la requisición se consideraba un acto de guerra sin compensación",
+          "Una letra de cambio exigible ante tribunales militares"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: el artículo 882 no dejaba la requisición sin compensación ni exigía letras de cambio; disponía entregar siempre bonos, recibos o documentos que dieran derecho a reclamar la indemnización del gobierno de su país.",
+        "parte": 1,
+        "id": "tema-33-q36"
+      },
+      {
+        "enunciado": "¿Cuál de las siguientes afirmaciones sobre los antecedentes históricos de la requisa NO es correcta?",
+        "opciones": [
+          "Las Leyes de Toro de 1371 fueron confirmadas por Carlos III",
+          "Roma exigía a sus legiones tributos de guerra, alojamiento y trigo",
+          "Los visigodos efectuaron requisas con indemnización según el Fuero Juzgo",
+          "El Reglamento de 1882 recoge la requisición en su artículo 882"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: las Leyes de Toro de 1371 fueron confirmadas por los Reyes Católicos, no por Carlos III, que vivió siglos después; las demás afirmaciones sí son correctas conforme al texto.",
+        "parte": 1,
+        "id": "tema-33-q37"
+      },
+      {
+        "enunciado": "Ordenando cronológicamente los siguientes antecedentes normativos de la requisa, ¿cuál es el más antiguo?",
+        "opciones": [
+          "El Fuero viejo de Castilla (1248)",
+          "Las Partidas de Alfonso X (1263)",
+          "Las Leyes de Toro (1371)",
+          "Las Ordenanzas de Felipe V (1718)"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: aunque las cuatro son anteriores al siglo XIX, la más temprana de las fechas dadas es la del Fuero viejo de Castilla, de 1248, anterior a las Partidas, las Leyes de Toro y las Ordenanzas de Felipe V.",
+        "parte": 1,
+        "id": "tema-33-q38"
+      },
+      {
+        "enunciado": "Además del artículo 124 del Reglamento de 1957, ¿en qué artículos de la LEF de 1954 se contempla la regulación de las requisas militares?",
+        "opciones": [
+          "Artículos 101 a 107",
+          "Artículos 52 y 53",
+          "Artículos 1 a 10",
+          "Artículos 108 a 115"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: los artículos 52 y 53 regulan el procedimiento de urgencia general, no las requisas militares específicamente; estas se regulan en los artículos 101 a 107 de la LEF.",
+        "parte": 1,
+        "id": "tema-33-q39"
+      },
+      {
+        "enunciado": "¿Qué materia regula el Real Decreto de 1 de diciembre de 1917 citado como legislación especial sobre requisas?",
+        "opciones": [
+          "Requisa y Estadística",
+          "Reclutamiento y Reemplazo",
+          "Zonas e instalaciones militares",
+          "Servicio de Campaña"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: no trata sobre reclutamiento ni sobre zonas militares; el RD de 1 de diciembre de 1917 versa sobre Requisa y Estadística.",
+        "parte": 1,
+        "id": "tema-33-q40"
+      },
+      {
+        "enunciado": "¿Qué anexo de la Ley de 29 de junio de 1918 se dedica a la requisa y estadística?",
+        "opciones": [
+          "El anexo 3",
+          "El anexo 1",
+          "El anexo 5",
+          "El anexo 2"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no es el anexo 1 ni el anexo 2; la legislación especial identifica el anexo 3 de la Ley de 1918 como el dedicado a Requisa y Estadística.",
+        "parte": 1,
+        "id": "tema-33-q41"
+      },
+      {
+        "enunciado": "¿De qué fecha es el Reglamento de Estadística y Requisición que completa la legislación especial sobre requisas militares?",
+        "opciones": [
+          "13 de enero de 1921",
+          "1 de diciembre de 1917",
+          "29 de junio de 1918",
+          "26 de abril de 1957"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: 1 de diciembre de 1917 es el RD sobre Requisa y Estadística, 29 de junio de 1918 la Ley con el anexo 3 y 26 de abril de 1957 el Reglamento de la LEF; el de Estadística y Requisición es de 13 de enero de 1921.",
+        "parte": 1,
+        "id": "tema-33-q42"
+      },
+      {
+        "enunciado": "¿Cómo se denomina la Sección 2ª del Capítulo VIII del Título III de la LEF?",
+        "opciones": [
+          "«De las requisas militares»",
+          "«De las expropiaciones por causa de guerra»",
+          "«De la ocupación temporal de bienes»",
+          "«De las zonas militares de costas y fronteras»"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no se titula «De las expropiaciones por causa de guerra» ni «De la ocupación temporal»; la Sección 2ª del Capítulo VIII, Título III de la LEF se denomina «De las requisas militares».",
+        "parte": 1,
+        "id": "tema-33-q43"
+      },
+      {
+        "enunciado": "¿Qué problema señala el texto respecto a la legislación especial de 1917, 1918 y 1921 sobre requisas militares?",
+        "opciones": [
+          "Es difícil de conciliar con el ordenamiento jurídico vigente",
+          "Ha sido derogada expresamente por la LEF de 1954",
+          "Nunca llegó a entrar en vigor por falta de publicación",
+          "Solo resulta aplicable en territorios de ultramar"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: esa legislación especial no fue derogada expresamente ni quedó sin publicar; el problema señalado es que resulta difícil de conciliar con el ordenamiento jurídico vigente.",
+        "parte": 1,
+        "id": "tema-33-q44"
+      },
+      {
+        "enunciado": "¿En qué artículo de la LEF de 1954 se prevé ya la necesidad de un nuevo reglamento claro y completo sobre requisas militares?",
+        "opciones": [
+          "En el artículo 107",
+          "En el artículo 52",
+          "En el artículo 100",
+          "En el artículo 124"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: el artículo 124 pertenece al Reglamento de 1957, no a la LEF, y el artículo 100 se limita a la remisión general; la necesidad del nuevo reglamento se prevé en el artículo 107 de la LEF de 1954.",
+        "parte": 1,
+        "id": "tema-33-q45"
+      },
+      {
+        "enunciado": "¿Cuál de las siguientes afirmaciones sobre las fuentes de regulación de las requisas militares NO es correcta?",
+        "opciones": [
+          "El Reglamento de Estadística y Requisición de 1921 deroga expresamente los artículos 101 a 107 de la LEF",
+          "La LEF regula las requisas militares en sus artículos 101 a 107",
+          "El RD de 1 de diciembre de 1917 trata sobre Requisa y Estadística",
+          "La Ley de 29 de junio de 1918 contiene un anexo 3 sobre Requisa y Estadística"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: el Reglamento de 1921 no deroga la LEF; ambas normativas coexisten, aunque son difíciles de conciliar entre sí, lo que precisamente se señala como un problema.",
+        "parte": 1,
+        "id": "tema-33-q46"
+      },
+      {
+        "enunciado": "¿Por qué se ha discutido tradicionalmente la naturaleza jurídica de la requisa?",
+        "opciones": [
+          "Porque no provoca en todos los casos la extinción de la propiedad, sino solo su utilización",
+          "Porque carece de cualquier base legal que la habilite frente a los particulares",
+          "Porque solo puede ejercerse en tiempo de paz, nunca durante un conflicto bélico",
+          "Porque su regulación es idéntica en todos los países europeos"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: la requisa sí tiene base legal y puede darse tanto en guerra como en ciertas circunstancias de paz; lo discutido es que no siempre extingue la propiedad, sino que a veces solo implica su utilización.",
+        "parte": 1,
+        "id": "tema-33-q47"
+      },
+      {
+        "enunciado": "Al no implicar siempre la extinción de la propiedad, ¿cómo se ha considerado la requisa?",
+        "opciones": [
+          "Como una limitación del derecho de propiedad por necesidades de guerra, ejercitable en virtud de potestad legal",
+          "Como un contrato administrativo de arrendamiento forzoso de bienes privados",
+          "Como una sanción administrativa impuesta al propietario por incumplimiento",
+          "Como una servidumbre de carácter permanente e indemnizable sobre el bien"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no se trata de un contrato de arrendamiento ni de una sanción; se considera una limitación del derecho de propiedad por necesidades de guerra, ejercitable por la Administración militar en virtud de potestad legal.",
+        "parte": 1,
+        "id": "tema-33-q48"
+      },
+      {
+        "enunciado": "¿Qué postura mantiene García de Enterría sobre la naturaleza jurídica de la requisa?",
+        "opciones": [
+          "Que no es más que una especialidad dentro de la expropiación",
+          "Que es una figura totalmente autónoma, ajena a la expropiación",
+          "Que se trata de un acto de mera tolerancia administrativa",
+          "Que constituye una sanción disciplinaria militar"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: la postura de la autonomía total es la de Parada Vázquez, no la de García de Enterría; este último afirma que la requisa no es más que una especialidad dentro de la expropiación.",
+        "parte": 1,
+        "id": "tema-33-q49"
+      },
+      {
+        "enunciado": "¿Qué autor defiende la autonomía de la requisa frente a la expropiación, al considerarla una figura con perfiles propios?",
+        "opciones": [
+          "Parada Vázquez",
+          "García de Enterría",
+          "Rodríguez Román",
+          "Garrido Falla"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: García de Enterría defiende justo lo contrario, que es una especialidad de la expropiación; quien defiende la autonomía de la requisa es Parada Vázquez.",
+        "parte": 1,
+        "id": "tema-33-q50"
+      },
+      {
+        "enunciado": "Según Parada Vázquez, ¿en qué consiste la inversión de hecho y de derecho que caracteriza a la requisa frente a la regla del previo pago?",
+        "opciones": [
+          "Primero se apodera del bien y después se procede al pago",
+          "Primero se paga y después se apodera, igual que en la expropiación ordinaria",
+          "El pago y el apoderamiento son simultáneos por mandato judicial",
+          "Nunca se produce pago alguno, ni previo ni posterior"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: no coincide con la regla general de la expropiación (pago previo) ni excluye el pago; para Parada Vázquez, en la requisa primero se apodera la Administración y después se procede al pago.",
+        "parte": 1,
+        "id": "tema-33-q51"
+      },
+      {
+        "enunciado": "¿Qué autor define la requisa militar como una institución de derecho público que permite el uso imperativo de bienes, derechos o servicios personales por necesidad inmediata y temporal?",
+        "opciones": [
+          "Rodríguez Román",
+          "García de Enterría",
+          "Parada Vázquez",
+          "Garrido Falla"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: esta definición no se atribuye a García de Enterría ni a Parada Vázquez, citados respecto a la discusión sobre su naturaleza, sino a Rodríguez Román.",
+        "parte": 1,
+        "id": "tema-33-q52"
+      },
+      {
+        "enunciado": "Según la definición de Rodríguez Román, ¿cómo se fija la indemnización en la requisa militar?",
+        "opciones": [
+          "Unilateralmente por la Administración, sin procedimiento formal previo",
+          "Mediante acuerdo previo y obligatorio entre Administración y propietario",
+          "Exclusivamente por resolución judicial previa a la ocupación",
+          "Por un jurado provincial de expropiación en todo caso"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: no se exige acuerdo previo con el propietario ni resolución judicial previa; según Rodríguez Román, la indemnización se fija unilateralmente por la Administración, sin procedimiento formal previo.",
+        "parte": 1,
+        "id": "tema-33-q53"
+      },
+      {
+        "enunciado": "¿Cómo define el derecho de requisa la legislación especial contenida en el Reglamento de 1921?",
+        "opciones": [
+          "Como el que faculta al estado para disponer de la persona y sus bienes en ocasión de guerra y en determinadas circunstancias de paz",
+          "Como el que faculta exclusivamente a disponer de bienes inmuebles en tiempo de guerra",
+          "Como el que faculta al estado a disponer solo de bienes muebles en tiempo de paz",
+          "Como el que faculta a los particulares a reclamar bienes militares en caso de necesidad"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no se limita a bienes inmuebles ni se refiere a facultades de los particulares; el Reglamento de 1921 define el derecho de requisa como el que faculta al estado a disponer de la persona y sus bienes en guerra y en ciertas circunstancias de paz.",
+        "parte": 1,
+        "id": "tema-33-q54"
+      },
+      {
+        "enunciado": "¿Qué Real Decreto hizo resurgir la institución de la requisa de bienes o derechos en nuestro ordenamiento?",
+        "opciones": [
+          "El Real Decreto 463/2020, de 14 de marzo",
+          "El Real Decreto 926/2020, de 25 de octubre",
+          "El Real Decreto 555/2020, de 5 de junio",
+          "El Real Decreto 900/2020, de 9 de octubre"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: no son otros decretos del estado de alarma por la COVID-19 de fases posteriores; el que hizo resurgir la institución de la requisa fue el RD 463/2020, de 14 de marzo, que declaró el primer estado de alarma.",
+        "parte": 1,
+        "id": "tema-33-q55"
+      },
+      {
+        "enunciado": "¿Qué declaró el Real Decreto 463/2020, de 14 de marzo?",
+        "opciones": [
+          "El estado de alarma derivado de la crisis sanitaria producida por la COVID-19",
+          "El estado de excepción por motivos de orden público",
+          "El estado de sitio ante una amenaza exterior grave",
+          "La movilización general de las Fuerzas Armadas españolas"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no se declaró un estado de excepción ni de sitio, ni una movilización general; el RD 463/2020 declaró el estado de alarma derivado de la crisis sanitaria producida por la COVID-19.",
+        "parte": 1,
+        "id": "tema-33-q56"
+      },
+      {
+        "enunciado": "¿Qué ministerios fueron designados autoridades competentes delegadas por el artículo 4.3 del RD 463/2020?",
+        "opciones": [
+          "Defensa, Interior, Transportes y Sanidad",
+          "Defensa, Hacienda, Justicia y Sanidad",
+          "Interior, Exteriores, Trabajo y Sanidad",
+          "Defensa, Interior, Educación y Sanidad"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: no se incluían Hacienda, Justicia, Exteriores, Trabajo ni Educación; el artículo 4.3 designó autoridades competentes delegadas a los Ministerios de Defensa, Interior, Transportes y Sanidad.",
+        "parte": 1,
+        "id": "tema-33-q57"
+      },
+      {
+        "enunciado": "El artículo 4.3 del RD 463/2020 habilitaba a esos ministros para adoptar las medidas previstas en qué artículo y ley?",
+        "opciones": [
+          "El artículo 11 de la Ley Orgánica 4/1981",
+          "El artículo 55 de la Constitución Española",
+          "El artículo 100 de la LEF",
+          "El artículo 20 de la Ley Orgánica 4/1981"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no se trata del artículo 55 CE ni del artículo 100 LEF; la habilitación remite al artículo 11 de la Ley Orgánica 4/1981, de los estados de alarma, excepción y sitio.",
+        "parte": 1,
+        "id": "tema-33-q58"
+      },
+      {
+        "enunciado": "¿De qué fecha es la Ley Orgánica 4/1981, de los estados de alarma, excepción y sitio?",
+        "opciones": [
+          "1 de junio de 1981",
+          "14 de marzo de 1981",
+          "26 de abril de 1981",
+          "15 de febrero de 1981"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: 14 de marzo es la fecha del RD 463/2020, no de la LO; la Ley Orgánica 4/1981, de los estados de alarma, excepción y sitio, es de 1 de junio de 1981.",
+        "parte": 1,
+        "id": "tema-33-q59"
+      },
+      {
+        "enunciado": "Entre las medidas previstas en el artículo 11 de la LO 4/1981 que podían adoptar las autoridades delegadas, ¿qué excepción se establecía respecto a la intervención y ocupación transitoria de locales?",
+        "opciones": [
+          "Quedaban excluidos los domicilios privados",
+          "Quedaban excluidas las instalaciones militares",
+          "Quedaban excluidos los locales de titularidad pública",
+          "Quedaban excluidas las industrias de carácter sanitario"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no se excluían las instalaciones militares ni los locales públicos; entre las medidas de intervención y ocupación transitoria de industrias, fábricas, talleres o locales, se exceptuaban expresamente los domicilios privados.",
+        "parte": 1,
+        "id": "tema-33-q60"
+      },
+      {
+        "enunciado": "Según el artículo 101 de la LEF, en tiempo de guerra o de movilización total o parcial, ¿qué extensión tiene el objeto de la requisa militar?",
+        "opciones": [
+          "Se limita a los bienes inmuebles y a los alojamientos de carácter estrictamente militar, quedando fuera empresas, industrias y prestaciones personales",
+          "Abarca toda clase de bienes muebles, inmuebles, derechos, empresas, industrias, alojamientos y prestaciones personales, y en general cuanto sirva a las necesidades de la guerra",
+          "Se restringe a los bienes muebles de uso civil y a las raciones de alimentación de la población, sin extenderse a empresas ni a derechos",
+          "Comprende únicamente los vehículos y medios de transporte terrestre, marítimo y aéreo, sin alcanzar a inmuebles ni a prestaciones personales"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no se limita a inmuebles ni a vehículos: el art. 101 LEF es deliberadamente amplio y abarca toda clase de bienes muebles, inmuebles, derechos, empresas, industrias, alojamientos y prestaciones personales, y cuanto sirva directa o indirectamente a las necesidades de la guerra.",
+        "parte": 2,
+        "id": "tema-33-q61"
+      },
+      {
+        "enunciado": "Respecto a las aeronaves como posible objeto de requisa militar, ¿qué señala el tema sobre su tratamiento en la legislación especial?",
+        "opciones": [
+          "La legislación especial las cita de forma expresa como bien requisable de carácter prioritario frente a cualquier otro medio de transporte",
+          "Quedan excluidas de cualquier requisa por tratarse de bienes de tecnología avanzada no contemplados por la norma",
+          "Aunque la legislación especial no las menciona expresamente, se intuye su inclusión por la amplitud del artículo 101, dado lo incipiente que era entonces la aviación",
+          "Solo pueden requisarse las aeronaves de titularidad estrictamente privada, excluyéndose las de uso comercial"
+        ],
+        "correcta": 2,
+        "explicacion": "Al revés: la norma no las cita de forma expresa, precisamente porque cuando se dictó la aviación comercial y privada era casi inexistente. Pese a ello, por la amplitud del art. 101, se entiende que también serían requisables.",
+        "parte": 2,
+        "id": "tema-33-q62"
+      },
+      {
+        "enunciado": "El artículo 104 de la LEF, al referirse a la 'autoridad requisante' en tiempo de guerra, ¿a quién identifica como tal?",
+        "opciones": [
+          "Al alcalde del municipio en el que finalmente se practique la requisa",
+          "A la autoridad militar reglamentariamente determinada para ejercer la requisa",
+          "Al Ministerio de Defensa en pleno, sin posibilidad de concretar una autoridad individual",
+          "A cualquier mando militar presente en la zona, sin necesidad de determinación reglamentaria"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, el alcalde solo interviene después, cursando y haciendo cumplir las órdenes; la autoridad requisante que señala el art. 104 LEF es la autoridad militar reglamentariamente determinada.",
+        "parte": 2,
+        "id": "tema-33-q63"
+      },
+      {
+        "enunciado": "¿Qué dice el artículo 104 de la LEF sobre la posibilidad de que la autoridad requisante delegue sus funciones?",
+        "opciones": [
+          "Que la delegación queda prohibida en todo caso durante la requisa en tiempo de guerra",
+          "Que puede delegar, pero únicamente en otras autoridades civiles y nunca en mandos militares",
+          "Que podrá delegar dentro de los límites autorizados, sin precisar más detalle en el propio precepto",
+          "Que la delegación solo es posible si lo autoriza previamente el Consejo de Ministros en cada caso"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, el artículo no la prohíbe ni la limita a autoridades civiles: el art. 104 LEF permite que la autoridad requisante delegue dentro de los límites autorizados, sin mayor concreción, lo que luego matiza la doctrina.",
+        "parte": 2,
+        "id": "tema-33-q64"
+      },
+      {
+        "enunciado": "Según el autor García de Enterría citado en el tema, ¿hasta dónde puede llegar la delegación de la facultad de requisar en tiempo de guerra?",
+        "opciones": [
+          "Hasta los jefes de unidades mínimas",
+          "Únicamente hasta los capitanes generales de región militar",
+          "Hasta cualquier soldado individual designado por sorteo entre la tropa",
+          "Hasta los gobernadores civiles de la provincia, nunca hasta mandos militares"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de limitarla a los altos mandos: García de Enterría entiende que la delegación de la facultad requisante puede alcanzar hasta los jefes de unidades mínimas, es decir, un nivel bastante descentralizado.",
+        "parte": 2,
+        "id": "tema-33-q65"
+      },
+      {
+        "enunciado": "¿Qué norma regula los requisitos previos que deben cumplirse para practicar una requisa militar, según el tema?",
+        "opciones": [
+          "Un Reglamento del año 1921",
+          "La propia Ley de Expropiación Forzosa de 1954, en su articulado principal",
+          "Un Real Decreto de 1931 específico sobre movilización industrial",
+          "La Ley Orgánica de la Defensa Nacional vigente en la actualidad"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es la LEF de 1954 la que fija estos requisitos previos, sino un Reglamento anterior, del año 1921, al que hay que acudir para conocer las formalidades exigidas antes de requisar.",
+        "parte": 2,
+        "id": "tema-33-q66"
+      },
+      {
+        "enunciado": "Entre los requisitos previos del Reglamento de 1921 para la requisa militar, ¿qué debe constar en la orden previa dada por escrito?",
+        "opciones": [
+          "Únicamente el nombre de la autoridad militar que solicita la requisa",
+          "La clase y cuantía de la prestación y, siempre que sea posible, la duración del servicio reclamado",
+          "Solamente el plazo de pago de la indemnización correspondiente",
+          "El listado completo de sanciones aplicables en caso de incumplimiento"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, la orden no se limita a identificar a la autoridad: debe detallar la clase y cuantía de la prestación y, siempre que sea posible, la duración del servicio reclamado, según el Reglamento de 1921.",
+        "parte": 2,
+        "id": "tema-33-q67"
+      },
+      {
+        "enunciado": "Además de la orden previa por escrito, ¿qué otro requisito previo exige el Reglamento de 1921 para la requisa militar?",
+        "opciones": [
+          "Un recibo inmediato de todo lo requisado",
+          "La firma de un contrato civil de arrendamiento con el propietario del bien",
+          "La publicación de la orden en el Boletín Oficial del Estado antes de ejecutarla",
+          "El informe favorable previo de la Comisión Central de Valoraciones de Requisas"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no hace falta boletín oficial ni contrato civil: junto a la orden previa escrita, el Reglamento de 1921 exige un recibo inmediato de todo lo requisado, como garantía para el prestatario.",
+        "parte": 2,
+        "id": "tema-33-q68"
+      },
+      {
+        "enunciado": "Si la requisa militar no se ajusta a los requisitos previos exigidos (orden escrita y recibo), ¿qué consecuencia señala el tema para el prestatario?",
+        "opciones": [
+          "El prestatario queda obligado igualmente a cumplir, sin posibilidad alguna de oponerse",
+          "El prestatario puede denegar la requisición, sin que por ese hecho le alcance responsabilidad",
+          "El prestatario debe cumplir primero y reclamar después ante los tribunales civiles",
+          "El prestatario queda automáticamente exento del pago de impuestos durante un año"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés, no está obligado a cumplir sin más: si no se ajusta a los requisitos (orden escrita, recibo), la requisición puede ser denegada por el prestatario, a quien ese hecho no le genera responsabilidad.",
+        "parte": 2,
+        "id": "tema-33-q69"
+      },
+      {
+        "enunciado": "En cuanto a los límites materiales de la requisa militar en tiempo de guerra, ¿qué señala el tema sobre los recursos del municipio?",
+        "opciones": [
+          "Que pueden requisarse recursos superiores a los del municipio si la necesidad militar lo justifica",
+          "Que en ningún caso podrán requisarse recursos superiores a los que posean los municipios",
+          "Que el límite de recursos solo se aplica a los municipios de más de 10.000 habitantes",
+          "Que no existe límite alguno respecto a los recursos disponibles en el municipio"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés, sí hay un tope claro: en ningún caso podrán requisarse recursos superiores a los que posean los municipios, lo que protege a la población frente a exigencias desproporcionadas.",
+        "parte": 2,
+        "id": "tema-33-q70"
+      },
+      {
+        "enunciado": "Dentro de los límites de la requisa militar, ¿qué debe respetarse siempre en relación con los víveres?",
+        "opciones": [
+          "Los víveres necesarios para la alimentación civil durante un periodo prudencial",
+          "Únicamente los víveres destinados al ganado de labor del municipio",
+          "Los víveres almacenados en los cuarteles militares de la zona",
+          "Ningún víver queda protegido, pudiendo requisarse la totalidad de existencias"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se puede requisar todo sin más: debe respetarse siempre a los municipios los víveres necesarios para la alimentación civil durante un periodo prudencial, como límite expreso a la requisa.",
+        "parte": 2,
+        "id": "tema-33-q71"
+      },
+      {
+        "enunciado": "Entre los lugares eximidos de la carga de recibir alojados que recoge el tema, ¿cuál de los siguientes aparece expresamente citado?",
+        "opciones": [
+          "Donde haya una parturienta",
+          "Donde resida un funcionario municipal de alto rango",
+          "Donde se ubique una oficina bancaria o entidad de crédito",
+          "Donde exista un comercio de alimentación abierto al público"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se trata de cargos o comercios: entre los lugares curiosos eximidos de alojamiento figura expresamente aquel donde haya una parturienta, junto con otros supuestos de enfermedad.",
+        "parte": 2,
+        "id": "tema-33-q72"
+      },
+      {
+        "enunciado": "Además del lugar donde haya una parturienta, ¿qué otros lugares quedan eximidos de recibir alojados según el tema?",
+        "opciones": [
+          "Donde hubiese militares enfermos o heridos, enfermos graves o contagiosos, y las casas de lenocinio",
+          "Donde se celebren actos religiosos de cualquier confesión reconocida",
+          "Donde existan archivos históricos o bibliotecas de titularidad pública",
+          "Donde se desarrollen actividades agrícolas o ganaderas de temporada en el municipio"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, la exención no se extiende a archivos ni a actividades agrícolas: quedan eximidos los lugares con militares enfermos o heridos, con enfermos graves o contagiosos, y las casas de lenocinio.",
+        "parte": 2,
+        "id": "tema-33-q73"
+      },
+      {
+        "enunciado": "¿Por qué resulta llamativa, según el propio tema, la inclusión de las casas de lenocinio entre los lugares eximidos de alojamiento?",
+        "opciones": [
+          "Porque se trata de uno de los supuestos curiosos que recoge expresamente el Reglamento de 1921 junto a motivos sanitarios",
+          "Porque es el único supuesto que no aparece realmente recogido en ninguna norma, sino que lo añade la doctrina",
+          "Porque solo se aplica en tiempo de paz, nunca durante la guerra o la movilización",
+          "Porque sustituye por completo a la exención prevista para los enfermos contagiosos"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, sí está recogido en la norma: el propio tema lo califica de curioso porque, junto a motivos claramente sanitarios (enfermos, heridos), el Reglamento exime también a las casas de lenocinio.",
+        "parte": 2,
+        "id": "tema-33-q74"
+      },
+      {
+        "enunciado": "¿Cómo se articula el procedimiento para decidir y ejecutar la requisa militar en tiempo de guerra, según el tema?",
+        "opciones": [
+          "Las autoridades militares competentes acuerdan la requisa y cursan órdenes a los ayuntamientos, cuyos alcaldes responden de su cumplimiento",
+          "Cada ciudadano afectado decide individualmente si colabora, sin intervención de ayuntamientos",
+          "La requisa se tramita exclusivamente ante los juzgados de lo contencioso-administrativo",
+          "Las Diputaciones Provinciales son las únicas competentes para acordar y ejecutar la requisa"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no depende de la voluntad individual ni de juzgados: las autoridades militares acuerdan la requisa cursando órdenes a los ayuntamientos, cuyos alcaldes son responsables de su cumplimiento.",
+        "parte": 2,
+        "id": "tema-33-q75"
+      },
+      {
+        "enunciado": "Cuando la requisa militar en tiempo de guerra deba efectuarse en territorio enemigo, ¿conforme a qué se practicará?",
+        "opciones": [
+          "Conforme a lo establecido en los convenios internacionales firmados por España, ajustándose en lo posible a la legislación especial de requisas",
+          "Conforme exclusivamente a la legislación interna del país enemigo que resulte ocupado militarmente",
+          "Sin sujeción a norma alguna, al tratarse de un territorio sometido a ocupación militar efectiva",
+          "Conforme a lo que decida unilateralmente cada jefe de unidad presente sobre el propio terreno"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no queda a discreción de cada mando ni se aplica la ley del territorio ocupado sin más: se ajustará a los convenios internacionales firmados por España, procurando seguir la legislación especial de requisas.",
+        "parte": 2,
+        "id": "tema-33-q76"
+      },
+      {
+        "enunciado": "Toda prestación por requisa militar da derecho a una indemnización. ¿Qué conceptos puede cubrir dicha indemnización, según el tema?",
+        "opciones": [
+          "El importe del servicio prestado, el valor del objeto requisado, o los daños y desperfectos ocasionados por la requisa",
+          "Únicamente los gastos de desplazamiento del propietario hasta la autoridad militar requisante",
+          "Solamente las costas judiciales derivadas de una eventual reclamación ante los tribunales",
+          "Exclusivamente los intereses de demora acumulados, sin cubrir en ningún caso el valor del bien"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se reduce a gastos de desplazamiento ni a intereses aislados: la indemnización cubre el importe del servicio prestado, el valor del objeto requisado, o los daños y desperfectos ocasionados.",
+        "parte": 2,
+        "id": "tema-33-q77"
+      },
+      {
+        "enunciado": "¿Qué excepción señala el tema respecto a la indemnización por prestaciones de alojamiento del personal en tiempo de guerra?",
+        "opciones": [
+          "Que la prestación de alojamiento del personal no es indemnizable",
+          "Que el alojamiento del personal se indemniza siempre al doble del valor del inmueble",
+          "Que solo se indemniza el alojamiento cuando dura más de un mes",
+          "Que el alojamiento se indemniza únicamente si lo solicita expresamente el alcalde"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de indemnizarse al doble o según duración: el tema precisa que no es indemnizable la prestación de alojamiento del personal, a diferencia de otros conceptos como el valor del objeto requisado.",
+        "parte": 2,
+        "id": "tema-33-q78"
+      },
+      {
+        "enunciado": "¿Cuál es el plazo que señala el tema para el pago de la indemnización derivada de una requisa militar en tiempo de guerra?",
+        "opciones": [
+          "Un plazo de 3 meses desde la requisa",
+          "Un plazo de 6 meses desde la finalización del conflicto bélico",
+          "Un plazo de 15 días desde que se dicta la orden de requisa",
+          "Un plazo de 1 año desde la práctica de la requisa"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no hay que esperar al fin del conflicto ni es un plazo tan corto como 15 días: el plazo para el pago será de 3 meses desde la requisa (distinto del plazo de prescripción de 1 año que rige en tiempo de paz).",
+        "parte": 2,
+        "id": "tema-33-q79"
+      },
+      {
+        "enunciado": "Si transcurrido el plazo de 3 meses no se hace efectivo el pago de la indemnización por la requisa militar, ¿qué consecuencia prevé el tema?",
+        "opciones": [
+          "Se devengarán intereses de demora",
+          "La requisa queda automáticamente anulada y el bien se devuelve sin más trámite",
+          "El prestatario pierde el derecho a reclamar cualquier cantidad",
+          "Se duplica de forma automática el importe inicial de la indemnización"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de perder el derecho o duplicarse automáticamente: si no se paga en el plazo de 3 meses, simplemente se devengarán intereses de demora sobre la cantidad adeudada.",
+        "parte": 2,
+        "id": "tema-33-q80"
+      },
+      {
+        "enunciado": "En tiempo de paz, ¿qué alcance tiene la requisa militar en comparación con la que se practica en tiempo de guerra, según el tema?",
+        "opciones": [
+          "Un alcance muy inferior al de tiempo de guerra, cuando no existe un conflicto",
+          "Exactamente el mismo alcance que en tiempo de guerra, sin ninguna diferencia",
+          "Un alcance superior, al necesitarse más medios para el entrenamiento habitual",
+          "Un alcance que depende únicamente de la voluntad del alcalde de cada municipio"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es igual ni mayor que en guerra: la autoridad militar puede requisar en tiempo de paz, pero con un alcance muy inferior al de un conflicto bélico, limitándose a supuestos tasados.",
+        "parte": 2,
+        "id": "tema-33-q81"
+      },
+      {
+        "enunciado": "En los supuestos normales de requisa en tiempo de paz, ¿qué bienes se citan expresamente en relación con el alojamiento?",
+        "opciones": [
+          "Los alojamientos para personal, ganado o material",
+          "Únicamente los alojamientos para personal civil de la administración",
+          "Los alojamientos exclusivamente destinados a oficiales de alta graduación",
+          "Los alojamientos para turistas en zonas de maniobras militares"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se limita a oficiales ni a civiles: entre los supuestos normales de requisa en tiempo de paz se citan los alojamientos para personal, ganado o material.",
+        "parte": 2,
+        "id": "tema-33-q82"
+      },
+      {
+        "enunciado": "Dentro de los supuestos normales de requisa en tiempo de paz, ¿qué raciones pueden requisarse según el tema?",
+        "opciones": [
+          "Raciones de pan y pienso",
+          "Raciones de carne y pescado en exclusiva",
+          "Raciones de combustible líquido para vehículos civiles",
+          "Raciones de agua potable embotellada"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el texto no habla de carne, pescado ni agua embotellada: los supuestos normales incluyen expresamente raciones de pan y pienso, junto con combustible y alumbrado.",
+        "parte": 2,
+        "id": "tema-33-q83"
+      },
+      {
+        "enunciado": "Además de alojamientos y raciones, ¿qué otros suministros pueden requisarse en los supuestos normales de tiempo de paz?",
+        "opciones": [
+          "Combustible y alumbrado",
+          "Material informático y de telecomunicaciones civiles",
+          "Maquinaria agrícola de gran tonelaje",
+          "Instalaciones hospitalarias completas de titularidad privada"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de maquinaria pesada o instalaciones hospitalarias enteras: entre los supuestos normales de requisa en tiempo de paz se citan expresamente el combustible y el alumbrado.",
+        "parte": 2,
+        "id": "tema-33-q84"
+      },
+      {
+        "enunciado": "Respecto a los medios de locomoción o transporte en los supuestos normales de requisa en tiempo de paz, ¿qué límite temporal se establece?",
+        "opciones": [
+          "Un tiempo máximo de 24 horas",
+          "Un tiempo máximo de 72 horas",
+          "Un tiempo máximo de una semana completa",
+          "No se establece límite temporal alguno"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no son 72 horas ni una semana: los medios terrestres, marítimos o aéreos de locomoción o transporte solo pueden requisarse en estos supuestos normales por un tiempo máximo de 24 horas.",
+        "parte": 2,
+        "id": "tema-33-q85"
+      },
+      {
+        "enunciado": "¿Para qué finalidad concreta pueden requisarse en tiempo de paz, dentro de los supuestos normales, los medios de locomoción o transporte con el límite de 24 horas?",
+        "opciones": [
+          "Para la locomoción o transporte de personal, ganado o material de los ejércitos o sus servicios",
+          "Para el traslado de mercancías comerciales entre distintas provincias",
+          "Para el transporte escolar en municipios rurales sin otros medios disponibles",
+          "Para el traslado de autoridades civiles a actos institucionales no militares"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de fines comerciales o civiles ajenos: esos medios se requisan por un máximo de 24 horas para la locomoción o transporte de personal, ganado o material de los ejércitos o sus servicios.",
+        "parte": 2,
+        "id": "tema-33-q86"
+      },
+      {
+        "enunciado": "Entre los supuestos normales de requisa en tiempo de paz, ¿qué se podrá tomar además de alojamientos, raciones, combustible y medios de transporte?",
+        "opciones": [
+          "Cuanto sea necesario para la asistencia a los heridos",
+          "Cuanto sea necesario para la organización de actos deportivos militares",
+          "Cuanto sea necesario para la construcción de nuevos cuarteles permanentes",
+          "Cuanto sea necesario para financiar campañas de reclutamiento"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se trata de construir cuarteles ni financiar campañas: también se podrá tomar cuanto sea necesario para la asistencia a los heridos, dentro de los supuestos normales de tiempo de paz.",
+        "parte": 2,
+        "id": "tema-33-q87"
+      },
+      {
+        "enunciado": "En el supuesto de movilización total o parcial que no sea para maniobras, ¿cuál es el objeto de la requisa según el tema?",
+        "opciones": [
+          "El mismo objeto que para el caso de guerra, es decir, las mismas cosas que se enumeran para tiempo de guerra",
+          "Un objeto más reducido que el de los supuestos normales de tiempo de paz",
+          "Exclusivamente medios de locomoción y transporte, sin ningún otro bien",
+          "Únicamente alojamientos y raciones de pan y pienso, igual que en supuestos normales"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es más reducido que lo normal, sino al contrario: en la movilización total o parcial que no sea para maniobras, el objeto de la requisa es el mismo que el enumerado para tiempo de guerra.",
+        "parte": 2,
+        "id": "tema-33-q88"
+      },
+      {
+        "enunciado": "En el supuesto de grandes maniobras, ¿qué bienes adicionales a los de los supuestos normales pueden requisarse?",
+        "opciones": [
+          "Las propiedades rústicas y urbanas, como medios auxiliares, con las limitaciones del Reglamento para Grandes Maniobras",
+          "Las empresas industriales de titularidad pública radicadas en la zona, sin limitación alguna",
+          "Los archivos notariales y registrales de toda la demarcación territorial afectada",
+          "Las entidades bancarias radicadas en el municipio donde se celebren las maniobras"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de empresas públicas o entidades bancarias: en las grandes maniobras se pueden requisar, además, las propiedades rústicas y urbanas como medios auxiliares, con las limitaciones del Reglamento para Grandes Maniobras.",
+        "parte": 2,
+        "id": "tema-33-q89"
+      },
+      {
+        "enunciado": "¿Qué trámite de aprobación exige el tema para que puedan practicarse requisas con motivo de grandes maniobras?",
+        "opciones": [
+          "Aprobación por real decreto, previo acuerdo del Consejo de Ministros a propuesta del ministro competente",
+          "Una simple orden verbal del jefe de la unidad que organiza las maniobras",
+          "Una resolución del alcalde del municipio donde se celebren las maniobras",
+          "Un acuerdo de la Comisión Central de Valoraciones de Requisas militares"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no basta una orden verbal ni un acuerdo municipal: se necesita aprobación por real decreto, previo acuerdo del Consejo de Ministros, a propuesta del ministro de la Guerra (actualmente de Defensa).",
+        "parte": 2,
+        "id": "tema-33-q90"
+      },
+      {
+        "enunciado": "En el procedimiento de aprobación de las grandes maniobras, ¿a propuesta de quién se adopta el acuerdo del Consejo de Ministros?",
+        "opciones": [
+          "A propuesta del ministro de la Guerra, actualmente de Defensa",
+          "A propuesta del ministro del Interior, por motivos de orden público",
+          "A propuesta conjunta de todos los alcaldes de la provincia afectada",
+          "A propuesta del presidente de la Diputación Provincial correspondiente"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no interviene el ministro del Interior ni los alcaldes en esta propuesta: el acuerdo del Consejo de Ministros para las grandes maniobras se adopta a propuesta del ministro de la Guerra, hoy de Defensa.",
+        "parte": 2,
+        "id": "tema-33-q91"
+      },
+      {
+        "enunciado": "Al aprobarse por real decreto el derecho de requisa para las grandes maniobras, ¿qué otro extremo queda fijado según el tema?",
+        "opciones": [
+          "Los días en que empezaría y terminaría el ejercicio de dicho derecho",
+          "El número exacto de efectivos militares que participarán en el ejercicio",
+          "La cuantía fija de la indemnización que percibirá cada propietario afectado",
+          "El listado de municipios exentos de toda participación en las maniobras"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de fijar efectivos o indemnizaciones concretas: el real decreto que aprueba las grandes maniobras fija los días en que empezaría y terminaría el ejercicio del derecho de requisa.",
+        "parte": 2,
+        "id": "tema-33-q92"
+      },
+      {
+        "enunciado": "El tema distingue una vía de ensayo para requisar ciertos medios en tiempo de paz. ¿Mediante qué instrumento se articula esta vía?",
+        "opciones": [
+          "Mediante decreto",
+          "Mediante una ley orgánica aprobada por las Cortes Generales",
+          "Mediante un simple bando militar sin publicación oficial",
+          "Mediante convenio internacional ratificado por España"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no requiere ley orgánica ni convenio internacional: la vía de ensayo para la requisa de ciertos medios en tiempo de paz se articula sencillamente mediante decreto.",
+        "parte": 2,
+        "id": "tema-33-q93"
+      },
+      {
+        "enunciado": "¿Qué medios pueden requisarse por la vía de ensayo mediante decreto, según el tema?",
+        "opciones": [
+          "Todos los medios útiles de locomoción y transporte, tanto de índole animal como mecánica",
+          "Únicamente las propiedades rústicas situadas en zonas fronterizas",
+          "Exclusivamente los alojamientos destinados a personal civil",
+          "Solo los medios de comunicación por vía telefónica o telegráfica"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se trata de propiedades rústicas ni de alojamientos: la vía de ensayo mediante decreto permite requisar todos los medios útiles de locomoción y transporte, de índole animal o mecánica.",
+        "parte": 2,
+        "id": "tema-33-q94"
+      },
+      {
+        "enunciado": "Para los supuestos de requisa en tiempo de paz distintos del de grandes maniobras, ¿qué formalidad exige el tema para determinar la requisa y lo requisable?",
+        "opciones": [
+          "No se exige formalidad alguna, correspondiendo su determinación a las autoridades competentes",
+          "Se exige siempre la aprobación previa mediante real decreto, igual que en las grandes maniobras",
+          "Se exige acuerdo unánime del pleno del ayuntamiento afectado",
+          "Se exige informe previo y vinculante de la Comisión Central de Valoraciones"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de exigir real decreto o acuerdo municipal: en estos supuestos distintos de las grandes maniobras, la requisa y lo requisable las determinan las autoridades competentes sin exigirse formalidad alguna.",
+        "parte": 2,
+        "id": "tema-33-q95"
+      },
+      {
+        "enunciado": "En esos supuestos sin formalidad especial, ¿en quién pueden delegar las autoridades competentes la facultad de requisar, según el tema?",
+        "opciones": [
+          "En otras autoridades inferiores y también en autoridades civiles",
+          "Únicamente en el Consejo de Ministros en pleno",
+          "Exclusivamente en organismos internacionales con presencia en España",
+          "Solamente en el presidente de la Diputación Provincial"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se reserva al Consejo de Ministros ni a organismos internacionales: las autoridades competentes pueden delegar en autoridades inferiores y también en autoridades civiles.",
+        "parte": 2,
+        "id": "tema-33-q96"
+      },
+      {
+        "enunciado": "Tanto en tiempo de paz como en tiempo de guerra, ¿en qué figura específica pueden delegar las autoridades el ejercicio del derecho de requisición, según el tema?",
+        "opciones": [
+          "En oficiales del Cuerpo de Intendencia",
+          "En oficiales del Cuerpo Jurídico Militar exclusivamente",
+          "En suboficiales de cualquier arma sin distinción de cuerpo",
+          "En funcionarios de la Administración Local sin cualificación específica"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se trata del Cuerpo Jurídico ni de suboficiales en general: tanto en paz como en guerra, el ejercicio del derecho de requisición puede delegarse en oficiales del Cuerpo de Intendencia.",
+        "parte": 2,
+        "id": "tema-33-q97"
+      },
+      {
+        "enunciado": "Una vez decretada la requisa, ¿qué órganos se constituyen por zona o localidad según el tema?",
+        "opciones": [
+          "Las Comisiones mixtas de Requisa necesarias",
+          "Los Jurados Provinciales de Expropiación, sin excepción",
+          "Los Tribunales Militares Territoriales correspondientes",
+          "Las Juntas Locales de Defensa Civil de cada municipio"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no son los Jurados Provinciales, que precisamente quedan sustituidos en esta materia: decretada la requisa se constituyen las Comisiones mixtas de Requisa necesarias por zona o localidad.",
+        "parte": 2,
+        "id": "tema-33-q98"
+      },
+      {
+        "enunciado": "¿Qué miembro debe figurar obligatoriamente entre el personal civil y militar de las Comisiones mixtas de Requisa, según el tema?",
+        "opciones": [
+          "Un Oficial del Cuerpo de Intervención",
+          "Un Oficial del Cuerpo Jurídico Militar",
+          "Un representante del Ministerio de Hacienda en exclusiva",
+          "Un delegado del Gobierno en la Comunidad Autónoma"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es el Cuerpo Jurídico ni Hacienda quien debe estar presente de forma expresa: entre el personal de las Comisiones mixtas de Requisa debe figurar un Oficial del Cuerpo de Intervención.",
+        "parte": 2,
+        "id": "tema-33-q99"
+      },
+      {
+        "enunciado": "Comparando los supuestos de requisa en tiempo de paz, ¿cuál de las siguientes afirmaciones resulta correcta según el tema?",
+        "opciones": [
+          "Las grandes maniobras exigen aprobación por real decreto, mientras que los supuestos normales y los demás casos no exigen tal formalidad",
+          "Todos los supuestos de requisa en tiempo de paz, sin excepción, exigen aprobación por real decreto previo acuerdo del Consejo de Ministros",
+          "Los supuestos normales exigen real decreto, mientras que las grandes maniobras se deciden sin formalidad alguna",
+          "La vía de ensayo mediante decreto exige, además, acuerdo unánime de todas las Diputaciones Provinciales"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de exigir real decreto siempre o de invertir los casos: solo las grandes maniobras requieren aprobación por real decreto previo acuerdo del Consejo de Ministros; los demás supuestos se resuelven sin esa formalidad.",
+        "parte": 2,
+        "id": "tema-33-q100"
+      },
+      {
+        "enunciado": "En el régimen general de la requisa, ¿qué conceptos puede cubrir la indemnización que corresponde al afectado, según el tema?",
+        "opciones": [
+          "El importe del servicio prestado, el valor objetivo de lo requisado, o los daños y desperfectos que se produzcan",
+          "Únicamente una compensación simbólica fijada a tanto alzado por el Ministerio de Defensa",
+          "Solamente los gastos notariales derivados de la eventual reclamación",
+          "Exclusivamente el valor de reposición a nuevo, con independencia del estado del bien"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se trata de una cantidad simbólica ni de gastos notariales: la indemnización cubre el importe del servicio prestado, el valor objetivo de lo requisado, o los daños y desperfectos (desvalorización) causados.",
+        "parte": 2,
+        "id": "tema-33-q101"
+      },
+      {
+        "enunciado": "En tiempo de paz, ¿qué prestación queda expresamente excluida de la indemnización, según el tema?",
+        "opciones": [
+          "La prestación por alojamiento en domicilios particulares o públicos",
+          "La prestación de combustible y alumbrado, en cualquier circunstancia",
+          "La prestación de raciones de pan y pienso para el ganado requisado",
+          "La prestación de medios de locomoción por un plazo superior a 24 horas"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no son el combustible ni las raciones lo que se excluye: en tiempo de paz no es indemnizable la prestación por alojamiento en domicilios particulares o públicos.",
+        "parte": 2,
+        "id": "tema-33-q102"
+      },
+      {
+        "enunciado": "¿Qué criterio señala el tema para fijar el importe de la indemnización por requisa en tiempo de paz?",
+        "opciones": [
+          "El valor real de los bienes requisados",
+          "El valor catastral vigente en el momento de la requisa, sin más ajuste",
+          "Un porcentaje fijo del presupuesto militar asignado a la unidad requisante",
+          "El precio que el propietario hubiera pedido originalmente por el bien"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se acude al valor catastral ni al precio pedido por el propietario: la indemnización se fija atendiendo al valor real de los bienes requisados.",
+        "parte": 2,
+        "id": "tema-33-q103"
+      },
+      {
+        "enunciado": "¿Cuál es el plazo de prescripción que señala el tema para reclamar la indemnización derivada de una requisa en tiempo de paz?",
+        "opciones": [
+          "Un año desde la práctica de la requisa",
+          "Tres meses desde la práctica de la requisa",
+          "Cinco años desde la práctica de la requisa",
+          "Seis meses desde la finalización del ejercicio militar correspondiente"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no hay que confundirlo con el plazo de pago de 3 meses de tiempo de guerra: en tiempo de paz, el plazo para reclamar la indemnización prescribe al año desde la práctica de la requisa.",
+        "parte": 2,
+        "id": "tema-33-q104"
+      },
+      {
+        "enunciado": "Comparando los dos regímenes de requisa en materia económica, ¿cuál de las siguientes afirmaciones resulta correcta?",
+        "opciones": [
+          "En tiempo de guerra el pago debe hacerse en 3 meses (con intereses de demora si se incumple), mientras que en tiempo de paz el plazo de 1 año es de prescripción para reclamar",
+          "En ambos regímenes el plazo coincide exactamente: 3 meses tanto para efectuar el pago como para presentar la reclamación",
+          "En tiempo de guerra el plazo de reclamación es de 1 año, y en tiempo de paz el plazo de pago es de 3 meses, justo al contrario",
+          "Ninguno de los dos regímenes establece plazo alguno, quedando todo a la discrecionalidad de la autoridad militar competente"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de igualar los plazos o invertirlos: en tiempo de guerra hay un plazo de pago de 3 meses (con intereses de demora si no se cumple), mientras que en tiempo de paz el año es un plazo de prescripción para reclamar.",
+        "parte": 2,
+        "id": "tema-33-q105"
+      },
+      {
+        "enunciado": "¿Qué particularidad señala el tema respecto a los órganos que valoran las requisas, frente al régimen general de expropiación forzosa?",
+        "opciones": [
+          "Que se sustituyen los Jurados Provinciales de Expropiación por la Comisión Central de Valoraciones de Requisas militares y las comisiones provinciales",
+          "Que se mantienen exactamente los mismos Jurados Provinciales de Expropiación, sin ninguna variación",
+          "Que desaparece toda valoración y la indemnización se fija directamente por ley para cada caso concreto",
+          "Que la valoración corresponde en exclusiva a los tribunales de lo contencioso-administrativo"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se mantiene el régimen ordinario: la particularidad de las requisas es que los Jurados Provinciales se sustituyen por la Comisión Central de Valoraciones de Requisas militares y por las comisiones provinciales.",
+        "parte": 2,
+        "id": "tema-33-q106"
+      },
+      {
+        "enunciado": "¿Mediante qué instrumento se crea la Comisión Central de Valoraciones de Requisas militares, según el tema?",
+        "opciones": [
+          "Mediante decreto",
+          "Mediante ley orgánica aprobada en Cortes Generales",
+          "Mediante acuerdo bilateral con organismos internacionales",
+          "Mediante orden ministerial del Ministerio de Hacienda"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no requiere ley orgánica ni un acuerdo internacional: la Comisión Central de Valoraciones de Requisas militares se crea, simplemente, mediante decreto.",
+        "parte": 2,
+        "id": "tema-33-q107"
+      },
+      {
+        "enunciado": "En relación con la delegación del derecho de requisición en oficiales del Cuerpo de Intendencia, ¿en qué momentos es posible según el tema?",
+        "opciones": [
+          "Tanto en tiempo de paz como en tiempo de guerra",
+          "Únicamente en tiempo de paz, quedando excluida en tiempo de guerra",
+          "Únicamente en tiempo de guerra, quedando excluida en tiempo de paz",
+          "Solo durante el desarrollo de las grandes maniobras"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de limitarla a un único periodo: tanto en tiempo de paz como en tiempo de guerra, las autoridades podrán delegar el ejercicio del derecho de requisación en oficiales del Cuerpo de Intendencia.",
+        "parte": 2,
+        "id": "tema-33-q108"
+      },
+      {
+        "enunciado": "¿En qué momento, según el tema, se constituyen las Comisiones mixtas de Requisa necesarias por zona o localidad?",
+        "opciones": [
+          "Una vez decretada la requisa",
+          "Antes de que exista cualquier previsión de requisa, con carácter preventivo permanente",
+          "Solo al finalizar completamente el periodo de movilización",
+          "Únicamente si lo solicita expresamente el propietario del bien afectado"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no son permanentes ni dependen de la solicitud del propietario: decretada la requisa, es cuando se constituyen las Comisiones mixtas de Requisa necesarias por zona o localidad.",
+        "parte": 2,
+        "id": "tema-33-q109"
+      },
+      {
+        "enunciado": "En tiempo de guerra, ¿qué concepto concreto de alojamiento señala el tema como no indemnizable, de forma distinta a cómo se formula para tiempo de paz?",
+        "opciones": [
+          "La prestación de alojamiento del personal",
+          "La prestación de alojamiento del ganado y del material, en cualquier caso",
+          "La prestación de alojamiento solo cuando dura más de tres meses",
+          "La prestación de alojamiento, salvo que la solicite directamente el alcalde"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se refiere al ganado ni al material, sino a las personas: en tiempo de guerra se precisa que no es indemnizable la prestación de alojamiento del personal, mientras que en tiempo de paz la exclusión se formula para el alojamiento en domicilios particulares o públicos.",
+        "parte": 2,
+        "id": "tema-33-q110"
+      },
+      {
+        "enunciado": "¿Qué representantes institucionales forman parte, en primer lugar, de la Comisión Central de Valoraciones de Requisas militares, según el tema?",
+        "opciones": [
+          "Representantes del Ministerio de Defensa y de los ministerios civiles que procedan",
+          "Representantes exclusivos de los gobiernos autonómicos afectados por la requisa",
+          "Representantes únicamente de las asociaciones de propietarios de bienes rústicos",
+          "Representantes de organismos internacionales con competencia en defensa"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se trata de gobiernos autonómicos ni de asociaciones de propietarios: la Comisión Central de Valoraciones está compuesta, entre otros, por representantes del Ministerio de Defensa y de los ministerios civiles que procedan.",
+        "parte": 2,
+        "id": "tema-33-q111"
+      },
+      {
+        "enunciado": "Además de los representantes ministeriales, ¿qué mando militar forma parte de la Comisión Central de Valoraciones de Requisas militares?",
+        "opciones": [
+          "Un general",
+          "Un coronel de cualquier arma, sin ulterior especificación",
+          "Un capitán general de región militar",
+          "Un almirante de la Armada en exclusiva"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se exige coronel, capitán general ni almirante: entre los miembros de la Comisión Central de Valoraciones figura expresamente un general.",
+        "parte": 2,
+        "id": "tema-33-q112"
+      },
+      {
+        "enunciado": "¿Qué jefe del Cuerpo de Intendencia integra, según el tema, la Comisión Central de Valoraciones de Requisas militares?",
+        "opciones": [
+          "Un jefe del Cuerpo de Intendencia",
+          "Un capitán del Cuerpo de Intendencia, sin más requisito de empleo",
+          "Un suboficial del Cuerpo de Intendencia con antigüedad mínima",
+          "Dos jefes del Cuerpo de Intendencia, por exigencia expresa de la norma"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no son dos jefes ni basta un capitán o suboficial: la Comisión Central de Valoraciones incluye, junto al general, un jefe de los cuerpos de Intendencia e Intervención y un auditor.",
+        "parte": 2,
+        "id": "tema-33-q113"
+      },
+      {
+        "enunciado": "Junto al jefe de Intendencia, ¿qué otro jefe de cuerpo forma parte de la Comisión Central de Valoraciones de Requisas militares?",
+        "opciones": [
+          "Un jefe del Cuerpo de Intervención",
+          "Un jefe del Cuerpo Jurídico Militar",
+          "Un jefe del Cuerpo de Ingenieros",
+          "Un jefe del Cuerpo de Sanidad Militar"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no son los cuerpos Jurídico, de Ingenieros ni de Sanidad: junto al jefe de Intendencia, forma parte de la Comisión Central un jefe del Cuerpo de Intervención.",
+        "parte": 2,
+        "id": "tema-33-q114"
+      },
+      {
+        "enunciado": "Además del general y de los jefes de Intendencia e Intervención, ¿qué otro miembro forma parte de la Comisión Central de Valoraciones de Requisas militares?",
+        "opciones": [
+          "Un auditor",
+          "Un notario designado por el Colegio Notarial correspondiente",
+          "Un registrador de la propiedad de la demarcación afectada",
+          "Un catedrático de Derecho Administrativo propuesto por una universidad"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no interviene aquí un notario, registrador ni catedrático: la Comisión Central de Valoraciones se completa con un auditor, junto al general y los jefes de Intendencia e Intervención.",
+        "parte": 2,
+        "id": "tema-33-q115"
+      },
+      {
+        "enunciado": "¿Cuántos diputados provinciales forman parte de las comisiones provinciales de valoración de requisas, según el tema?",
+        "opciones": [
+          "Cinco diputados provinciales",
+          "Tres diputados provinciales",
+          "Siete diputados provinciales",
+          "Un único diputado provincial, con voto de calidad"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no son tres, siete ni un único diputado: las comisiones provinciales están compuestas por cinco diputados provinciales, junto con jefes de Intendencia e Intervención.",
+        "parte": 2,
+        "id": "tema-33-q116"
+      },
+      {
+        "enunciado": "¿Quién selecciona a los diputados provinciales que forman parte de las comisiones provinciales de valoración de requisas?",
+        "opciones": [
+          "El presidente de la respectiva Diputación Provincial",
+          "El Ministerio de Defensa, mediante sorteo entre todos los diputados",
+          "El pleno de la Diputación Provincial, por mayoría absoluta",
+          "El delegado del Gobierno en la comunidad autónoma correspondiente"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es el Ministerio de Defensa ni el delegado del Gobierno quien los elige: los cinco diputados provinciales son seleccionados por el presidente de la respectiva Diputación Provincial.",
+        "parte": 2,
+        "id": "tema-33-q117"
+      },
+      {
+        "enunciado": "Además de los cinco diputados provinciales, ¿qué otros miembros militares integran las comisiones provinciales de valoración de requisas?",
+        "opciones": [
+          "Un jefe de Intendencia y otro de Intervención",
+          "Dos generales de brigada designados por el Ministerio de Defensa",
+          "Un coronel de Infantería y un comandante de Artillería",
+          "Un jefe de Sanidad Militar y otro del Cuerpo Jurídico"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no son generales de brigada ni mandos de Infantería o Artillería: junto a los cinco diputados provinciales, las comisiones provinciales incluyen un jefe de Intendencia y otro de Intervención.",
+        "parte": 2,
+        "id": "tema-33-q118"
+      },
+      {
+        "enunciado": "¿Quién preside las comisiones provinciales de valoración de requisas militares, según el tema?",
+        "opciones": [
+          "Quien designe la autoridad militar",
+          "El presidente de la Diputación Provincial, en todo caso",
+          "El diputado provincial de mayor edad entre los cinco seleccionados",
+          "El jefe de Intervención integrado en la propia comisión"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no preside automáticamente el presidente de la Diputación ni el diputado de mayor edad: la comisión provincial está presidida por quien designe la autoridad militar.",
+        "parte": 2,
+        "id": "tema-33-q119"
+      },
+      {
+        "enunciado": "Comparando ambos órganos de valoración de requisas, ¿cuál de las siguientes afirmaciones es correcta según el tema?",
+        "opciones": [
+          "La Comisión Central reúne representantes ministeriales, un general y jefes de Intendencia e Intervención con un auditor; la provincial, diputados provinciales y jefes de Intendencia e Intervención",
+          "Ambos órganos tienen exactamente la misma composición, sin ninguna diferencia entre el nivel central y el nivel provincial de valoración",
+          "La Comisión Central se compone solo de diputados provinciales, mientras que las comisiones provinciales se forman con representantes ministeriales",
+          "Ninguno de los dos órganos incluye representación alguna de los cuerpos de Intendencia o de Intervención en su composición"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de igualar ambos órganos o invertir su composición: la Comisión Central reúne representantes ministeriales, un general y jefes de Intendencia, Intervención y un auditor; las comisiones provinciales, en cambio, se forman con cinco diputados provinciales y jefes de Intendencia e Intervención, presididas por quien designe la autoridad militar.",
+        "parte": 2,
+        "id": "tema-33-q120"
+      },
+      {
+        "enunciado": "Sobre el plazo de indemnización en las requisas militares practicadas en tiempo de guerra, ¿cuál de las siguientes afirmaciones es correcta?",
+        "opciones": [
+          "El pago debe efectuarse en un plazo de 3 meses desde la requisa, devengándose intereses de demora si se incumple ese plazo.",
+          "El pago debe efectuarse en un plazo de 1 año desde la requisa, sin que proceda el devengo de intereses de demora en ningún caso.",
+          "El pago debe efectuarse en un plazo de 6 meses desde la requisa, prorrogable por otros 6 meses mediante acuerdo del Consejo de Ministros.",
+          "El pago debe efectuarse en un plazo de 3 meses desde la requisa, pero solo si el requisado lo reclama expresamente ante la autoridad militar."
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: no hay que confundir este plazo con la prescripción de 1 año que rige en tiempo de paz. En tiempo de guerra, la indemnización debe pagarse en un plazo de 3 meses desde la requisa, con intereses de demora si se incumple.",
+        "nivel": "avanzado",
+        "id": "tema-33-q121"
+      },
+      {
+        "enunciado": "¿Qué autor doctrinal defiende que la requisa militar constituye una institución autónoma frente a la expropiación forzosa, y con qué argumento?",
+        "opciones": [
+          "Parada Vázquez, apoyándose en la inversión de la regla del previo pago, pues primero se produce el apoderamiento y después el pago.",
+          "García de Enterría, apoyándose en la inversión de la regla del previo pago, pues primero se produce el apoderamiento y después el pago.",
+          "Rodríguez Román, apoyándose en el carácter imperativo de la orden militar, que elimina cualquier procedimiento formal previo.",
+          "Parada Vázquez, apoyándose en que la requisa nunca produce la extinción de la propiedad, sino solo su utilización temporal."
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: es García de Enterría quien encuadra la requisa como especialidad dentro de la expropiación, no quien defiende su autonomía. Parada Vázquez sostiene la autonomía de la requisa precisamente por la inversión de la regla del previo pago.",
+        "nivel": "avanzado",
+        "id": "tema-33-q122"
+      },
+      {
+        "enunciado": "¿Cómo se compone la Comisión Central de Valoraciones de Requisas militares, creada para sustituir a los Jurados Provinciales en materia de requisas?",
+        "opciones": [
+          "Representantes del Ministerio de Defensa y de ministerios civiles, un general, un jefe de Intendencia, un jefe de Intervención y un auditor.",
+          "Cinco diputados provinciales elegidos por el presidente de la Diputación Provincial, un jefe de Intendencia y un jefe de Intervención.",
+          "Representantes del Ministerio de Defensa, un general, un jefe de Intendencia y un jefe de Intervención, presidida por el ministro de Defensa en persona.",
+          "Representantes de los ministerios civiles, dos generales, un jefe de Intendencia, un jefe de Intervención y dos auditores."
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: la composición con cinco diputados provinciales corresponde a las comisiones provinciales, no a la Comisión Central. Esta se integra por representantes del Ministerio de Defensa y de ministerios civiles, un general, un jefe de Intendencia, un jefe de Intervención y un auditor.",
+        "nivel": "avanzado",
+        "id": "tema-33-q123"
+      },
+      {
+        "enunciado": "¿Cómo se componen las comisiones provinciales de requisas militares, frente a la Comisión Central de Valoraciones?",
+        "opciones": [
+          "Cinco diputados provinciales elegidos por el presidente de la Diputación Provincial, un jefe de Intendencia y un jefe de Intervención, presididas por quien designe la autoridad militar.",
+          "Representantes del Ministerio de Defensa y de ministerios civiles, un general, un jefe de Intendencia, un jefe de Intervención y un auditor.",
+          "Cinco diputados provinciales elegidos por el gobernador civil, un jefe de Intendencia y un jefe de Intervención, presididas por el alcalde de la capital de provincia.",
+          "Tres diputados provinciales elegidos por el presidente de la Diputación Provincial, un jefe de Intendencia y un auditor, presididas por un jefe de Intervención."
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: esa composición con representantes de Defensa, ministerios civiles, un general y un auditor corresponde a la Comisión Central, no a la provincial. Las comisiones provinciales se forman con cinco diputados provinciales elegidos por el presidente de la Diputación, un jefe de Intendencia y un jefe de Intervención, presididas por quien designe la autoridad militar.",
+        "nivel": "avanzado",
+        "id": "tema-33-q124"
+      },
+      {
+        "enunciado": "Conforme al artículo 52 de la LEF de 1954, ¿qué autoridad declara la urgencia en las expropiaciones por necesidades militares?",
+        "opciones": [
+          "El Real Decreto acordado en Consejo de Ministros.",
+          "El ministro de Defensa, mediante orden ministerial motivada.",
+          "El Consejo de Estado, mediante informe preceptivo y vinculante.",
+          "El Presidente del Gobierno, mediante Real Decreto sin necesidad de pasar por el Consejo de Ministros."
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no basta una orden ministerial ni la actuación aislada del Presidente del Gobierno. El art. 52 LEF de 1954 exige que la urgencia se declare por Real Decreto acordado en Consejo de Ministros, régimen ya anticipado por la LEF de 1939.",
+        "nivel": "avanzado",
+        "id": "tema-33-q125"
+      },
+      {
+        "enunciado": "El Reglamento especial al que remite el artículo 107 de la LEF para las expropiaciones por necesidades militares...",
+        "opciones": [
+          "Debía dictarse por la Presidencia del Gobierno, previo informe del Consejo de Estado, pero nunca llegó a dictarse, por lo que se tramita por el procedimiento de urgencia, práctica considerada por algunos abusiva.",
+          "Debía dictarse por el Ministerio de Defensa, previo informe del Consejo de Estado, y efectivamente se dictó en 1957 junto con el Reglamento general de la LEF.",
+          "Debía dictarse por la Presidencia del Gobierno sin informe previo del Consejo de Estado, y nunca se dictó por falta de desarrollo de la Ley 8/1975.",
+          "Debía dictarse por el Consejo de Estado, previo informe de la Presidencia del Gobierno, y se sustituyó finalmente por el Decreto de 15 de febrero de 1933."
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: el Reglamento general de 1957, en su art. 124, precisamente remite a este reglamento especial, que nunca se dictó. El art. 107 LEF exigía que lo dictara la Presidencia del Gobierno, previo informe del Consejo de Estado; al faltar, se acude al procedimiento de urgencia, calificado por parte de la doctrina como práctica abusiva.",
+        "nivel": "avanzado",
+        "id": "tema-33-q126"
+      },
+      {
+        "enunciado": "El Decreto de 15 de febrero de 1933 señaló como sectores de zona militar de costas y fronteras...",
+        "opciones": [
+          "El Pirineo o frontera norte, la frontera portuguesa, la costa norte, el levante y el mediodía, sectores ya declarados por el Real Decreto de 1891.",
+          "Únicamente el Pirineo o frontera norte y la frontera portuguesa, ampliados después por la Ley 8/1975 de Zonas e Instalaciones Militares.",
+          "El Pirineo, la costa norte y el levante, sectores declarados por primera vez en ese mismo Decreto de 1933, sin antecedente previo.",
+          "La frontera portuguesa, la costa norte, el levante y el mediodía, sectores que sustituyeron a los fijados por el Ramo de Guerra de 1902."
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no fue el Decreto de 1933 quien declaró estos sectores por primera vez, sino el Real Decreto de 1891. El Decreto de 15/02/1933 se limita a señalar el Pirineo/frontera norte, la frontera portuguesa, la costa norte, el levante y el mediodía ya declarados con anterioridad.",
+        "nivel": "avanzado",
+        "id": "tema-33-q127"
+      },
+      {
+        "enunciado": "La Ley 8/1975, de Zonas e Instalaciones Militares de Interés para la Defensa Nacional...",
+        "opciones": [
+          "Careció de desarrollo reglamentario.",
+          "Fue desarrollada mediante el Reglamento especial previsto en el art. 107 LEF, dictado por la Presidencia del Gobierno.",
+          "Derogó expresamente el Decreto de 15 de febrero de 1933 y los sectores de zona militar que este fijaba.",
+          "Fue desarrollada por el Reglamento de Estadística y Requisición de 13 de enero de 1921."
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: el Reglamento de 1921 es muy anterior y regula la requisa, sin relación con esta Ley. La Ley 8/1975 de Zonas e Instalaciones Militares de interés para la defensa nacional quedó, precisamente, sin desarrollo reglamentario.",
+        "nivel": "avanzado",
+        "id": "tema-33-q128"
+      },
+      {
+        "enunciado": "Entre las necesidades urgentes de defensa atribuidas históricamente a cada ejército, ¿qué pareja de normas y bienes es correcta?",
+        "opciones": [
+          "El Real Decreto de 1891, para la Armada, ampara baterías, arsenales, astilleros, varaderos, diques y muelles, mientras que los Reales Decretos de 1881 y 1928, para el Ejército de Tierra, amparan cuarteles, hospitales y líneas telegráficas.",
+          "El Real Decreto de 1891, para el Ejército de Tierra, ampara cuarteles, hospitales y líneas telegráficas, mientras que los Reales Decretos de 1881 y 1928, para la Armada, amparan arsenales y astilleros.",
+          "El Real Decreto de 1891, para la Armada, ampara aeródromos y ayudas a la navegación aérea, mientras que los Reales Decretos de 1881 y 1928, para el Ejército de Tierra, amparan baterías y arsenales.",
+          "El Real Decreto de 1891, para el Ejército del Aire, ampara varaderos y diques, mientras que los Reales Decretos de 1881 y 1928, para la Armada, amparan campos de instrucción y ferrocarriles."
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: las atribuciones aparecen invertidas en las opciones distractoras. El RD de 1891 corresponde a la Armada (baterías, arsenales, astilleros, varaderos, diques, muelles) y los RD de 1881 y 1928 al Ejército de Tierra (cuarteles, hospitales, almacenes, campos de instrucción, líneas telegráficas, ferrocarriles); los aeródromos corresponden al Ejército del Aire.",
+        "nivel": "avanzado",
+        "id": "tema-33-q129"
+      },
+      {
+        "enunciado": "Según el RD 463/2020, por el que se declaró el estado de alarma por la COVID-19, y conforme al art. 11 de la LO 4/1981, las requisas temporales y prestaciones personales obligatorias se atribuyen a...",
+        "opciones": [
+          "Los ministros designados autoridades competentes delegadas: Defensa, Interior, Transportes y Sanidad.",
+          "Exclusivamente al ministro de Defensa, como único titular de la potestad de requisa en todo estado de alarma.",
+          "El Consejo de Estado, previo informe vinculante de los ministerios de Defensa e Interior.",
+          "Los ministros de Defensa, Interior, Transportes y Hacienda, quedando excluido el ministro de Sanidad."
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: la potestad no se concentra en un único ministro ni excluye a Sanidad. El art. 4.3 RD 463/2020 designó como autoridades competentes delegadas, conforme al art. 11 LO 4/1981, a los ministros de Defensa, Interior, Transportes y Sanidad.",
+        "nivel": "avanzado",
+        "id": "tema-33-q130"
+      },
+      {
+        "enunciado": "Entre los antecedentes históricos de la requisa militar, ¿qué pueblo estableció requisas con indemnización, recogidas en el Fuero Juzgo o Liber Iudiciorum?",
+        "opciones": [
+          "Los visigodos.",
+          "Los romanos, mediante los tributos de guerra y el alojamiento de tropas.",
+          "Los musulmanes de Al-Ándalus, mediante su propio sistema de tributación de guerra.",
+          "Los Reyes Católicos, al confirmar las Leyes de Toro de 1371."
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: el Liber Iudiciorum o Fuero Juzgo es la compilación visigoda, no romana ni de los Reyes Católicos, quienes solo confirmaron, ya en otra época, las Leyes de Toro de 1371. Fueron los visigodos quienes establecieron requisas con indemnización.",
+        "nivel": "avanzado",
+        "id": "tema-33-q131"
+      },
+      {
+        "enunciado": "Las Leyes de Toro de 1371, en materia de requisas militares, fueron...",
+        "opciones": [
+          "Confirmadas por los Reyes Católicos.",
+          "Confirmadas por Felipe V mediante las Ordenanzas de los Intendentes de 1718.",
+          "Derogadas por el Fuero Viejo de Castilla de 1248.",
+          "Sustituidas por las Partidas de Alfonso X de 1263."
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: el Fuero Viejo (1248) y las Partidas (1263) son anteriores a las Leyes de Toro (1371), por lo que no pueden derogarlas ni sustituirlas. Las Leyes de Toro de 1371 fueron confirmadas, ya en la Edad Moderna, por los Reyes Católicos.",
+        "nivel": "avanzado",
+        "id": "tema-33-q132"
+      },
+      {
+        "enunciado": "Las Ordenanzas de los Intendentes, de 1718, en materia de requisas, se dictaron durante el reinado de...",
+        "opciones": [
+          "Felipe V.",
+          "Carlos III, el mismo monarca de las Reales Ordenanzas de 1768.",
+          "Alfonso X, continuando la obra legislativa de las Partidas.",
+          "Los Reyes Católicos, en paralelo a la confirmación de las Leyes de Toro."
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no hay que confundir ambos reinados de la Edad Moderna. Las Ordenanzas de los Intendentes de 1718 son de Felipe V; las Reales Ordenanzas de Carlos III, de 1768, son posteriores y de otro monarca distinto.",
+        "nivel": "avanzado",
+        "id": "tema-33-q133"
+      },
+      {
+        "enunciado": "El artículo 882, que recoge una regulación temprana de la requisa militar, pertenece a...",
+        "opciones": [
+          "El Reglamento para el Servicio de Campaña de 5 de enero de 1882.",
+          "El Reglamento de Estadística y Requisición de 13 de enero de 1921.",
+          "El Real Decreto de 1 de diciembre de 1917 sobre Requisa y Estadística.",
+          "La Ley de 29 de junio de 1918, en su anexo 3."
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: ni el RD de 1917, ni la Ley de 1918, ni el Reglamento de 1921 contienen ese artículo; son normas del siglo XX ya próximas a la legislación especial vigente. El art. 882 figura en el Reglamento para el Servicio de Campaña de 5 de enero de 1882.",
+        "nivel": "avanzado",
+        "id": "tema-33-q134"
+      },
+      {
+        "enunciado": "La legislación especial sobre requisas, calificada en el tema de anacrónica y difícil de conciliar con el ordenamiento vigente, está integrada por...",
+        "opciones": [
+          "El RD de 1 de diciembre de 1917 sobre Requisa y Estadística, el anexo 3 de la Ley de 29 de junio de 1918 y el Reglamento de Estadística y Requisición de 13 de enero de 1921.",
+          "Los artículos 101 a 107 de la Ley de Expropiación Forzosa y el artículo 124 de su Reglamento, aprobado por el Decreto de 26 de abril de 1957.",
+          "El Decreto de 15 de febrero de 1933, que señaló los sectores de zona militar, y la Ley 8/1975 de Zonas e Instalaciones Militares de interés para la defensa nacional.",
+          "El RD 463/2020, de declaración del estado de alarma, y el artículo 11 de la Ley Orgánica 4/1981 reguladora de los estados de alarma, excepción y sitio."
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: los arts. 101-107 LEF y su reglamento de 1957 son la regulación general vigente, no la legislación especial anacrónica. Esta la integran el RD de 1/12/1917, el anexo 3 de la Ley de 29/06/1918 y el Reglamento de 13/01/1921.",
+        "nivel": "avanzado",
+        "id": "tema-33-q135"
+      },
+      {
+        "enunciado": "Según el concepto formulado por Rodríguez Román, la requisa militar es...",
+        "opciones": [
+          "Una institución de derecho público por la que las autoridades militares usan imperativamente bienes, derechos o servicios personales para fines militares, por necesidad inmediata y temporal, sin procedimiento formal previo, con indemnización fijada unilateralmente.",
+          "Una especialidad dentro de la institución expropiatoria general, tal como la define García de Enterría, sometida íntegramente al procedimiento ordinario de la LEF.",
+          "Una institución de derecho privado por la que el Estado adquiere bienes mediante negociación directa con el propietario, con indemnización pactada de mutuo acuerdo.",
+          "Una institución de derecho público que exige siempre procedimiento formal previo y pago anticipado de la indemnización, al igual que la expropiación ordinaria."
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: la idea de especialidad dentro de la expropiación es de García de Enterría, no el concepto de Rodríguez Román. Este último define la requisa como institución de derecho público de uso imperativo, por necesidad inmediata y temporal, sin procedimiento formal previo y con indemnización fijada unilateralmente.",
+        "nivel": "avanzado",
+        "id": "tema-33-q136"
+      },
+      {
+        "enunciado": "Según el Reglamento de 1921, el derecho de requisa faculta al Estado para disponer de la persona y sus bienes...",
+        "opciones": [
+          "En ocasión de guerra y en determinadas circunstancias de paz.",
+          "Únicamente en tiempo de guerra declarada formalmente por las Cortes Generales.",
+          "En ocasión de guerra y, en tiempo de paz, solo durante las grandes maniobras aprobadas por real decreto.",
+          "En cualquier circunstancia, sin distinción alguna entre tiempo de guerra y tiempo de paz."
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: el Reglamento de 1921 no limita la requisa en paz solo a las grandes maniobras, que es únicamente uno de los supuestos de tiempo de paz. Ese Reglamento habilita al Estado a disponer de persona y bienes en ocasión de guerra y en determinadas circunstancias de paz, de forma más amplia.",
+        "nivel": "avanzado",
+        "id": "tema-33-q137"
+      },
+      {
+        "enunciado": "La facultad de delegación de la autoridad requisante militar prevista en el artículo 104 LEF, según García de Enterría, puede llegar...",
+        "opciones": [
+          "Hasta los jefes de unidades mínimas.",
+          "Únicamente hasta los generales de división, sin posibilidad de delegación posterior.",
+          "Hasta los oficiales del Cuerpo de Intervención, pero nunca hasta los del Cuerpo de Intendencia.",
+          "Exclusivamente hasta los alcaldes, como responsables del cumplimiento de las órdenes de requisa."
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: la delegación en alcaldes se refiere al procedimiento de ejecución de las órdenes, no a la delegación de la autoridad requisante que señala García de Enterría. Este autor sostiene que la delegación militar del art. 104 LEF puede extenderse hasta los jefes de unidades mínimas.",
+        "nivel": "avanzado",
+        "id": "tema-33-q138"
+      },
+      {
+        "enunciado": "Si la autoridad militar no cumple con la orden previa por escrito ni expide recibo inmediato de lo requisado, conforme al Reglamento de 1921...",
+        "opciones": [
+          "El prestatario puede denegar la prestación sin incurrir en responsabilidad.",
+          "El prestatario está obligado igualmente a cumplir la prestación, reservándose la reclamación de la indemnización ante los tribunales.",
+          "La requisa queda automáticamente convertida en expropiación ordinaria sujeta a jurado de expropiación.",
+          "El prestatario puede denegar la prestación, pero incurre en responsabilidad administrativa por desobediencia."
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: el incumplimiento de esos requisitos no obliga al prestatario a cumplir ni le genera responsabilidad por negarse. El Reglamento de 1921 exige orden previa por escrito y recibo inmediato; de faltar alguno, el prestatario puede denegar la prestación sin responsabilidad.",
+        "nivel": "avanzado",
+        "id": "tema-33-q139"
+      },
+      {
+        "enunciado": "Entre los límites de la requisa militar en tiempo de guerra, el tema señala que la autoridad requisante debe...",
+        "opciones": [
+          "No superar los recursos del municipio y respetar los víveres necesarios para la alimentación de la población civil.",
+          "No superar los recursos de la provincia, pudiendo disponer libremente de los víveres del municipio sin limitación alguna.",
+          "Limitar la requisa a los bienes muebles, quedando excluidos siempre los inmuebles y las empresas o industrias.",
+          "Requerir la aprobación previa del Consejo de Ministros para cualquier requisa, cualquiera que sea su cuantía."
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: en tiempo de guerra el art. 101 LEF permite requisar también inmuebles, empresas e industrias, no solo bienes muebles. El límite real es no superar los recursos del municipio y respetar los víveres necesarios para la alimentación civil.",
+        "nivel": "avanzado",
+        "id": "tema-33-q140"
+      },
+      {
+        "enunciado": "¿Cuál de los siguientes lugares NO está eximido de la obligación de alojamiento militar en tiempo de guerra?",
+        "opciones": [
+          "El domicilio de un comerciante solvente, sin que concurra ninguna circunstancia especial prevista por la norma.",
+          "Un lugar donde en ese momento haya una mujer parturienta a la que atender.",
+          "Un lugar donde haya militares enfermos o heridos que estén recibiendo tratamiento médico.",
+          "Una casa de lenocinio, excluida del alojamiento por razones de orden y moralidad pública."
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no basta con no ser un domicilio ordinario para quedar eximido. Los lugares eximidos de alojamiento son aquellos donde haya parturienta, militares enfermos o heridos, enfermos graves o contagiosos, o casas de lenocinio; un domicilio ordinario sin esas circunstancias no está eximido.",
+        "nivel": "avanzado",
+        "id": "tema-33-q141"
+      },
+      {
+        "enunciado": "La requisa practicada por las tropas españolas en territorio enemigo debe ajustarse a...",
+        "opciones": [
+          "Los convenios internacionales firmados por España.",
+          "Exclusivamente la legislación interna española, con independencia de los convenios internacionales suscritos.",
+          "Las costumbres y usos del ejército enemigo, por aplicación del principio de reciprocidad.",
+          "El Reglamento de Estadística y Requisición de 13 de enero de 1921, único texto aplicable fuera del territorio nacional."
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: no se aplica sin más la legislación interna española ni las costumbres del enemigo. El tema señala expresamente que la requisa en territorio enemigo se ajusta a los convenios internacionales firmados por España.",
+        "nivel": "avanzado",
+        "id": "tema-33-q142"
+      },
+      {
+        "enunciado": "En cuanto a la indemnización por requisa militar en tiempo de guerra, ¿qué concepto queda expresamente excluido de indemnización?",
+        "opciones": [
+          "El alojamiento del personal.",
+          "El valor del objeto requisado, que se indemniza siempre a precio de mercado anterior a la guerra.",
+          "Los daños y desperfectos causados en los bienes requisados.",
+          "El importe del servicio prestado por el requisado."
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: el valor del objeto, los daños y desperfectos y el importe del servicio sí se indemnizan. Lo que queda expresamente excluido de indemnización en tiempo de guerra es el alojamiento del personal.",
+        "nivel": "avanzado",
+        "id": "tema-33-q143"
+      },
+      {
+        "enunciado": "Entre los supuestos normales de requisa en tiempo de paz se incluyen alojamientos, raciones de pan y pienso, combustible y alumbrado, y asistencia a heridos; respecto de los medios de locomoción y transporte, ¿qué límite temporal se fija?",
+        "opciones": [
+          "Un máximo de 24 horas.",
+          "Un máximo de 72 horas, ampliable por la autoridad militar en caso de necesidad.",
+          "Un máximo de 48 horas, salvo que se trate de grandes maniobras aprobadas por real decreto.",
+          "Sin límite temporal expreso, a diferencia de los demás supuestos normales de tiempo de paz."
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no se trata de 48 ni de 72 horas, ni de ausencia de límite. En los supuestos normales de tiempo de paz, los medios de locomoción y transporte solo pueden requisarse por un máximo de 24 horas.",
+        "nivel": "avanzado",
+        "id": "tema-33-q144"
+      },
+      {
+        "enunciado": "La requisa de propiedades rústicas y urbanas con ocasión de grandes maniobras, en tiempo de paz, se aprueba...",
+        "opciones": [
+          "Por real decreto, previo acuerdo del Consejo de Ministros a propuesta del ministro de la Guerra o Defensa, fijando los días de inicio y fin.",
+          "Por simple orden del jefe de la unidad militar que dirige las maniobras, sin necesidad de acuerdo del Consejo de Ministros.",
+          "Por real decreto, previo informe del Consejo de Estado, sin que sea necesaria la propuesta del ministro de Defensa.",
+          "Por acuerdo exclusivo del ministro de Defensa, comunicado a los ayuntamientos afectados, sin forma de real decreto."
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: no basta una orden del jefe de la unidad ni un acuerdo exclusivamente ministerial. Las grandes maniobras exigen real decreto, previo acuerdo del Consejo de Ministros a propuesta del ministro de la Guerra/Defensa, que fija los días de inicio y fin.",
+        "nivel": "avanzado",
+        "id": "tema-33-q145"
+      },
+      {
+        "id": "tema-33-q146",
+        "enunciado": "¿Dónde se reguló por primera vez, como procedimiento de urgencia, la expropiación por necesidades militares, según el tema?",
+        "opciones": [
+          "En la extinta Ley de Expropiación Forzosa de 1939, como procedimiento de urgencia",
+          "En el Real Decreto de 1891, que declaró por primera vez la zona militar de costas y fronteras",
+          "En el Ramo de Guerra de 1902, mediante normas especiales para la zona militar de costas",
+          "En el Reglamento de 1921 sobre Estadística y Requisición de bienes militares"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: el RD de 1891 y el Ramo de Guerra de 1902 son antecedentes anteriores relacionados con la zona militar de costas y fronteras, y el Reglamento de 1921 es de requisas, no de este procedimiento. Fue la extinta LEF de 1939 la que reguló por primera vez el procedimiento de urgencia, reconocido después en el art. 52 de la LEF de 1954.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-33-q147",
+        "enunciado": "¿Qué artículos de la LEF regulan específicamente las requisas militares?",
+        "opciones": [
+          "Los artículos 101 a 107 de la LEF",
+          "Los artículos 100 a 106 de la LEF",
+          "Los artículos 102 a 108 de la LEF",
+          "Los artículos 95 a 101 de la LEF"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa frecuente: el art. 100 no forma parte del bloque de requisas, sino que remite a la regulación militar. Las requisas propiamente dichas se regulan en los arts. 101 a 107 de la LEF.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-33-q148",
+        "enunciado": "¿En qué año y por qué Ramo se declaró la zona militar de costas y fronteras, como antecedente de la regulación actual?",
+        "opciones": [
+          "En 1915, por el Ramo de Marina",
+          "En 1902, por el Ramo de Guerra",
+          "En 1933, por el Ministerio de la Guerra",
+          "En 1891, por el Ramo de Marina"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: 1902 corresponde al Ramo de Guerra, no al de Marina. Fue el Ramo de Marina, en 1915, el que declaró la zona militar de costas y fronteras como antecedente histórico de esta regulación.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-33-q149",
+        "enunciado": "¿Qué norma, dictada con ocasión del estado de alarma por la COVID-19, permitió el resurgimiento práctico de las requisas militares temporales?",
+        "opciones": [
+          "El Real Decreto 463/2020, en su artículo 4.3",
+          "La Ley Orgánica 4/1981, en su artículo 11",
+          "El Decreto de 15 de febrero de 1933",
+          "La Ley 8/1975 de Zonas e Instalaciones Militares"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, la LO 4/1981 es la norma marco de los estados de alarma, excepción y sitio a la que remite el art. 4.3, pero la que materializó el resurgimiento de las requisas fue el RD 463/2020, habilitando a los ministros delegados (Defensa, Interior, Transportes, Sanidad) para requisas temporales.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-33-q150",
+        "enunciado": "¿Qué artículos de la LEF regulan el procedimiento de urgencia aplicable a las expropiaciones militares del artículo 100?",
+        "opciones": [
+          "Los artículos 52 y 53 de la LEF",
+          "Los artículos 101 a 107 de la LEF",
+          "El artículo 124 del Reglamento de la LEF",
+          "El artículo 107 de la LEF"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: los arts. 101-107 regulan las requisas, no el procedimiento de urgencia de las expropiaciones del art. 100. El art. 100 LEF remite expresamente a los arts. 52 y 53 LEF para tramitar estas expropiaciones por la Administración militar correspondiente.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-33-q151",
+        "enunciado": "¿Cuál de las siguientes afirmaciones sobre el reglamento especial previsto en el artículo 107 de la LEF NO es correcta?",
+        "opciones": [
+          "Debía ser aprobado por la Presidencia del Gobierno",
+          "Requería un informe previo del Consejo de Estado",
+          "Ha sido desarrollado y está plenamente en vigor desde 1957",
+          "Su ausencia obliga a tramitarlas por el procedimiento de urgencia"
+        ],
+        "correcta": 2,
+        "explicacion": "Al revés: ese reglamento especial nunca ha sido dictado, por lo que no está en vigor. Precisamente por su ausencia, el art. 124 del Reglamento de 1957 remite a él sin efecto práctico, y en la práctica se tramita por el procedimiento de urgencia, algo que parte de la doctrina considera abusivo.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-33-q152",
+        "enunciado": "¿Qué artículo del Reglamento de la LEF de 1957 remite al reglamento especial previsto en el artículo 107 de la LEF?",
+        "opciones": [
+          "El artículo 124 del Reglamento de 1957",
+          "El artículo 107 del Reglamento de 1957",
+          "El artículo 100 del Reglamento de 1957",
+          "El artículo 53 del Reglamento de 1957"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con repetir el número del artículo 107 de la LEF: en el Reglamento de 1957 la remisión se hace desde un artículo distinto. Es el art. 124 del Reglamento general de 1957 el que remite al reglamento especial del art. 107 LEF, nunca dictado.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-33-q153",
+        "enunciado": "¿Cuál de las siguientes zonas NO figuraba entre los sectores de la zona militar establecidos por el Decreto de 15 de febrero de 1933?",
+        "opciones": [
+          "Zona del Pirineo y frontera norte",
+          "Zona de la frontera portuguesa",
+          "Zona de la costa del levante",
+          "Zona de la frontera francesa central"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa por similitud con 'frontera norte': no existía una 'frontera francesa central' como sector independiente. El Decreto de 1933 fijó los sectores de Pirineo/frontera norte, frontera portuguesa, costa norte, levante y mediodía, ya declarados por el RD de 1891.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-33-q154",
+        "enunciado": "¿Qué Real Decreto reguló, para el Ejército de Tierra, las necesidades urgentes de expropiación como cuarteles, hospitales, almacenes y campos de instrucción?",
+        "opciones": [
+          "El Real Decreto 1881/1928, específico del Ejército de Tierra",
+          "El Real Decreto de 1891, relativo a la Armada",
+          "El Decreto de 15 de febrero de 1933, sobre zonas militares",
+          "El Reglamento de la LEF de 1957, en su artículo 124"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no confundir con el RD de 1891, que regula las necesidades de la Armada (baterías, arsenales, astilleros). El RD 1881/1928 es el que recoge, para el Ejército de Tierra, cuarteles, hospitales, almacenes, campos de instrucción, líneas telegráficas y ferrocarriles.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-33-q155",
+        "enunciado": "¿Qué necesidades urgentes de expropiación militar quedaron reguladas específicamente para la Armada?",
+        "opciones": [
+          "Baterías, arsenales, astilleros, varaderos, diques y muelles",
+          "Cuarteles, hospitales, almacenes y campos de instrucción",
+          "Aeródromos, aeropuertos y ayudas a la navegación aérea",
+          "Líneas telegráficas, ferrocarriles y campos de maniobras"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: cuarteles y hospitales corresponden al Ejército de Tierra, y aeródromos al Ejército del Aire. El RD de 1891 reguló para la Armada baterías, arsenales, astilleros, varaderos, diques y muelles.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-33-q156",
+        "enunciado": "¿Cuál de las siguientes asociaciones entre ejército y necesidad urgente de expropiación NO es correcta?",
+        "opciones": [
+          "El Ejército de Tierra: cuarteles y campos de instrucción",
+          "La Armada: arsenales, astilleros y varaderos",
+          "El Ejército del Aire: aeródromos y aeropuertos",
+          "El Ejército del Aire: baterías costeras y varaderos"
+        ],
+        "correcta": 3,
+        "explicacion": "Al revés: las baterías costeras y los varaderos corresponden a la Armada, no al Ejército del Aire, cuyas necesidades son aeródromos, aeropuertos y ayuda a la navegación aérea.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-33-q157",
+        "enunciado": "¿Qué norma reguló las zonas e instalaciones militares de interés para la defensa nacional, aunque careció de desarrollo reglamentario posterior?",
+        "opciones": [
+          "La Ley 8/1975, de Zonas e Instalaciones Militares de interés para la Defensa Nacional",
+          "La Ley 5/1957, sobre Expropiación Forzosa de bienes militares",
+          "El Real Decreto 463/2020, dictado con ocasión del estado de alarma por la COVID-19",
+          "El Decreto de 15 de febrero de 1933, sobre zonas militares"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no confundir con el RD 463/2020, que es muy posterior y responde al estado de alarma sanitario. La Ley 8/1975 de Zonas e Instalaciones Militares de interés para la Defensa Nacional quedó sin desarrollo reglamentario.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-33-q158",
+        "enunciado": "¿Qué texto jurídico visigodo, también conocido como 'Liber Iudiciorum', reguló las requisas con indemnización como antecedente histórico de esta institución?",
+        "opciones": [
+          "El Fuero Juzgo, texto jurídico visigodo",
+          "El Fuero Viejo de Castilla, de 1248",
+          "Las Partidas de Alfonso X, de 1263",
+          "Las Leyes de Toro, de 1371"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: el Fuero Viejo de Castilla y las Partidas son antecedentes medievales posteriores. El que se identifica con el 'Liber Iudiciorum' visigodo, que ya reguló requisas con indemnización, es el Fuero Juzgo.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-33-q159",
+        "enunciado": "¿En qué año se promulgaron las Leyes de Toro, posteriormente confirmadas por los Reyes Católicos, relativas a alojamientos y alimentos para las tropas?",
+        "opciones": [
+          "En el año 1371",
+          "En el año 1263",
+          "En el año 1248",
+          "En el año 1718"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, 1263 corresponde a las Partidas y 1248 al Fuero Viejo de Castilla, ambos anteriores. Las Leyes de Toro, confirmadas después por los Reyes Católicos, datan de 1371.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-33-q160",
+        "enunciado": "Las Ordenanzas de los Intendentes, promulgadas en 1718, corresponden al reinado de...",
+        "opciones": [
+          "Felipe V, cuyas Ordenanzas de los Intendentes datan de 1718",
+          "Carlos III, cuyas Reales Ordenanzas datan de 1768",
+          "Carlos IV, cuyas ordenanzas datan de 1789",
+          "Fernando VI, cuyas ordenanzas datan de 1748"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: Carlos III es el autor de las Reales Ordenanzas de 1768, cincuenta años después. Las Ordenanzas de los Intendentes de 1718 corresponden al reinado de Felipe V.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-33-q161",
+        "enunciado": "¿Qué artículo del Reglamento para el Servicio de Campaña de 5 de enero de 1882 estableció el sistema de bonos o recibos a cambio de víveres, caballos y carros requisados?",
+        "opciones": [
+          "El artículo 882 del Reglamento de 1882",
+          "El artículo 124 del Reglamento de la LEF de 1957",
+          "El artículo 107 de la Ley de Expropiación Forzosa",
+          "El artículo 101 de la Ley de Expropiación Forzosa"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa por confusión con artículos de la LEF o su Reglamento de 1957, muy posteriores. El sistema de bonos o recibos por víveres, caballos y carros se recogió en el art. 882 del Reglamento para el Servicio de Campaña de 1882.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-33-q162",
+        "enunciado": "¿Qué autor sostiene que la requisa es una figura autónoma respecto de la expropiación forzosa, precisamente por invertir la regla del previo pago?",
+        "opciones": [
+          "Parada Vázquez, por la inversión de la regla del previo pago",
+          "García de Enterría, que la considera una especialidad de la expropiación",
+          "Rodríguez Román, autor del concepto de institución de derecho público",
+          "Garrido Falla, defensor de su naturaleza puramente contractual"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no confundir con García de Enterría, quien ve la requisa como una especialidad dentro de la expropiación. Es Parada Vázquez quien defiende su autonomía, al invertirse la regla del previo pago: primero se ocupa el bien y después se indemniza.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-33-q163",
+        "enunciado": "¿Cuál de las siguientes afirmaciones sobre la naturaleza jurídica de la requisa NO es correcta?",
+        "opciones": [
+          "Supone una limitación del derecho de propiedad por necesidades de guerra",
+          "Extingue siempre la propiedad del bien requisado, igual que la expropiación ordinaria",
+          "García de Enterría la considera una especialidad dentro de la expropiación",
+          "No siempre extingue la propiedad del bien, sino que solo la utiliza temporalmente"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés: la requisa no extingue siempre la propiedad, a diferencia de la expropiación ordinaria. Su naturaleza discutida se entiende como limitación del derecho de propiedad por necesidades de guerra, utilizando el bien sin necesariamente extinguir el dominio.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-33-q164",
+        "enunciado": "Según el concepto de Rodríguez Román, la requisa es una institución de derecho público caracterizada principalmente por...",
+        "opciones": [
+          "El uso imperativo de bienes, derechos o servicios por necesidad inmediata y temporal, sin procedimiento previo",
+          "Un procedimiento formal reglado idéntico al de la expropiación ordinaria, con previo pago del justiprecio",
+          "La cesión voluntaria de bienes por parte de los particulares a cambio de beneficios fiscales y exenciones",
+          "La ocupación definitiva de inmuebles mediante subasta pública, previa a su valoración y pago"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: ni es un procedimiento formal reglado ni implica cesión voluntaria o subasta. Rodríguez Román la define como uso imperativo de bienes, derechos o servicios por necesidad inmediata y temporal, con indemnización fijada unilateralmente.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-33-q165",
+        "enunciado": "¿Qué artículo de la LEF enumera los bienes requisables en tiempo de guerra, como muebles, inmuebles, derechos, empresas, industrias, alojamientos y prestaciones personales?",
+        "opciones": [
+          "El artículo 101 de la LEF",
+          "El artículo 104 de la LEF",
+          "El artículo 107 de la LEF",
+          "El artículo 124 del Reglamento"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el art. 104 regula la autoridad requisante, no el objeto requisable. Es el art. 101 LEF el que enumera los bienes requisables en tiempo de guerra, incluyendo, por interpretación, también las aeronaves.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-33-q166",
+        "enunciado": "¿Qué artículo de la LEF determina cuál es la autoridad requisante en tiempo de guerra, permitiendo además su delegación?",
+        "opciones": [
+          "El artículo 104 de la LEF",
+          "El artículo 101 de la LEF",
+          "El artículo 100 de la LEF",
+          "El artículo 107 de la LEF"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: el art. 101 regula el objeto requisable, no la autoridad. El art. 104 LEF es el que fija la autoridad militar requisante y habilita su delegación.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-33-q167",
+        "enunciado": "Según García de Enterría, ¿hasta qué nivel puede delegarse la facultad requisante en tiempo de guerra?",
+        "opciones": [
+          "Hasta los jefes de las unidades mínimas",
+          "Únicamente en el Ministro de Defensa",
+          "Solo en el Consejo de Ministros",
+          "Exclusivamente en los capitanes generales"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: la delegación no se limita a altos cargos como el Ministro o el Consejo de Ministros. García de Enterría admite que la facultad requisante puede delegarse hasta los jefes de las unidades mínimas.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-33-q168",
+        "enunciado": "Según el Reglamento de 1921, ¿qué requisitos debía cumplir la autoridad militar para que la requisa en tiempo de guerra fuera válida?",
+        "opciones": [
+          "Una orden previa por escrito y la expedición de un recibo inmediato al requisado",
+          "Una autorización verbal del alcalde y el pago inmediato en efectivo",
+          "Una resolución judicial previa y notificación en el plazo de 24 horas",
+          "Un informe del Consejo de Estado y su publicación en el BOE"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se exige intervención judicial ni del Consejo de Estado para la requisa en tiempo de guerra. El Reglamento de 1921 exige orden previa por escrito y recibo inmediato; si no se cumplen, cabe denegar la requisa sin responsabilidad.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-33-q169",
+        "enunciado": "Según el Reglamento de 1921, ¿qué requisito previo debe cumplirse, siempre que sea posible, antes de practicar una requisa militar en tiempo de guerra?",
+        "opciones": [
+          "Una orden previa por escrito que detalle la clase y cuantía de la prestación, y si es posible la duración del servicio",
+          "La autorización previa y expresa del Consejo de Ministros reunido en pleno para cada requisa concreta",
+          "Un informe previo y favorable del Consejo de Estado sobre la procedencia de la requisa",
+          "La publicación previa de la orden de requisa en el Boletín Oficial del Estado correspondiente"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: no se exige autorización del Consejo de Ministros en pleno ni informe del Consejo de Estado para cada requisa concreta. El Reglamento de 1921 exige una orden previa por escrito (clase y cuantía de la prestación, y si es posible la duración) y un recibo inmediato de lo requisado; si no se cumple, el prestatario puede denegar la requisa sin responsabilidad.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-33-q170",
+        "enunciado": "En la requisa en tiempo de guerra, ¿cuál es el plazo de pago de la indemnización antes de que empiecen a generarse intereses de demora?",
+        "opciones": [
+          "Un plazo de 3 meses, tras el cual se generan intereses de demora",
+          "Un plazo de 1 mes, tras el cual se generan intereses de demora",
+          "Un plazo de 6 meses, tras el cual se generan intereses de demora",
+          "Un plazo de 1 año, tras el cual se generan intereses de demora"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con el plazo de prescripción de la reclamación en tiempo de paz, que es de 1 año, distinto a este. El plazo de pago de la indemnización en tiempo de guerra es de 3 meses; si se incumple, corren intereses de demora.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-33-q171",
+        "enunciado": "En tiempo de paz, en los supuestos normales de requisa, ¿cuál es el plazo máximo de utilización de los medios de locomoción?",
+        "opciones": [
+          "Un máximo de 24 horas para el uso de medios de locomoción",
+          "Un máximo de 48 horas para el uso de medios de locomoción",
+          "Un máximo de 72 horas para el uso de medios de locomoción",
+          "Un máximo de una semana para el uso de medios de locomoción"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa por ampliación del plazo: no son 48 ni 72 horas. En los supuestos normales de requisa en tiempo de paz, el uso de medios de locomoción tiene un máximo de 24 horas.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-33-q172",
+        "enunciado": "Para las grandes maniobras militares en tiempo de paz, ¿cómo se aprueba la requisa de propiedades rústicas y urbanas?",
+        "opciones": [
+          "Mediante Real Decreto, previo acuerdo del Consejo de Ministros a propuesta del ministro de la Guerra o Defensa",
+          "Mediante orden ministerial directa, sin necesidad de acuerdo del Consejo de Ministros",
+          "Mediante resolución del Jefe de Estado Mayor, sin intervención alguna del Gobierno",
+          "Mediante acuerdo exclusivo de las Comisiones Provinciales de Requisa Militar"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no basta una orden ministerial ni una resolución técnica sin intervención del Gobierno. Las grandes maniobras exigen Real Decreto, previo acuerdo del Consejo de Ministros a propuesta del ministro de la Guerra o Defensa, fijando los días de requisa.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-33-q173",
+        "enunciado": "Además de en autoridades militares, ¿en quién puede delegarse la facultad requisante, tanto en tiempo de paz como de guerra?",
+        "opciones": [
+          "En civiles y en oficiales del Cuerpo de Intendencia, tanto en paz como en guerra",
+          "Únicamente en los alcaldes de los municipios afectados por la requisa",
+          "Exclusivamente en miembros del Cuerpo Jurídico Militar",
+          "Solo en los gobernadores civiles de la provincia correspondiente"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: ni alcaldes, ni gobernadores civiles ni el Cuerpo Jurídico Militar reciben esta delegación específica. La facultad requisante puede delegarse en civiles y en oficiales del Cuerpo de Intendencia, tanto en tiempo de paz como de guerra.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-33-q174",
+        "enunciado": "¿Cuál es el plazo de prescripción para reclamar la indemnización por requisa en tiempo de paz?",
+        "opciones": [
+          "Un plazo de un año desde que se practicó la requisa",
+          "Un plazo de tres meses desde que se practicó la requisa",
+          "Un plazo de seis meses desde que se practicó la requisa",
+          "Un plazo de dos años desde que se practicó la requisa"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: los 3 meses son el plazo de pago en tiempo de guerra, no el de prescripción en tiempo de paz. En tiempo de paz, la acción para reclamar la indemnización prescribe en el plazo de un año.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-33-q175",
+        "enunciado": "Sobre las comisiones de valoración de las requisas militares, ¿cuál de las siguientes afirmaciones NO es correcta?",
+        "opciones": [
+          "La Comisión Central de Valoraciones sustituyó a los antiguos Jurados Provinciales",
+          "La Comisión Central se creó mediante decreto e incluye representantes de ministerios civiles y militares",
+          "Las comisiones provinciales están formadas por cinco diputados provinciales, un jefe de Intendencia y un jefe de Intervención",
+          "Las comisiones provinciales están presididas siempre por el presidente de la Diputación Provincial"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa por asociación lógica con los diputados provinciales: no las preside el presidente de la Diputación. Las comisiones provinciales están presididas por quien designe la autoridad militar, no por el presidente de la Diputación.",
+        "nivel": "repaso"
+      }
+    ]
+  },
+  {
+    "id": "tema-34",
+    "bloque": "Bloque II. Derecho Administrativo",
+    "titulo": "Tema 34. El personal al servicio de las Administraciones Públicas. Régimen Jurídico.",
+    "preguntas": [
+      {
+        "enunciado": "El empleo en las Administraciones Públicas se somete a un doble régimen jurídico. ¿Cuáles son las dos ramas de ese régimen?",
+        "opciones": [
+          "Derecho Administrativo y Derecho del Trabajo",
+          "Derecho Civil y Derecho Penal",
+          "Derecho Constitucional y Derecho Mercantil",
+          "Derecho Administrativo y Derecho Internacional"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se trata de Derecho Civil ni Penal. El doble régimen combina el Derecho Administrativo (relación estatutaria) y el Derecho del Trabajo (relación contractual), aplicable respectivamente a funcionarios y a personal laboral/eventual.",
+        "parte": 1,
+        "id": "tema-34-q1"
+      },
+      {
+        "enunciado": "¿Qué norma articula la vertiente de Derecho Administrativo del empleo público, refundiendo el Estatuto del Empleado Público?",
+        "opciones": [
+          "El Real Decreto Legislativo 5/2015",
+          "El Real Decreto Legislativo 2/2015",
+          "La Ley Orgánica 3/2007",
+          "El Real Decreto 364/1995"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con otros Reales Decretos Legislativos. El que refunde la Ley 7/2007 del Estatuto del Empleado Público es el RDLeg 5/2015, estableciendo una relación estatutaria con derechos, deberes y responsabilidades.",
+        "parte": 1,
+        "id": "tema-34-q2"
+      },
+      {
+        "enunciado": "El Real Decreto Legislativo 5/2015 refunde una ley anterior del Estatuto del Empleado Público. ¿De qué ley se trata?",
+        "opciones": [
+          "Ley 7/2007",
+          "Ley 30/1992",
+          "Ley 7/1985",
+          "Ley 40/2015"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con confundir con la Ley 30/1992 (procedimiento) o la Ley 40/2015 (régimen jurídico del sector público). La ley refundida es la Ley 7/2007 del Estatuto Básico del Empleado Público.",
+        "parte": 1,
+        "id": "tema-34-q3"
+      },
+      {
+        "enunciado": "La vertiente de Derecho del Trabajo del empleo público, vinculando al personal de forma contractual mediante el Estatuto de los Trabajadores, se aplica a...",
+        "opciones": [
+          "Personal laboral y personal eventual",
+          "Funcionarios de carrera y funcionarios interinos",
+          "Solo al personal laboral fijo",
+          "Solo al personal eventual"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de lo que parece, no son los funcionarios interinos. El Estatuto de los Trabajadores se aplica al personal laboral y al personal eventual, vinculados contractualmente con la Administración.",
+        "parte": 1,
+        "id": "tema-34-q4"
+      },
+      {
+        "enunciado": "La regulación de los funcionarios, al menos en su legislación básica, se atribuye al Estado en virtud de qué artículo constitucional?",
+        "opciones": [
+          "Artículo 149.1.18 CE",
+          "Artículo 103.3 CE",
+          "Artículo 23.2 CE",
+          "Artículo 9.3 CE"
+        ],
+        "correcta": 0,
+        "explicacion": "No confundir con el 103.3 CE, que remite a la ley el estatuto de los funcionarios. La competencia estatal básica se fundamenta en el artículo 149.1.18 CE.",
+        "parte": 1,
+        "id": "tema-34-q5"
+      },
+      {
+        "enunciado": "Según el artículo 103.3 de la Constitución, la ley regulará, entre otras cuestiones, el acceso a la función pública de acuerdo con los principios de...",
+        "opciones": [
+          "Mérito y capacidad",
+          "Antigüedad y experiencia",
+          "Confianza y lealtad",
+          "Oposición y concurso exclusivamente"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, la antigüedad o la confianza no son los principios constitucionales citados. El artículo 103.3 CE exige mérito y capacidad para el acceso a la función pública.",
+        "parte": 1,
+        "id": "tema-34-q6"
+      },
+      {
+        "enunciado": "Además del estatuto de los funcionarios y el acceso por mérito y capacidad, ¿qué otras materias encomienda regular por ley el artículo 103.3 CE?",
+        "opciones": [
+          "Las peculiaridades del derecho de sindicación, el sistema de incompatibilidades y las garantías de imparcialidad",
+          "El régimen retributivo, las vacaciones anuales y los permisos por asuntos propios",
+          "El sistema de pensiones, la jubilación anticipada y las prestaciones por incapacidad",
+          "La estructura orgánica de los ministerios y la distribución de sus competencias"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con materias retributivas o de pensiones no mencionadas en el precepto. El art 103.3 CE remite a la ley también la sindicación, las incompatibilidades y las garantías de imparcialidad.",
+        "parte": 1,
+        "id": "tema-34-q7"
+      },
+      {
+        "enunciado": "¿Cuál es la finalidad del Real Decreto Legislativo 5/2015 respecto de funcionarios y personal laboral?",
+        "opciones": [
+          "Determinar una regulación común, sin que ello signifique que los puestos sean intercambiables",
+          "Unificar totalmente ambos regímenes en un único estatuto laboral",
+          "Suprimir la figura del personal laboral en la Administración",
+          "Convertir a todo el personal laboral en funcionario de carrera"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no se trata de unificar ni de eliminar al personal laboral. La norma busca una regulación común para funcionarios y laborales, aunque sus puestos no son intercambiables.",
+        "parte": 1,
+        "id": "tema-34-q8"
+      },
+      {
+        "enunciado": "¿En qué artículo del RDLeg 5/2015 se establece el ámbito de aplicación del Estatuto?",
+        "opciones": [
+          "Artículo 2.1",
+          "Artículo 8",
+          "Artículo 9",
+          "Artículo 10"
+        ],
+        "correcta": 0,
+        "explicacion": "No confundir con el artículo 8 (clasificación de empleados) ni con el 9 o 10 (funcionarios de carrera o interinos). El ámbito de aplicación se regula en el artículo 2.1.",
+        "parte": 1,
+        "id": "tema-34-q9"
+      },
+      {
+        "enunciado": "Según el artículo 2.1 del RDLeg 5/2015, ¿a cuál de las siguientes entidades se aplica expresamente el Estatuto?",
+        "opciones": [
+          "A las Universidades Públicas",
+          "A los partidos políticos",
+          "A las empresas privadas concesionarias de servicios públicos",
+          "A las organizaciones sindicales"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, ni partidos, ni empresas privadas, ni sindicatos aparecen en la lista. El art 2.1 incluye expresamente a las Universidades Públicas entre las Administraciones a las que se aplica.",
+        "parte": 1,
+        "id": "tema-34-q10"
+      },
+      {
+        "enunciado": "El ámbito de aplicación del artículo 2.1 incluye a las Administraciones de las comunidades autónomas y de...",
+        "opciones": [
+          "Las ciudades de Ceuta y Melilla",
+          "Los territorios de ultramar",
+          "Las embajadas españolas en el extranjero",
+          "Las regiones transfronterizas europeas"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con territorios inexistentes en el texto. El precepto cita específicamente las ciudades de Ceuta y Melilla junto a las comunidades autónomas.",
+        "parte": 1,
+        "id": "tema-34-q11"
+      },
+      {
+        "enunciado": "¿Cuál de estas opciones recoge correctamente otros dos ámbitos de aplicación previstos en el artículo 2.1?",
+        "opciones": [
+          "Las Administraciones de las entidades locales y los organismos públicos, agencias y entidades de derecho público vinculadas",
+          "Las cámaras de comercio y los colegios profesionales de ámbito estatal y autonómico",
+          "Las sociedades anónimas estatales que cotizan habitualmente en las bolsas de valores",
+          "Las fundaciones privadas sin ánimo de lucro de carácter benéfico-social o cultural"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con cámaras, colegios o fundaciones privadas, no citados en el precepto. El art 2.1 incluye a las entidades locales y a los organismos, agencias y entidades de derecho público dependientes de las Administraciones.",
+        "parte": 1,
+        "id": "tema-34-q12"
+      },
+      {
+        "enunciado": "Para el personal no incluido en su ámbito de aplicación, como los denominados funcionarios especiales, el RDLeg 5/2015 tiene carácter...",
+        "opciones": [
+          "Supletorio",
+          "Imperativo y exclusivo",
+          "Meramente orientativo sin eficacia jurídica",
+          "Derogatorio de su normativa específica"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de lo que podría pensarse, no deroga su normativa propia ni es meramente orientativo. Actúa con carácter supletorio respecto de esos funcionarios especiales.",
+        "parte": 1,
+        "id": "tema-34-q13"
+      },
+      {
+        "enunciado": "¿Cuál de los siguientes es citado en el tema como ejemplo de funcionario especial sometido solo de forma supletoria al RDLeg 5/2015?",
+        "opciones": [
+          "El personal del CNI",
+          "El personal laboral del Ministerio de Defensa",
+          "El personal eventual de una Diputación",
+          "Un funcionario interino de una Universidad Pública"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el personal laboral, el eventual y los interinos están plenamente sujetos al Estatuto. El personal del CNI, junto al Banco de España u órganos constitucionales, es un funcionario especial de aplicación supletoria.",
+        "parte": 1,
+        "id": "tema-34-q14"
+      },
+      {
+        "enunciado": "Además del personal del CNI, el texto cita como funcionarios especiales de régimen supletorio al personal de...",
+        "opciones": [
+          "El Banco de España y los órganos constitucionales",
+          "Los ayuntamientos de gran población",
+          "Las agencias estatales de nueva creación",
+          "Las universidades privadas de reciente creación"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con entidades plenamente sujetas al Estatuto. Los ejemplos citados de funcionarios especiales son el Banco de España y los órganos constitucionales, junto al personal del CNI.",
+        "parte": 1,
+        "id": "tema-34-q15"
+      },
+      {
+        "enunciado": "El personal funcionario se divide, según el tema, en funcionarios de carrera y funcionarios de...",
+        "opciones": [
+          "Empleo",
+          "Confianza",
+          "Régimen especial",
+          "Libre designación"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, 'de confianza' o 'de libre designación' no son categorías generales aquí. La división básica es entre funcionarios de carrera y funcionarios de empleo.",
+        "parte": 1,
+        "id": "tema-34-q16"
+      },
+      {
+        "enunciado": "¿Qué artículo del RDLeg 5/2015 clasifica a los empleados públicos en funcionarios de carrera, funcionarios interinos, personal laboral y personal eventual?",
+        "opciones": [
+          "El artículo 8",
+          "El artículo 2",
+          "El artículo 9",
+          "El artículo 63"
+        ],
+        "correcta": 0,
+        "explicacion": "No confundir con el art 2 (ámbito) ni con el 9 (funcionarios de carrera). La clasificación general de los empleados públicos está en el artículo 8.",
+        "parte": 1,
+        "id": "tema-34-q17"
+      },
+      {
+        "enunciado": "Según el artículo 8, el personal laboral puede ser...",
+        "opciones": [
+          "Fijo, por tiempo indefinido o temporal",
+          "Solo fijo o eventual de confianza",
+          "Solo temporal o interino por vacante",
+          "De carrera o de empleo público"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, 'interino' y 'de carrera' son categorías de funcionarios, no de personal laboral. Este puede ser fijo, por tiempo indefinido o temporal.",
+        "parte": 1,
+        "id": "tema-34-q18"
+      },
+      {
+        "enunciado": "El personal eventual, conforme al tema, ejercerá funciones de...",
+        "opciones": [
+          "Confianza política y asesoramiento de carácter no permanente",
+          "Dirección técnica permanente de los servicios",
+          "Representación sindical de los funcionarios",
+          "Inspección y control disciplinario de los empleados públicos"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con funciones permanentes o de control, propias de otros puestos. El personal eventual realiza funciones de confianza política y asesoramiento de carácter no permanente.",
+        "parte": 1,
+        "id": "tema-34-q19"
+      },
+      {
+        "enunciado": "El ejercicio de funciones como personal eventual, según el tema, ¿puede computar como mérito para el acceso a la función pública o la promoción interna?",
+        "opciones": [
+          "No, en ningún caso computará como mérito",
+          "Sí, siempre computa como mérito",
+          "Solo computa si el nombramiento duró más de un año",
+          "Solo computa para la promoción interna, no para el acceso"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de lo que se podría pensar, no hay excepciones por duración ni distinción entre acceso y promoción. En ningún caso el ejercicio como eventual computa como mérito.",
+        "parte": 1,
+        "id": "tema-34-q20"
+      },
+      {
+        "enunciado": "Al personal eventual le será aplicable, en lo que sea adecuado a la naturaleza de su condición, el régimen general de...",
+        "opciones": [
+          "Los funcionarios de carrera",
+          "Los funcionarios interinos exclusivamente",
+          "El personal laboral temporal",
+          "Los altos cargos de la Administración"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se remite al régimen de interinos ni de laborales temporales. Se les aplica, en lo adecuado, el régimen general de los funcionarios de carrera.",
+        "parte": 1,
+        "id": "tema-34-q21"
+      },
+      {
+        "enunciado": "La definición de funcionarios de carrera se recoge en el artículo...",
+        "opciones": [
+          "9 del RDLeg 5/2015",
+          "8 del RDLeg 5/2015",
+          "10 del RDLeg 5/2015",
+          "63 del RDLeg 5/2015"
+        ],
+        "correcta": 0,
+        "explicacion": "No confundir con el art 8 (clasificación general) ni con el 10 (interinos). Los funcionarios de carrera se definen en el artículo 9.",
+        "parte": 1,
+        "id": "tema-34-q22"
+      },
+      {
+        "enunciado": "Son funcionarios de carrera quienes, en virtud de nombramiento legal, están vinculados a una Administración Pública por una relación...",
+        "opciones": [
+          "Estatutaria regulada por el Derecho Administrativo",
+          "Contractual regulada por el Derecho Laboral",
+          "Mercantil regulada por el Código de Comercio",
+          "Civil regulada por el Código Civil"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no es una relación contractual ni mercantil. La relación de los funcionarios de carrera es estatutaria y se rige por el Derecho Administrativo.",
+        "parte": 1,
+        "id": "tema-34-q23"
+      },
+      {
+        "enunciado": "Los funcionarios de carrera desempeñan servicios profesionales retribuidos de carácter...",
+        "opciones": [
+          "Permanente",
+          "Eventual",
+          "Temporal, nunca superior a tres años",
+          "Esporádico y no retribuido"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con 'temporal' o 'no retribuido', propios de otras figuras. Los funcionarios de carrera prestan servicios profesionales retribuidos de carácter permanente.",
+        "parte": 1,
+        "id": "tema-34-q24"
+      },
+      {
+        "enunciado": "Los servicios profesionales de los funcionarios de carrera podrán implicar la participación directa o indirecta en...",
+        "opciones": [
+          "El ejercicio de potestades públicas o la salvaguarda de los intereses generales",
+          "La gestión exclusiva de contratos mercantiles privados",
+          "La representación legal de empresas públicas en el extranjero",
+          "La defensa judicial de intereses particulares frente a terceros"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con funciones de naturaleza privada o particular. La norma vincula a los funcionarios de carrera con el ejercicio de potestades públicas o la salvaguarda de los intereses generales.",
+        "parte": 1,
+        "id": "tema-34-q25"
+      },
+      {
+        "enunciado": "¿Qué artículo del RDLeg 5/2015 regula a los funcionarios interinos o de empleo?",
+        "opciones": [
+          "El artículo 10",
+          "El artículo 9",
+          "El artículo 8",
+          "El artículo 2"
+        ],
+        "correcta": 0,
+        "explicacion": "No confundir con el art 9 (funcionarios de carrera). Los funcionarios interinos se regulan en el artículo 10.",
+        "parte": 1,
+        "id": "tema-34-q26"
+      },
+      {
+        "enunciado": "Los funcionarios interinos son nombrados con carácter temporal por razones expresamente justificadas de...",
+        "opciones": [
+          "Necesidad y urgencia",
+          "Confianza política",
+          "Mérito superior al de los funcionarios de carrera",
+          "Antigüedad en otros cuerpos"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se trata de confianza política, eso es propio del personal eventual. El nombramiento interino exige razones justificadas de necesidad y urgencia.",
+        "parte": 1,
+        "id": "tema-34-q27"
+      },
+      {
+        "enunciado": "Los funcionarios interinos desempeñan funciones...",
+        "opciones": [
+          "Propias de funcionarios de carrera",
+          "Exclusivas de personal laboral temporal",
+          "De asesoramiento político no permanente",
+          "Distintas a las de cualquier cuerpo funcionarial"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con funciones de asesoramiento, propias del personal eventual. Los interinos desempeñan funciones propias de los funcionarios de carrera, aunque con carácter temporal.",
+        "parte": 1,
+        "id": "tema-34-q28"
+      },
+      {
+        "enunciado": "El nombramiento de funcionario interino por existencia de plazas vacantes, cuando no sea posible su cobertura por funcionarios de carrera, tiene un plazo máximo de...",
+        "opciones": [
+          "Tres años",
+          "Un año",
+          "Nueve meses",
+          "Dieciocho meses"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con plazos de otras circunstancias, como los nueve meses de acumulación de tareas. La cobertura de plazas vacantes tiene un máximo de tres años.",
+        "parte": 1,
+        "id": "tema-34-q29"
+      },
+      {
+        "enunciado": "Las plazas vacantes cubiertas por personal interino deberán incluirse en la oferta de empleo correspondiente al ejercicio del nombramiento o, si no fuera posible, en la siguiente, salvo que...",
+        "opciones": [
+          "Se decida su amortización",
+          "El interino renuncie voluntariamente",
+          "Se prorrogue automáticamente otros tres años",
+          "Se convierta directamente en funcionario de carrera"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no hay prórroga automática ni conversión directa a carrera. La excepción prevista es que se decida la amortización de la plaza.",
+        "parte": 1,
+        "id": "tema-34-q30"
+      },
+      {
+        "enunciado": "¿Cuál de las siguientes es una de las circunstancias que justifica el nombramiento de un funcionario interino?",
+        "opciones": [
+          "La sustitución transitoria de los titulares",
+          "La ampliación voluntaria de plantilla sin cobertura legal",
+          "La jubilación anticipada de un funcionario de carrera",
+          "La creación de un nuevo cuerpo funcionarial"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con supuestos no recogidos en la norma. Una de las cuatro circunstancias tasadas es la sustitución transitoria de los titulares.",
+        "parte": 1,
+        "id": "tema-34-q31"
+      },
+      {
+        "enunciado": "La ejecución de programas de carácter temporal como causa de nombramiento interino no podrá tener una duración superior a...",
+        "opciones": [
+          "Tres años, ampliable hasta doce meses más",
+          "Dos años, sin posibilidad de ampliación",
+          "Cinco años, ampliable hasta seis meses más",
+          "Seis meses, ampliable hasta un año más"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con plazos de otras figuras del tema. Los programas temporales tienen un máximo de tres años, ampliable hasta doce meses más por las leyes de función pública de desarrollo.",
+        "parte": 1,
+        "id": "tema-34-q32"
+      },
+      {
+        "enunciado": "El exceso o acumulación de tareas como causa de nombramiento interino tiene actualmente un plazo máximo de...",
+        "opciones": [
+          "Nueve meses dentro de un periodo de dieciocho meses",
+          "Seis meses dentro de un periodo de doce meses",
+          "Doce meses dentro de un periodo de veinticuatro meses",
+          "Tres meses dentro de un periodo de seis meses"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el plazo de seis meses en doce era el anterior al RD-Ley 14/2021. Actualmente el máximo es de nueve meses dentro de un periodo de dieciocho meses.",
+        "parte": 1,
+        "id": "tema-34-q33"
+      },
+      {
+        "enunciado": "Antes del Real Decreto-ley 14/2021, de 6 de julio, ¿cuál era el plazo máximo para el nombramiento interino por exceso o acumulación de tareas?",
+        "opciones": [
+          "Seis meses, dentro de un periodo de doce meses",
+          "Nueve meses, dentro de un periodo de dieciocho meses",
+          "Un año, dentro de un periodo de dos años",
+          "Tres meses, dentro de un periodo de seis meses"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de la regulación vigente, que es de nueve meses en dieciocho. Antes del RD-Ley 14/2021 el plazo era de seis meses dentro de un periodo de doce meses.",
+        "parte": 1,
+        "id": "tema-34-q34"
+      },
+      {
+        "enunciado": "La selección de funcionarios interinos, igual que la de los de carrera, debe respetar en todo caso los principios de...",
+        "opciones": [
+          "Igualdad, mérito, capacidad y publicidad",
+          "Antigüedad, lealtad, disciplina y jerarquía",
+          "Confianza, discreción, rapidez y eficacia económica",
+          "Movilidad, flexibilidad, temporalidad y rotación"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con principios no constitucionales. El art 103.3 CE exige igualdad, mérito, capacidad y publicidad también para la selección de interinos.",
+        "parte": 1,
+        "id": "tema-34-q35"
+      },
+      {
+        "enunciado": "¿Qué requisito adicional exige la norma para la selección de funcionarios interinos que no se exige para los de carrera?",
+        "opciones": [
+          "Celeridad, para la cobertura inmediata del puesto",
+          "Superior titulación académica acreditada",
+          "Experiencia previa mínima de cinco años",
+          "Pertenencia previa a otro cuerpo funcionarial"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con requisitos de titulación o experiencia no mencionados. El requisito añadido para los interinos es la celeridad, para una cobertura inmediata del puesto.",
+        "parte": 1,
+        "id": "tema-34-q36"
+      },
+      {
+        "enunciado": "El nombramiento de funcionario interino derivado de estos procedimientos de selección...",
+        "opciones": [
+          "En ningún caso dará lugar al reconocimiento de la condición de funcionario de carrera",
+          "Da lugar automáticamente a la condición de funcionario de carrera tras tres años",
+          "Da lugar a la condición de funcionario de carrera si supera una evaluación de desempeño",
+          "Da lugar a la condición de personal laboral fijo de la Administración"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no hay consolidación automática ni por evaluación. El nombramiento interino en ningún caso genera la condición de funcionario de carrera.",
+        "parte": 1,
+        "id": "tema-34-q37"
+      },
+      {
+        "enunciado": "Las causas de cese del personal funcionario interino, además de las previstas en el artículo 63, han sido objetivadas por...",
+        "opciones": [
+          "El Real Decreto-ley 14/2021",
+          "La Ley 7/2007 originaria",
+          "El Real Decreto Legislativo 5/2015 en su redacción original",
+          "La Ley Orgánica 3/2007"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es la redacción original del RDLeg 5/2015 ni la Ley 7/2007. Fue el Real Decreto-ley 14/2021 el que objetivó estas cuatro causas de cese.",
+        "parte": 1,
+        "id": "tema-34-q38"
+      },
+      {
+        "enunciado": "¿Cuál de las siguientes es una de las causas de cese del personal funcionario interino?",
+        "opciones": [
+          "La cobertura reglada del puesto por personal funcionario de carrera",
+          "La solicitud de vacaciones no disfrutadas",
+          "El cambio de titular del departamento ministerial",
+          "La aprobación de una nueva oferta de empleo público en otro cuerpo"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con causas no recogidas en el precepto. Una de las cuatro causas tasadas es la cobertura reglada del puesto por funcionario de carrera.",
+        "parte": 1,
+        "id": "tema-34-q39"
+      },
+      {
+        "enunciado": "¿Cuál de estas es otra de las causas de cese del personal funcionario interino previstas en la norma?",
+        "opciones": [
+          "Razones organizativas que den lugar a la supresión o amortización del puesto",
+          "La falta de asistencia a cursos de formación obligatorios",
+          "El traslado voluntario a otra Comunidad Autónoma",
+          "La superación de la edad de jubilación anticipada"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con causas de índole personal no recogidas en la norma. Esta prevé el cese por razones organizativas que supriman o amorticen el puesto.",
+        "parte": 1,
+        "id": "tema-34-q40"
+      },
+      {
+        "enunciado": "Entre las causas de cese de los funcionarios interinos se encuentra...",
+        "opciones": [
+          "La finalización del plazo autorizado expresamente recogido en su nombramiento",
+          "La finalización del periodo de prueba inicial del nombramiento",
+          "El cambio de residencia habitual del funcionario interino",
+          "La modificación unilateral de su jornada laboral ordinaria"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de causas personales o administrativas menores. La norma prevé el cese por finalización del plazo autorizado en el propio nombramiento.",
+        "parte": 1,
+        "id": "tema-34-q41"
+      },
+      {
+        "enunciado": "¿Cuál es la cuarta causa de cese del personal funcionario interino?",
+        "opciones": [
+          "La finalización de la causa que dio lugar a su nombramiento",
+          "La denegación de un permiso retribuido",
+          "La solicitud de excedencia voluntaria",
+          "El cambio de destino dentro del mismo cuerpo"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con situaciones administrativas comunes a cualquier empleado. La cuarta causa tasada es la finalización de la causa que originó el nombramiento.",
+        "parte": 1,
+        "id": "tema-34-q42"
+      },
+      {
+        "enunciado": "El cese del funcionario interino por cualquiera de las cuatro causas objetivadas se produce...",
+        "opciones": [
+          "Sin derecho a compensación alguna",
+          "Con derecho a una compensación equivalente a un mes de salario",
+          "Con derecho a indemnización equivalente a la de un despido improcedente",
+          "Con derecho a una pensión compensatoria vitalicia"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no hay indemnización tipo despido ni pensión. El cese por estas cuatro causas se produce, en todo caso, sin derecho a compensación alguna.",
+        "parte": 1,
+        "id": "tema-34-q43"
+      },
+      {
+        "enunciado": "¿Qué pretendía el Real Decreto-ley 14/2021 al objetivar las causas de terminación de la relación interina?",
+        "opciones": [
+          "Ofrecer mayor claridad sobre la duración máxima de permanencia y evitar la perpetuación en el puesto",
+          "Eliminar por completo la figura del funcionario interino en todas las Administraciones",
+          "Equiparar automáticamente a los interinos con el personal laboral indefinido",
+          "Ampliar sin límite la duración de los nombramientos interinos existentes"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de lo que se busca, no se elimina la figura ni se amplía sin límite. Se pretende mayor claridad y evitar la perpetuación, fomentando la estabilidad en el empleo.",
+        "parte": 1,
+        "id": "tema-34-q44"
+      },
+      {
+        "enunciado": "Según el tema, la tasa de temporalidad registrada en el empleo público es, en la actualidad...",
+        "opciones": [
+          "Superior a la registrada en el sector privado",
+          "Inferior a la registrada en el sector privado",
+          "Igual a la del sector privado",
+          "Inexistente, pues no se mide en el sector público"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, al revés de lo que cabría esperar. La tasa de temporalidad en el empleo público es ya superior a la del sector privado, lo que compromete la prestación de servicios.",
+        "parte": 1,
+        "id": "tema-34-q45"
+      },
+      {
+        "enunciado": "¿Qué institución europea ha subrayado, a través de los informes del Semestre Europeo, la necesidad de poner fin a la elevada temporalidad en el empleo público?",
+        "opciones": [
+          "La Comisión Europea",
+          "El Tribunal de Justicia de la Unión Europea",
+          "El Banco Central Europeo",
+          "El Parlamento Europeo exclusivamente"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con otras instituciones europeas no citadas en el texto. Es la Comisión Europea, junto al Consejo, quien ha subrayado esta necesidad.",
+        "parte": 1,
+        "id": "tema-34-q46"
+      },
+      {
+        "enunciado": "Transcurridos tres años desde el nombramiento por plaza vacante, la relación de interinidad finaliza y la vacante solo podrá ser ocupada por...",
+        "opciones": [
+          "Personal funcionario de carrera, salvo que el proceso selectivo quede desierto",
+          "El mismo interino, de forma indefinida y sin nuevo proceso",
+          "Personal laboral temporal, con carácter exclusivo y permanente",
+          "Personal eventual, nombrado por razones de confianza política"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el interino no se consolida de forma indefinida. La vacante solo puede ocuparla un funcionario de carrera, salvo que el proceso selectivo quede desierto, en cuyo caso cabe otro nombramiento interino.",
+        "parte": 1,
+        "id": "tema-34-q47"
+      },
+      {
+        "enunciado": "¿En qué supuesto puede el funcionario interino permanecer excepcionalmente en la plaza tras los tres años?",
+        "opciones": [
+          "Si se ha publicado la correspondiente convocatoria dentro del plazo de los tres años",
+          "Si obtiene una calificación sobresaliente en su última evaluación de desempeño",
+          "Si lo autoriza expresamente el ministro del ramo correspondiente",
+          "Si acredita cargas familiares sobrevenidas durante su nombramiento"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con supuestos discrecionales no previstos en la norma. La excepción legal exige que se haya publicado la convocatoria dentro del plazo de tres años desde el nombramiento.",
+        "parte": 1,
+        "id": "tema-34-q48"
+      },
+      {
+        "enunciado": "En el supuesto excepcional de permanencia, el funcionario interino podrá continuar en la plaza...",
+        "opciones": [
+          "Hasta la resolución de la convocatoria, sin que su cese dé lugar a compensación económica",
+          "Hasta un máximo adicional de cinco años, con compensación económica",
+          "De forma indefinida, mientras la plaza no llegue a cubrirse",
+          "Hasta la resolución de la convocatoria, con derecho a compensación económica"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, aunque se prolongue la permanencia, no genera compensación económica. Puede permanecer hasta la resolución de la convocatoria, sin derecho a compensación por ese cese.",
+        "parte": 1,
+        "id": "tema-34-q49"
+      },
+      {
+        "enunciado": "La compensación prevista por incumplimiento del plazo máximo de permanencia del interino equivale a...",
+        "opciones": [
+          "Veinte días de retribuciones fijas por año de servicio",
+          "Treinta días de retribuciones fijas por año de servicio",
+          "Un mes completo de salario por cada año de servicio",
+          "Quince días de retribuciones fijas por año de servicio"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con cifras de otras indemnizaciones laborales, que no coinciden aquí. La compensación equivale a veinte días de retribuciones fijas por año de servicio.",
+        "parte": 1,
+        "id": "tema-34-q50"
+      },
+      {
+        "enunciado": "La compensación por incumplimiento del plazo máximo de permanencia se prorratea por meses los periodos inferiores a un año, hasta un máximo de...",
+        "opciones": [
+          "Doce mensualidades",
+          "Seis mensualidades",
+          "Veinticuatro mensualidades",
+          "Dieciocho mensualidades"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con otros topes de mensualidades no previstos. El límite máximo establecido es de doce mensualidades.",
+        "parte": 1,
+        "id": "tema-34-q51"
+      },
+      {
+        "enunciado": "El derecho a la compensación por incumplimiento del plazo máximo de permanencia nace...",
+        "opciones": [
+          "A partir de la fecha del cese efectivo",
+          "Desde la fecha del nombramiento inicial",
+          "Desde la publicación de la convocatoria",
+          "Desde que se cumplen los tres años, aunque no haya cesado aún"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de lo que cabría pensar, no nace con el nombramiento ni con la convocatoria. El derecho nace a partir de la fecha del cese efectivo.",
+        "parte": 1,
+        "id": "tema-34-q52"
+      },
+      {
+        "enunciado": "La cuantía de la compensación por incumplimiento del plazo máximo estará referida exclusivamente...",
+        "opciones": [
+          "Al nombramiento del que traiga causa el incumplimiento",
+          "A la totalidad de nombramientos interinos previos del empleado",
+          "Al último complemento específico percibido",
+          "A la media salarial del cuerpo al que pertenece"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se suman nombramientos anteriores ni se toma una media salarial. La cuantía se refiere exclusivamente al nombramiento del que trae causa el incumplimiento.",
+        "parte": 1,
+        "id": "tema-34-q53"
+      },
+      {
+        "enunciado": "Con las medidas del Real Decreto-ley 14/2021, se pretende que la tasa de cobertura temporal se sitúe por debajo de...",
+        "opciones": [
+          "El ocho por ciento de las plazas estructurales",
+          "El quince por ciento de las plazas estructurales",
+          "El cinco por ciento de las plazas estructurales",
+          "El veinte por ciento de las plazas estructurales"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con otros porcentajes no previstos en el texto. El objetivo fijado es que la tasa de cobertura temporal se sitúe por debajo del ocho por ciento.",
+        "parte": 1,
+        "id": "tema-34-q54"
+      },
+      {
+        "enunciado": "A diferencia de los funcionarios de carrera, la relación de los funcionarios interinos con la Administración se caracteriza por tener carácter...",
+        "opciones": [
+          "Temporal, frente al carácter permanente de los de carrera",
+          "Permanente, igual que el de los funcionarios de carrera",
+          "Puramente contractual, propio del derecho laboral",
+          "Honorífico y carente de retribución económica"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no comparten el carácter permanente ni es una relación puramente laboral. Los interinos desempeñan sus funciones con carácter temporal, frente a la permanencia de los de carrera.",
+        "parte": 1,
+        "id": "tema-34-q55"
+      },
+      {
+        "enunciado": "Las cuatro causas de cese objetivadas por el RD-ley 14/2021 operan...",
+        "opciones": [
+          "Además de las previstas en el artículo 63 del RDLeg 5/2015",
+          "En sustitución total de las previstas en el artículo 63",
+          "Solo cuando no sea aplicable el artículo 63",
+          "Exclusivamente para el personal eventual, no para los interinos"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no sustituyen al artículo 63 ni se limitan al personal eventual. Las cuatro causas se suman, además, a las ya previstas en el artículo 63.",
+        "parte": 1,
+        "id": "tema-34-q56"
+      },
+      {
+        "enunciado": "El artículo 2.1 incluye entre su ámbito de aplicación a los organismos públicos, agencias y demás entidades de derecho público que tengan...",
+        "opciones": [
+          "Personalidad jurídica propia, vinculadas o dependientes de las Administraciones Públicas",
+          "Capital mayoritariamente privado y ánimo de lucro empresarial",
+          "Sede exclusivamente en el extranjero, fuera del territorio nacional",
+          "Naturaleza exclusivamente militar, ajena a la Administración civil"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con entidades privadas o de naturaleza distinta a la prevista. Se exige que tengan personalidad jurídica propia y estén vinculadas o dependientes de alguna Administración Pública.",
+        "parte": 1,
+        "id": "tema-34-q57"
+      },
+      {
+        "enunciado": "¿Cuál de las siguientes NO es una de las categorías de empleados públicos recogidas en el artículo 8 del RDLeg 5/2015?",
+        "opciones": [
+          "Personal directivo profesional",
+          "Funcionarios de carrera permanentes",
+          "Personal laboral contratado",
+          "Personal eventual de confianza"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, carrera, laboral y eventual sí aparecen en el artículo 8 junto a los interinos. El 'personal directivo profesional' no figura como categoría en esta clasificación del tema.",
+        "parte": 1,
+        "id": "tema-34-q58"
+      },
+      {
+        "enunciado": "La relación estatutaria propia del Derecho Administrativo, frente a la relación contractual del Derecho del Trabajo, fija especialmente...",
+        "opciones": [
+          "Derechos, deberes y responsabilidades",
+          "Precio y contraprestación económica exclusivamente",
+          "Cláusulas de rescisión unilateral",
+          "Convenios colectivos sectoriales"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de un vínculo meramente económico o contractual. La relación estatutaria fija derechos, deberes y responsabilidades propios del régimen administrativo.",
+        "parte": 1,
+        "id": "tema-34-q59"
+      },
+      {
+        "enunciado": "El requisito de celeridad en la selección de interinos se vincula, según el tema, con...",
+        "opciones": [
+          "La digitalización de procesos o la acumulación de pruebas en un mismo ejercicio",
+          "La supresión total de las pruebas selectivas previstas",
+          "La eliminación del requisito legal de publicidad",
+          "La reducción del número de aspirantes admitidos al proceso"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no implica suprimir pruebas ni publicidad. La celeridad se relaciona con la digitalización de procesos o la acumulación de pruebas en un mismo ejercicio para una cobertura inmediata.",
+        "parte": 1,
+        "id": "tema-34-q60"
+      },
+      {
+        "enunciado": "Según el Tema 34, ¿cuál de los siguientes es uno de los principios de carácter formal que rigen la selección de los funcionarios, junto a la igualdad, mérito y capacidad del artículo 55?",
+        "opciones": [
+          "Publicidad de las convocatorias y de sus bases.",
+          "Gratuidad absoluta de todas las pruebas selectivas.",
+          "Unanimidad obligatoria en las decisiones de los tribunales de selección.",
+          "Confidencialidad de los resultados de las pruebas hasta la toma de posesión."
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se trata de gratuidad, unanimidad ni confidencialidad: la publicidad de las convocatorias y de sus bases es uno de los seis principios formales (junto a transparencia, imparcialidad y profesionalidad, independencia y discrecionalidad técnica, adecuación y agilidad) que complementan a los principios constitucionales de igualdad, mérito y capacidad del artículo 55.",
+        "parte": 2,
+        "id": "tema-34-q61"
+      },
+      {
+        "enunciado": "El principio de 'agilidad' en los procesos de selección, según el Tema 34, se predica...",
+        "opciones": [
+          "Sin perjuicio de la objetividad del proceso.",
+          "Sin perjuicio de la paridad entre mujeres y hombres.",
+          "Sin perjuicio de la antigüedad acreditada por los aspirantes.",
+          "Sin perjuicio de la discrecionalidad política del órgano convocante."
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: la agilidad no se vincula a la paridad, a la antigüedad ni a la discrecionalidad política, sino que se exige 'sin perjuicio de la objetividad' en los procesos de selección, uno de los seis principios formales del Tema 34.",
+        "parte": 2,
+        "id": "tema-34-q62"
+      },
+      {
+        "enunciado": "¿A qué se refiere el principio de 'independencia y discrecionalidad técnica' recogido entre los principios formales de selección?",
+        "opciones": [
+          "A la actuación de los órganos de selección.",
+          "A la actuación del Consejo de Ministros al aprobar la Oferta de Empleo Público.",
+          "A la actuación de los sindicatos en la Mesa General de Negociación.",
+          "A la actuación del Defensor del Pueblo ante los recursos de los aspirantes."
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: no se refiere al Consejo de Ministros, a los sindicatos ni al Defensor del Pueblo, sino a la actuación de los propios órganos de selección, que deben gozar de independencia y discrecionalidad técnica.",
+        "parte": 2,
+        "id": "tema-34-q63"
+      },
+      {
+        "enunciado": "El principio formal de 'adecuación' en los procesos selectivos exige que exista correspondencia entre...",
+        "opciones": [
+          "El contenido de los procesos selectivos y las funciones o tareas a desarrollar.",
+          "El sueldo del puesto y la titulación exigida para acceder a él.",
+          "El número de plazas convocadas y el presupuesto del ejercicio anterior.",
+          "El tribunal calificador y el órgano que aprueba la Oferta de Empleo Público."
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no habla de sueldo-titulación, de presupuesto ni de tribunal-OEP: el principio de adecuación exige correspondencia entre el contenido de los procesos selectivos y las funciones o tareas a desarrollar en el puesto.",
+        "parte": 2,
+        "id": "tema-34-q64"
+      },
+      {
+        "enunciado": "La imparcialidad y profesionalidad como principio formal de selección se exige, en concreto, respecto de...",
+        "opciones": [
+          "Los miembros de los órganos de selección.",
+          "Los miembros del Gobierno que aprueban la convocatoria.",
+          "Los representantes sindicales presentes en la Mesa de Negociación.",
+          "Los aspirantes que superen la fase de concurso."
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no se exige al Gobierno, a los sindicatos ni a los aspirantes, sino a los miembros de los órganos de selección, de quienes se requiere imparcialidad y profesionalidad.",
+        "parte": 2,
+        "id": "tema-34-q65"
+      },
+      {
+        "enunciado": "En relación con el requisito de nacionalidad para participar en procesos selectivos, el Tema 34 señala que la posibilidad de admitir a nacionales de otros Estados miembros de la UE se extiende también a...",
+        "opciones": [
+          "El cónyuge de españoles y de nacionales de otros Estados miembros de la UE, y a sus descendientes menores de 21 años o mayores dependientes.",
+          "Cualquier ciudadano extranjero que resida legalmente en territorio español, con independencia de cuál sea su nacionalidad de origen.",
+          "Únicamente a los descendientes mayores de edad que convivan con el funcionario y dependan económicamente de él en todo caso.",
+          "Exclusivamente a los cónyuges, quedando excluidos en todo caso los descendientes, cualquiera que sea su edad o situación."
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es 'cualquier extranjero residente' ni se excluye a los descendientes: la extensión alcanza al cónyuge de españoles y de nacionales de otros Estados miembros de la UE, y a sus descendientes menores de 21 años o mayores dependientes.",
+        "parte": 2,
+        "id": "tema-34-q66"
+      },
+      {
+        "enunciado": "¿Mediante qué instrumento puede eximirse del requisito de la nacionalidad para el acceso al empleo público por razones de interés general?",
+        "opciones": [
+          "Solo por ley de las Cortes Generales o de las asambleas legislativas de las CCAA.",
+          "Por simple acuerdo del Consejo de Ministros, sin necesidad de ninguna otra norma adicional.",
+          "Por resolución del Secretario de Estado de Función Pública.",
+          "Por las propias bases de la convocatoria, sin necesidad de norma con rango de ley."
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no basta un acuerdo de Gobierno, una resolución ministerial ni las bases de la convocatoria: la exención del requisito de nacionalidad solo puede establecerse por ley de las Cortes Generales o de las asambleas legislativas de las CCAA.",
+        "parte": 2,
+        "id": "tema-34-q67"
+      },
+      {
+        "enunciado": "¿En qué supuesto no es admisible la participación de nacionales de otros Estados miembros de la UE en los procesos selectivos, según el Tema 34?",
+        "opciones": [
+          "Cuando los puestos impliquen participación en el ejercicio del poder público o en la salvaguardia de los intereses del Estado.",
+          "Cuando el puesto tenga carácter laboral en lugar de funcionarial, con independencia de sus funciones concretas.",
+          "Cuando la plaza se oferte por el sistema de concurso-oposición en vez de oposición.",
+          "Cuando el aspirante no acredite el dominio del idioma oficial del Estado de origen."
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no depende del carácter laboral o funcionarial, del sistema selectivo ni del idioma de origen: se excluye cuando los puestos impliquen participación en el ejercicio del poder público o la salvaguardia de los intereses del Estado.",
+        "parte": 2,
+        "id": "tema-34-q68"
+      },
+      {
+        "enunciado": "Respecto al requisito de edad para el acceso al empleo público, el Tema 34 establece que es necesario...",
+        "opciones": [
+          "Tener cumplidos dieciséis años y no exceder, en su caso, de la edad máxima de jubilación forzosa.",
+          "Tener cumplidos dieciocho años y no exceder de los sesenta y cinco años en ningún caso.",
+          "Tener cumplidos dieciséis años, sin que exista límite máximo de edad para ningún cuerpo.",
+          "Tener cumplidos veintiún años y no exceder de la edad de jubilación anticipada."
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no son 18 ni 21 años, ni se excluye el tope máximo: el requisito es tener cumplidos dieciséis años y no exceder, en su caso, de la edad máxima de jubilación forzosa, salvo que una ley establezca otra edad máxima distinta.",
+        "parte": 2,
+        "id": "tema-34-q69"
+      },
+      {
+        "enunciado": "El requisito relativo a 'no haber sido separado del servicio' exige que el aspirante no haya sido separado mediante expediente disciplinario...",
+        "opciones": [
+          "Del servicio de cualquiera de las Administraciones Públicas o de los órganos constitucionales o estatutarios de las CCAA.",
+          "Únicamente de la Administración General del Estado, quedando fuera las Administraciones autonómicas y locales.",
+          "Del servicio de empresas privadas que presten servicios públicos concertados con cualquier Administración.",
+          "De cualquier colegio profesional al que estuviera adscrito el aspirante en el ejercicio de su profesión."
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no se limita a la AGE ni se refiere a empresas privadas o colegios profesionales: abarca la separación del servicio de cualquiera de las Administraciones Públicas o de los órganos constitucionales o estatutarios de las CCAA.",
+        "parte": 2,
+        "id": "tema-34-q70"
+      },
+      {
+        "enunciado": "Si el aspirante es nacional de otro Estado, el requisito relativo a la ausencia de sanciones disciplinarias exige que...",
+        "opciones": [
+          "No se halle inhabilitado o en situación equivalente ni haya sido sometido a sanción disciplinaria o equivalente que impida en su Estado el acceso al empleo público.",
+          "Acredite no haber sido condenado penalmente en ningún país del mundo, cualquiera que sea la naturaleza del delito.",
+          "Presente un certificado de antecedentes penales expedido por las autoridades españolas, siendo irrelevante por completo su situación en el Estado de origen.",
+          "Quede exento de este requisito por no estar sujeto a la legislación española disciplinaria, al tratarse de un ciudadano extranjero."
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no se exige ausencia de condenas penales en todo el mundo ni se le exime del requisito; se exige que no se halle inhabilitado o en situación equivalente, ni haya sido sometido a sanción disciplinaria o equivalente que impida en su Estado el acceso al empleo público.",
+        "parte": 2,
+        "id": "tema-34-q71"
+      },
+      {
+        "enunciado": "Entre los requisitos de naturaleza personal y técnica para participar en los procesos selectivos, el Tema 34 incluye, además de la nacionalidad y la edad...",
+        "opciones": [
+          "Poseer la capacidad funcional para el desempeño de las tareas y la titulación exigida.",
+          "Acreditar experiencia previa mínima de cinco años en el sector público.",
+          "Disponer de permiso de conducir en vigor, cualquiera que sea el puesto.",
+          "Haber superado un curso selectivo específico homologado por el MHAP con carácter previo a la convocatoria."
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se exige experiencia previa, permiso de conducir general ni un curso homologado previo: los requisitos técnicos y personales incluyen poseer la capacidad funcional para el desempeño de las tareas y poseer la titulación exigida.",
+        "parte": 2,
+        "id": "tema-34-q72"
+      },
+      {
+        "enunciado": "El artículo 61.6 establece como sistema selectivo general de los funcionarios de carrera...",
+        "opciones": [
+          "La oposición.",
+          "El concurso.",
+          "El concurso-oposición.",
+          "La libre designación."
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, ni el concurso, ni el concurso-oposición ni la libre designación son el sistema general: según el artículo 61.6, el sistema general de selección de funcionarios de carrera es la oposición.",
+        "parte": 2,
+        "id": "tema-34-q73"
+      },
+      {
+        "enunciado": "En el sistema de concurso-oposición, la normativa exige que...",
+        "opciones": [
+          "Se incluya, en todo caso, una o varias pruebas para determinar la capacidad de los aspirantes y establecer el orden de prelación.",
+          "La fase de concurso determine por sí misma, en todo caso, el resultado final del proceso selectivo.",
+          "Se prescinda de cualquier prueba de capacidad si los méritos acreditados son suficientes.",
+          "La fase de oposición sea meramente voluntaria para el aspirante que acredite méritos relevantes."
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, es justo lo contrario: la valoración del concurso no podrá determinar por sí misma el resultado del proceso; el concurso-oposición debe incluir, en todo caso, una o varias pruebas para determinar la capacidad de los aspirantes y el orden de prelación.",
+        "parte": 2,
+        "id": "tema-34-q74"
+      },
+      {
+        "enunciado": "Respecto a la puntuación otorgada a la fase de concurso dentro del sistema de concurso-oposición, el Tema 34 indica que...",
+        "opciones": [
+          "Solo podrá otorgarse una puntuación proporcionada que no determine, en ningún caso, por sí misma el resultado del proceso selectivo.",
+          "Debe ser siempre igual o superior a la puntuación otorgada a la fase de oposición.",
+          "Queda excluida cualquier limitación legal a dicha puntuación, pudiendo fijarse libremente por el órgano convocante.",
+          "Ha de representar necesariamente el cien por cien de la nota final del proceso selectivo."
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no puede ser igual o superior a la oposición por designio legal, ni fijarse libremente, ni representar el 100%: solo se admite una puntuación proporcionada que no determine por sí misma el resultado del proceso selectivo.",
+        "parte": 2,
+        "id": "tema-34-q75"
+      },
+      {
+        "enunciado": "El sistema selectivo de 'concurso' (sin oposición), según el Tema 34...",
+        "opciones": [
+          "Consiste únicamente en la valoración de méritos, y solo podrá aplicarse, con carácter excepcional, en virtud de ley.",
+          "Consiste en la realización de una única prueba teórico-práctica sin valoración de méritos.",
+          "Puede aplicarse libremente por cualquier Administración sin necesidad de habilitación legal expresa.",
+          "Es el sistema ordinario para el acceso a los cuerpos de funcionarios de carrera de la Administración del Estado."
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, el concurso no es el sistema ordinario ni se aplica libremente ni consiste en una prueba: consiste únicamente en la valoración de méritos y solo puede aplicarse, con carácter excepcional, en virtud de ley.",
+        "parte": 2,
+        "id": "tema-34-q76"
+      },
+      {
+        "enunciado": "El Real Decreto-ley 14/2021 estableció un plan de estabilización de empleo temporal cuyo sistema de selección es...",
+        "opciones": [
+          "El concurso-oposición, con una valoración de la fase de concurso del cuarenta por ciento de la puntuación total.",
+          "La oposición libre, sin posibilidad alguna de valorar méritos previos acreditados por el aspirante.",
+          "El concurso-oposición, con una valoración de la fase de concurso del setenta por ciento de la puntuación total.",
+          "El concurso puro, valorando exclusivamente la antigüedad en el puesto."
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, no es oposición libre, ni el 70%, ni el concurso puro: el RD-ley 14/2021 (art. 2) fija el concurso-oposición, con un cuarenta por ciento de la puntuación total para la fase de concurso.",
+        "parte": 2,
+        "id": "tema-34-q77"
+      },
+      {
+        "enunciado": "En la fase de concurso del plan de estabilización de empleo temporal del RD-ley 14/2021, ¿qué se tiene en cuenta mayoritariamente?",
+        "opciones": [
+          "La experiencia en el cuerpo, escala, categoría o equivalente.",
+          "La titulación académica superior a la exigida en la convocatoria.",
+          "El conocimiento de idiomas extranjeros acreditado mediante certificado oficial.",
+          "La puntuación obtenida en procesos selectivos anteriores no superados."
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es la titulación superior, los idiomas ni procesos no superados: se tiene en cuenta mayoritariamente la experiencia en el cuerpo, escala, categoría o equivalente del aspirante.",
+        "parte": 2,
+        "id": "tema-34-q78"
+      },
+      {
+        "enunciado": "¿Cuál es la principal diferencia entre el sistema de 'concurso' y el de 'concurso-oposición' según el Tema 34?",
+        "opciones": [
+          "El concurso valora únicamente méritos, mientras que el concurso-oposición exige además una o varias pruebas de capacidad.",
+          "El concurso exige siempre pruebas físicas, mientras que el concurso-oposición nunca las contempla.",
+          "El concurso es el sistema general y el concurso-oposición solo cabe con carácter excepcional por ley.",
+          "No existe diferencia material entre ambos, siendo términos equivalentes en la normativa de función pública."
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: es el concurso, no el concurso-oposición, el que requiere ley para aplicarse con carácter excepcional, y la oposición -no el concurso- es el sistema general; la diferencia real es que el concurso solo valora méritos y el concurso-oposición añade pruebas de capacidad.",
+        "parte": 2,
+        "id": "tema-34-q79"
+      },
+      {
+        "enunciado": "La Oferta de Empleo Público se configura, según el Tema 34, como el instrumento que recoge...",
+        "opciones": [
+          "Las necesidades de recursos humanos, con asignación presupuestaria, que deban proveerse mediante la incorporación de personal de nuevo ingreso.",
+          "Exclusivamente las plazas de promoción interna, sin que quepa incorporar personal de nuevo ingreso en ningún caso.",
+          "Las necesidades de personal laboral temporal exclusivamente, excluyendo en todo caso al personal funcionario de carrera.",
+          "El listado de puestos vacantes que hayan sido amortizados durante el ejercicio presupuestario inmediatamente anterior."
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, no se limita a la promoción interna, al personal laboral temporal ni a las plazas amortizadas: recoge las necesidades de recursos humanos, con asignación presupuestaria, que deban proveerse mediante la incorporación de personal de nuevo ingreso.",
+        "parte": 2,
+        "id": "tema-34-q80"
+      },
+      {
+        "enunciado": "La Oferta de Empleo Público es adoptada por...",
+        "opciones": [
+          "El Gobierno, a propuesta del Ministerio de Hacienda y Administraciones Públicas (MHAP).",
+          "El Congreso de los Diputados, a propuesta de la Comisión de Función Pública.",
+          "Cada Subsecretario ministerial, de forma independiente para su departamento.",
+          "El Consejo General del Poder Judicial, previo informe del MHAP."
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no la adopta el Congreso, cada Subsecretario por separado ni el CGPJ: la Oferta de Empleo Público es adoptada por el Gobierno, a propuesta del MHAP.",
+        "parte": 2,
+        "id": "tema-34-q81"
+      },
+      {
+        "enunciado": "Además de las plazas comprometidas en la Oferta de Empleo Público, existe la obligación de convocar los correspondientes procesos selectivos hasta...",
+        "opciones": [
+          "Un diez por cien adicional.",
+          "Un veinticinco por cien adicional.",
+          "Un cincuenta por cien adicional, exclusivamente para plazas de promoción interna.",
+          "No existe margen adicional alguno sobre las plazas comprometidas."
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no son el 25%, el 50% ni 'ningún margen': la obligación de convocar alcanza las plazas comprometidas y hasta un diez por cien adicional.",
+        "parte": 2,
+        "id": "tema-34-q82"
+      },
+      {
+        "enunciado": "La ejecución de la Oferta de Empleo Público o instrumento similar deberá desarrollarse dentro de un plazo...",
+        "opciones": [
+          "Improrrogable de tres años.",
+          "Prorrogable de cinco años, previa autorización del MHAP.",
+          "Improrrogable de un año natural.",
+          "Indefinido, sin sujeción a plazo alguno."
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es prorrogable, ni de un año, ni indefinido: la ejecución debe desarrollarse dentro del plazo improrrogable de tres años.",
+        "parte": 2,
+        "id": "tema-34-q83"
+      },
+      {
+        "enunciado": "¿Con qué periodicidad debe aprobarse la Oferta de Empleo Público y dónde ha de publicarse, según el Tema 34?",
+        "opciones": [
+          "Anualmente por los órganos de Gobierno de las Administraciones Públicas, debiendo publicarse en el Diario Oficial correspondiente.",
+          "Cada dos años por el Consejo de Ministros, sin necesidad de publicación oficial.",
+          "Bianualmente por el Secretario de Estado de Función Pública, publicándose únicamente en el Boletín Oficial del Estado.",
+          "De forma discrecional, sin periodicidad fija ni obligación de publicidad alguna."
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, no es cada dos años, ni queda a discreción sin publicidad: se aprueba anualmente por los órganos de Gobierno de las Administraciones Públicas y debe publicarse en el Diario Oficial correspondiente.",
+        "parte": 2,
+        "id": "tema-34-q84"
+      },
+      {
+        "enunciado": "Las Leyes de Presupuestos para el Sector Público Estatal fijaron para el curso 2023 las siguientes cuotas de reposición de efectivos:",
+        "opciones": [
+          "Hasta el ciento veinte por ciento en los sectores prioritarios, el ciento diez por ciento en los demás sectores y el ciento veinticinco por ciento para las Fuerzas y Cuerpos de Seguridad del Estado, Policía Autonómica y Policías Locales.",
+          "El ciento diez por ciento en los sectores prioritarios, el ciento veinte por ciento en los demás sectores y el cien por cien para las Fuerzas y Cuerpos de Seguridad del Estado, Policía Autonómica y Policías Locales, igual que el resto de sectores.",
+          "El cien por cien en todos los sectores sin ningún tipo de distinción, incluidas las Fuerzas y Cuerpos de Seguridad del Estado, Policía Autonómica y Policías Locales.",
+          "El ochenta por ciento en los sectores prioritarios, el sesenta por ciento en los demás sectores y el cien por cien para las Fuerzas y Cuerpos de Seguridad del Estado."
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, los porcentajes no están invertidos entre sectores ni se reducen al 80/60/100: en 2023 se fijó hasta el 120% en sectores prioritarios, 110% en los demás sectores y 125% para las Fuerzas y Cuerpos de Seguridad del Estado, Policía Autonómica y Policías Locales; algo excepcional, pues desde la crisis de 2007-2013 el tope habitual había sido del 25%.",
+        "parte": 2,
+        "id": "tema-34-q85"
+      },
+      {
+        "enunciado": "Convocar y resolver las pruebas selectivas de personal funcionario y laboral es competencia...",
+        "opciones": [
+          "Del Subsecretario del departamento ministerial.",
+          "Del Ministro titular del departamento, de forma indelegable.",
+          "Del Secretario de Estado de Política Territorial y Función Pública en exclusiva.",
+          "Del Director General de la Función Pública, sin posibilidad de avocación."
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, no corresponde al Ministro de forma indelegable, ni al Secretario de Estado ni al Director General: la competencia para convocar y resolver las pruebas selectivas de personal funcionario y laboral es del Subsecretario del departamento ministerial.",
+        "parte": 2,
+        "id": "tema-34-q86"
+      },
+      {
+        "enunciado": "Respecto a la creación y regulación del Registro Central de Personal, el Tema 34 indica que...",
+        "opciones": [
+          "Fue creado por la Ley 30/1984, de 2 de agosto (artículo 13), y en la actualidad se regula en el artículo 71 del Real Decreto Legislativo 5/2015.",
+          "Fue creado por el Real Decreto Legislativo 5/2015 y posteriormente derogado por la Ley 30/1984, de 2 de agosto.",
+          "Fue creado por el Real Decreto 1405/1986, de 6 de junio, sin que ninguna ley posterior lo haya vuelto a regular.",
+          "Fue creado por la Ley 39/2015, de Procedimiento Administrativo Común, y regulado después por la Ley 30/1984."
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no lo creó el RDLeg 5/2015, ni el RD 1405/1986, ni la Ley 39/2015: el Registro Central de Personal fue creado por la Ley 30/1984, de 2 de agosto (artículo 13), y actualmente se regula en el artículo 71 del RDLeg 5/2015, mientras que el RD 1405/1986 aprobó su Reglamento, modificado después por el RD 2073/1999.",
+        "parte": 2,
+        "id": "tema-34-q87"
+      },
+      {
+        "enunciado": "El Real Decreto 2073/1999, de 30 de diciembre...",
+        "opciones": [
+          "Modifica el Reglamento del Registro Central de Personal, aprobado por el Real Decreto 1405/1986, de 6 de junio.",
+          "Crea por primera vez el Registro Central de Personal como organismo autónomo.",
+          "Deroga íntegramente la Ley 30/1984 de medidas para la reforma de la Función Pública.",
+          "Traspasa las competencias del Registro Central de Personal a las Comunidades Autónomas."
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no crea el Registro, ni deroga la Ley 30/1984, ni traspasa competencias a las CCAA: el RD 2073/1999 modifica el Reglamento del Registro Central de Personal, que había sido aprobado por el RD 1405/1986, de 6 de junio.",
+        "parte": 2,
+        "id": "tema-34-q88"
+      },
+      {
+        "enunciado": "El Registro Central de Personal es un registro ubicado en...",
+        "opciones": [
+          "La Dirección General de la Función Pública, integrada en el MHAP.",
+          "El Consejo de Ministros, con rango de Secretaría General.",
+          "El Tribunal de Cuentas, como órgano de control del gasto en personal.",
+          "Cada Subsecretaría ministerial, de forma descentralizada por departamentos."
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no está en el Consejo de Ministros, el Tribunal de Cuentas ni descentralizado por Subsecretarías: el Registro Central de Personal se ubica en la Dirección General de la Función Pública, integrada en el MHAP.",
+        "parte": 2,
+        "id": "tema-34-q89"
+      },
+      {
+        "enunciado": "En el Registro Central de Personal se inscribirá a...",
+        "opciones": [
+          "Todo el personal al servicio de la Administración del Estado.",
+          "Únicamente a los funcionarios de carrera que hayan superado un concurso.",
+          "Exclusivamente al personal laboral fijo de los organismos autónomos.",
+          "Solo a quienes ocupen puestos de responsabilidad directiva."
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, no se limita a funcionarios de carrera por concurso, a personal laboral fijo ni a puestos directivos: se inscribe a todo el personal al servicio de la Administración del Estado.",
+        "parte": 2,
+        "id": "tema-34-q90"
+      },
+      {
+        "enunciado": "¿Qué tipo de datos nunca se anotarán en el Registro Central de Personal, según el Tema 34?",
+        "opciones": [
+          "Aspectos relativos a raza, opinión o religión.",
+          "Los trienios reconocidos al empleado público.",
+          "Las sanciones disciplinarias firmes impuestas al empleado.",
+          "Los permisos y licencias concedidos al empleado."
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, los trienios, las sanciones y los permisos sí se anotan preceptivamente: lo que nunca se anota son los aspectos relativos a raza, opinión o religión.",
+        "parte": 2,
+        "id": "tema-34-q91"
+      },
+      {
+        "enunciado": "Entre los actos que se anotan preceptivamente en el Registro Central de Personal, el Tema 34 incluye...",
+        "opciones": [
+          "Posesión y cambios, titulaciones, trienios, permisos, sanciones y premios.",
+          "Las opiniones políticas y la afiliación sindical del empleado público.",
+          "El patrimonio personal y las declaraciones de bienes del funcionario.",
+          "Las calificaciones obtenidas en cada ejercicio de las pruebas selectivas superadas."
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se anotan opiniones políticas, patrimonio ni calificaciones de ejercicios: se anotan la posesión y cambios, titulaciones, trienios, permisos, sanciones y premios.",
+        "parte": 2,
+        "id": "tema-34-q92"
+      },
+      {
+        "enunciado": "Los trienios, a efectos del Registro Central de Personal y del RDLeg 5/2015, tienen la consideración de...",
+        "opciones": [
+          "Retribuciones básicas, al igual que el sueldo, iguales para cada grupo o subgrupo profesional (artículo 23).",
+          "Retribuciones complementarias de carácter discrecional fijadas por cada Administración.",
+          "Indemnizaciones por razón del servicio no sujetas a cotización ni computables a efectos de jubilación.",
+          "Complementos de productividad vinculados al cumplimiento de objetivos anuales."
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, no son retribuciones complementarias discrecionales, ni indemnizaciones, ni complementos de productividad: los trienios son retribuciones básicas, iguales que el sueldo para cada grupo o subgrupo profesional, conforme al artículo 23 del RDLeg 5/2015.",
+        "parte": 2,
+        "id": "tema-34-q93"
+      },
+      {
+        "enunciado": "El Número de Identificación Personal asignado por el Registro Central de Personal...",
+        "opciones": [
+          "Se basa en el DNI del individuo y es único para toda la vida, salvo errores materiales.",
+          "Cambia automáticamente cada vez que el funcionario cambia de puesto de trabajo.",
+          "Se basa en el número de afiliación a la Seguridad Social y varía por Administración.",
+          "Es asignado de forma correlativa según el orden de ingreso en el cuerpo respectivo."
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no cambia con el puesto, ni se basa en la afiliación a la Seguridad Social, ni es correlativo por cuerpo: el NIP se basa en el DNI y es único para toda la vida, salvo errores materiales.",
+        "parte": 2,
+        "id": "tema-34-q94"
+      },
+      {
+        "enunciado": "El Registro Central de Personal contempla dos tipos de asientos, que son...",
+        "opciones": [
+          "Inscripciones y anotaciones.",
+          "Altas y bajas, exclusivamente.",
+          "Registros definitivos y registros provisionales.",
+          "Expedientes abiertos y expedientes archivados."
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se habla de altas/bajas, de definitivos/provisionales ni de abiertos/archivados: los dos tipos de asientos del Registro son las inscripciones y las anotaciones.",
+        "parte": 2,
+        "id": "tema-34-q95"
+      },
+      {
+        "enunciado": "En relación con el acceso al propio expediente registrado, el Tema 34 señala que...",
+        "opciones": [
+          "El interesado tendrá acceso a su expediente en todo caso.",
+          "El acceso queda restringido mientras el expediente contenga sanciones disciplinarias vigentes.",
+          "Solo se permite el acceso a través de representación letrada.",
+          "El acceso requiere autorización expresa del Secretario de Estado de Función Pública en cada caso."
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, no se restringe por sanciones vigentes, ni exige letrado, ni autorización caso por caso: el interesado tendrá acceso a su expediente en todo caso.",
+        "parte": 2,
+        "id": "tema-34-q96"
+      },
+      {
+        "enunciado": "De conformidad con el artículo 7 del Reglamento del Registro Central de Personal, la aprobación de los formatos normalizados de los documentos registrales corresponde a...",
+        "opciones": [
+          "El Secretario de Estado de Política Territorial y Función Pública.",
+          "El Subsecretario del departamento ministerial afectado en cada caso.",
+          "El Director General de la Función Pública, sin posibilidad de delegación.",
+          "El Consejo de Ministros, mediante Real Decreto específico."
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no corresponde al Subsecretario, al Director General ni al Consejo de Ministros: el artículo 7 del Reglamento atribuye esta aprobación al Secretario de Estado de Política Territorial y Función Pública.",
+        "parte": 2,
+        "id": "tema-34-q97"
+      },
+      {
+        "enunciado": "El artículo 26 de la Ley 39/2015 y su aplicación al Registro Central de Personal han supuesto que...",
+        "opciones": [
+          "Los títulos administrativos y hojas de servicio ya no se emitan en papel, sino en formato electrónico.",
+          "Se mantenga el papel como medio exclusivo para los títulos administrativos, excluyendo lo electrónico.",
+          "Se suprima definitivamente la emisión de hojas de servicio en cualquier formato.",
+          "Se delegue en cada funcionario la elección del formato, papel o electrónico, de sus documentos registrales."
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se mantiene el papel como exclusivo, ni se suprimen las hojas de servicio, ni se deja a elección del funcionario: el artículo 26 de la Ley 39/2015 establece los medios electrónicos como forma normal de emisión, por lo que títulos y hojas de servicio pasan a formato electrónico.",
+        "parte": 2,
+        "id": "tema-34-q98"
+      },
+      {
+        "enunciado": "El Registro Central de Personal estableció como fecha límite para la comunicación en papel de actos administrativos y de gestión de personal...",
+        "opciones": [
+          "El 15 de julio de 2020.",
+          "El 30 de diciembre de 1999, coincidiendo con la aprobación del RD 2073/1999.",
+          "El 6 de junio de 1986, fecha del RD 1405/1986.",
+          "El 2 de agosto de 1984, fecha de la Ley 30/1984."
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, esas otras fechas corresponden a normas distintas (RD 2073/1999, RD 1405/1986 y Ley 30/1984): la fecha límite fijada por el Registro Central de Personal para la comunicación en papel fue el 15 de julio de 2020.",
+        "parte": 2,
+        "id": "tema-34-q99"
+      },
+      {
+        "enunciado": "El proceso selectivo para el acceso al empleo público se inicia con...",
+        "opciones": [
+          "La Oferta de Empleo Público aprobada anualmente (artículo 70).",
+          "La publicación directa de las bases, sin necesidad de Oferta de Empleo Público previa.",
+          "La constitución del tribunal de selección correspondiente.",
+          "La resolución de los recursos administrativos previos de los interesados."
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no empieza con las bases sin OEP previa, ni con la constitución del tribunal, ni con recursos: el proceso selectivo se inicia con la Oferta de Empleo Público aprobada anualmente conforme al artículo 70.",
+        "parte": 2,
+        "id": "tema-34-q100"
+      },
+      {
+        "enunciado": "Entre el contenido ineludible de la convocatoria específica publicada en el Boletín Oficial correspondiente, el Tema 34 NO incluye...",
+        "opciones": [
+          "El nombre y currículum de los miembros del tribunal calificador.",
+          "Las características y número de las plazas convocadas.",
+          "El sistema selectivo y el plazo de presentación de instancias.",
+          "El porcentaje de plazas reservadas a promoción interna."
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el contenido ineludible sí recoge características y número de plazas, condiciones y requisitos, sistema selectivo, plazo de instancias y porcentaje de promoción interna, pero no exige incluir el currículum de los miembros del tribunal.",
+        "parte": 2,
+        "id": "tema-34-q101"
+      },
+      {
+        "enunciado": "Las bases de la convocatoria constituyen, según el Tema 34...",
+        "opciones": [
+          "Las leyes de las pruebas, que vinculan a la administración y a los tribunales de selección.",
+          "Meras recomendaciones orientativas que el tribunal puede modificar libremente durante el proceso.",
+          "Un acto de trámite no susceptible de vincular a la administración convocante.",
+          "Una propuesta provisional que se perfecciona definitivamente con la resolución del proceso selectivo."
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, no son recomendaciones orientativas, actos de trámite ni propuestas provisionales: las bases constituyen las leyes de las pruebas y vinculan a la administración y a los tribunales de selección.",
+        "parte": 2,
+        "id": "tema-34-q102"
+      },
+      {
+        "enunciado": "Una vez publicadas las bases de la convocatoria, estas solo podrán modificarse...",
+        "opciones": [
+          "A través del procedimiento de revisión de oficio por la propia administración.",
+          "Mediante acuerdo informal entre el tribunal y los aspirantes afectados.",
+          "Por decisión unilateral del presidente del tribunal calificador.",
+          "En cualquier momento, sin sujeción a procedimiento alguno, si varían las circunstancias presupuestarias."
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no caben acuerdos informales, decisiones unilaterales del presidente ni modificaciones libres: solo pueden modificarse a través del procedimiento de revisión de oficio por la propia administración.",
+        "parte": 2,
+        "id": "tema-34-q103"
+      },
+      {
+        "enunciado": "¿Cuál de los siguientes elementos forma parte del contenido ineludible de la convocatoria según el Tema 34?",
+        "opciones": [
+          "El plazo de presentación de la instancia.",
+          "La identidad nominal de todos los aspirantes admitidos provisionalmente.",
+          "El importe exacto de las retribuciones complementarias del puesto durante los cinco años siguientes.",
+          "El calendario de vacaciones aplicable al puesto una vez superado el proceso."
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se exige incluir la lista nominal de admitidos, las retribuciones a cinco años ni el calendario de vacaciones: el contenido ineludible sí incluye el plazo de presentación de la instancia.",
+        "parte": 2,
+        "id": "tema-34-q104"
+      },
+      {
+        "enunciado": "La Oferta de Empleo Público aprobada conforme al artículo 70 permite...",
+        "opciones": [
+          "La publicación de la convocatoria específica en el Boletín Oficial correspondiente.",
+          "La supresión de la fase de oposición en todos los procesos selectivos subsiguientes.",
+          "La contratación directa de personal sin necesidad de proceso selectivo posterior.",
+          "La delegación íntegra de la selección en empresas privadas de recursos humanos."
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, no suprime la oposición, no permite contratación directa sin proceso ni delega en empresas privadas: la OEP aprobada conforme al artículo 70 permite la publicación de la convocatoria específica en el Boletín Oficial correspondiente.",
+        "parte": 2,
+        "id": "tema-34-q105"
+      },
+      {
+        "enunciado": "El artículo 61.2 declara ineludible...",
+        "opciones": [
+          "La conexión o adecuación entre el tipo de pruebas a superar y la función a desarrollar en la plaza.",
+          "La identidad de las pruebas en todos los cuerpos y escalas de la Administración.",
+          "La gratuidad total de las pruebas selectivas para todos los aspirantes sin excepción.",
+          "La exclusión de cualquier prueba de carácter físico en los procesos selectivos."
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no exige pruebas idénticas en todos los cuerpos, gratuidad total ni excluir pruebas físicas: el artículo 61.2 declara ineludible la conexión o adecuación entre el tipo de pruebas y la función a desarrollar.",
+        "parte": 2,
+        "id": "tema-34-q106"
+      },
+      {
+        "enunciado": "Dado que la conexión total entre pruebas y función resulta algo utópica, la doctrina considera conveniente que los tribunales comprueben, además, otros extremos como...",
+        "opciones": [
+          "Aptitudes de raciocinio, espíritu de iniciativa o decisión.",
+          "El estado civil y la situación familiar del aspirante.",
+          "La afiliación política o sindical del candidato.",
+          "El patrimonio económico declarado por el aspirante."
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se trata del estado civil, de la afiliación política ni del patrimonio: la doctrina cree conveniente comprobar aptitudes de raciocinio, espíritu de iniciativa o decisión.",
+        "parte": 2,
+        "id": "tema-34-q107"
+      },
+      {
+        "enunciado": "Entre las formas que pueden adoptar las pruebas selectivas, el Tema 34 menciona...",
+        "opciones": [
+          "La comprobación de conocimientos y capacidad analítica, expresados de forma oral o escrita.",
+          "La valoración exclusiva del expediente académico, sin posibilidad de ejercicios prácticos.",
+          "La entrevista personal como único instrumento válido en todos los procesos.",
+          "El sorteo entre los aspirantes que cumplan los requisitos mínimos de titulación."
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, no se reduce al expediente académico, a la entrevista única ni al sorteo: las pruebas pueden consistir en la comprobación de conocimientos y capacidad analítica, expresados de forma oral o escrita, entre otras modalidades.",
+        "parte": 2,
+        "id": "tema-34-q108"
+      },
+      {
+        "enunciado": "Además de los conocimientos y la capacidad analítica, las pruebas selectivas también pueden consistir en...",
+        "opciones": [
+          "La realización de ejercicios que demuestren la posesión de habilidades y destrezas, el dominio de lenguas extranjeras y, en su caso, pruebas físicas.",
+          "La exclusiva superación de un examen psicotécnico de personalidad, sin que se valore ningún otro componente adicional.",
+          "La presentación de un proyecto de investigación original, avalado por una universidad pública o privada reconocida.",
+          "La acreditación notarial de la buena conducta cívica del aspirante ante el órgano convocante."
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no se limita al psicotécnico de personalidad, a un proyecto de investigación ni a una acreditación notarial: también pueden consistir en ejercicios de habilidades y destrezas, dominio de lenguas extranjeras y, en su caso, pruebas físicas.",
+        "parte": 2,
+        "id": "tema-34-q109"
+      },
+      {
+        "enunciado": "La composición de los tribunales de selección responde al principio de profesionalidad, lo que implica que sus miembros deben tener...",
+        "opciones": [
+          "La misma o superior titulación de la que se exige para entrar en el cuerpo o escala convocado.",
+          "Una titulación de cualquier nivel, sin relación con la exigida a los aspirantes.",
+          "Como mínimo veinte años de antigüedad en la Administración Pública.",
+          "La condición de personal eventual designado por el órgano convocante."
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, no basta cualquier titulación, ni se exige una antigüedad mínima de veinte años, ni pueden ser personal eventual: el principio de profesionalidad exige que los miembros tengan la misma o superior titulación que la exigida para el acceso al cuerpo o escala.",
+        "parte": 2,
+        "id": "tema-34-q110"
+      },
+      {
+        "enunciado": "En cuanto a la composición de los tribunales de selección, el Tema 34 exige que se adecúen al criterio de...",
+        "opciones": [
+          "Paridad entre mujer y hombre.",
+          "Representación proporcional de los sindicatos con mayor afiliación.",
+          "Antigüedad decreciente entre sus miembros.",
+          "Pertenencia obligatoria a distintos cuerpos de la misma Administración."
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no se exige representación sindical, antigüedad decreciente ni pertenencia a distintos cuerpos: se exige que la composición se adecúe al criterio de paridad entre mujer y hombre.",
+        "parte": 2,
+        "id": "tema-34-q111"
+      },
+      {
+        "enunciado": "Es obligatorio que los miembros de los tribunales de selección sean...",
+        "opciones": [
+          "Funcionarios de carrera en todo caso.",
+          "Personal laboral fijo o funcionarios interinos, indistintamente.",
+          "Personal eventual designado libremente por la autoridad convocante.",
+          "Cargos de elección o designación política del departamento correspondiente."
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, precisamente los funcionarios interinos y el personal eventual o de designación política quedan excluidos: es obligatorio que los miembros del tribunal sean funcionarios de carrera en todo caso.",
+        "parte": 2,
+        "id": "tema-34-q112"
+      },
+      {
+        "enunciado": "La pertenencia a los órganos de selección se ostentará...",
+        "opciones": [
+          "Siempre a título individual, no pudiendo ostentarse en representación o por cuenta de nadie.",
+          "En representación del sindicato que haya propuesto al miembro del tribunal.",
+          "Por cuenta del departamento ministerial que lo haya designado.",
+          "En representación de la asociación profesional a la que pertenezca el vocal."
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, no se ejerce en representación de sindicatos, departamentos ni asociaciones profesionales: la pertenencia a los órganos de selección es siempre a título individual, no pudiendo ostentarse en representación o por cuenta de nadie.",
+        "parte": 2,
+        "id": "tema-34-q113"
+      },
+      {
+        "enunciado": "¿Quiénes no podrán formar parte de los órganos de selección, según el Tema 34?",
+        "opciones": [
+          "El personal de elección o de designación política, los funcionarios interinos y el personal eventual.",
+          "Los funcionarios de carrera con titulación superior a la exigida para el acceso al cuerpo.",
+          "Los funcionarios de carrera que hayan superado previamente el mismo proceso selectivo en otra convocatoria.",
+          "Los funcionarios de carrera destinados en el mismo departamento que convoca el proceso."
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, la titulación superior, haber superado el mismo proceso antes o estar destinado en el mismo departamento no son causas de exclusión: quienes no pueden formar parte son el personal de elección o designación política, los funcionarios interinos y el personal eventual.",
+        "parte": 2,
+        "id": "tema-34-q114"
+      },
+      {
+        "enunciado": "El artículo 14, apartado I, establece, en relación con las personas con discapacidad, el derecho individual a...",
+        "opciones": [
+          "La no discriminación por razón de discapacidad, en correspondencia con la naturaleza jurídica de su relación de servicio.",
+          "Una reducción automática de jornada laboral del cincuenta por ciento sin merma retributiva.",
+          "La exención total del cumplimiento de los requisitos de titulación exigidos en la convocatoria.",
+          "La reserva de la totalidad de las plazas de promoción interna en cada convocatoria."
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se trata de una reducción de jornada, de una exención de titulación ni de reservar toda la promoción interna: el artículo 14.I reconoce el derecho individual a la no discriminación por razón de discapacidad, en correspondencia con la naturaleza jurídica de la relación de servicio.",
+        "parte": 2,
+        "id": "tema-34-q115"
+      },
+      {
+        "enunciado": "El artículo 59 dispone que en las ofertas de empleo público se reservará, para personas con discapacidad, un cupo no inferior a...",
+        "opciones": [
+          "El siete por ciento de las vacantes.",
+          "El dos por ciento de las vacantes.",
+          "El quince por ciento de las vacantes.",
+          "El veinte por ciento de las vacantes, igual que la tasa de reposición mínima."
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa frecuente: el 2% es el objetivo progresivo de efectivos totales en la plantilla, no el cupo de reserva en la OEP; el artículo 59 fija ese cupo de reserva en un mínimo del siete por ciento de las vacantes ofertadas.",
+        "parte": 2,
+        "id": "tema-34-q116"
+      },
+      {
+        "enunciado": "A efectos del artículo 59 y conforme al artículo 4.2 del RDLeg 1/2013, se considera persona con discapacidad a quien tenga reconocido un grado de discapacidad igual o superior a...",
+        "opciones": [
+          "El treinta y tres por ciento, considerándose también a los pensionistas de la Seguridad Social con incapacidad permanente total, absoluta o gran invalidez, y a los de clases pasivas por incapacidad permanente para el servicio o inutilidad.",
+          "El sesenta y cinco por ciento, quedando excluidos en todo caso los pensionistas de la Seguridad Social, cualquiera que sea el tipo de incapacidad reconocida.",
+          "El cincuenta por ciento, sin que se equipare a esta situación ningún tipo de pensión de incapacidad permanente ni de clases pasivas, cualquiera que sea su origen.",
+          "El veinticinco por ciento, equiparándose únicamente a quienes perciban una pensión de jubilación ordinaria sin grado de incapacidad reconocido, con independencia de su edad."
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no es el 65%, el 50% ni el 25%, ni se excluye a los pensionistas: el grado exigido es igual o superior al 33%, equiparándose también a los pensionistas de la Seguridad Social con incapacidad permanente total, absoluta o gran invalidez, y a los de clases pasivas por incapacidad permanente para el servicio o inutilidad.",
+        "parte": 2,
+        "id": "tema-34-q117"
+      },
+      {
+        "enunciado": "Con la reserva de cupo del artículo 59 se pretende alcanzar progresivamente que las personas con discapacidad representen, en cada Administración Pública...",
+        "opciones": [
+          "El dos por ciento de los efectivos totales.",
+          "El siete por ciento de los efectivos totales, igual que el cupo de reserva en cada convocatoria.",
+          "El diez por ciento de los efectivos totales, equiparándolo a la tasa de reposición adicional.",
+          "El veinte por ciento de los efectivos totales en el plazo máximo de un año."
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se confunde con el 7% del cupo de reserva en la oferta ni con el 10% de plazas adicionales de la OEP: el objetivo progresivo es alcanzar el dos por ciento de los efectivos totales en cada Administración Pública.",
+        "parte": 2,
+        "id": "tema-34-q118"
+      },
+      {
+        "enunciado": "Dentro del cupo mínimo de reserva para personas con discapacidad, el Tema 34 señala que...",
+        "opciones": [
+          "Al menos el dos por ciento de las plazas ofertadas se reservará para personas con discapacidad intelectual, y el resto para cualquier otro tipo de discapacidad.",
+          "La totalidad del cupo de reserva se destinará exclusivamente a personas con discapacidad intelectual, sin reserva para ningún otro tipo.",
+          "Al menos el cincuenta por ciento de las plazas ofertadas se reservará para personas con discapacidad intelectual.",
+          "No cabe distinguir entre tipos de discapacidad dentro del cupo de reserva, al aplicarse un criterio único e indiferenciado."
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no se reserva la totalidad ni el 50% para discapacidad intelectual, ni se ignora la distinción: al menos el dos por ciento de las plazas ofertadas debe reservarse para personas con discapacidad intelectual, y el resto para cualquier otro tipo de discapacidad.",
+        "parte": 2,
+        "id": "tema-34-q119"
+      },
+      {
+        "enunciado": "Respecto a las adaptaciones para personas con discapacidad en los procesos selectivos, cada Administración Pública debe adoptar medidas para...",
+        "opciones": [
+          "Establecer adaptaciones y ajustes razonables de tiempos y medios en el proceso selectivo, y adaptaciones en el puesto de trabajo una vez superado dicho proceso.",
+          "Eximir por completo a estas personas de la superación de cualquier prueba selectiva, cualquiera que sea el puesto convocado.",
+          "Reducir únicamente el número de ejercicios escritos, sin posibilidad de ajustar los tiempos de realización.",
+          "Aplazar la incorporación al puesto de trabajo hasta un máximo de diez años tras superar el proceso."
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no se exime de las pruebas, ni se limita a reducir ejercicios escritos, ni se aplaza la incorporación diez años: deben establecerse adaptaciones y ajustes razonables de tiempos y medios en el proceso selectivo, y adaptaciones en el puesto de trabajo una vez superado el proceso.",
+        "parte": 2,
+        "id": "tema-34-q120"
+      },
+      {
+        "id": "tema-34-q121",
+        "enunciado": "El RDLeg 5/2015 se aplica con carácter supletorio a determinados colectivos de funcionarios que cuentan con normativa propia específica. ¿Cuál de los siguientes NO se encuentra entre esos colectivos de aplicación supletoria?",
+        "opciones": [
+          "El Centro Nacional de Inteligencia",
+          "El Banco de España",
+          "Los órganos constitucionales del Estado",
+          "Las Universidades Públicas"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa: podría pensarse que las Universidades también quedan al margen del régimen general. Al revés → las Universidades Públicas están incluidas en el ámbito de aplicación plena del art. 2.1 RDLeg 5/2015, mientras que el CNI, el Banco de España y los órganos constitucionales tienen normativa propia y el EBEP solo rige para ellos con carácter supletorio.",
+        "nivel": "avanzado"
+      },
+      {
+        "id": "tema-34-q122",
+        "enunciado": "¿Qué artículo de la Constitución Española atribuye al Estado la competencia para regular las bases del régimen estatutario de los funcionarios públicos?",
+        "opciones": [
+          "Art. 103.3 CE",
+          "Art. 149.1.18 CE",
+          "Art. 23.2 CE",
+          "Art. 14 CE"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: el art. 103.3 CE también menciona a los funcionarios, pero regula el contenido material del estatuto (mérito, capacidad, incompatibilidades), no el reparto competencial. → Es el art. 149.1.18 CE el que atribuye al Estado la competencia exclusiva sobre las bases del régimen estatutario de los funcionarios.",
+        "nivel": "avanzado"
+      },
+      {
+        "id": "tema-34-q123",
+        "enunciado": "Según el art. 103.3 CE, la ley que regule el estatuto de los funcionarios públicos debe determinar, entre otras materias...",
+        "opciones": [
+          "Las retribuciones básicas y complementarias concretas que corresponden a cada cuerpo o escala de funcionarios en cada ejercicio",
+          "Las peculiaridades del ejercicio del derecho de sindicación, el sistema de incompatibilidades y las garantías para la imparcialidad",
+          "El número máximo de plazas que puede incluir cada Oferta de Empleo Público aprobada anualmente por el Gobierno",
+          "La composición concreta de los tribunales de selección que deben constituirse en cada convocatoria de pruebas"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo: la fijación de retribuciones concretas, el número de plazas de la OEP y la composición de cada tribunal son cuestiones de desarrollo normativo o de gestión, no el contenido que la Constitución exige directamente. → El art. 103.3 CE remite a la ley las peculiaridades de sindicación, el sistema de incompatibilidades y las garantías de imparcialidad en el ejercicio de las funciones.",
+        "nivel": "avanzado"
+      },
+      {
+        "id": "tema-34-q124",
+        "enunciado": "Respecto al régimen jurídico del personal eventual, ¿cuál de las siguientes afirmaciones es correcta?",
+        "opciones": [
+          "Se rige en todo caso por el Estatuto de los Trabajadores, exactamente igual que el personal laboral",
+          "En lo que resulte adecuado a la naturaleza de su condición, se le aplica el régimen general de los funcionarios de carrera",
+          "Los servicios prestados como personal eventual computan siempre como mérito para el acceso a la función pública de carrera",
+          "Su nombramiento tiene carácter permanente mientras dure la legislatura del órgano que lo nombró"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: aunque se suele asociar al personal eventual con el ámbito laboral, la norma matiza que, en lo que resulte adecuado, se le aplica el régimen general de los funcionarios de carrera. Ojo: sus servicios NO computan como mérito y su nombramiento no es permanente, ya que cesa automáticamente con el cargo de confianza al que está vinculado.",
+        "nivel": "avanzado"
+      },
+      {
+        "id": "tema-34-q125",
+        "enunciado": "¿Cuál de las siguientes NO es una característica de los funcionarios de carrera según el art. 9 del RDLeg 5/2015?",
+        "opciones": [
+          "Vinculación a la Administración mediante una relación estatutaria regulada por el Derecho Administrativo",
+          "Desempeño de servicios profesionales retribuidos de carácter permanente",
+          "Vinculación mediante contrato de trabajo sujeto al Estatuto de los Trabajadores",
+          "Posibilidad de ejercer potestades públicas o de salvaguardar los intereses generales del Estado"
+        ],
+        "correcta": 2,
+        "explicacion": "Al revés → el contrato de trabajo sujeto al Estatuto de los Trabajadores es propio del personal laboral, no de los funcionarios de carrera. Estos se vinculan mediante nombramiento legal y relación estatutaria de Derecho Administrativo, con servicios permanentes que pueden implicar potestades públicas.",
+        "nivel": "avanzado"
+      },
+      {
+        "id": "tema-34-q126",
+        "enunciado": "Un funcionario interino es nombrado para la ejecución de programas de carácter temporal. ¿Cuál es la duración máxima de este nombramiento según el RDLeg 5/2015?",
+        "opciones": [
+          "3 años, sin posibilidad de ampliación en ningún caso",
+          "3 años, ampliables 12 meses más",
+          "9 meses dentro de un periodo de 18 meses",
+          "6 meses dentro de un periodo de 12 meses"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: la opción de 6 meses en 12 era el límite anterior para el supuesto de exceso o acumulación de tareas antes del RD-ley 14/2021, no para programas temporales. → Los nombramientos para programas de carácter temporal tienen un límite de 3 años, ampliable 12 meses más por las leyes de Función Pública que se dicten en desarrollo del EBEP.",
+        "nivel": "avanzado"
+      },
+      {
+        "id": "tema-34-q127",
+        "enunciado": "Tras la reforma introducida por el RD-ley 14/2021, ¿cuál es el límite temporal para el nombramiento de funcionarios interinos por exceso o acumulación de tareas?",
+        "opciones": [
+          "6 meses dentro de un periodo de 12 meses",
+          "9 meses dentro de un periodo de 18 meses",
+          "3 años improrrogables, sin posibilidad de ampliación en ningún caso",
+          "3 años ampliables 12 meses más"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés → antes de la reforma el límite para este supuesto era de 6 meses dentro de un periodo de 12 meses; el RD-ley 14/2021 lo amplió a 9 meses dentro de un periodo de 18 meses. Las opciones de 3 años corresponden a otros supuestos distintos (plazas vacantes y programas temporales).",
+        "nivel": "avanzado"
+      },
+      {
+        "id": "tema-34-q128",
+        "enunciado": "¿Cuál de las siguientes NO es una causa de cese de los funcionarios interinos según la regulación introducida por el RD-ley 14/2021?",
+        "opciones": [
+          "La cobertura reglada de la plaza por un funcionario de carrera",
+          "Razones organizativas que supongan la supresión o amortización del puesto",
+          "Haber cumplido el funcionario interino 55 años de edad",
+          "La finalización del plazo autorizado o de la causa que motivó el nombramiento"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa: la edad no figura entre las causas de cese reguladas. Ojo: las cuatro causas tasadas son la cobertura reglada por funcionario de carrera, razones organizativas, la finalización del plazo autorizado y la finalización de la causa del nombramiento; ninguna se refiere a la edad del interino.",
+        "nivel": "avanzado"
+      },
+      {
+        "id": "tema-34-q129",
+        "enunciado": "La reforma del régimen de cese de los funcionarios interinos operada por el RD-ley 14/2021 se fundamenta, entre otros motivos, en...",
+        "opciones": [
+          "Las recomendaciones de la Comisión Europea en el marco del Semestre Europeo ante la elevada tasa de temporalidad del empleo público",
+          "Una sentencia del Tribunal Constitucional que declaró inconstitucional el régimen anterior de interinidad",
+          "Una directiva europea sobre libre circulación de trabajadores dentro de la Unión Europea",
+          "El informe anual del Defensor del Pueblo sobre disfunciones en la función pública"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: no se trata de un pronunciamiento del Tribunal Constitucional ni de una directiva de libre circulación, sino de un motivo de política de empleo público. → La reforma se justifica en que la tasa de temporalidad del empleo público superaba la del sector privado, conforme a las recomendaciones del Consejo y de la Comisión Europea en el Semestre Europeo.",
+        "nivel": "avanzado"
+      },
+      {
+        "id": "tema-34-q130",
+        "enunciado": "¿Cuál es el objetivo de tasa de cobertura temporal en el empleo público que se pretende alcanzar con la reforma del RD-ley 14/2021?",
+        "opciones": [
+          "Situarla por debajo del 8% de las plazas estructurales",
+          "Reducirla al 25%, equiparándola al tope histórico de la crisis 2007-2013",
+          "Eliminarla por completo, hasta alcanzar el 0% de plazas estructurales",
+          "Situarla por debajo del 15%, equiparándola a la media de la Unión Europea"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: el 25% es el tope histórico de las tasas de reposición durante la crisis 2007-2013, una cifra distinta y muy superior. → El objetivo marcado por la reforma es situar la tasa de cobertura temporal por debajo del 8% de las plazas estructurales.",
+        "nivel": "avanzado"
+      },
+      {
+        "id": "tema-34-q131",
+        "enunciado": "Un funcionario interino ocupa una plaza vacante y, dentro de los 3 años de interinidad, se publica la convocatoria del proceso selectivo correspondiente, que finalmente se resuelve fuera del plazo máximo previsto. ¿Qué compensación le corresponde por ese incumplimiento?",
+        "opciones": [
+          "Ninguna compensación, ya que la publicación de la convocatoria dentro del plazo de 3 años excluye cualquier derecho indemnizatorio posterior",
+          "20 días de las retribuciones fijas por año de servicio, prorrateándose por meses los periodos inferiores al año, con un máximo de 12 mensualidades",
+          "Una indemnización equivalente a 45 días por año de servicio, sin límite máximo de mensualidades",
+          "El derecho a ser nombrado funcionario de carrera de forma automática y definitiva en esa misma plaza vacante"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: publicar la convocatoria dentro de los 3 años permite al interino permanecer sin compensación MIENTRAS se resuelve el proceso, pero si después se incumple el plazo máximo de resolución, sí procede compensación. → Esta consiste en 20 días de retribuciones fijas por año de servicio, prorrateado por meses, con un máximo de 12 mensualidades, desde la fecha del cese efectivo.",
+        "nivel": "avanzado"
+      },
+      {
+        "id": "tema-34-q132",
+        "enunciado": "Transcurrido el plazo máximo de 3 años de interinidad en una plaza vacante, sin que concurra la excepción de permanencia, ¿qué ocurre si el proceso selectivo convocado para cubrirla queda desierto?",
+        "opciones": [
+          "La plaza queda definitivamente amortizada y no puede volver a convocarse",
+          "Es posible efectuar un nuevo nombramiento de funcionario interino",
+          "El interino adquiere automáticamente la condición de funcionario de carrera",
+          "La plaza solo puede cubrirse en lo sucesivo mediante personal laboral indefinido"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo: la regla general es que, superados los 3 años, la plaza solo puede ocuparse por un funcionario de carrera; pero si el proceso selectivo queda desierto, la norma prevé como excepción la posibilidad de un nuevo nombramiento interino, y no la amortización, la consolidación automática ni la laboralización de la plaza.",
+        "nivel": "avanzado"
+      },
+      {
+        "id": "tema-34-q133",
+        "enunciado": "Además de los principios de igualdad, mérito y capacidad, el art. 55 del RDLeg 5/2015 exige en los procesos selectivos, entre otros, el principio de...",
+        "opciones": [
+          "Discrecionalidad técnica absoluta, excluida de cualquier control jurisdiccional posterior",
+          "Independencia y discrecionalidad técnica en la actuación de los órganos de selección",
+          "Reserva automática de plazas para el personal interino con más de 3 años de servicio",
+          "Preferencia directa de los aspirantes con experiencia previa en el sector privado"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: la discrecionalidad técnica existe, pero no es absoluta ni excluye el control jurisdiccional; tampoco hay reserva automática por antigüedad ni preferencia por experiencia privada. → El art. 55 añade, entre los principios formales, la independencia y discrecionalidad técnica de los órganos de selección, junto con publicidad, transparencia, imparcialidad, profesionalidad, adecuación entre pruebas y funciones, y agilidad.",
+        "nivel": "avanzado"
+      },
+      {
+        "id": "tema-34-q134",
+        "enunciado": "¿Cuál de los siguientes es un requisito general de acceso al empleo público según el art. 56 del RDLeg 5/2015?",
+        "opciones": [
+          "Tener cumplidos 18 años de edad y no exceder, en su caso, la edad de jubilación forzosa",
+          "Tener cumplidos 16 años de edad y no exceder, en su caso, la edad de jubilación forzosa",
+          "Tener cumplidos 16 años de edad, sin que exista límite máximo de edad en ningún caso",
+          "Tener cumplidos 18 años de edad, sin posibilidad legal de excepción respecto al límite máximo"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: 18 años es la edad de la mayoría civil, pero el requisito específico de acceso al empleo público fija la edad mínima en 16 años cumplidos. Ojo: sí existe límite máximo (la edad de jubilación forzosa), salvo que una ley disponga otra cosa, por lo que tampoco es correcto afirmar que no hay límite en ningún caso.",
+        "nivel": "avanzado"
+      },
+      {
+        "id": "tema-34-q135",
+        "enunciado": "La excepción a la exigencia de nacionalidad española para el acceso al empleo público, prevista para los nacionales de Estados miembros de la Unión Europea (art. 57), se extiende también a...",
+        "opciones": [
+          "Cualquier familiar del nacional comunitario, sin límite de edad ni de grado de parentesco",
+          "Los cónyuges y los descendientes menores de 21 años, o mayores que vivan a su cargo",
+          "Únicamente a los ascendientes directos del nacional comunitario",
+          "Los nacionales de cualquier Estado con el que España tenga suscrito un tratado bilateral de reciprocidad"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo: la excepción no es ilimitada ni se reduce solo a los ascendientes, ni depende de tratados bilaterales de reciprocidad con terceros Estados. → El art. 57 extiende la excepción a los cónyuges y a los descendientes menores de 21 años, o mayores de esa edad que vivan a cargo de los progenitores.",
+        "nivel": "avanzado"
+      },
+      {
+        "id": "tema-34-q136",
+        "enunciado": "En el marco de los procesos de estabilización de empleo temporal derivados del RD-ley 14/2021 (art. 2), ¿qué porcentaje máximo de la puntuación total puede corresponder a la fase de concurso en el sistema de concurso-oposición?",
+        "opciones": [
+          "25% de la puntuación total",
+          "40% de la puntuación total",
+          "50% de la puntuación total",
+          "100% de la puntuación total, al tratarse de un concurso de méritos puro"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: el 100% correspondería al sistema de concurso puro, que es excepcional y solo procede cuando lo prevea expresamente una ley, no al concurso-oposición de estabilización. → El RD-ley 14/2021 fijó en el 40% la puntuación máxima de la fase de concurso, valorando mayoritariamente la experiencia previa en el cuerpo, escala o categoría.",
+        "nivel": "avanzado"
+      },
+      {
+        "id": "tema-34-q137",
+        "enunciado": "El sistema de selección consistente exclusivamente en la valoración de méritos (concurso), sin pruebas de oposición, tiene carácter...",
+        "opciones": [
+          "General, aplicable por defecto para el acceso a los cuerpos de funcionarios de carrera",
+          "Excepcional, y solo puede utilizarse cuando así lo prevea expresamente una ley",
+          "Obligatorio para todos los procesos selectivos de personal laboral fijo",
+          "Habitual, siempre combinado con la realización de pruebas físicas"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés → el sistema general para el acceso a funcionarios de carrera es la oposición (o el concurso-oposición en los términos legalmente previstos), mientras que el concurso puro de méritos es excepcional y exige previsión legal expresa, conforme al art. 61.6 del RDLeg 5/2015.",
+        "nivel": "avanzado"
+      },
+      {
+        "id": "tema-34-q138",
+        "enunciado": "La Oferta de Empleo Público obliga a convocar los correspondientes procesos selectivos para las plazas comprometidas en ella, pudiendo incluir además...",
+        "opciones": [
+          "Hasta un 10% adicional de plazas, con un plazo improrrogable de ejecución de 3 años",
+          "Hasta un 25% adicional de plazas, sin plazo máximo legal de ejecución",
+          "Hasta un 50% adicional de plazas, equivalente al tope histórico de la crisis 2007-2013",
+          "Hasta un 10% adicional de plazas, con un plazo de ejecución ampliable sin límite"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: el plazo de ejecución de la OEP es improrrogable, no ampliable sin límite, y el porcentaje adicional no llega al 25% ni al 50%. → La Oferta de Empleo Público permite convocar hasta un 10% adicional de plazas sobre las comprometidas, debiendo ejecutarse en un plazo improrrogable de 3 años.",
+        "nivel": "avanzado"
+      },
+      {
+        "id": "tema-34-q139",
+        "enunciado": "Según las tasas de reposición de efectivos aprobadas para el ejercicio 2023, ¿qué porcentaje se aplicó específicamente a las Fuerzas y Cuerpos de Seguridad del Estado, la Policía Autonómica y las Policías Locales?",
+        "opciones": [
+          "110%",
+          "120%",
+          "125%",
+          "100%, igual que el resto de sectores no prioritarios"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa: el 120% correspondía a los sectores prioritarios y el 110% al resto de sectores de la Administración, cifras distintas de la aplicable a seguridad. → Las Fuerzas y Cuerpos de Seguridad del Estado, la Policía Autonómica y las Policías Locales tuvieron en 2023 una tasa de reposición diferenciada del 125%.",
+        "nivel": "avanzado"
+      },
+      {
+        "id": "tema-34-q140",
+        "enunciado": "Durante el periodo de crisis económica 2007-2013, ¿cuál fue el tope histórico de la tasa de reposición de efectivos en las Administraciones Públicas españolas?",
+        "opciones": [
+          "10%",
+          "25%",
+          "50%",
+          "75%"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo: no se trató de un tope tan bajo como el 10% ni tan alto como el 50% o el 75%. → El tope histórico de la tasa de reposición durante la crisis 2007-2013 se situó en el 25%, muy por debajo de las tasas posteriores (110%-125% en 2023).",
+        "nivel": "avanzado"
+      },
+      {
+        "id": "tema-34-q141",
+        "enunciado": "En el ámbito de la Administración General del Estado, ¿a quién corresponde la competencia para convocar y resolver los procesos selectivos de personal?",
+        "opciones": [
+          "Al Ministro del departamento correspondiente",
+          "Al Subsecretario del departamento ministerial",
+          "Al Director General de la Función Pública",
+          "Al Secretario de Estado de Política Territorial y Función Pública"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: el Secretario de Estado de Política Territorial y Función Pública tiene atribuida la aprobación de los formatos normalizados del Registro Central de Personal (art. 7 del Reglamento), no la convocatoria de pruebas selectivas. → Esa competencia corresponde al Subsecretario del departamento ministerial.",
+        "nivel": "avanzado"
+      },
+      {
+        "id": "tema-34-q142",
+        "enunciado": "¿Qué norma creó el Registro Central de Personal, posteriormente también regulado en el art. 71 del RDLeg 5/2015?",
+        "opciones": [
+          "La Ley 7/2007, de 12 de abril, del Estatuto Básico del Empleado Público",
+          "El RD 1405/1986, de 6 de junio, que aprobó el Reglamento del Registro Central de Personal",
+          "La Ley 30/1984, de 2 de agosto, de Medidas para la Reforma de la Función Pública, en su art. 13",
+          "El RD 2073/1999, de 29 de diciembre, que modificó el Reglamento del Registro Central de Personal"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa: el RD 1405/1986 aprobó el Reglamento del Registro, y el RD 2073/1999 lo modificó posteriormente, pero ninguno de los dos crea el Registro. → La creación del Registro Central de Personal se debe al art. 13 de la Ley 30/1984.",
+        "nivel": "avanzado"
+      },
+      {
+        "id": "tema-34-q143",
+        "enunciado": "El Número de Identificación Personal que el Registro Central de Personal asigna a cada empleado público se caracteriza por...",
+        "opciones": [
+          "Basarse en el DNI y ser único para toda la vida del empleado, salvo que existan errores materiales",
+          "Cambiar automáticamente cada vez que el empleado cambia de puesto de trabajo",
+          "Ser asignado de forma individualizada por el Secretario de Estado de Política Territorial y Función Pública",
+          "Coincidir siempre con el número de trienios reconocidos al empleado en ese momento"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: el número no varía con los cambios de puesto ni coincide con los trienios reconocidos, y su asignación no depende de una decisión individualizada del Secretario de Estado. → El Número de Identificación Personal se basa en el DNI y es único para toda la vida del empleado, salvo errores materiales que obliguen a corregirlo.",
+        "nivel": "avanzado"
+      },
+      {
+        "id": "tema-34-q144",
+        "enunciado": "De acuerdo con el art. 26 de la Ley 39/2015, los medios electrónicos se configuran como la forma normal de comunicación con el Registro Central de Personal. ¿Hasta qué fecha se mantuvo como límite la posibilidad de comunicación en papel?",
+        "opciones": [
+          "1 de enero de 2016",
+          "15 de julio de 2020",
+          "31 de diciembre de 2021",
+          "2 de octubre de 2016"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: el 2 de octubre de 2016 es la fecha de entrada en vigor general de la Ley 39/2015, y el 1 de enero de 2016 corresponde a otra previsión transitoria distinta. → La fecha límite específica para la comunicación en papel con el Registro Central de Personal se fijó en el 15 de julio de 2020.",
+        "nivel": "avanzado"
+      },
+      {
+        "id": "tema-34-q145",
+        "enunciado": "En relación con el acceso al empleo público de personas con discapacidad, ¿cuál de las siguientes afirmaciones es correcta?",
+        "opciones": [
+          "El cupo de reserva es de al menos el 7% de las vacantes, con un objetivo progresivo del 2% de los efectivos totales, reservándose dentro de ese cupo al menos un 2% de las plazas para discapacidad intelectual",
+          "El cupo de reserva es de al menos el 10% de las vacantes y no existe ninguna reserva específica para discapacidad intelectual",
+          "El cupo de reserva es de al menos el 2% de las vacantes, correspondiendo en cambio el 7% al objetivo progresivo de efectivos totales de cada Administración",
+          "El cupo de reserva del 7% de las vacantes exige en todo caso acreditar un grado de discapacidad igual o superior al 65%, sin excepciones posibles"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: la opción que invierte los porcentajes (2% de vacantes y 7% de efectivos) confunde el cupo con el objetivo, y la que exige un grado del 65% eleva indebidamente el umbral legal. → El art. 59 reserva un cupo no inferior al 7% de las vacantes, con un objetivo progresivo del 2% de efectivos totales, destinando dentro del cupo al menos un 2% de las plazas a discapacidad intelectual; el grado de discapacidad exigido conforme al art. 4.2 del RDLeg 1/2013 es igual o superior al 33%, no al 65%.",
+        "nivel": "avanzado"
+      },
+      {
+        "id": "tema-34-q146",
+        "enunciado": "¿Qué norma legal regula con carácter básico el régimen estatutario de los funcionarios públicos, integrando el antiguo Estatuto Básico del Empleado Público?",
+        "opciones": [
+          "El Real Decreto Legislativo 5/2015, que refunde la Ley 7/2007 del EBEP",
+          "El Estatuto de los Trabajadores, aplicable a todo el personal al servicio de las Administraciones Públicas",
+          "La Ley 30/1984, de Medidas para la Reforma de la Función Pública, vigente en su totalidad",
+          "El Real Decreto 364/1995, Reglamento General de Ingreso del Personal al servicio de la AGE"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: pensar que el Estatuto de los Trabajadores rige a todo el personal público → En realidad el RDLeg 5/2015 (TREBEP), que refunde la Ley 7/2007, regula la relación estatutaria de los funcionarios, mientras el ET se aplica solo al personal laboral → doble régimen jurídico del tema.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-34-q147",
+        "enunciado": "Un trabajador es contratado por un Ayuntamiento mediante contrato laboral para prestar servicios de mantenimiento. ¿Qué régimen jurídico le resulta aplicable principalmente?",
+        "opciones": [
+          "El Derecho del Trabajo, a través del Estatuto de los Trabajadores",
+          "El Derecho Administrativo, mediante el régimen estatutario del TREBEP",
+          "El régimen especial de los funcionarios interinos, por analogía con su situación temporal",
+          "El régimen de personal eventual, al no existir relación de mérito y capacidad"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: no todo el personal público es funcionario → El personal laboral se rige por el Derecho del Trabajo (Estatuto de los Trabajadores), reservándose el régimen estatutario del TREBEP a los funcionarios → doble régimen jurídico del tema.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-34-q148",
+        "enunciado": "¿Cuál de las siguientes entidades NO se encuentra dentro del ámbito de aplicación del artículo 2.1 del TREBEP?",
+        "opciones": [
+          "Las Universidades Públicas, incluidas de forma expresa en el ámbito pleno del precepto",
+          "Los organismos públicos y agencias con personalidad jurídica propia dependientes de cualquier Administración",
+          "Las Entidades Locales, con todos sus organismos y entidades dependientes",
+          "El Banco de España, incluido de forma plena y directa como el resto de Administraciones citadas"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa: el Banco de España aparece en el tema → Al revés, tiene funcionarios con régimen especial propio, al que el TREBEP se aplica solo con carácter supletorio → el ámbito pleno del art. 2.1 incluye AGE, CCAA, Ceuta y Melilla, Entidades Locales, organismos/agencias y Universidades Públicas.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-34-q149",
+        "enunciado": "¿Qué título competencial de la Constitución habilita al Estado para dictar la legislación básica sobre el régimen estatutario de los funcionarios públicos?",
+        "opciones": [
+          "El artículo 149.1.18 CE, que reserva al Estado la competencia para la legislación básica sobre el régimen estatutario de los funcionarios",
+          "El artículo 103.3 CE, que ya por sí mismo agota la regulación básica del estatuto de los funcionarios públicos",
+          "El artículo 149.1.1 CE, relativo a las condiciones básicas que garantizan la igualdad de todos los españoles",
+          "El artículo 97 CE, que atribuye al Gobierno la potestad reglamentaria sobre la función pública"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: no confundir con el art. 103.3 CE, que fija el contenido del estatuto (acceso por mérito/capacidad, etc.) → El título competencial que permite al Estado legislar con carácter básico es el art. 149.1.18 CE → base constitucional del doble régimen.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-34-q150",
+        "enunciado": "Según el artículo 8 del TREBEP, ¿cuál de las siguientes NO es una de las categorías en que se clasifican los empleados públicos?",
+        "opciones": [
+          "Los funcionarios de carrera, vinculados por una relación estatutaria de carácter permanente",
+          "Los funcionarios interinos, nombrados con carácter temporal ante necesidades concretas",
+          "El personal laboral, vinculado mediante contrato de trabajo fijo, indefinido o temporal",
+          "El personal de confianza directiva permanente, vinculado por mérito y capacidad"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa: suena a categoría real → Al revés, el personal eventual realiza funciones de confianza o asesoramiento pero es expresamente NO permanente, no existiendo la categoría «personal de confianza directiva permanente» → las cuatro categorías del art. 8 son carrera, interinos, laboral y eventual.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-34-q151",
+        "enunciado": "¿Cómo se accede a la condición de personal eventual?",
+        "opciones": [
+          "Mediante un proceso selectivo ordinario basado en los principios de mérito y capacidad, como el resto de empleados",
+          "Por libre designación, en atención al desempeño de funciones de confianza o de asesoramiento especial, sin exigencia de mérito",
+          "Mediante concurso-oposición, valorando especialmente la experiencia profesional previa en la Administración",
+          "Mediante oposición libre, exactamente en las mismas condiciones que los funcionarios de carrera"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: pensar que, al ser empleado público, se exige mérito y capacidad → Al revés, el personal eventual desempeña funciones de confianza política y su nombramiento no se basa en mérito, siendo además no permanente → aun así se le aplica el régimen general de los funcionarios de carrera en lo que sea adecuado.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-34-q152",
+        "enunciado": "¿Cómo define el artículo 9 del TREBEP a los funcionarios de carrera?",
+        "opciones": [
+          "Personal vinculado por una relación estatutaria de Derecho Administrativo, mediante nombramiento legal, para prestar servicios profesionales retribuidos de carácter permanente",
+          "Personal vinculado a la Administración mediante un contrato laboral de carácter indefinido, sujeto al Estatuto de los Trabajadores",
+          "Personal que ocupa puestos de confianza o asesoramiento especial, sin sujeción a los principios de mérito y capacidad",
+          "Personal que presta servicios de carácter temporal mientras se procede a la cobertura reglamentaria de una plaza vacante"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: las opciones laboral y temporal describen a otras figuras del art. 8 → El art. 9 reserva para los funcionarios de carrera el nombramiento legal, la relación estatutaria y el carácter permanente y retribuido de sus servicios profesionales.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-34-q153",
+        "enunciado": "¿Cuál de los siguientes NO es uno de los supuestos del artículo 10 del TREBEP para el nombramiento de funcionarios interinos?",
+        "opciones": [
+          "Existencia de plazas vacantes cuando no sea posible su cobertura por funcionarios de carrera",
+          "Sustitución transitoria de los titulares",
+          "Ejecución de programas de carácter temporal",
+          "Cobertura definitiva de plazas estructurales de nueva creación"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa: «cobertura» suena similar al supuesto real de plazas vacantes → Al revés, la interinidad nunca cubre plazas de forma definitiva, sino transitoria → los cuatro supuestos reales son plazas vacantes, sustitución transitoria, programas temporales y exceso/acumulación de tareas.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-34-q154",
+        "enunciado": "¿Cuál es la duración máxima, con carácter general, del nombramiento de un funcionario interino para cubrir una plaza vacante cuando no es posible su cobertura por un funcionario de carrera?",
+        "opciones": [
+          "6 meses, con una posible ampliación hasta 12 meses si concurren circunstancias excepcionales",
+          "9 meses dentro de un período de referencia de 18 meses, como en el supuesto de exceso de tareas",
+          "3 años, mismo plazo máximo previsto para el nombramiento por ejecución de programas temporales",
+          "5 años, equiparándose este supuesto al límite general de los contratos laborales temporales"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa: confundir con el supuesto de exceso o acumulación de tareas (9 meses en 18) → El nombramiento por vacante tiene como límite máximo 3 años, mismo plazo que el de programas temporales, que además admite una ampliación de hasta 12 meses.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-34-q155",
+        "enunciado": "El RD-ley 14/2021 modificó el límite temporal del nombramiento de interinos por exceso o acumulación de tareas. ¿Cuál es el nuevo límite y cuál era el anterior?",
+        "opciones": [
+          "Nuevo: 9 meses dentro de 18 meses; anterior: 6 meses dentro de 12 meses",
+          "Nuevo: 12 meses dentro de 24 meses; anterior: 9 meses dentro de 18 meses",
+          "Nuevo: 6 meses dentro de 12 meses; anterior: 9 meses dentro de 18 meses",
+          "Nuevo: 3 años; anterior: 2 años, igualándolo al supuesto de vacante"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: el límite se amplió, no se redujo → El RD-ley 14/2021 pasó de 6 meses dentro de 12 a 9 meses dentro de un período de 18 meses para el supuesto de exceso o acumulación de tareas.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-34-q156",
+        "enunciado": "El desempeño de un puesto como funcionario interino, por prolongado que sea, ¿genera la condición de funcionario de carrera?",
+        "opciones": [
+          "Sí, automáticamente tras 3 años de servicio ininterrumpido",
+          "Sí, siempre que se haya accedido mediante un proceso selectivo con publicidad",
+          "No, en ningún caso da lugar a la adquisición de la condición de funcionario de carrera",
+          "Sí, pero solo en el supuesto de cobertura de plazas vacantes"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa: pensar que el tiempo de servicio «consolida» la plaza → Al revés, por mucho que se respeten los principios de igualdad, mérito, capacidad y publicidad en su selección, el desempeño como interino nunca da lugar a la condición de funcionario de carrera.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-34-q157",
+        "enunciado": "¿Cuál de las siguientes NO es una de las causas de cese de los funcionarios interinos reguladas tras el RD-ley 14/2021?",
+        "opciones": [
+          "La cobertura reglada de la plaza por un funcionario de carrera",
+          "Razones organizativas que den lugar a la supresión del puesto",
+          "El transcurso del plazo o cumplimiento de la causa que motivó el nombramiento",
+          "La jubilación forzosa del funcionario de carrera titular de la plaza"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa: suena a causa objetiva similar a las demás → Al revés, esa circunstancia no figura entre las causas de cese del interino → las causas reales son la cobertura reglada por carrera, razones organizativas, fin del plazo autorizado y fin de la causa del nombramiento, en general sin compensación.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-34-q158",
+        "enunciado": "En relación con el cese de los funcionarios interinos y el objetivo de reducir la temporalidad, señale la afirmación correcta.",
+        "opciones": [
+          "El objetivo es que la tasa de cobertura temporal sea inferior al 8% de las plazas estructurales",
+          "El objetivo es que la tasa de cobertura temporal sea inferior al 20% de las plazas estructurales",
+          "El incumplimiento del plazo de cobertura nunca genera derecho a compensación económica",
+          "La compensación, cuando procede, equivale a 20 días de retribuciones fijas por año de servicio con un máximo de 24 mensualidades"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: confundir los porcentajes y los topes de compensación → El objetivo fijado es una tasa de temporalidad inferior al 8%, y cuando se incumple el plazo de la convocatoria procede una compensación de 20 días de retribuciones fijas por año de servicio, con un máximo de 12 mensualidades (no 24).",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-34-q159",
+        "enunciado": "Además de los principios de igualdad, mérito y capacidad, el artículo 55 del TREBEP exige el cumplimiento de otros principios rectores de los procesos selectivos. ¿Cuál de los siguientes NO figura entre ellos?",
+        "opciones": [
+          "La publicidad de las convocatorias y de sus bases en los diarios oficiales correspondientes",
+          "La independencia y discrecionalidad técnica de los órganos encargados de la selección",
+          "La adecuación entre el contenido de las pruebas selectivas y las funciones a desarrollar",
+          "La participación directa de las organizaciones sindicales en la calificación de los aspirantes"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa: la negociación colectiva tiene peso en función pública, pero no en la calificación de aspirantes → Al revés, los órganos de selección actúan con independencia y discrecionalidad técnica, sin intervención sindical → los principios formales reales son publicidad, transparencia, imparcialidad/profesionalidad, independencia/discrecionalidad técnica, adecuación pruebas-funciones y agilidad.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-34-q160",
+        "enunciado": "Respecto a los requisitos generales de acceso al empleo público del artículo 56 del TREBEP, ¿cuál de las siguientes afirmaciones es correcta?",
+        "opciones": [
+          "Se exige tener cumplidos 18 años y no exceder la edad de jubilación forzosa",
+          "Se exige tener cumplidos 16 años y no exceder, en su caso, la edad máxima de jubilación forzosa",
+          "Se exige en todo caso la nacionalidad española, sin excepción alguna para ciudadanos de la Unión Europea",
+          "No se exige ningún límite mínimo de edad, bastando con poseer la titulación requerida"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: confundir con la mayoría de edad civil (18 años) → El requisito de edad mínima para el acceso al empleo público es de 16 años cumplidos, además de no exceder la edad de jubilación forzosa; la nacionalidad española admite excepciones para ciudadanos UE.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-34-q161",
+        "enunciado": "En relación con los sistemas de selección del artículo 61.6 del TREBEP, señale la afirmación correcta.",
+        "opciones": [
+          "La oposición es el sistema selectivo general, mientras que el concurso, basado solo en méritos, tiene carácter excepcional y debe preverse por ley",
+          "El concurso es el sistema general y la oposición solo se utiliza con carácter excepcional",
+          "El concurso-oposición consiste exclusivamente en la valoración de méritos, sin pruebas de conocimientos",
+          "La oposición y el concurso-oposición son sistemas idénticos, diferenciándose solo en su denominación"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: invertir la regla general y la excepción → Al revés, la oposición es el sistema general; el concurso-oposición combina pruebas y valoración de méritos, y el concurso, basado solo en méritos, es excepcional y requiere previsión legal expresa.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-34-q162",
+        "enunciado": "En los procesos de estabilización derivados del RD-ley 14/2021, ¿qué porcentaje máximo de la puntuación total puede corresponder a la fase de concurso dentro del sistema de concurso-oposición?",
+        "opciones": [
+          "Hasta un 25% de la puntuación total, reservándose el resto a las pruebas de conocimientos",
+          "Hasta un 40% de la puntuación total, valorando especialmente la experiencia profesional previa",
+          "Hasta un 60% de la puntuación total, igualándose casi por completo al sistema de concurso",
+          "Hasta un 10% de la puntuación total, con un carácter meramente complementario y simbólico"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: pensar en porcentajes bajos propios de un mérito complementario → El RD-ley 14/2021 permitió que la fase de concurso alcanzara hasta el 40% de la puntuación total en los procesos de estabilización, valorando especialmente la experiencia previa en la Administración.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-34-q163",
+        "enunciado": "¿En qué supuesto puede utilizarse el concurso, consistente en la sola valoración de méritos, como sistema de selección de funcionarios?",
+        "opciones": [
+          "Siempre que lo decida el órgano de selección, sin necesidad de habilitación expresa",
+          "Únicamente en procesos de promoción interna, nunca en el acceso libre",
+          "Con carácter excepcional, limitado a los casos en que una ley expresamente lo autorice",
+          "Cuando el número de aspirantes sea reducido, por razones de agilidad administrativa"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo: no basta la decisión del órgano de selección ni razones de agilidad → El concurso, al no incluir pruebas de capacidad, solo puede emplearse con carácter excepcional y cuando una ley expresamente lo prevea.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-34-q164",
+        "enunciado": "¿A quién corresponde la aprobación de la Oferta de Empleo Público de la Administración General del Estado?",
+        "opciones": [
+          "Al Gobierno, a propuesta del Ministerio de Hacienda y Administraciones Públicas",
+          "Directamente al Ministerio de Hacienda y Administraciones Públicas, sin intervención del Consejo de Ministros",
+          "A cada Subsecretario de departamento, de forma independiente para su ámbito",
+          "A las Cortes Generales, mediante ley específica para cada ejercicio"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: pensar que el ministerio aprueba directamente → La Oferta de Empleo Público se aprueba por el Gobierno, a propuesta del MHAP, convocándose las plazas comprometidas más un 10% adicional, con aprobación y publicación oficial de carácter anual.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-34-q165",
+        "enunciado": "¿Cuál es el plazo máximo de ejecución de las plazas incluidas en una Oferta de Empleo Público, conforme al artículo 70 del TREBEP?",
+        "opciones": [
+          "1 año desde su aprobación, con posibilidad de prórroga excepcional por otro año más",
+          "2 años desde su publicación, también con carácter improrrogable",
+          "3 años desde la publicación de la oferta, con carácter improrrogable",
+          "4 años, haciéndolo coincidir con la duración ordinaria de la legislatura"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa: confundir con otros plazos del tema (como el de interinidad en plazas vacantes) → El plazo de ejecución de la Oferta de Empleo Público es de 3 años, con carácter improrrogable, pese a que también se aprueba y publica con periodicidad anual.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-34-q166",
+        "enunciado": "Respecto a las tasas de reposición de efectivos fijadas para el ejercicio 2023, ¿cuál de las siguientes cifras es correcta?",
+        "opciones": [
+          "100% con carácter general y 150% para Seguridad del Estado",
+          "120%, 110% y 125% según los distintos sectores, siendo esta última para Seguridad del Estado",
+          "25% con carácter general, igual que el tope histórico fijado durante la crisis de 2007-2013",
+          "80%, 90% y 100%, sin distinción sectorial para Seguridad del Estado"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: confundir la tasa de 2023 con el tope histórico del 25% de la crisis 2007-2013 → Las tasas de reposición de 2023 se fijaron en 120%, 110% y 125% para el sector de Seguridad del Estado, muy superiores al límite mínimo histórico del 25%.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-34-q167",
+        "enunciado": "¿A qué órgano corresponde la competencia para convocar y resolver los procesos selectivos de cada departamento ministerial?",
+        "opciones": [
+          "Al Ministro titular del departamento correspondiente, como máximo responsable político",
+          "Al Subsecretario del departamento, como órgano competente para convocar y resolver",
+          "Al Director General de la Función Pública, por delegación permanente del Ministerio",
+          "Al Secretario de Estado de Política Territorial y Función Pública, en todo caso"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: pensar en el Ministro como máximo responsable → Al revés, la competencia para convocar y resolver las pruebas selectivas corresponde al Subsecretario del departamento, mientras que otros órganos, como el Secretario de Estado, tienen competencias distintas (p. ej., aprobar formatos del Registro Central).",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-34-q168",
+        "enunciado": "¿Qué normas integran la regulación del Registro Central de Personal?",
+        "opciones": [
+          "Exclusivamente el Texto Refundido del EBEP de 2015, sin que exista ningún desarrollo reglamentario específico sobre la materia",
+          "El artículo 13 de la Ley 30/1984 y el artículo 71 del RDLeg 5/2015, junto con su Reglamento (RD 1405/1986), modificado por el RD 2073/1999",
+          "Únicamente el Reglamento aprobado por RD 2073/1999, que derogó por completo la anterior Ley 30/1984 de Reforma de la Función Pública",
+          "La Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Públicas, que regula este registro de forma exclusiva"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo: el Registro Central no se agota en una sola norma → Su regulación combina el art. 13 de la Ley 30/1984 y el art. 71 del RDLeg 5/2015, con un Reglamento propio (RD 1405/1986) modificado posteriormente por el RD 2073/1999.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-34-q169",
+        "enunciado": "El Registro Central de Personal, adscrito a la Dirección General de la Función Pública, anota entre otros datos la posesión de títulos, los trienios, permisos, sanciones y premios. ¿Qué dato está expresamente excluido de sus anotaciones?",
+        "opciones": [
+          "Los cambios de situación administrativa",
+          "La raza, las opiniones o la religión del funcionario",
+          "Los permisos y licencias concedidos",
+          "Las sanciones disciplinarias firmes"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: pensar que el registro recoge cualquier dato personal → Al revés, por protección de derechos fundamentales, el Registro Central de Personal nunca anota datos de raza, opinión o religión, aunque sí refleja posesión, titulaciones, trienios, permisos, sanciones y premios.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-34-q170",
+        "enunciado": "¿Qué es el Número de Identificación Personal dentro del Registro Central de Personal?",
+        "opciones": [
+          "Un número correlativo que varía cada vez que el funcionario cambia de puesto de trabajo",
+          "Un identificador basado en el DNI, único para cada funcionario durante toda su vida administrativa",
+          "Un código asignado únicamente a los funcionarios interinos para diferenciarlos de los de carrera",
+          "Un número que coincide con el de la convocatoria del proceso selectivo superado"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: pensar que cambia con la trayectoria profesional → Al revés, el Número de Identificación Personal se basa en el DNI y es único y permanente para cada funcionario a lo largo de toda su vida administrativa.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-34-q171",
+        "enunciado": "¿Cuál era la fecha límite establecida para que el Registro Central de Personal dejara de admitir el soporte papel, en aplicación de los medios electrónicos del artículo 26 de la Ley 39/2015?",
+        "opciones": [
+          "El 15 de julio de 2020, fecha a partir de la cual solo se admiten medios electrónicos",
+          "El 1 de enero de 2018, fecha de entrada en vigor de la Ley 39/2015",
+          "El 31 de diciembre de 2021, al cumplirse el plazo general de adaptación",
+          "El 2 de octubre de 2016, al año exacto de publicarse dicha ley"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: confundir con la fecha de entrada en vigor de la Ley 39/2015 → La fecha límite específica para la supresión del soporte papel en el Registro Central de Personal, conforme a los medios electrónicos del art. 26 de dicha ley, fue el 15 de julio de 2020.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-34-q172",
+        "enunciado": "¿Cuál de los siguientes elementos NO forma parte del contenido mínimo de la convocatoria de un proceso selectivo publicada en el boletín oficial correspondiente?",
+        "opciones": [
+          "Las plazas concretas que son objeto de la convocatoria, con su número y características",
+          "El sistema selectivo aplicable, ya sea oposición, concurso-oposición o concurso",
+          "El plazo de presentación de instancias y el porcentaje reservado a promoción interna",
+          "El nombre completo de los integrantes del tribunal, que se designan en un acto posterior independiente"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa: pensar que el tribunal se publica junto con la convocatoria inicial → Al revés, sus miembros se designan y publican en un momento distinto → la convocatoria recoge las plazas, las condiciones, el sistema selectivo, el plazo de instancia y el porcentaje de promoción interna, y sus bases vinculan, solo modificables por revisión de oficio.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-34-q173",
+        "enunciado": "Respecto a la composición de los tribunales u órganos de selección, ¿cuál de las siguientes afirmaciones es correcta?",
+        "opciones": [
+          "Pueden formar parte de ellos los cargos de designación política y el personal eventual, en razón de su experiencia y conocimiento directivo del área correspondiente",
+          "Sus miembros deben ser funcionarios de carrera, actuar con profesionalidad, especialización y paridad, y no pueden ser cargos de designación política, personal interino ni personal eventual",
+          "Basta con que la mayoría simple de sus miembros sean funcionarios de carrera, pudiendo completarse el resto con personal laboral de carácter temporal",
+          "La exigencia de paridad entre mujeres y hombres solo resulta aplicable en los procesos selectivos de promoción interna, no en el acceso libre"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: pensar que la experiencia directiva habilita a cargos políticos o eventuales → Al revés, quedan excluidos los cargos de designación política, el personal interino y el personal eventual, exigiéndose a sus miembros, que deben ser funcionarios de carrera, profesionalidad, especialización, paridad y actuación a título individual.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-34-q174",
+        "enunciado": "¿Qué porcentaje mínimo de las vacantes convocadas debe reservarse como cupo para personas con discapacidad, conforme al artículo 59 del TREBEP?",
+        "opciones": [
+          "Un 2% de las vacantes convocadas",
+          "Un 5% de las vacantes convocadas",
+          "Un 7% de las vacantes convocadas",
+          "Un 10% de las vacantes convocadas"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa: confundir el cupo de reserva con el objetivo del 2% de efectivos totales → El art. 59 TREBEP fija un cupo de reserva de al menos el 7% de las vacantes, exigiendo un grado de discapacidad igual o superior al 33% conforme al RDLeg 1/2013.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-34-q175",
+        "enunciado": "Dentro de las medidas a favor de las personas con discapacidad en el empleo público, ¿cuál de las siguientes afirmaciones es correcta?",
+        "opciones": [
+          "El objetivo es alcanzar un 2% de personas con discapacidad sobre el total de efectivos, reservando al menos un 2% de las plazas del cupo para discapacidad intelectual",
+          "El objetivo es alcanzar un 7% de personas con discapacidad sobre el total de efectivos, sin reserva específica alguna para discapacidad intelectual",
+          "Las adaptaciones en el proceso selectivo solo pueden solicitarse antes de su inicio, no pudiendo concederse adaptaciones en el puesto ya obtenido",
+          "El cupo de reserva del 7% excluye expresamente a los pensionistas con incapacidad permanente total, absoluta o gran invalidez"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: confundir el objetivo global (2% de efectivos) con el cupo de reserva en la convocatoria (7% de vacantes) → Además del cupo del 7%, se persigue un objetivo del 2% de efectivos totales, reservando al menos un 2% de las plazas del cupo a discapacidad intelectual, y las adaptaciones proceden tanto en el proceso selectivo como en el puesto ya obtenido.",
+        "nivel": "repaso"
+      }
+    ]
+  },
+  {
+    "id": "tema-35",
+    "bloque": "Bloque II. Derecho Administrativo",
+    "titulo": "Tema 35. Adquisición y pérdida de la condición de funcionario. Situaciones de los funcionarios.",
+    "preguntas": [
+      {
+        "enunciado": "¿Cuántos requisitos sucesivos exige el art. 62 RD-L 5/2015 para adquirir la condición de funcionario de carrera?",
+        "opciones": [
+          "Tres",
+          "Cuatro",
+          "Cinco",
+          "Seis"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no son tres ni cinco: son cuatro requisitos sucesivos (superación del proceso selectivo, nombramiento, acatamiento y toma de posesión), según el art. 62 RD-L 5/2015.",
+        "parte": 1,
+        "id": "tema-35-q1"
+      },
+      {
+        "enunciado": "Según el art. 62 RD-L 5/2015, el primer requisito sucesivo para adquirir la condición de funcionario de carrera es:",
+        "opciones": [
+          "El nombramiento por el órgano competente",
+          "La superación del proceso selectivo",
+          "El acto de acatamiento de la Constitución",
+          "La toma de posesión dentro del plazo establecido"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa de orden: el nombramiento, el acatamiento y la toma de posesión son posteriores; el primer requisito es la superación del proceso selectivo.",
+        "parte": 1,
+        "id": "tema-35-q2"
+      },
+      {
+        "enunciado": "El nombramiento del funcionario por el órgano o autoridad competente debe:",
+        "opciones": [
+          "Comunicarse únicamente al interesado por escrito",
+          "Publicarse en el Diario Oficial correspondiente",
+          "Inscribirse en el Registro Civil",
+          "Notificarse al sindicato representativo"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no basta la comunicación privada: el art. 62 exige que el nombramiento se publique en el Diario Oficial correspondiente.",
+        "parte": 1,
+        "id": "tema-35-q3"
+      },
+      {
+        "enunciado": "Quienes, tras superar el proceso selectivo, no acrediten que reúnen los requisitos y condiciones exigidos en la convocatoria:",
+        "opciones": [
+          "Podrán subsanar el defecto en el plazo de un mes desde la notificación",
+          "No podrán ser funcionarios y quedarán sin efecto las actuaciones relativas a ellos",
+          "Pasarán a ocupar el siguiente puesto en la lista de reserva de aspirantes",
+          "Serán nombrados funcionarios en prácticas con carácter provisional"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés de lo que pudiera pensarse, no hay subsanación automática: el art. 62 dispone que quedan sin efecto las actuaciones y no podrán ser funcionarios.",
+        "parte": 1,
+        "id": "tema-35-q4"
+      },
+      {
+        "enunciado": "El acto de acatamiento que debe prestar el aspirante que accede a la función pública se refiere a:",
+        "opciones": [
+          "La Constitución y, en su caso, el Estatuto de Autonomía correspondiente y el resto del Ordenamiento Jurídico",
+          "Únicamente la Constitución española, sin extenderse a ningún otro texto normativo",
+          "La Constitución española y el Código Penal vigente en el momento del nombramiento",
+          "El Estatuto Básico del Empleado Público, con exclusión de la Constitución y el Estatuto de Autonomía"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el acatamiento no se limita a la Constitución: abarca también, en su caso, el Estatuto de Autonomía y el resto del Ordenamiento Jurídico.",
+        "parte": 1,
+        "id": "tema-35-q5"
+      },
+      {
+        "enunciado": "El último de los cuatro requisitos sucesivos para adquirir la condición de funcionario de carrera es:",
+        "opciones": [
+          "El acto de acatamiento del Ordenamiento Jurídico",
+          "El nombramiento por el órgano competente",
+          "La toma de posesión dentro del plazo que se establezca",
+          "La superación del proceso selectivo"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa de orden: acatamiento y nombramiento van antes; el requisito final, que cierra la secuencia del art. 62, es la toma de posesión dentro de plazo.",
+        "parte": 1,
+        "id": "tema-35-q6"
+      },
+      {
+        "enunciado": "Según el orden establecido en el art. 62 RD-L 5/2015, inmediatamente después de la superación del proceso selectivo se produce:",
+        "opciones": [
+          "La toma de posesión, una vez cumplidos los demás requisitos previos",
+          "El acto de acatamiento de la Constitución y del Ordenamiento Jurídico",
+          "El nombramiento por el órgano o autoridad competente",
+          "La rehabilitación de la condición perdida con anterioridad"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo al orden: tras superar el proceso selectivo, el siguiente paso es el nombramiento, y solo después vienen el acatamiento y la toma de posesión.",
+        "parte": 1,
+        "id": "tema-35-q7"
+      },
+      {
+        "enunciado": "El acto de acatamiento de la Constitución se sitúa, dentro de la secuencia del art. 62, entre:",
+        "opciones": [
+          "La superación del proceso selectivo y el nombramiento",
+          "El nombramiento y la toma de posesión",
+          "La toma de posesión y el nombramiento",
+          "La convocatoria y la superación del proceso selectivo"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés: el acatamiento no va antes del nombramiento, sino entre el nombramiento y la toma de posesión, como tercer requisito de los cuatro.",
+        "parte": 1,
+        "id": "tema-35-q8"
+      },
+      {
+        "enunciado": "Si un aspirante supera el proceso selectivo pero no acredita los requisitos exigidos en la convocatoria:",
+        "opciones": [
+          "Se le concede un nuevo plazo para la siguiente convocatoria con reserva de plaza",
+          "Quedan sin efecto las actuaciones relativas al mismo y no podrá ser funcionario",
+          "Adquiere la condición de funcionario interino hasta regularizar su situación",
+          "Pierde solo el derecho a la toma de posesión, no a figurar en la lista de aprobados"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no hay reserva de plaza ni interinidad: el art. 62 es claro en que quedan sin efecto las actuaciones y no podrá ser funcionario.",
+        "parte": 1,
+        "id": "tema-35-q9"
+      },
+      {
+        "enunciado": "Los cuatro requisitos del art. 62 RD-L 5/2015 para adquirir la condición de funcionario de carrera deben cumplirse:",
+        "opciones": [
+          "De forma sucesiva, en el orden establecido",
+          "De forma simultánea en un único acto",
+          "En el orden que decida cada Administración",
+          "Solo tres de ellos son obligatorios, el cuarto es potestativo"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no son simultáneos ni de orden libre: el art. 62 habla expresamente de cumplimiento sucesivo de los cuatro requisitos.",
+        "parte": 1,
+        "id": "tema-35-q10"
+      },
+      {
+        "enunciado": "El requisito consistente en la 'superación del proceso selectivo' ocupa, en el art. 62 RD-L 5/2015, la posición:",
+        "opciones": [
+          "Segunda",
+          "Tercera",
+          "Primera",
+          "Cuarta"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa de orden: la superación del proceso selectivo no va en segundo, tercer o cuarto lugar, sino que es el primer requisito de la secuencia.",
+        "parte": 1,
+        "id": "tema-35-q11"
+      },
+      {
+        "enunciado": "¿Cuál de las siguientes NO figura entre los cuatro requisitos sucesivos del art. 62 RD-L 5/2015 para adquirir la condición de funcionario de carrera?",
+        "opciones": [
+          "Nombramiento por el órgano o autoridad competente",
+          "Toma de posesión dentro del plazo establecido",
+          "Superación del proceso selectivo correspondiente a la convocatoria",
+          "Prestación de fianza ante la Administración convocante"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, no existe tal requisito: la fianza no aparece en el art. 62; los cuatro requisitos son superación, nombramiento, acatamiento y toma de posesión.",
+        "parte": 1,
+        "id": "tema-35-q12"
+      },
+      {
+        "enunciado": "¿Cuántas causas de pérdida de la condición de funcionario de carrera regulan los arts. 63 a 68 del RD-L 5/2015?",
+        "opciones": [
+          "Tres",
+          "Cuatro",
+          "Cinco",
+          "Seis"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, no son cuatro: son cinco causas (renuncia, pérdida de nacionalidad, jubilación total, sanción de separación firme e inhabilitación firme).",
+        "parte": 1,
+        "id": "tema-35-q13"
+      },
+      {
+        "enunciado": "La renuncia a la condición de funcionario debe ser:",
+        "opciones": [
+          "Manifestada verbalmente ante el superior jerárquico",
+          "Manifestada por escrito y aceptada expresamente por la Administración",
+          "Manifestada por escrito y se entiende aceptada por silencio positivo",
+          "Comunicada al Registro Central de Personal sin necesidad de aceptación"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no basta el escrito ni el silencio: la renuncia debe manifestarse por escrito y ser aceptada expresamente por la Administración.",
+        "parte": 1,
+        "id": "tema-35-q14"
+      },
+      {
+        "enunciado": "La renuncia a la condición de funcionario:",
+        "opciones": [
+          "No podrá aceptarse si el funcionario está sujeto a expediente disciplinario o se ha dictado contra él auto de procesamiento o apertura de juicio oral por delito",
+          "Siempre deberá aceptarse, incluso si existe expediente disciplinario en curso, sin excepción alguna por parte de la Administración",
+          "Solo puede presentarse una vez finalizada cualquier causa penal, nunca antes de que concluya el proceso judicial correspondiente",
+          "Es incompatible con la existencia de un proceso selectivo en curso del funcionario, aunque no exista expediente disciplinario"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: la renuncia no se acepta siempre; se excluye precisamente cuando hay expediente disciplinario o auto de procesamiento o apertura de juicio oral por delito.",
+        "parte": 1,
+        "id": "tema-35-q15"
+      },
+      {
+        "enunciado": "La renuncia a la condición de funcionario de carrera:",
+        "opciones": [
+          "Inhabilita de forma permanente para volver a ingresar en la Administración Pública",
+          "No inhabilita para ingresar de nuevo en la Administración Pública a través del procedimiento de selección establecido",
+          "Inhabilita durante un plazo de cinco años para presentarse a nuevos procesos selectivos",
+          "Solo permite el reingreso si se produce en los seis meses siguientes a la renuncia"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no hay inhabilitación ni plazo de espera: la renuncia no inhabilita para ingresar de nuevo mediante el procedimiento de selección establecido.",
+        "parte": 1,
+        "id": "tema-35-q16"
+      },
+      {
+        "enunciado": "La pérdida de la nacionalidad como causa de pérdida de la condición de funcionario opera:",
+        "opciones": [
+          "En todo caso, aunque se adquiera simultáneamente la nacionalidad de otro Estado miembro de la Unión Europea",
+          "Solo cuando la nacionalidad perdida hubiera sido determinante para adquirir la condición de funcionario, salvo que simultáneamente se adquiera la de otro Estado miembro",
+          "Únicamente si la pérdida de la nacionalidad es voluntaria y solicitada expresamente por el propio funcionario",
+          "Solo si el funcionario pertenece a un cuerpo o escala de la Administración General del Estado, no de otra Administración"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, hay una excepción: no opera si simultáneamente se adquiere la nacionalidad de otro Estado miembro, y solo cuenta cuando la nacionalidad perdida fue determinante.",
+        "parte": 1,
+        "id": "tema-35-q17"
+      },
+      {
+        "enunciado": "Respecto a la rehabilitación tras extinción de la relación de servicios por pérdida de la nacionalidad o jubilación por incapacidad permanente:",
+        "opciones": [
+          "Es siempre discrecional y puede denegarse aunque desaparezca la causa que la motivó",
+          "Podrá solicitarse una vez desaparecida la causa objetiva que la motivó, y le será concedida",
+          "Solo puede solicitarse transcurridos cinco años desde la pérdida de la condición",
+          "Compete en exclusiva al Consejo General del Poder Judicial"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés: no es discrecional en este caso; desaparecida la causa objetiva, el interesado podrá solicitarla y le será concedida.",
+        "parte": 1,
+        "id": "tema-35-q18"
+      },
+      {
+        "enunciado": "La jubilación total del funcionario, según la regulación de los arts. 63 a 68, puede ser:",
+        "opciones": [
+          "Voluntaria, forzosa o por incapacidad permanente",
+          "Solo voluntaria o forzosa, sin otras modalidades posibles",
+          "Voluntaria, forzosa o parcial",
+          "Únicamente forzosa, al no existir jubilación voluntaria en la función pública"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no son solo dos variantes: la jubilación total admite las modalidades voluntaria, forzosa y por incapacidad permanente para el ejercicio de las funciones.",
+        "parte": 1,
+        "id": "tema-35-q19"
+      },
+      {
+        "enunciado": "La jubilación forzosa del funcionario se declarará de oficio al cumplir:",
+        "opciones": [
+          "Los sesenta años de edad",
+          "Los sesenta y cinco años de edad",
+          "Los setenta años de edad",
+          "La edad que en cada caso fije el convenio colectivo aplicable"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no son los sesenta ni los setenta: la jubilación forzosa se declara de oficio al cumplir el funcionario los sesenta y cinco años de edad.",
+        "parte": 1,
+        "id": "tema-35-q20"
+      },
+      {
+        "enunciado": "En determinados casos, el funcionario podrá solicitar la prolongación de la permanencia en el servicio activo, como máximo, hasta:",
+        "opciones": [
+          "Los sesenta y ocho años",
+          "Los setenta años",
+          "Los setenta y dos años",
+          "Los sesenta y cinco años"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, el límite no son los sesenta y cinco ni los sesenta y ocho: la prolongación puede solicitarse, como máximo, hasta los setenta años.",
+        "parte": 1,
+        "id": "tema-35-q21"
+      },
+      {
+        "enunciado": "Los órganos de gobierno de las Administraciones Públicas podrán conceder la rehabilitación, con carácter excepcional, a petición del interesado que hubiera perdido la condición de funcionario por condena a inhabilitación:",
+        "opciones": [
+          "Automáticamente una vez cumplida la pena, sin necesidad de solicitud",
+          "Atendiendo a las circunstancias y entidad del delito cometido",
+          "En ningún caso, sea cual sea el delito cometido",
+          "Solo si el delito fue cometido por imprudencia, nunca por dolo"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés, no es automática ni está vedada en todo caso: se concede con carácter excepcional atendiendo a las circunstancias y entidad del delito cometido.",
+        "parte": 1,
+        "id": "tema-35-q22"
+      },
+      {
+        "enunciado": "La jubilación voluntaria del funcionario exige:",
+        "opciones": [
+          "Autorización previa del superior jerárquico sin más requisitos",
+          "Que reúna los requisitos del Régimen de Seguridad Social que le sea aplicable",
+          "Haber cumplido necesariamente los sesenta y cinco años",
+          "Un informe favorable de la Inspección de Servicios"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no depende de la edad de la jubilación forzosa ni de un informe de Inspección: basta con reunir los requisitos del Régimen de Seguridad Social aplicable.",
+        "parte": 1,
+        "id": "tema-35-q23"
+      },
+      {
+        "enunciado": "La jubilación por declaración de incapacidad permanente para el ejercicio de las funciones de su cuerpo o escala es una modalidad de:",
+        "opciones": [
+          "Jubilación voluntaria",
+          "Jubilación forzosa por edad",
+          "Jubilación total del funcionario",
+          "Excedencia voluntaria por interés particular"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, no se confunde con la jubilación por edad: es una de las modalidades de la jubilación total, junto con la voluntaria y la forzosa.",
+        "parte": 1,
+        "id": "tema-35-q24"
+      },
+      {
+        "enunciado": "La sanción disciplinaria que determina la pérdida de la condición de funcionario es:",
+        "opciones": [
+          "La separación del servicio, siempre que tenga carácter firme",
+          "La suspensión de funciones por más de seis meses",
+          "El traslado forzoso con cambio de residencia",
+          "La separación del servicio, aunque esté recurrida y no sea firme"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, la separación debe ser firme: si está recurrida y no es firme no produce la pérdida; tampoco la producen la suspensión ni el traslado forzoso.",
+        "parte": 1,
+        "id": "tema-35-q25"
+      },
+      {
+        "enunciado": "La pena de inhabilitación absoluta, a diferencia de la especial, para cargo público:",
+        "opciones": [
+          "Solo afecta a los empleos especificados en la sentencia",
+          "Es respecto a todos los empleos o cargos que tuviere el funcionario",
+          "Nunca produce la pérdida de la condición de funcionario",
+          "Solo se aplica a los funcionarios de nuevo ingreso"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés: lo que solo afecta a los empleos especificados en la sentencia es la inhabilitación especial; la absoluta se extiende a todos los empleos o cargos.",
+        "parte": 1,
+        "id": "tema-35-q26"
+      },
+      {
+        "enunciado": "La pena de inhabilitación especial para cargo público:",
+        "opciones": [
+          "Afecta solo a los empleos o cargos especificados en la sentencia",
+          "Afecta a todos los empleos o cargos que tuviere el funcionario",
+          "No tiene efectos sobre la condición de funcionario si es accesoria",
+          "Se extiende automáticamente a los familiares del penado"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, afectar a todos los cargos es propio de la inhabilitación absoluta; la especial solo afecta a los empleos o cargos especificados en la sentencia.",
+        "parte": 1,
+        "id": "tema-35-q27"
+      },
+      {
+        "enunciado": "Para que la pena de inhabilitación, absoluta o especial, produzca la pérdida de la condición de funcionario, debe:",
+        "opciones": [
+          "Haber sido solicitada por el Ministerio Fiscal",
+          "Tener carácter firme",
+          "Imponerse como pena principal exclusivamente, nunca como accesoria",
+          "Haberse dictado en un procedimiento disciplinario, no penal"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, la pena puede ser principal o accesoria y siempre es de origen penal; el requisito exigido es que tenga carácter firme.",
+        "parte": 1,
+        "id": "tema-35-q28"
+      },
+      {
+        "enunciado": "La resolución de la Administración sobre la solicitud de prolongación de la permanencia en el servicio activo:",
+        "opciones": [
+          "Es discrecional y no requiere motivación",
+          "Debe resolverse de forma motivada",
+          "Se entiende denegada por silencio administrativo",
+          "Corresponde en exclusiva al Consejo de Ministros"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, la Administración no puede resolver sin justificar: la norma exige expresamente que la resolución sobre la prolongación se dicte de forma motivada.",
+        "parte": 1,
+        "id": "tema-35-q29"
+      },
+      {
+        "enunciado": "En el supuesto de rehabilitación solicitada por quien perdió la condición de funcionario por condena a la pena de inhabilitación, el silencio administrativo tiene carácter:",
+        "opciones": [
+          "Positivo",
+          "Negativo",
+          "No se contempla el silencio en este supuesto",
+          "Positivo solo si han transcurrido tres meses sin respuesta"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés de la regla general de silencio positivo en otros procedimientos: en este caso concreto de rehabilitación por inhabilitación, el silencio es negativo.",
+        "parte": 1,
+        "id": "tema-35-q30"
+      },
+      {
+        "enunciado": "Conforme a los arts. 85 a 92 RD-L 5/2015, ¿cuántas situaciones administrativas básicas se enumeran para los funcionarios de carrera?",
+        "opciones": [
+          "Tres",
+          "Cuatro",
+          "Cinco",
+          "Seis"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, no son cuatro: son cinco situaciones (servicio activo, servicios especiales, servicio en otras Administraciones Públicas, excedencia y suspensión de funciones).",
+        "parte": 1,
+        "id": "tema-35-q31"
+      },
+      {
+        "enunciado": "¿Cuál de las siguientes NO es una de las situaciones administrativas enumeradas en los arts. 85 a 92 del RD-L 5/2015?",
+        "opciones": [
+          "Servicio activo del funcionario de carrera",
+          "Servicios especiales del funcionario de carrera",
+          "Permiso retribuido por asuntos propios del funcionario",
+          "Excedencia del funcionario de carrera"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, el permiso por asuntos propios no es una situación administrativa de este listado; las cinco básicas son activo, especiales, otras AP, excedencia y suspensión.",
+        "parte": 1,
+        "id": "tema-35-q32"
+      },
+      {
+        "enunciado": "Las leyes de Función Pública en desarrollo del Estatuto podrán regular otras situaciones administrativas cuando concurran, entre otras, razones organizativas, de reestructuración interna o exceso de personal que generen:",
+        "opciones": [
+          "Una imposibilidad transitoria de asignar un puesto de trabajo o la conveniencia de incentivar la cesación en el servicio activo",
+          "La obligación automática de pasar a excedencia voluntaria por interés particular",
+          "El cese inmediato y definitivo en la condición de funcionario de carrera, sin posibilidad de reingreso posterior",
+          "La apertura obligatoria de expediente disciplinario contra el funcionario afectado por la reestructuración"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no implica cese ni expediente disciplinario: se trata de una imposibilidad transitoria de asignar puesto o la conveniencia de incentivar la cesación en activo.",
+        "parte": 1,
+        "id": "tema-35-q33"
+      },
+      {
+        "enunciado": "La situación conocida como SAPAD (Servicio Activo Pendiente de Asignación de Destino), citada como ejemplo en el ámbito militar, se vincula a:",
+        "opciones": [
+          "Situaciones administrativas por razones organizativas o de exceso de personal",
+          "La situación de servicios especiales por activación como reservista",
+          "La pérdida de la condición de funcionario por jubilación forzosa",
+          "El servicio en otras Administraciones Públicas distintas de la de origen"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se trata de servicios especiales ni de otras Administraciones: el SAPAD se cita como ejemplo de otra situación por razones organizativas o exceso de personal.",
+        "parte": 1,
+        "id": "tema-35-q34"
+      },
+      {
+        "enunciado": "Entre las circunstancias que pueden dar lugar a otras situaciones administrativas distintas de las básicas se encuentra el caso de funcionarios que:",
+        "opciones": [
+          "Acceden, por promoción interna u otros sistemas de acceso, a otros cuerpos o escalas y no les corresponde quedar en ninguna de las situaciones previstas en el Estatuto",
+          "Son nombrados funcionarios en prácticas durante la fase de formación inicial del proceso selectivo correspondiente",
+          "Obtienen una comisión de servicios de carácter voluntario de duración inferior a un mes natural, sin que ello suponga cambio de cuerpo o escala",
+          "Solicitan un cambio de puesto de destino dentro de la misma Administración sin cambiar de cuerpo o escala"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es el nombramiento en prácticas ni un simple cambio de destino: el supuesto es el acceso por promoción interna u otros sistemas a otro cuerpo o escala sin situación prevista.",
+        "parte": 1,
+        "id": "tema-35-q35"
+      },
+      {
+        "enunciado": "También puede dar lugar a una situación administrativa distinta de las básicas el supuesto de funcionarios que:",
+        "opciones": [
+          "Pasan a prestar servicios en organismos o entidades del sector público en régimen distinto al de funcionario de carrera",
+          "Son autorizados a disfrutar de vacaciones anuales retribuidas correspondientes al ejercicio en curso",
+          "Participan en un tribunal de selección de personal de su propia Administración",
+          "Reciben un curso de formación continua de corta duración, inferior a un mes, dentro de su puesto habitual"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no son las vacaciones, un tribunal selectivo ni un curso breve: el supuesto es pasar a prestar servicios en el sector público en régimen distinto al de funcionario de carrera.",
+        "parte": 1,
+        "id": "tema-35-q36"
+      },
+      {
+        "enunciado": "Serán declarados en situación de servicios especiales los funcionarios que sean designados miembros del Gobierno o:",
+        "opciones": [
+          "De los órganos de gobierno de las comunidades autónomas y ciudades de Ceuta y Melilla, o miembros de instituciones de la UE u organizaciones internacionales",
+          "De los ayuntamientos, como concejales no retribuidos y sin dedicación exclusiva alguna en su cargo representativo",
+          "De colegios profesionales de ámbito estatal, en calidad de vocales de su junta de gobierno corporativa",
+          "De federaciones deportivas nacionales, como miembros de su comité ejecutivo o de su junta directiva nacional"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no son los colegios profesionales ni las federaciones deportivas: el supuesto a) incluye los órganos de gobierno de CCAA y Ceuta/Melilla, y las instituciones de la UE u organizaciones internacionales.",
+        "parte": 1,
+        "id": "tema-35-q37"
+      },
+      {
+        "enunciado": "La autorización para realizar una misión en organismos internacionales, gobiernos o entidades públicas extranjeras determina la situación de servicios especiales cuando el periodo sea:",
+        "opciones": [
+          "Superior a tres meses",
+          "Superior a seis meses",
+          "Superior a un año",
+          "De cualquier duración, sin mínimo exigido"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no son tres meses ni un año: el supuesto b) exige un periodo determinado superior a seis meses.",
+        "parte": 1,
+        "id": "tema-35-q38"
+      },
+      {
+        "enunciado": "Se declarará en servicios especiales al funcionario adscrito a los servicios de:",
+        "opciones": [
+          "El Tribunal Constitucional o el Defensor del Pueblo, o destinado al Tribunal de Cuentas",
+          "Un juzgado de primera instancia de su localidad de residencia habitual",
+          "El Consejo de Estado, exclusivamente en su función consultiva ordinaria",
+          "Una diputación provincial, en labores de asesoramiento jurídico permanente"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es cualquier órgano judicial o provincial: el supuesto c) se refiere específicamente al Tribunal Constitucional, el Defensor del Pueblo y el Tribunal de Cuentas.",
+        "parte": 1,
+        "id": "tema-35-q39"
+      },
+      {
+        "enunciado": "El funcionario que accede a la condición de Diputado o Senador de las Cortes Generales pasa a servicios especiales:",
+        "opciones": [
+          "En todo caso, con independencia de si percibe retribuciones",
+          "Solo si percibe retribuciones periódicas por el ejercicio de la función",
+          "Únicamente si renuncia expresamente a su condición de funcionario",
+          "Solo durante el primer año de su mandato parlamentario, con independencia de las retribuciones"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés: no es automático en todo caso; el supuesto d) exige que perciba retribuciones periódicas por el ejercicio de la función.",
+        "parte": 1,
+        "id": "tema-35-q40"
+      },
+      {
+        "enunciado": "El desempeño de cargos electivos retribuidos y de dedicación exclusiva en las Asambleas de Ceuta y Melilla y en las entidades locales determina la situación de:",
+        "opciones": [
+          "Excedencia voluntaria por interés particular",
+          "Servicios especiales",
+          "Servicio en otras Administraciones Públicas",
+          "Suspensión de funciones"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no es excedencia ni servicio en otra Administración: el supuesto e) sitúa estos cargos electivos retribuidos de dedicación exclusiva en servicios especiales.",
+        "parte": 1,
+        "id": "tema-35-q41"
+      },
+      {
+        "enunciado": "La designación para formar parte del Consejo General del Poder Judicial o de los consejos de justicia de las comunidades autónomas da lugar a la situación de:",
+        "opciones": [
+          "Servicio activo",
+          "Servicios especiales",
+          "Excedencia forzosa",
+          "Servicio en otras Administraciones Públicas"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no se mantiene en activo ni pasa a excedencia: el supuesto f) declara servicios especiales a quien es designado para el CGPJ o los consejos de justicia autonómicos.",
+        "parte": 1,
+        "id": "tema-35-q42"
+      },
+      {
+        "enunciado": "Los funcionarios elegidos o designados para formar parte de Órganos Constitucionales o de órganos estatutarios de las comunidades autónomas se declaran en:",
+        "opciones": [
+          "Servicios especiales",
+          "Servicio activo",
+          "Excedencia voluntaria",
+          "Servicio en otras Administraciones Públicas"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no siguen en activo ni pasan a excedencia: el supuesto g) declara servicios especiales a quien es elegido o designado para estos órganos constitucionales o estatutarios.",
+        "parte": 1,
+        "id": "tema-35-q43"
+      },
+      {
+        "enunciado": "El personal eventual que ocupa puestos de confianza o asesoramiento político pasa a servicios especiales:",
+        "opciones": [
+          "Siempre, sin posibilidad de elección",
+          "Solo si no opta por permanecer en servicio activo",
+          "Únicamente si procede de otra Administración Pública",
+          "Solo durante los seis primeros meses en el puesto"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés: no es automático ni limitado a seis meses; el supuesto h) permite que el funcionario opte por permanecer en servicio activo en lugar de pasar a servicios especiales.",
+        "parte": 1,
+        "id": "tema-35-q44"
+      },
+      {
+        "enunciado": "Los funcionarios designados asesores de los grupos parlamentarios de las Cortes Generales o de las asambleas legislativas autonómicas se encuentran en situación de:",
+        "opciones": [
+          "Servicio en otras Administraciones Públicas",
+          "Servicios especiales",
+          "Excedencia por cuidado de familiares",
+          "Servicio activo"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no es servicio en otra Administración ni excedencia: el supuesto i) declara servicios especiales a los asesores de grupos parlamentarios.",
+        "parte": 1,
+        "id": "tema-35-q45"
+      },
+      {
+        "enunciado": "Los funcionarios activados como reservistas voluntarios para prestar servicios en las Fuerzas Armadas se declaran en:",
+        "opciones": [
+          "Servicio activo",
+          "Excedencia forzosa",
+          "Servicios especiales",
+          "Suspensión de funciones"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, no se mantiene en servicio activo ordinario: el supuesto j) declara en servicios especiales a los reservistas voluntarios activados en las Fuerzas Armadas.",
+        "parte": 1,
+        "id": "tema-35-q46"
+      },
+      {
+        "enunciado": "A efectos retributivos, el funcionario en servicios especiales percibirá:",
+        "opciones": [
+          "Las retribuciones que le corresponderían como funcionario de carrera",
+          "Las retribuciones del puesto o cargo que desempeñe, sin perjuicio del derecho a los trienios reconocidos",
+          "Ninguna retribución mientras dure la situación de servicios especiales, ni siquiera los trienios",
+          "La media entre las retribuciones del puesto desempeñado y las de su cuerpo de origen"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés: no cobra las de su cuerpo de origen ni queda sin retribución; percibe las del puesto o cargo que desempeña, conservando los trienios reconocidos.",
+        "parte": 1,
+        "id": "tema-35-q47"
+      },
+      {
+        "enunciado": "El tiempo pasado en la situación de servicios especiales se computa a efectos de:",
+        "opciones": [
+          "Ascensos, reconocimiento de trienios y promoción interna",
+          "Solo a efectos de antigüedad en el cuerpo, sin otros efectos",
+          "Nada, ya que es tiempo suspendido para todos los efectos",
+          "Exclusivamente a efectos de jubilación anticipada"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es tiempo suspendido ni limitado a la antigüedad: se computa a efectos de ascensos, reconocimiento de trienios y promoción interna.",
+        "parte": 1,
+        "id": "tema-35-q48"
+      },
+      {
+        "enunciado": "El funcionario en situación de servicios especiales tiene derecho, al menos, a:",
+        "opciones": [
+          "Reingresar al servicio activo en la misma localidad, con las retribuciones de la categoría, nivel o escalón de la carrera consolidados",
+          "Reingresar únicamente en la localidad que determine discrecionalmente la Administración",
+          "Conservar el puesto de trabajo concreto que ocupaba antes de pasar a dicha situación",
+          "Percibir, además del sueldo del cargo desempeñado, el sueldo íntegro correspondiente a su plaza de origen"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es discrecional ni implica doble sueldo: el derecho mínimo es reingresar en la misma localidad con las retribuciones de la posición en la carrera consolidada.",
+        "parte": 1,
+        "id": "tema-35-q49"
+      },
+      {
+        "enunciado": "Según el supuesto a) de servicios especiales, también se incluye a quienes sean nombrados:",
+        "opciones": [
+          "Altos cargos de las Administraciones o Instituciones citadas (Gobierno, CCAA, UE, organizaciones internacionales)",
+          "Directores de centros docentes públicos de educación secundaria dependientes del Ministerio",
+          "Jefes de negociado de cualquier Administración Pública territorial o institucional",
+          "Vocales de un tribunal de oposiciones convocado por su propio cuerpo"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se trata de puestos de gestión ordinaria: el supuesto a) también abarca a los altos cargos de las Administraciones o Instituciones citadas en él.",
+        "parte": 1,
+        "id": "tema-35-q50"
+      },
+      {
+        "enunciado": "Los programas de cooperación internacional, junto con las misiones en organismos internacionales, gobiernos o entidades públicas extranjeras, se recogen en el supuesto:",
+        "opciones": [
+          "a)",
+          "b)",
+          "c)",
+          "j)"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no es el supuesto a) ni el c): las misiones superiores a seis meses y los programas de cooperación internacional se encuadran en el supuesto b).",
+        "parte": 1,
+        "id": "tema-35-q51"
+      },
+      {
+        "enunciado": "El supuesto de servicios especiales referido a cargos electivos en entidades locales incluye también a quienes ostenten:",
+        "opciones": [
+          "Responsabilidades de órganos superiores y directivos municipales, o de miembros de órganos locales para la resolución de reclamaciones económico-administrativas",
+          "La condición de funcionario interino en el ayuntamiento, sin dedicación exclusiva ni retribución especial alguna",
+          "Un contrato laboral temporal en una empresa pública municipal de capital mixto y gestión indirecta",
+          "La presidencia honorífica de una asociación de vecinos del municipio, sin carácter retribuido ni dedicación exclusiva"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se refiere a interinos ni a contratos laborales: el supuesto e) también incluye las responsabilidades de órganos directivos municipales y de reclamaciones económico-administrativas.",
+        "parte": 1,
+        "id": "tema-35-q52"
+      },
+      {
+        "enunciado": "Se hallan en situación de servicio activo quienes:",
+        "opciones": [
+          "Presten servicios como funcionarios públicos, cualquiera que sea la Administración, organismo o entidad en que estén destinados, y no les corresponda quedar en otra situación",
+          "Hayan sido autorizados para realizar una misión superior a seis meses en organismos internacionales o gobiernos extranjeros",
+          "Hayan renunciado a su condición y estén a la espera de la aceptación expresa de la Administración correspondiente",
+          "Estén en situación de excedencia voluntaria por interés particular del propio funcionario que la solicita"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, las misiones largas y la excedencia son otras situaciones distintas: el servicio activo es prestar servicios como funcionario sin corresponder otra situación.",
+        "parte": 1,
+        "id": "tema-35-q53"
+      },
+      {
+        "enunciado": "Los funcionarios en situación de servicio activo:",
+        "opciones": [
+          "Quedan exentos de los deberes y responsabilidades derivados de su condición de funcionario",
+          "Gozan de todos los derechos inherentes a su condición y quedan sujetos a los deberes y responsabilidades derivados de la misma",
+          "Solo conservan derechos económicos, no los demás derechos de la función pública",
+          "Se rigen exclusivamente por el convenio colectivo del sector privado, al margen del Estatuto"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés: no quedan exentos de deberes ni limitados a lo económico; en servicio activo gozan de todos los derechos y quedan sujetos a todos los deberes y responsabilidades.",
+        "parte": 1,
+        "id": "tema-35-q54"
+      },
+      {
+        "enunciado": "Los funcionarios en servicio activo se rigen por:",
+        "opciones": [
+          "Las normas del Estatuto y por la normativa de función pública de la Administración en que presten servicios",
+          "Únicamente por la normativa de la Administración de origen, nunca por la de destino",
+          "El Estatuto de los Trabajadores, en todo caso, con exclusión del Estatuto Básico",
+          "Las normas del Código Civil relativas al contrato de mandato y representación"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es solo la normativa de origen ni el Estatuto de los Trabajadores: se rigen por el Estatuto y por la normativa de función pública de la Administración donde prestan servicios.",
+        "parte": 1,
+        "id": "tema-35-q55"
+      },
+      {
+        "enunciado": "Son funcionarios en situación de servicio en otras Administraciones Públicas aquellos que:",
+        "opciones": [
+          "Por procesos de transferencias o por procedimientos de provisión de puestos, obtienen destino en una Administración Pública distinta",
+          "Han sido sancionados disciplinariamente con traslado forzoso a otro puesto de trabajo",
+          "Prestan servicios de forma temporal en una organización internacional por tiempo determinado",
+          "Han sido declarados en situación de excedencia voluntaria por interés particular"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es una sanción disciplinaria ni una organización internacional: esta situación surge de procesos de transferencias o de provisión de puestos en otra Administración.",
+        "parte": 1,
+        "id": "tema-35-q56"
+      },
+      {
+        "enunciado": "Los funcionarios transferidos a las comunidades autónomas:",
+        "opciones": [
+          "Se integran plenamente en la organización de la Función Pública de las mismas, hallándose en situación de servicio activo en la Función Pública autonómica",
+          "Mantienen siempre la situación de servicios especiales respecto de la Administración de origen",
+          "Pasan automáticamente a la situación de excedencia forzosa en su cuerpo o escala de origen, sin integrarse en la autonómica",
+          "Pierden la condición de funcionario de carrera al integrarse en la nueva Administración autonómica"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: no entran en servicios especiales ni en excedencia ni pierden su condición; se integran plenamente, en situación de servicio activo en la Función Pública autonómica.",
+        "parte": 1,
+        "id": "tema-35-q57"
+      },
+      {
+        "enunciado": "Respecto de los funcionarios transferidos, las comunidades autónomas:",
+        "opciones": [
+          "Pueden modificar libremente el Grupo o Subgrupo del cuerpo o escala de procedencia",
+          "Respetarán el Grupo o Subgrupo del cuerpo o escala de procedencia y los derechos económicos inherentes a la posición en la carrera",
+          "Solo reconocen los derechos económicos si el funcionario renuncia a su cuerpo de origen",
+          "No están obligadas a reconocer igualdad alguna con sus funcionarios propios de la comunidad autónoma"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no pueden modificarlo libremente ni exigir renuncia: las CCAA respetarán el Grupo o Subgrupo de procedencia y los derechos económicos de la posición en la carrera.",
+        "parte": 1,
+        "id": "tema-35-q58"
+      },
+      {
+        "enunciado": "El funcionario en situación de servicio en otras Administraciones Públicas:",
+        "opciones": [
+          "Pierde la condición de funcionario de la Administración de origen al obtener destino en la nueva Administración autonómica",
+          "Conserva su condición de funcionario de la Administración de origen y el derecho a participar en las convocatorias de provisión de puestos que efectúe esta última",
+          "No puede en ningún caso volver a participar en las convocatorias de provisión de la Administración de origen",
+          "Pasa a depender exclusivamente de la legislación de la Administración de origen, no de la de destino"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés: no pierde su condición de origen ni queda excluido de sus convocatorias; conserva ambas cosas, rigiéndose además por la legislación de la Administración de destino.",
+        "parte": 1,
+        "id": "tema-35-q59"
+      },
+      {
+        "enunciado": "El tiempo de servicio prestado en la Administración en la que el funcionario está destinado, en situación de servicio en otras Administraciones Públicas, se computa:",
+        "opciones": [
+          "Como de servicio activo en su cuerpo o escala de origen",
+          "Como excedencia voluntaria a todos los efectos",
+          "Como tiempo no computable para ningún efecto administrativo",
+          "Solo a efectos de antigüedad en la Administración de destino, nunca en la de origen"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se trata como excedencia ni queda sin computar: dicho tiempo se computa como de servicio activo en el cuerpo o escala de origen.",
+        "parte": 1,
+        "id": "tema-35-q60"
+      },
+      {
+        "enunciado": "Para obtener la excedencia voluntaria por interés particular, el funcionario de carrera debe haber prestado servicios efectivos en cualquiera de las Administraciones Públicas durante un periodo mínimo inmediatamente anterior de:",
+        "opciones": [
+          "Cinco años",
+          "Tres años",
+          "Siete años",
+          "Diez años"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no son tres ni diez años → el art. 89 TREBEP exige cinco años de servicios efectivos inmediatamente anteriores → salvo que las leyes de función pública reduzcan ese periodo.",
+        "parte": 2,
+        "id": "tema-35-q61"
+      },
+      {
+        "enunciado": "En la excedencia voluntaria por interés particular, el funcionario no podrá permanecer en dicha situación menos de:",
+        "opciones": [
+          "Un año, ampliable solo por necesidades familiares",
+          "Dos años continuados, como mínimo legal exigido",
+          "Tres años, previa autorización expresa",
+          "Cinco años, igual que el periodo de servicios previos"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa el plazo de un año → la permanencia mínima son dos años continuados → sin perjuicio de que las leyes de función pública fijen otros mínimos.",
+        "parte": 2,
+        "id": "tema-35-q62"
+      },
+      {
+        "enunciado": "La concesión de la excedencia voluntaria por interés particular queda subordinada a:",
+        "opciones": [
+          "La antigüedad del solicitante en el cuerpo",
+          "La aprobación del comité de empresa",
+          "Las necesidades del servicio debidamente motivadas",
+          "La disponibilidad presupuestaria del ejercicio"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, no depende de antigüedad ni de presupuesto → la norma exige que esté subordinada a las necesidades del servicio, debidamente motivadas → es una potestad discrecional de la Administración.",
+        "parte": 2,
+        "id": "tema-35-q63"
+      },
+      {
+        "enunciado": "La excedencia voluntaria por interés particular no podrá declararse cuando:",
+        "opciones": [
+          "El funcionario tenga menos de cinco trienios reconocidos",
+          "El puesto esté vacante en el organigrama",
+          "El funcionario haya disfrutado antes una excedencia por cuidado de hijos",
+          "Al funcionario se le esté instruyendo expediente disciplinario"
+        ],
+        "correcta": 3,
+        "explicacion": "Al revés, haber disfrutado otra excedencia antes no es impedimento → lo que impide declararla es tener instruido un expediente disciplinario → para evitar que se use como vía de escape.",
+        "parte": 2,
+        "id": "tema-35-q64"
+      },
+      {
+        "enunciado": "Procederá declarar de oficio la excedencia voluntaria por interés particular cuando el funcionario incumpla la obligación de solicitar el reingreso al servicio activo, siendo el plazo máximo para solicitarlo de:",
+        "opciones": [
+          "Un mes desde el cese en el servicio activo en la Administración de destino",
+          "Quince días desde la notificación del cese en el puesto de destino",
+          "Dos meses desde que finalice la causa que originó el cambio de situación",
+          "Seis meses desde la resolución que acuerda el cese en el servicio activo"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con quince días, es un plazo distinto → el plazo máximo es de un mes, con efectos desde el día siguiente al cese en el servicio activo en la Administración de destino → su incumplimiento lleva a la excedencia de oficio.",
+        "parte": 2,
+        "id": "tema-35-q65"
+      },
+      {
+        "enunciado": "Durante la excedencia voluntaria por interés particular, el funcionario:",
+        "opciones": [
+          "Cobra el 100% de sus retribuciones básicas, igual que en servicio activo",
+          "No devenga retribuciones ni computa el tiempo a efectos de ascensos, trienios ni Seguridad Social",
+          "Cobra únicamente los trienios consolidados hasta la fecha de la declaración",
+          "Mantiene la cotización a la Seguridad Social por cuenta de la Administración"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa pensar que algo se mantiene (trienios o cotización) → en esta modalidad no hay retribuciones ni cómputo de ascensos, trienios ni Seguridad Social → a diferencia de la excedencia por cuidado de familiares.",
+        "parte": 2,
+        "id": "tema-35-q66"
+      },
+      {
+        "enunciado": "A diferencia de la excedencia voluntaria por interés particular, la excedencia voluntaria por agrupación familiar:",
+        "opciones": [
+          "Exige diez años de servicios previos en cualquier Administración Pública",
+          "Exige siete años de servicios previos inmediatamente anteriores",
+          "Se concede sin el requisito de haber prestado servicios durante un periodo mínimo",
+          "Exige el mismo periodo de cinco años que la excedencia por interés particular"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, no iguala el requisito de la voluntaria por interés particular → esta modalidad se concede sin exigir un periodo mínimo de servicios previos → basta con cumplir el requisito del cónyuge.",
+        "parte": 2,
+        "id": "tema-35-q67"
+      },
+      {
+        "enunciado": "La excedencia voluntaria por agrupación familiar exige que el cónyuge del funcionario:",
+        "opciones": [
+          "Resida en el extranjero por motivos exclusivamente de salud propia",
+          "Esté en situación de desempleo involuntario en otra localidad distinta",
+          "Haya sido trasladado forzosamente por una sanción disciplinaria firme",
+          "Esté desempeñando un puesto definitivo como funcionario de carrera o laboral fijo en otra localidad"
+        ],
+        "correcta": 3,
+        "explicacion": "Al revés, no basta con residir en otra localidad por cualquier motivo → se exige que el cónyuge desempeñe un puesto definitivo como funcionario de carrera o laboral fijo en otra Administración, organismo público, la UE u organizaciones internacionales.",
+        "parte": 2,
+        "id": "tema-35-q68"
+      },
+      {
+        "enunciado": "La duración mínima de la excedencia voluntaria por agrupación familiar es de:",
+        "opciones": [
+          "Dos años",
+          "Un año",
+          "Tres años",
+          "Cinco años"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa confundirla con la duración máxima de la excedencia por cuidado de familiares (tres años) → la mínima de agrupación familiar es de dos años, igual que la de interés particular.",
+        "parte": 2,
+        "id": "tema-35-q69"
+      },
+      {
+        "enunciado": "La duración máxima de la excedencia voluntaria por agrupación familiar es de:",
+        "opciones": [
+          "Diez años",
+          "Quince años",
+          "Doce años",
+          "Veinte años"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo con diez o veinte años → la máxima legal es de quince años, una de las pocas modalidades de excedencia con límite máximo expreso.",
+        "parte": 2,
+        "id": "tema-35-q70"
+      },
+      {
+        "enunciado": "En la excedencia voluntaria por agrupación familiar, el puesto de trabajo:",
+        "opciones": [
+          "Se reserva durante los dos primeros años",
+          "Se reserva durante toda la excedencia",
+          "No se reserva",
+          "Se reserva solo si hay acuerdo con la jefatura de personal"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa la reserva parcial de dos años, que corresponde al cuidado de familiares → en la agrupación familiar, igual que en la de interés particular, no hay reserva del puesto de trabajo.",
+        "parte": 2,
+        "id": "tema-35-q71"
+      },
+      {
+        "enunciado": "Los efectos retributivos y de cómputo de la excedencia voluntaria por agrupación familiar son:",
+        "opciones": [
+          "Iguales a los de la excedencia por cuidado de familiares, que sí computa",
+          "El cobro íntegro de retribuciones durante los dos primeros meses de excedencia",
+          "El cobro de retribuciones básicas únicamente durante toda la excedencia",
+          "Iguales a los de la excedencia voluntaria por interés particular: sin retribuciones ni cómputo"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, no comparte los efectos favorables del cuidado de familiares → sus efectos son los mismos que los de la excedencia voluntaria por interés particular: sin retribuciones y sin cómputo de antigüedad, trienios ni Seguridad Social.",
+        "parte": 2,
+        "id": "tema-35-q72"
+      },
+      {
+        "enunciado": "La excedencia por cuidado de hijos tiene una duración no superior a:",
+        "opciones": [
+          "Tres años",
+          "Dos años",
+          "Cuatro años",
+          "Cinco años"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa los dos años, que es el plazo de reserva reforzada del puesto y no la duración total → la duración máxima de esta excedencia es de tres años por cada hijo o menor en guarda o acogimiento.",
+        "parte": 2,
+        "id": "tema-35-q73"
+      },
+      {
+        "enunciado": "El plazo de la excedencia por cuidado de hijos se computa:",
+        "opciones": [
+          "Desde que el funcionario presenta la solicitud ante la unidad de personal",
+          "Desde la fecha de nacimiento o, en su caso, de la resolución judicial o administrativa",
+          "Desde el inicio del curso escolar siguiente al nacimiento del menor",
+          "Desde que el menor cumple un año completo de edad, no antes"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no se cuenta desde la solicitud ni desde el curso escolar → se computa desde la fecha de nacimiento o, en adopción o acogimiento, desde la resolución judicial o administrativa.",
+        "parte": 2,
+        "id": "tema-35-q74"
+      },
+      {
+        "enunciado": "La excedencia para el cuidado de un familiar exige que éste, hasta el segundo grado de consanguinidad o afinidad:",
+        "opciones": [
+          "Conviva en el mismo domicilio que el funcionario desde hace cinco años como mínimo",
+          "Tenga reconocida administrativamente una incapacidad permanente en grado absoluto",
+          "No pueda valerse por sí mismo por edad, accidente, enfermedad o discapacidad, y no desempeñe actividad retribuida",
+          "Esté incluido obligatoriamente en el régimen especial de trabajadores autónomos"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa exigir convivencia previa o un grado concreto de incapacidad → la ley exige que no pueda valerse por sí mismo por edad, accidente, enfermedad o discapacidad y que no desempeñe actividad retribuida.",
+        "parte": 2,
+        "id": "tema-35-q75"
+      },
+      {
+        "enunciado": "Si dos funcionarios generasen el derecho a disfrutar de la excedencia por cuidado de familiares por el mismo sujeto causante, la Administración:",
+        "opciones": [
+          "Debe concederla a ambos solicitantes sin restricción ni limitación alguna",
+          "Debe denegarla automáticamente a ambos solicitantes, sin posibilidad de concesión",
+          "Debe sortear entre ambos funcionarios quién la disfruta en cada momento",
+          "Puede limitar su ejercicio simultáneo por razones justificadas relacionadas con el funcionamiento de los servicios"
+        ],
+        "correcta": 3,
+        "explicacion": "Al revés, no hay concesión automática ni denegación automática → la Administración puede limitar el disfrute simultáneo, pero solo por razones justificadas ligadas al funcionamiento de los servicios.",
+        "parte": 2,
+        "id": "tema-35-q76"
+      },
+      {
+        "enunciado": "A diferencia de las excedencias voluntarias por interés particular y por agrupación familiar, la excedencia por cuidado de familiares:",
+        "opciones": [
+          "Es computable a efectos de trienios, carrera y derechos de Seguridad Social",
+          "Tampoco computa a efectos de trienios ni Seguridad Social",
+          "Solo computa a efectos de carrera, no de Seguridad Social",
+          "Solo computa a efectos de Seguridad Social, no de carrera"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es una exclusión parcial → esta excedencia sí es computable a efectos de trienios, carrera y derechos en el régimen de Seguridad Social que corresponda, a diferencia de las voluntarias.",
+        "parte": 2,
+        "id": "tema-35-q77"
+      },
+      {
+        "enunciado": "En la excedencia por cuidado de familiares, la reserva del puesto de trabajo funciona así:",
+        "opciones": [
+          "Se reserva el mismo puesto durante los seis primeros meses y después se pierde definitivamente",
+          "Se reserva el mismo puesto al menos dos años, y transcurrido ese plazo la reserva es a un puesto en la misma localidad y de igual retribución",
+          "No existe reserva de puesto en ningún momento, igual que en las excedencias voluntarias",
+          "Se reserva el mismo puesto durante toda la duración máxima de tres años sin excepción"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa los seis meses, que es el plazo de la excedencia por violencia de género → aquí la reserva del mismo puesto dura al menos dos años, y después pasa a un puesto de la misma localidad e igual retribución.",
+        "parte": 2,
+        "id": "tema-35-q78"
+      },
+      {
+        "enunciado": "Para solicitar la excedencia por razón de violencia de género o sexual, la funcionaria víctima:",
+        "opciones": [
+          "Debe acreditar cinco años de servicios previos, igual que en la interés particular",
+          "Debe esperar a que exista sentencia firme condenatoria por los hechos denunciados",
+          "No necesita haber prestado un tiempo mínimo de servicios ni le es exigible plazo de permanencia",
+          "Debe solicitarla dentro del mes siguiente a la producción de los hechos"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, no se exige antigüedad ni sentencia firme previa → esta excedencia se concede sin tiempo mínimo de servicios previos y sin plazo de permanencia exigible, por su finalidad protectora.",
+        "parte": 2,
+        "id": "tema-35-q79"
+      },
+      {
+        "enunciado": "La reserva del puesto de trabajo en la excedencia por violencia de género o sexual dura inicialmente:",
+        "opciones": [
+          "Los dos primeros meses",
+          "El primer año completo",
+          "Los tres primeros meses",
+          "Los seis primeros meses"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa confundirlo con los dos meses de retribuciones íntegras → la reserva del puesto dura los seis primeros meses, con posibilidad de prórroga.",
+        "parte": 2,
+        "id": "tema-35-q80"
+      },
+      {
+        "enunciado": "La reserva del puesto en la excedencia por violencia de género o sexual es prorrogable por periodos de tres meses, con un máximo total de:",
+        "opciones": [
+          "Dieciocho meses",
+          "Doce meses",
+          "Quince meses",
+          "Veinticuatro meses"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con los doce o veinticuatro meses → el máximo legal de la reserva, incluidas las prórrogas, es de dieciocho meses, con idénticos efectos que los seis primeros.",
+        "parte": 2,
+        "id": "tema-35-q81"
+      },
+      {
+        "enunciado": "Durante la excedencia por violencia de género o sexual, la funcionaria tiene derecho a percibir las retribuciones íntegras y, en su caso, las prestaciones familiares por hijo a cargo, durante:",
+        "opciones": [
+          "Los seis primeros meses",
+          "Los dos primeros meses",
+          "Todo el periodo de reserva del puesto",
+          "El primer mes únicamente"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés, las retribuciones íntegras no se extienden a los seis meses de reserva → solo se perciben durante los dos primeros meses de la excedencia.",
+        "parte": 2,
+        "id": "tema-35-q82"
+      },
+      {
+        "enunciado": "El periodo de reserva del puesto en la excedencia por violencia de género o sexual:",
+        "opciones": [
+          "No computa a ningún efecto durante el periodo de reserva del puesto",
+          "Solo computa a efectos de antigüedad, no de Seguridad Social",
+          "Es computable a efectos de antigüedad, carrera y derechos de Seguridad Social",
+          "Solo computa si la víctima se reincorpora antes de los seis meses"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, no queda excluido de todo cómputo → durante el periodo de reserva sí es computable a efectos de antigüedad, carrera y derechos del régimen de Seguridad Social.",
+        "parte": 2,
+        "id": "tema-35-q83"
+      },
+      {
+        "enunciado": "Según la regulación de esta excedencia, su titularidad corresponde a:",
+        "opciones": [
+          "Cualquier funcionario, hombre o mujer, que acredite ser víctima de cualquier delito",
+          "Únicamente a los funcionarios interinos, no a los de carrera",
+          "Solo a quienes tengan hijos menores de edad a su cargo exclusivamente",
+          "Las funcionarias víctimas de violencia de género o sexual, formulada en femenino"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa extenderla a cualquier víctima de cualquier delito → la norma se formula en femenino, referida a las funcionarias víctimas de violencia de género o sexual, para hacer efectiva su protección y asistencia social integral.",
+        "parte": 2,
+        "id": "tema-35-q84"
+      },
+      {
+        "enunciado": "La excedencia por razón de violencia terrorista se reconoce a los funcionarios que:",
+        "opciones": [
+          "Hayan sufrido daños físicos o psíquicos por actividad terrorista, así como a los amenazados",
+          "Trabajen habitualmente en dependencias de seguridad del Estado",
+          "Hayan prestado servicio en zona de conflicto en misión internacional",
+          "Tengan reconocida una pensión de jubilación anticipada por motivos de seguridad"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se limita a quienes trabajan en seguridad del Estado → se reconoce a quienes hayan sufrido daños físicos o psíquicos por actividad terrorista y también a los amenazados, con el reconocimiento oportuno.",
+        "parte": 2,
+        "id": "tema-35-q85"
+      },
+      {
+        "enunciado": "Para los amenazados por actividad terrorista, el acceso a esta excedencia requiere reconocimiento previo de:",
+        "opciones": [
+          "El Ministerio de Justicia o resolución parlamentaria",
+          "El Ministerio del Interior o sentencia judicial firme",
+          "La Fiscalía General del Estado exclusivamente",
+          "El Defensor del Pueblo, mediante informe motivado"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa atribuirlo al Ministerio de Justicia → el reconocimiento corresponde al Ministerio del Interior o, en su caso, a una sentencia judicial firme.",
+        "parte": 2,
+        "id": "tema-35-q86"
+      },
+      {
+        "enunciado": "La excedencia por razón de violencia terrorista se disfruta:",
+        "opciones": [
+          "Con una duración fija de un año, sin posibilidad de prórroga",
+          "Sin reserva de puesto en ningún caso, a diferencia de otras excedencias",
+          "En las mismas condiciones que la excedencia por violencia de género o sexual",
+          "Solo a tiempo parcial y con reducción proporcional de jornada"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, no tiene un régimen de duración fija distinto → se disfruta en las mismas condiciones que la excedencia por violencia de género o sexual, con reserva de seis meses prorrogable y retribuciones íntegras los dos primeros meses.",
+        "parte": 2,
+        "id": "tema-35-q87"
+      },
+      {
+        "enunciado": "La excedencia por violencia terrorista será autorizada y mantenida en el tiempo:",
+        "opciones": [
+          "Durante un plazo fijo de tres años, sin posibilidad de prórroga alguna",
+          "Solo mientras dure el proceso penal contra los responsables",
+          "Durante un máximo de seis meses sin posibilidad de prórroga",
+          "Mientras resulte necesaria para la protección y asistencia social integral de la persona"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa fijar un plazo cerrado → la norma vincula su mantenimiento a que resulte necesaria para la protección y asistencia social integral de la persona, sin plazo cerrado predeterminado.",
+        "parte": 2,
+        "id": "tema-35-q88"
+      },
+      {
+        "enunciado": "Respecto al requisito de servicios previos, la excedencia por violencia terrorista coincide con la de violencia de género o sexual en que:",
+        "opciones": [
+          "Ninguna de las dos exige tiempo mínimo de servicios previos",
+          "Ambas exigen cinco años de servicios previos",
+          "Ambas exigen un mínimo de dos años de permanencia",
+          "Ambas exigen autorización previa del Consejo de Ministros"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no comparten el requisito de cinco años propio de la excedencia por interés particular → ambas excedencias protectoras se conceden sin exigir tiempo mínimo de servicios previos.",
+        "parte": 2,
+        "id": "tema-35-q89"
+      },
+      {
+        "enunciado": "En cuanto a retribuciones, la excedencia por violencia terrorista sigue el mismo régimen que la de violencia de género, es decir:",
+        "opciones": [
+          "Retribuciones básicas únicamente durante toda la duración de la excedencia",
+          "Retribuciones íntegras y, en su caso, prestaciones familiares por hijo a cargo durante los dos primeros meses",
+          "Ninguna retribución desde el primer día de la excedencia por terrorismo",
+          "Retribuciones íntegras durante los seis primeros meses, igual que la reserva"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no se extiende a los seis meses de reserva → al seguir el mismo régimen que la violencia de género, las retribuciones íntegras y prestaciones familiares se perciben durante los dos primeros meses.",
+        "parte": 2,
+        "id": "tema-35-q90"
+      },
+      {
+        "enunciado": "El funcionario declarado en situación de suspensión de funciones queda privado, durante el tiempo de permanencia en la misma, de:",
+        "opciones": [
+          "Solo de las retribuciones complementarias, manteniendo las básicas",
+          "Únicamente del derecho a la carrera profesional, no de las funciones",
+          "Del ejercicio de sus funciones y de todos los derechos inherentes a la condición de funcionario",
+          "Solo del derecho a ocupar puestos de responsabilidad o de confianza"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, no es una privación parcial → la suspensión priva al funcionario del ejercicio de sus funciones y de todos los derechos inherentes a su condición mientras dure la situación.",
+        "parte": 2,
+        "id": "tema-35-q91"
+      },
+      {
+        "enunciado": "La situación de suspensión de funciones no puede exceder, en ningún caso, de:",
+        "opciones": [
+          "Tres años",
+          "Cuatro años",
+          "Ocho años",
+          "Seis años"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa los tres o cuatro años, que son plazos de otras situaciones → el límite máximo absoluto de la suspensión de funciones es de seis años.",
+        "parte": 2,
+        "id": "tema-35-q92"
+      },
+      {
+        "enunciado": "La suspensión de funciones determina la pérdida del puesto de trabajo cuando su duración excede de:",
+        "opciones": [
+          "Seis meses",
+          "Tres meses",
+          "Un año",
+          "Dos años"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con los tres meses o el año → el umbral que determina la pérdida del puesto es de seis meses de duración de la suspensión.",
+        "parte": 2,
+        "id": "tema-35-q93"
+      },
+      {
+        "enunciado": "La suspensión firme de funciones se impone en virtud de:",
+        "opciones": [
+          "Simple denuncia administrativa sin resolución",
+          "Sentencia dictada en causa criminal o sanción disciplinaria",
+          "Decisión unilateral del superior jerárquico",
+          "Acuerdo sindical de la Junta de Personal"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés, no basta una denuncia sin resolver ni una decisión unilateral → la suspensión firme exige sentencia en causa criminal o sanción disciplinaria ya firmes.",
+        "parte": 2,
+        "id": "tema-35-q94"
+      },
+      {
+        "enunciado": "Durante el tiempo de cumplimiento de la pena o sanción, el funcionario suspenso firme:",
+        "opciones": [
+          "Puede prestar servicios en cualquier otra Administración Pública distinta a la de origen",
+          "Puede prestar servicios en el sector privado y también en el público sin restricción",
+          "No podrá prestar servicios en ninguna Administración Pública ni en organismos o entidades públicas dependientes o vinculadas a ellas",
+          "Solo tiene vedado el acceso a puestos de mando o de responsabilidad directiva en cualquier Administración"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, no vale cambiar de Administración para seguir trabajando → la prohibición alcanza a todas las Administraciones Públicas y a los organismos y entidades de derecho público dependientes o vinculadas a ellas.",
+        "parte": 2,
+        "id": "tema-35-q95"
+      },
+      {
+        "enunciado": "La suspensión de funciones con carácter provisional puede acordarse:",
+        "opciones": [
+          "Solo tras haberse dictado sentencia condenatoria firme en vía penal",
+          "Únicamente a petición expresa del propio funcionario interesado",
+          "Solo si el funcionario ocupa un puesto de confianza o asesoramiento especial",
+          "Con ocasión de la tramitación de un procedimiento judicial o de un expediente disciplinario"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa exigir sentencia firme, que corresponde a la suspensión firme → la provisional se acuerda precisamente mientras se tramita un procedimiento judicial o un expediente disciplinario, sin que haya recaído resolución definitiva.",
+        "parte": 2,
+        "id": "tema-35-q96"
+      },
+      {
+        "enunciado": "La suspensión provisional acordada como medida cautelar en la tramitación de un expediente disciplinario no podrá exceder de:",
+        "opciones": [
+          "Seis meses, salvo paralización del procedimiento imputable al interesado",
+          "Tres meses, ampliables solo por causas excepcionales tasadas",
+          "Un año en todo caso, sin excepción alguna prevista",
+          "Dieciocho meses, igual que la reserva de puesto por violencia de género"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es un plazo absoluto de tres meses ni de un año → el límite es de seis meses, que solo puede superarse si la paralización del procedimiento es imputable al propio interesado.",
+        "parte": 2,
+        "id": "tema-35-q97"
+      },
+      {
+        "enunciado": "El plazo máximo de seis meses de la suspensión provisional cautelar en expediente disciplinario puede superarse cuando:",
+        "opciones": [
+          "Lo decida discrecionalmente el órgano instructor",
+          "La paralización del procedimiento sea imputable al propio interesado",
+          "El expediente afecte a más de un funcionario",
+          "El puesto de trabajo quede vacante durante la tramitación del expediente"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés, no es una decisión discrecional del instructor → la única excepción prevista es que la paralización del procedimiento sea imputable al propio interesado.",
+        "parte": 2,
+        "id": "tema-35-q98"
+      },
+      {
+        "enunciado": "La suspensión provisional acordada durante la tramitación de un procedimiento judicial se mantiene:",
+        "opciones": [
+          "Por un plazo fijo de seis meses, sin posibilidad alguna de prórroga",
+          "Por el tiempo que dure el procedimiento, con un tope de tres meses",
+          "Por el tiempo de la prisión provisional u otras medidas del juez que impidan desempeñar el puesto",
+          "Hasta que el propio funcionario lo solicite expresamente a la Administración"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa fijar un plazo cerrado de seis meses → en vía judicial, la duración se vincula al tiempo de la prisión provisional u otras medidas que decrete el juez impidiendo el desempeño del puesto.",
+        "parte": 2,
+        "id": "tema-35-q99"
+      },
+      {
+        "enunciado": "Si la suspensión provisional acordada en un procedimiento judicial excediera de seis meses, esto:",
+        "opciones": [
+          "Supone automáticamente la pérdida del puesto de trabajo",
+          "Convierte la suspensión en firme de forma automática",
+          "Obliga a cesar definitivamente al funcionario",
+          "No supone pérdida del puesto de trabajo"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, aquí la regla general de los seis meses no se aplica igual → en la suspensión provisional por procedimiento judicial, superar los seis meses no implica pérdida del puesto, a diferencia de otros supuestos.",
+        "parte": 2,
+        "id": "tema-35-q100"
+      },
+      {
+        "enunciado": "El funcionario suspenso provisional tendrá derecho a percibir, durante la suspensión:",
+        "opciones": [
+          "Las retribuciones básicas y, en su caso, las prestaciones familiares por hijo a cargo",
+          "La totalidad de sus retribuciones, básicas y complementarias",
+          "Ninguna retribución durante todo el tiempo de la suspensión provisional",
+          "Solo los trienios consolidados hasta la fecha de la suspensión"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no cobra la totalidad ni se queda sin nada → tiene derecho a las retribuciones básicas y, en su caso, a las prestaciones familiares por hijo a cargo.",
+        "parte": 2,
+        "id": "tema-35-q101"
+      },
+      {
+        "enunciado": "Cuando la suspensión provisional se eleve a definitiva, el funcionario:",
+        "opciones": [
+          "No tiene que devolver nada de lo percibido durante la suspensión provisional",
+          "Deberá devolver lo percibido durante el tiempo de duración de la suspensión provisional",
+          "Solo devuelve la mitad de lo percibido durante el periodo de suspensión",
+          "Debe devolver el doble de lo percibido como sanción añadida"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no queda exento de devolver ni se le impone una penalización adicional → debe devolver exactamente lo percibido durante la duración de la suspensión provisional.",
+        "parte": 2,
+        "id": "tema-35-q102"
+      },
+      {
+        "enunciado": "Si la suspensión provisional no llegara a convertirse en sanción definitiva, la Administración deberá:",
+        "opciones": [
+          "No restituir nada, pues ya cobró las retribuciones básicas correspondientes",
+          "Restituir únicamente las prestaciones familiares percibidas por hijo a cargo",
+          "Restituir la diferencia entre los haberes realmente percibidos y los que hubiera debido percibir con plenitud de derechos",
+          "Abonar una indemnización a tanto alzado fijada reglamentariamente al efecto"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa pensar que con las básicas ya queda todo saldado → la Administración debe restituir la diferencia entre lo realmente percibido y lo que le hubiera correspondido con plenitud de derechos.",
+        "parte": 2,
+        "id": "tema-35-q103"
+      },
+      {
+        "enunciado": "El tiempo de permanencia en suspensión provisional será de abono para:",
+        "opciones": [
+          "El cómputo de trienios únicamente",
+          "El cálculo de la pensión de jubilación",
+          "La antigüedad en el cuerpo a efectos de ascenso",
+          "El cumplimiento de la suspensión firme"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, no se trata de un efecto sobre trienios ni jubilación → el tiempo en suspensión provisional se abona para el cumplimiento de la suspensión firme que, en su caso, se imponga después.",
+        "parte": 2,
+        "id": "tema-35-q104"
+      },
+      {
+        "enunciado": "Cuando la suspensión de funciones no sea declarada firme, el tiempo de su duración se computará:",
+        "opciones": [
+          "Como de servicio activo, con reincorporación inmediata y reconocimiento de todos los derechos económicos desde la fecha de suspensión",
+          "Como tiempo no trabajado, sin efectos de ningún tipo ni reconocimiento de derechos",
+          "Como una excedencia voluntaria por interés particular, sin derechos económicos reconocidos",
+          "Como un permiso no retribuido concedido por razones estrictamente particulares del interesado"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no queda como tiempo sin efectos ni se reconvierte en excedencia → se computa como servicio activo, con reincorporación inmediata y reconocimiento íntegro de los derechos económicos desde la fecha de la suspensión.",
+        "parte": 2,
+        "id": "tema-35-q105"
+      },
+      {
+        "enunciado": "Si la suspensión no es declarada firme, la Administración deberá acordar:",
+        "opciones": [
+          "La jubilación anticipada del funcionario",
+          "La inmediata reincorporación del funcionario a su puesto",
+          "El traslado forzoso a otra localidad",
+          "La apertura de un nuevo expediente disciplinario"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no procede ni jubilación ni traslado forzoso → lo que corresponde es la inmediata reincorporación del funcionario a su puesto, con todos los derechos reconocidos.",
+        "parte": 2,
+        "id": "tema-35-q106"
+      },
+      {
+        "enunciado": "La diferencia esencial entre la suspensión firme y la provisional es que la firme:",
+        "opciones": [
+          "Dura siempre menos tiempo que la suspensión provisional en todos los casos",
+          "Solo se aplica a los funcionarios interinos, nunca a los funcionarios de carrera",
+          "Se basa en sentencia penal o sanción disciplinaria ya firmes, mientras la provisional es cautelar durante la tramitación",
+          "No tiene límite máximo de duración, a diferencia de la suspensión provisional"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa invertir los límites de duración o el ámbito subjetivo → lo que distingue realmente a la firme es que responde a una resolución ya firme, penal o disciplinaria, frente al carácter cautelar y temporal de la provisional.",
+        "parte": 2,
+        "id": "tema-35-q107"
+      },
+      {
+        "enunciado": "El límite máximo de seis años de duración de la suspensión de funciones se aplica:",
+        "opciones": [
+          "Solo a la suspensión provisional, nunca a la suspensión firme",
+          "Solo cuando el delito cometido sea de corrupción administrativa",
+          "Únicamente a los funcionarios que se encuentren en prácticas",
+          "A la suspensión de funciones en general, sin distinguir expresamente entre firme y provisional"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, no es un límite exclusivo de una sola modalidad → el límite de seis años se establece para la suspensión de funciones en general.",
+        "parte": 2,
+        "id": "tema-35-q108"
+      },
+      {
+        "enunciado": "La regla de que la suspensión superior a seis meses determina la pérdida del puesto admite una excepción expresa en el caso de:",
+        "opciones": [
+          "La suspensión provisional por procedimiento judicial, que aunque exceda de seis meses no supone pérdida del puesto",
+          "La suspensión firme impuesta por una sanción disciplinaria de carácter leve",
+          "La suspensión provisional cautelar acordada en un expediente disciplinario",
+          "Ninguna excepción está prevista en la regulación de la suspensión de funciones"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, la excepción no está en la vía disciplinaria cautelar sino en la judicial → cuando la suspensión provisional deriva de un procedimiento judicial, superar los seis meses no implica perder el puesto.",
+        "parte": 2,
+        "id": "tema-35-q109"
+      },
+      {
+        "enunciado": "Además de las retribuciones básicas, el funcionario suspenso provisional puede tener derecho, en su caso, a:",
+        "opciones": [
+          "El complemento de destino íntegro",
+          "Las prestaciones familiares por hijo a cargo",
+          "El complemento específico íntegro",
+          "Las retribuciones de productividad"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no se mantienen los complementos de destino o específico → junto a las retribuciones básicas, solo se reconocen, en su caso, las prestaciones familiares por hijo a cargo.",
+        "parte": 2,
+        "id": "tema-35-q110"
+      },
+      {
+        "enunciado": "La privación que sufre el funcionario suspenso alcanza, según la norma:",
+        "opciones": [
+          "Solo al ejercicio de las funciones, manteniendo todos los derechos",
+          "Solo a los derechos económicos, manteniendo las funciones",
+          "Al ejercicio de sus funciones y a todos los derechos inherentes a la condición de funcionario",
+          "Solo a los derechos pasivos relacionados con la jubilación futura"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa separar funciones y derechos como si solo se perdiera uno de los dos → la suspensión priva conjuntamente del ejercicio de las funciones y de todos los derechos inherentes a la condición de funcionario.",
+        "parte": 2,
+        "id": "tema-35-q111"
+      },
+      {
+        "enunciado": "Un funcionario en suspensión provisional cautelar por expediente disciplinario provoca dilaciones injustificadas que paralizan el procedimiento. En tal caso, el plazo máximo de seis meses:",
+        "opciones": [
+          "Se mantiene inalterable, pues es un límite absoluto",
+          "Se reduce a tres meses como sanción añadida",
+          "Obliga a archivar el expediente de inmediato",
+          "Puede superarse, al ser la paralización imputable al propio interesado"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, el límite de seis meses no es absoluto en todos los casos → si la paralización del procedimiento es imputable al propio interesado, el plazo puede superarse.",
+        "parte": 2,
+        "id": "tema-35-q112"
+      },
+      {
+        "enunciado": "Un funcionario permanece en suspensión provisional por prisión provisional durante ocho meses y posteriormente es absuelto. En consecuencia:",
+        "opciones": [
+          "No pierde el puesto por tratarse de suspensión provisional judicial, y la Administración debe restituirle la diferencia de haberes y reconocerle los derechos correspondientes",
+          "Pierde el puesto por haber superado los seis meses de duración, sin derecho a percibir nada más desde entonces",
+          "Pasa automáticamente a la situación de excedencia voluntaria por interés particular desde ese mismo momento",
+          "Debe solicitar el reingreso en el plazo máximo de un mes o pasa a la excedencia de oficio por interés particular"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa aplicar aquí la pérdida de puesto por superar los seis meses → en la suspensión provisional judicial no se pierde el puesto aunque se exceda ese plazo, y al no declararse firme, procede restituir la diferencia de haberes y reconocer los derechos.",
+        "parte": 2,
+        "id": "tema-35-q113"
+      },
+      {
+        "enunciado": "A un funcionario se le impone una sanción disciplinaria firme de suspensión de funciones de ocho meses. Esta suspensión:",
+        "opciones": [
+          "No afecta al puesto de trabajo por ser inferior a un año",
+          "Determina la pérdida del puesto de trabajo, al exceder de seis meses",
+          "Se transforma automáticamente en excedencia forzosa",
+          "Queda sin efecto si el funcionario recurre en vía contencioso-administrativa"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés, el límite relevante no es el año sino los seis meses → al exceder de seis meses, la suspensión determina la pérdida del puesto de trabajo.",
+        "parte": 2,
+        "id": "tema-35-q114"
+      },
+      {
+        "enunciado": "A diferencia de un funcionario en excedencia voluntaria, que no tiene restringido el acceso a otro empleo público compatible, el funcionario suspenso firme:",
+        "opciones": [
+          "Puede acceder libremente a cualquier empleo en el sector público durante el cumplimiento de la pena",
+          "Solo tiene restringido el acceso a puestos de nivel superior o de mayor responsabilidad",
+          "No podrá prestar servicios en ninguna Administración Pública ni organismo público dependiente durante el cumplimiento de la pena o sanción",
+          "Puede acceder a empleo público transcurridos tres meses desde el inicio de la suspensión"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, no hay libertad de acceso al empleo público durante la suspensión firme → mientras cumple la pena o sanción, tiene vedado prestar servicios en cualquier Administración Pública o entidad pública dependiente.",
+        "parte": 2,
+        "id": "tema-35-q115"
+      },
+      {
+        "enunciado": "Comparando los límites máximos de duración, la suspensión de funciones (seis años) frente a la excedencia voluntaria por agrupación familiar (quince años) muestra que:",
+        "opciones": [
+          "Ambas situaciones comparten exactamente el mismo límite máximo legal",
+          "La agrupación familiar no tiene límite máximo, a diferencia de la suspensión",
+          "La suspensión no tiene límite máximo, a diferencia de la agrupación familiar",
+          "La suspensión tiene un límite máximo menor que el de la agrupación familiar"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa igualar ambos límites o invertirlos → la suspensión tiene un techo de seis años, claramente inferior a los quince años máximos de la excedencia por agrupación familiar.",
+        "parte": 2,
+        "id": "tema-35-q116"
+      },
+      {
+        "enunciado": "Además de las situaciones reguladas en el TREBEP, la Ley 30/1984, de Medidas para la Reforma de la Función Pública, contempla otras situaciones administrativas como:",
+        "opciones": [
+          "La excedencia forzosa por expectativa de destino y la excedencia voluntaria incentivada",
+          "La jubilación forzosa anticipada y la movilidad geográfica obligatoria",
+          "El servicio en comisión permanente y la reserva de plaza vitalicia",
+          "La suspensión preventiva automática y el cese temporal retribuido"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se trata de figuras de movilidad o jubilación → la Ley 30/1984 menciona específicamente la excedencia forzosa por expectativa de destino y la excedencia voluntaria incentivada.",
+        "parte": 2,
+        "id": "tema-35-q117"
+      },
+      {
+        "enunciado": "La excedencia forzosa por expectativa de destino y la excedencia voluntaria incentivada se recogen como situaciones administrativas adicionales en:",
+        "opciones": [
+          "El Real Decreto Legislativo 5/2015 (TREBEP) exclusivamente",
+          "La Ley 30/1984, de Medidas para la Reforma de la Función Pública",
+          "La Constitución Española de 1978, en su artículo 103",
+          "La Ley Orgánica del Poder Judicial de 1985"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa atribuirlas al propio TREBEP → el tema las sitúa como una mención final procedente de la Ley 30/1984, relativa a las situaciones administrativas.",
+        "parte": 2,
+        "id": "tema-35-q118"
+      },
+      {
+        "enunciado": "La expresión 'excedencia voluntaria incentivada', citada al final del tema junto a la excedencia forzosa por expectativa de destino, procede de:",
+        "opciones": [
+          "Una norma reglamentaria de desarrollo del Estatuto Básico",
+          "Un convenio colectivo sectorial",
+          "La Ley 30/1984",
+          "Una resolución de la Secretaría de Estado de Función Pública"
+        ],
+        "correcta": 2,
+        "explicacion": "Al revés, no es un desarrollo reglamentario ni un convenio → se trata de una situación administrativa prevista en la Ley 30/1984, mencionada como cierre del estudio de las situaciones de los funcionarios.",
+        "parte": 2,
+        "id": "tema-35-q119"
+      },
+      {
+        "enunciado": "Respecto a las situaciones administrativas de los funcionarios, el tema señala que, además de las moduladas por el TREBEP (servicio activo, servicios especiales, excedencia, suspensión, etc.), existen otras situaciones recogidas en:",
+        "opciones": [
+          "El Código Civil, en su regulación general de la capacidad de obrar",
+          "La Ley de Contratos del Sector Público, en su régimen de personal",
+          "El Reglamento de Régimen Disciplinario de las Fuerzas Armadas vigente",
+          "La Ley 30/1984, como la excedencia forzosa por expectativa de destino o la excedencia voluntaria incentivada"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, no hay que buscarlas en normas de contratación o disciplina militar → el tema cierra remitiendo a la Ley 30/1984 como fuente de otras situaciones administrativas adicionales.",
+        "parte": 2,
+        "id": "tema-35-q120"
+      },
+      {
+        "enunciado": "¿Cuál de las siguientes NO es uno de los cuatro requisitos sucesivos exigidos por el art. 62 del RD-Legislativo 5/2015 para adquirir la condición de funcionario de carrera?",
+        "opciones": [
+          "Superación del proceso selectivo correspondiente",
+          "Nombramiento por el órgano competente, publicado en el Diario Oficial correspondiente",
+          "Juramento ante notario de fidelidad al cuerpo o escala de destino",
+          "Toma de posesión dentro del plazo establecido"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa: no existe un 'juramento ante notario'; el tercer requisito real es el acto de acatamiento de la Constitución (y, en su caso, del Estatuto de Autonomía) y del resto del Ordenamiento Jurídico, no un acto notarial. Los 4 requisitos sucesivos son: superación del proceso selectivo, nombramiento publicado en el Diario Oficial, acto de acatamiento, y toma de posesión en plazo.",
+        "nivel": "avanzado",
+        "id": "tema-35-q121"
+      },
+      {
+        "enunciado": "Dentro del procedimiento de adquisición de la condición de funcionario de carrera, el acto de acatamiento que debe prestarse como tercer requisito se refiere a:",
+        "opciones": [
+          "Exclusivamente a la Constitución Española, sin mencionar ningún Estatuto de Autonomía ni el resto del Ordenamiento Jurídico",
+          "La Constitución Española y, en su caso, el Estatuto de Autonomía correspondiente, así como el resto del Ordenamiento Jurídico",
+          "Únicamente a las normas internas y reglamento de régimen interior del cuerpo al que se accede",
+          "Exclusivamente al Estatuto Básico del Empleado Público y sus normas de desarrollo"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo: el acatamiento no se limita a la Constitución en solitario (opción A), ni a normas internas del cuerpo (C) ni al Estatuto Básico en exclusiva (D); el acto de acatamiento comprende la Constitución, en su caso el Estatuto de Autonomía, y el resto del Ordenamiento Jurídico, y se presta tras el nombramiento y antes de la toma de posesión en plazo.",
+        "nivel": "avanzado",
+        "id": "tema-35-q122"
+      },
+      {
+        "enunciado": "Un funcionario presenta por escrito su renuncia a la condición de funcionario de carrera. ¿En qué supuesto la Administración NO podría aceptarla?",
+        "opciones": [
+          "Cuando el funcionario se encuentre en situación de excedencia voluntaria por interés particular",
+          "Cuando se le haya incoado expediente disciplinario o exista auto de procesamiento o de apertura de juicio oral",
+          "Cuando al funcionario le falten menos de 2 años para alcanzar la edad de jubilación forzosa",
+          "Cuando el funcionario esté desempeñando un puesto en comisión de servicios"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo: estar en excedencia voluntaria, en comisión de servicios o cerca de la jubilación forzosa no impide renunciar; lo que impide aceptar la renuncia es tener abierto expediente disciplinario o existir auto de procesamiento o de apertura de juicio oral. Además, la renuncia aceptada no inhabilita para un futuro reingreso.",
+        "nivel": "avanzado",
+        "id": "tema-35-q123"
+      },
+      {
+        "enunciado": "Un funcionario pierde la nacionalidad española. Respecto a su condición de funcionario de carrera, señale lo correcto:",
+        "opciones": [
+          "Pierde la condición de funcionario en todo caso, sin ninguna excepción posible",
+          "Pierde la condición de funcionario, salvo que adquiera simultáneamente la nacionalidad de otro Estado miembro de la Unión Europea",
+          "Conserva la condición de funcionario siempre que mantenga su residencia habitual en España",
+          "Pierde la condición únicamente si la pérdida de la nacionalidad fue voluntaria y no sobrevenida"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés: no se pierde 'en todo caso' (A); la ley prevé expresamente la excepción de que el funcionario adquiera simultáneamente la nacionalidad de un Estado miembro de la UE, supuesto en el que no se pierde la condición. Además, esta es una de las causas de pérdida susceptibles de rehabilitación posterior.",
+        "nivel": "avanzado",
+        "id": "tema-35-q124"
+      },
+      {
+        "enunciado": "Respecto a la jubilación forzosa de los funcionarios de carrera, señale la afirmación correcta:",
+        "opciones": [
+          "Se declara de oficio al cumplir los 65 años, pudiendo prolongarse el servicio activo hasta los 70 años mediante resolución motivada",
+          "Se declara de oficio al cumplir los 67 años, sin posibilidad alguna de prolongación",
+          "Solo puede producirse a petición expresa del interesado, nunca de oficio por la Administración",
+          "Se declara de oficio a los 65 años, con posibilidad de prolongación hasta los 75 años"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con la edad límite: no son 67 años (B) ni la prolongación llega a los 75 (D); la jubilación forzosa opera de oficio a los 65 años, pudiendo prolongarse el servicio activo, mediante resolución motivada, hasta un máximo de 70 años.",
+        "nivel": "avanzado",
+        "id": "tema-35-q125"
+      },
+      {
+        "enunciado": "¿Cuál de las siguientes causas de jubilación exige acreditar la incapacidad para las funciones del propio cuerpo o escala, o el reconocimiento de una pensión de incapacidad permanente absoluta o total?",
+        "opciones": [
+          "La jubilación voluntaria",
+          "La jubilación forzosa por cumplimiento de edad",
+          "La jubilación por incapacidad permanente",
+          "La jubilación parcial anticipada"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa: la voluntaria depende de requisitos de Seguridad Social (no de incapacidad) y la forzosa se vincula a la edad (65, prolongable a 70); la modalidad que exige incapacidad para las funciones del cuerpo/escala o reconocimiento de pensión de incapacidad permanente absoluta o total es la jubilación por incapacidad.",
+        "nivel": "avanzado",
+        "id": "tema-35-q126"
+      },
+      {
+        "enunciado": "La sanción disciplinaria de separación del servicio produce la pérdida de la condición de funcionario de carrera:",
+        "opciones": [
+          "Desde el momento en que se notifica al interesado la propuesta de resolución del expediente",
+          "Únicamente cuando dicha sanción adquiere firmeza",
+          "Desde el mismo momento en que se incoa el expediente disciplinario correspondiente",
+          "Transcurridos 6 meses desde su imposición, aunque la sanción no sea firme"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés: no basta la mera propuesta de resolución ni la incoación del expediente (eso solo condiciona la aceptación de una renuncia); la pérdida de la condición exige que la sanción de separación del servicio sea firme.",
+        "nivel": "avanzado",
+        "id": "tema-35-q127"
+      },
+      {
+        "enunciado": "Un funcionario es condenado a una pena de inhabilitación especial firme. ¿Qué efecto produce sobre su condición de funcionario?",
+        "opciones": [
+          "Ninguno, ya que la inhabilitación especial nunca afecta a la condición de funcionario",
+          "Pierde la condición de funcionario para todos los empleos y cargos públicos, exactamente igual que en la inhabilitación absoluta",
+          "Pierde la condición de funcionario solo respecto de los empleos o cargos concretamente especificados en la sentencia",
+          "Pasa automáticamente a la situación de suspensión firme en lugar de perder la condición de funcionario"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, no equivale a la inhabilitación absoluta (B): esta afecta a todos los empleos y cargos, mientras que la especial solo priva de los empleos o cargos concretamente especificados en la sentencia condenatoria; en ambos casos, si es firme, hay pérdida de la condición, no suspensión.",
+        "nivel": "avanzado",
+        "id": "tema-35-q128"
+      },
+      {
+        "enunciado": "La rehabilitación de la condición de funcionario, una vez perdida, resulta posible -con silencio administrativo negativo en algún caso- respecto de:",
+        "opciones": [
+          "La separación del servicio por sanción disciplinaria firme, de forma automática en todo caso",
+          "La pérdida de la nacionalidad, la jubilación por incapacidad y, excepcionalmente, la condena a pena de inhabilitación",
+          "La renuncia expresa aceptada por la Administración, siempre que hayan transcurrido 2 años",
+          "La jubilación forzosa por cumplimiento de la edad ordinaria de 65 años, sin mediar incapacidad"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: la separación del servicio NO tiene rehabilitación automática (A es falsa); la renuncia no genera rehabilitación porque ya de por sí no inhabilita para el reingreso, y la jubilación forzosa por edad no es causa rehabilitable. Las vías previstas son pérdida de nacionalidad, jubilación por incapacidad (desaparecida la causa) y, excepcionalmente, condena a inhabilitación.",
+        "nivel": "avanzado",
+        "id": "tema-35-q129"
+      },
+      {
+        "enunciado": "¿Cuál de las siguientes NO es una de las situaciones administrativas básicas reguladas en los arts. 85 a 92 del RD-Legislativo 5/2015?",
+        "opciones": [
+          "Servicio activo",
+          "Servicios especiales",
+          "Comisión de servicios",
+          "La excedencia funcionarial"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo: 'comisión de servicios' no figura entre las situaciones administrativas de estos artículos; las situaciones son servicio activo, servicios especiales, servicio en otras Administraciones Públicas, excedencia y suspensión de funciones, además de otras que puedan prever las leyes de función pública.",
+        "nivel": "avanzado",
+        "id": "tema-35-q130"
+      },
+      {
+        "enunciado": "El 'servicio activo pendiente de asignación de destino' (SAPAD), propio del ámbito militar, constituye un ejemplo de:",
+        "opciones": [
+          "Una modalidad más de excedencia voluntaria por interés particular, sujeta a las necesidades del servicio",
+          "Una situación administrativa adicional prevista por las leyes de Función Pública, distinta de las 5 situaciones básicas",
+          "Una variante particular de la suspensión provisional de funciones acordada durante un expediente disciplinario",
+          "Una forma específica de servicios especiales reservada exclusivamente al personal militar en misión"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: no es excedencia, suspensión ni servicios especiales; el SAPAD es un ejemplo de 'otras situaciones' que las leyes de Función Pública pueden regular por razones organizativas, de reestructuración o de exceso de personal, al margen de las 5 situaciones administrativas básicas.",
+        "nivel": "avanzado",
+        "id": "tema-35-q131"
+      },
+      {
+        "enunciado": "Un funcionario de carrera transferido a una comunidad autónoma, una vez integrado plenamente en su organización de Función Pública, ¿en qué situación administrativa se encuentra respecto de esa comunidad autónoma?",
+        "opciones": [
+          "En situación de servicio activo en la Función Pública de la comunidad autónoma en la que se integra",
+          "En situación de servicios especiales, por tratarse de una Administración distinta de la de origen",
+          "En situación de excedencia voluntaria por agrupación familiar mientras dure el destino",
+          "En situación de servicio en otras Administraciones Públicas respecto de esa misma comunidad autónoma"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: una vez integrado plenamente, no sigue en \"servicio en otras Administraciones Públicas\" respecto de la CA de destino, ni en servicios especiales ni en excedencia → se halla en situación de servicio activo en la Función Pública de la comunidad autónoma en la que se integra, respetándose su Grupo o Subgrupo y sus derechos económicos.",
+        "nivel": "avanzado",
+        "id": "tema-35-q132"
+      },
+      {
+        "enunciado": "Un funcionario de carrera es nombrado alto cargo y pasa a la situación de servicios especiales. Durante dicha situación:",
+        "opciones": [
+          "Sigue percibiendo las retribuciones propias de funcionario de carrera, no las del cargo que desempeña",
+          "No percibe retribución alguna hasta el momento de su reingreso al servicio activo",
+          "Percibe las retribuciones del puesto o cargo que desempeña, conservando el derecho a los trienios ya reconocidos",
+          "Pierde definitivamente el derecho a los trienios reconocidos durante toda la situación de servicios especiales"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo: no cobra las retribuciones de funcionario de carrera (A) ni se queda sin retribución (B); en servicios especiales se perciben las retribuciones del puesto o cargo desempeñado, pero se conserva el derecho a los trienios ya reconocidos, y el tiempo computa para ascensos, trienios y promoción interna.",
+        "nivel": "avanzado",
+        "id": "tema-35-q133"
+      },
+      {
+        "enunciado": "El funcionario que reingresa al servicio activo tras haber estado en situación de servicios especiales tiene derecho a hacerlo:",
+        "opciones": [
+          "En cualquier localidad del territorio nacional, sin garantía sobre las retribuciones a percibir",
+          "En la misma localidad en que prestaba servicios, con las retribuciones de la categoría, nivel o escalón consolidados",
+          "Únicamente si supera de nuevo el correspondiente proceso selectivo de acceso",
+          "Solo en la localidad donde ejerció el cargo que motivó el pase a servicios especiales"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: no es en cualquier localidad sin garantías (A), ni exige nuevo proceso selectivo (C), ni se vincula a la localidad del cargo desempeñado (D); el reingreso se garantiza en la misma localidad en que prestaba servicios, con las retribuciones de la categoría, nivel o escalón consolidados.",
+        "nivel": "avanzado",
+        "id": "tema-35-q134"
+      },
+      {
+        "enunciado": "Para que una misión en organismos internacionales, gobiernos o entidades extranjeras, o de cooperación internacional, dé lugar a la situación de servicios especiales, dicha misión debe tener una duración:",
+        "opciones": [
+          "Superior a 3 meses",
+          "Superior a 6 meses",
+          "Superior a 1 año",
+          "No se exige ninguna duración mínima para pasar a servicios especiales"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo: no son 3 meses ni 1 año, ni tampoco se prescinde de todo plazo (D); el texto exige que la misión tenga una duración superior a 6 meses para que proceda el pase a la situación de servicios especiales.",
+        "nivel": "avanzado",
+        "id": "tema-35-q135"
+      },
+      {
+        "enunciado": "Un funcionario de la Administración General del Estado es transferido a una Comunidad Autónoma por transferencia de competencias. Dicho funcionario:",
+        "opciones": [
+          "Pasa a la situación de excedencia voluntaria en su Administración de origen mientras dure el destino",
+          "Se integra en situación de servicio activo en la Administración de destino, conservando su condición de funcionario de origen",
+          "Pierde su condición de funcionario de origen y adquiere una condición nueva desde el inicio",
+          "Pasa a la situación de servicios especiales mientras dure su destino en la Comunidad Autónoma"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés: no es excedencia (A), ni servicios especiales (D), ni pérdida de la condición de origen (C); el funcionario transferido se integra en servicio activo en la Administración de destino -respetando Grupo/Subgrupo y derechos económicos- y conserva su condición de origen y el derecho a participar en convocatorias de esta.",
+        "nivel": "avanzado",
+        "id": "tema-35-q136"
+      },
+      {
+        "enunciado": "El tiempo de servicios prestado por un funcionario transferido en su Administración de destino, a efectos de su cuerpo o escala de origen:",
+        "opciones": [
+          "No computa a ningún efecto en la Administración de origen",
+          "Computa como servicio activo en el cuerpo o escala de origen",
+          "Computa únicamente a efectos de trienios, pero no de ascensos ni promoción interna",
+          "Solo computa si el funcionario regresa a su Administración de origen antes de 2 años"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: no es 'no computa' (A), ni se limita a trienios (C), ni depende de un plazo de regreso de 2 años (D); dicho tiempo computa como servicio activo en el cuerpo o escala de origen, reconociéndose al reingresar el progreso en la carrera conforme a los convenios de la Conferencia Sectorial.",
+        "nivel": "avanzado",
+        "id": "tema-35-q137"
+      },
+      {
+        "enunciado": "Para que proceda la excedencia voluntaria por interés particular, entre los requisitos exigidos se encuentra:",
+        "opciones": [
+          "Haber prestado servicios efectivos durante los 5 años inmediatamente anteriores y acreditar un mínimo de 2 años de permanencia en la última situación administrativa",
+          "Haber disfrutado previamente de una excedencia por cuidado de familiares durante al menos 1 año completo",
+          "Contar con un mínimo de 15 años de antigüedad total en el cuerpo o escala de pertenencia del funcionario",
+          "Obtener autorización expresa y previa del Ministerio de Hacienda y Función Pública para su concesión"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: no se exige haber disfrutado antes de excedencia por cuidado de familiares (B), ni 15 años de antigüedad (C), ni autorización de Hacienda (D); los requisitos son 5 años de servicios efectivos previos y un mínimo de 2 años de permanencia en la última situación, además de estar subordinada a las necesidades del servicio y no proceder si hay expediente disciplinario en curso.",
+        "nivel": "avanzado",
+        "id": "tema-35-q138"
+      },
+      {
+        "enunciado": "Si un funcionario que debe reincorporarse al servicio activo no solicita el reingreso dentro del plazo establecido, la consecuencia prevista es:",
+        "opciones": [
+          "Se le declara automáticamente en situación de jubilación forzosa, con pérdida de su condición de funcionario",
+          "La Administración declara de oficio la excedencia voluntaria por interés particular si no se solicita el reingreso en el plazo de 1 mes",
+          "Se le incoa de forma automática un expediente disciplinario por abandono del puesto de trabajo",
+          "Pasa automáticamente a la situación de suspensión provisional de funciones, con pérdida de retribuciones"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: no implica jubilación (A), ni expediente disciplinario automático (C), ni suspensión provisional (D); si no se solicita el reingreso en el plazo de 1 mes, la Administración declara de oficio la excedencia voluntaria por interés particular, que no conlleva retribuciones ni cómputo de tiempo.",
+        "nivel": "avanzado",
+        "id": "tema-35-q139"
+      },
+      {
+        "enunciado": "De las cinco modalidades de excedencia previstas en el art. 89, ¿cuál es la única que exige haber prestado un periodo mínimo de servicios previos para poder solicitarla?",
+        "opciones": [
+          "La excedencia voluntaria por interés particular, que exige cinco años de servicios previos",
+          "La excedencia voluntaria por agrupación familiar, que exige cinco años de servicios previos",
+          "La excedencia por cuidado de familiares, que exige cinco años de servicios previos",
+          "La excedencia por violencia de género o violencia terrorista, que exige cinco años de servicios previos"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: agrupación familiar, cuidado de familiares y violencia de género/terrorista se conceden SIN exigir tiempo mínimo de servicios previos → la única modalidad que exige un periodo mínimo (cinco años inmediatamente anteriores) es la excedencia voluntaria por interés particular.",
+        "nivel": "avanzado",
+        "id": "tema-35-q140"
+      },
+      {
+        "enunciado": "En la excedencia por cuidado de familiares (máximo 3 años por sujeto causante), la reserva del puesto de trabajo exacto que venía desempeñando el funcionario se mantiene durante:",
+        "opciones": [
+          "Todo el periodo de excedencia, es decir, hasta un máximo de 3 años",
+          "Los 2 primeros años; transcurridos estos, la reserva pasa a ser de un puesto en la misma localidad",
+          "Los 6 primeros meses, igual que en la excedencia por violencia de género",
+          "No existe reserva de puesto de trabajo en esta modalidad de excedencia"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: no se mantiene durante los 3 años completos (A), ni es de 6 meses -eso corresponde a la excedencia por violencia de género (C)-, ni carece de reserva (D); durante los 2 primeros años hay reserva del puesto exacto, y a partir del tercer año la reserva pasa a ser solo de un puesto en la misma localidad.",
+        "nivel": "avanzado",
+        "id": "tema-35-q141"
+      },
+      {
+        "enunciado": "Durante el disfrute de la excedencia por cuidado de familiares, a diferencia de lo que ocurre en la excedencia voluntaria por interés particular, el tiempo transcurrido:",
+        "opciones": [
+          "No computa a ningún efecto, exactamente igual que en la excedencia por interés particular",
+          "Computa a efectos de trienios, carrera profesional y Seguridad Social",
+          "Solo computa a efectos de Seguridad Social, pero no de trienios ni de carrera profesional",
+          "Computa únicamente durante los 2 primeros años en que existe reserva del puesto exacto"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo: no equivale a la de interés particular, que no computa (A es falsa); en la excedencia por cuidado de familiares el tiempo sí computa a efectos de trienios, carrera y Seguridad Social, sin que dicho cómputo se limite a los 2 primeros años (D) ni se restrinja solo a Seguridad Social (C).",
+        "nivel": "avanzado",
+        "id": "tema-35-q142"
+      },
+      {
+        "enunciado": "En la excedencia por violencia de género, la reserva del puesto de trabajo es de 6 meses, prorrogables hasta 18 meses. Las retribuciones íntegras, por su parte, se perciben durante:",
+        "opciones": [
+          "Todo el periodo de reserva del puesto, es decir, hasta los 18 meses si se prorroga",
+          "Los 2 primeros meses, con independencia de la duración de la reserva del puesto",
+          "Los 6 primeros meses, coincidiendo exactamente con el periodo inicial de reserva",
+          "No se percibe retribución alguna durante ningún momento de esta excedencia"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés: las retribuciones íntegras no se extienden a todo el periodo de reserva (A) ni coinciden con los 6 meses iniciales de reserva (C); se perciben únicamente durante los 2 primeros meses, mientras que la reserva de puesto se mantiene 6 meses, prorrogable hasta 18.",
+        "nivel": "avanzado",
+        "id": "tema-35-q143"
+      },
+      {
+        "enunciado": "La excedencia por actos de violencia terrorista se concede en las mismas condiciones que la excedencia por violencia de género, y además se extiende a:",
+        "opciones": [
+          "Cualquier funcionario que la solicite, sin necesidad de acreditar circunstancia alguna",
+          "Las víctimas de terrorismo que hayan sufrido daños físicos o psíquicos, o que se encuentren amenazadas",
+          "Únicamente a los familiares de primer grado de víctimas mortales de atentados terroristas",
+          "Solo a los funcionarios destinados en Cuerpos y Fuerzas de Seguridad del Estado"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: no basta solicitarla sin acreditar nada (A), ni se limita a familiares de primer grado de víctimas mortales (C) ni a personal de Cuerpos y Fuerzas de Seguridad (D); se extiende a las víctimas de terrorismo con daños físicos o psíquicos, o amenazadas, en las mismas condiciones que la excedencia por violencia de género.",
+        "nivel": "avanzado",
+        "id": "tema-35-q144"
+      },
+      {
+        "enunciado": "Respecto a las diferencias entre la suspensión firme y la suspensión provisional de funciones por expediente disciplinario, señale la afirmación correcta:",
+        "opciones": [
+          "En ambas modalidades se pierde el puesto de trabajo si se supera un determinado plazo, y en ambas se perciben íntegras la totalidad de las retribuciones durante toda su vigencia",
+          "La firme dura un máximo de 6 años y pierde el puesto si excede de 6 meses, sin retribución; la provisional dura máximo 6 meses, no pierde el puesto, y da retribuciones básicas y prestaciones familiares",
+          "La suspensión provisional conlleva siempre la pérdida definitiva del puesto de trabajo del funcionario, exactamente igual que ocurre en la suspensión firme",
+          "La suspensión firme permite al funcionario seguir prestando servicios en el sector público en un puesto distinto mientras dure su vigencia"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: no es cierto que ambas pierdan el puesto cobrando todo (A), ni que la provisional pierda siempre el puesto (C), ni que la firme permita trabajar en el sector público, pues lo prohíbe expresamente (D); la firme dura máximo 6 años y pierde el puesto superados los 6 meses sin cobrar nada, mientras que la provisional por expediente disciplinario dura máximo 6 meses, no implica pérdida del puesto aunque se supere ese plazo, y da derecho a retribuciones básicas y prestaciones familiares.",
+        "nivel": "avanzado",
+        "id": "tema-35-q145"
+      },
+      {
+        "id": "tema-35-q146",
+        "enunciado": "¿Cuál de los siguientes es el primer requisito sucesivo para adquirir la condición de funcionario de carrera, conforme al art. 62 del RD-L 5/2015?",
+        "opciones": [
+          "La superación del proceso selectivo correspondiente",
+          "El nombramiento por el órgano competente del cuerpo o escala",
+          "El acto de acatamiento de la Constitución y del resto del Ordenamiento Jurídico",
+          "La toma de posesión dentro del plazo establecido reglamentariamente"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: los 4 requisitos son sucesivos y es fácil desordenarlos → el primero es la superación del proceso selectivo, seguido del nombramiento, el acatamiento y la toma de posesión → art. 62 RD-L 5/2015 (TREBEP).",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-35-q147",
+        "enunciado": "Respecto a los requisitos para adquirir la condición de funcionario de carrera, señale la afirmación INCORRECTA:",
+        "opciones": [
+          "El nombramiento debe ser publicado en el Diario Oficial correspondiente",
+          "El acto de acatamiento se refiere a la Constitución y, en su caso, al Estatuto de Autonomía",
+          "La toma de posesión puede realizarse en cualquier momento posterior al nombramiento, sin sujeción a plazo alguno",
+          "La superación del proceso selectivo es el primer requisito sucesivo exigido por la norma"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa: parece razonable pensar que no hay plazo, pero la toma de posesión debe producirse dentro del plazo establecido, no en cualquier momento → los otros tres enunciados son correctos conforme al art. 62 RD-L 5/2015.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-35-q148",
+        "enunciado": "Un aspirante ha superado el proceso selectivo y ha sido nombrado funcionario, publicándose su nombramiento en el Diario Oficial. ¿Qué le falta todavía para adquirir plenamente la condición de funcionario de carrera?",
+        "opciones": [
+          "Nada, ya ha adquirido plenamente la condición de funcionario de carrera",
+          "Acatar la Constitución y el resto del Ordenamiento Jurídico, y tomar posesión dentro del plazo establecido",
+          "Únicamente superar un periodo de prácticas adicional en su puesto de destino",
+          "Obtener la aprobación expresa del Consejo de Ministros antes de tomar posesión del puesto"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: tras el nombramiento aún faltan dos requisitos → debe acatar la Constitución (y el Estatuto de Autonomía si procede) y el resto del Ordenamiento Jurídico, y tomar posesión dentro de plazo → son los 4 requisitos sucesivos del art. 62 RD-L 5/2015.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-35-q149",
+        "enunciado": "En relación con la renuncia a la condición de funcionario de carrera, es cierto que:",
+        "opciones": [
+          "Inhabilita de forma permanente al funcionario para reingresar en la Administración",
+          "Debe formularse por escrito y ser aceptada expresamente, salvo que exista expediente disciplinario o auto de procesamiento",
+          "Puede formularse verbalmente ante el superior jerárquico inmediato, sin necesidad de constancia escrita",
+          "Produce sus efectos de forma automática sin necesidad de aceptación por la Administración"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: pensar que la renuncia inhabilita para volver a la función pública → al revés, no inhabilita para reingresar; debe ser por escrito y aceptada expresamente, salvo expediente disciplinario o auto de procesamiento/apertura de juicio oral → arts. 63-68 TREBEP.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-35-q150",
+        "enunciado": "La pérdida de la nacionalidad española determina la pérdida de la condición de funcionario de carrera, salvo que:",
+        "opciones": [
+          "El funcionario adquiera simultáneamente la nacionalidad de otro Estado miembro de la Unión Europea",
+          "El funcionario lleve más de diez años de servicios efectivos prestados",
+          "El funcionario obtenga un informe favorable de su unidad de personal",
+          "El funcionario se encuentre en situación de servicios especiales en ese momento"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: parece que la antigüedad o la situación administrativa pudieran salvar la pérdida → la única excepción prevista es la adquisición simultánea de la nacionalidad de un Estado miembro de la UE, no los años de servicio ni la situación administrativa.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-35-q151",
+        "enunciado": "Sobre la jubilación como causa de pérdida de la condición de funcionario, señale la opción correcta:",
+        "opciones": [
+          "La jubilación forzosa se produce de oficio al cumplir los 65 años, pudiendo prolongarse hasta los 70 mediante resolución motivada",
+          "La jubilación forzosa se produce siempre a los 70 años de edad, sin ninguna excepción posible",
+          "La jubilación voluntaria no exige requisito alguno de cotización a la Seguridad Social",
+          "La jubilación por incapacidad permanente solo opera si dicha incapacidad es de carácter parcial"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: confundir la edad ordinaria con la máxima de prolongación → la jubilación forzosa opera de oficio a los 65 años, con posible prolongación hasta los 70 mediante resolución motivada; la voluntaria sí exige requisitos de Seguridad Social.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-35-q152",
+        "enunciado": "¿Qué diferencia existe entre la inhabilitación absoluta y la inhabilitación especial como causas de pérdida de la condición de funcionario?",
+        "opciones": [
+          "No existe ninguna diferencia, ambas producen exactamente los mismos efectos jurídicos",
+          "La absoluta afecta a todos los empleos y cargos públicos, mientras que la especial solo a los especificados en la sentencia",
+          "La especial afecta a todos los empleos y cargos, mientras que la absoluta solo a los especificados en la sentencia",
+          "La absoluta solo resulta aplicable a los funcionarios que se hallen en servicios especiales"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: invertir los efectos de cada tipo de inhabilitación → la pena de inhabilitación absoluta firme afecta a todos los empleos y cargos públicos, y la especial firme solo a los que se especifiquen en la sentencia.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-35-q153",
+        "enunciado": "La rehabilitación de la condición de funcionario tras su pérdida resulta posible, entre otros supuestos, en caso de:",
+        "opciones": [
+          "Pérdida de nacionalidad y jubilación por incapacidad permanente, y excepcionalmente en condena a inhabilitación",
+          "Separación del servicio por sanción disciplinaria firme, en todo caso y sin excepción alguna",
+          "Renuncia voluntaria del funcionario, sin ningún tipo de limitación temporal ni procedimental",
+          "Inhabilitación absoluta, de forma automática al cumplirse íntegramente la pena impuesta"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: creer que la rehabilitación cabe tras cualquier causa de pérdida → solo procede tras pérdida de nacionalidad o jubilación por incapacidad, y excepcionalmente también en caso de condena a inhabilitación, operando el silencio negativo.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-35-q154",
+        "enunciado": "¿En qué situación administrativa se encuentran los funcionarios que prestan servicios en su condición de tales sin que les corresponda otra situación diferente?",
+        "opciones": [
+          "En la situación de servicio activo",
+          "En la situación de servicios especiales",
+          "En la situación de excedencia voluntaria",
+          "En la situación de servicio en otras Administraciones Públicas"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: pensar que cualquier prestación de servicios encaja en situaciones especiales → la situación por defecto, cuando no corresponde otra, es el servicio activo, regulado junto al resto de situaciones en los arts. 85-92 TREBEP.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-35-q155",
+        "enunciado": "¿Cuál de las siguientes NO es una de las situaciones administrativas básicas reguladas en los arts. 85-92 del TREBEP?",
+        "opciones": [
+          "El servicio activo, propio de quien presta servicios sin otra situación específica",
+          "Los servicios especiales, aplicables a los altos cargos y supuestos asimilados",
+          "El permiso retribuido de larga duración concedido por razones de salud o personales",
+          "La suspensión de funciones, derivada de sanción disciplinaria o sentencia penal"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa: un permiso, aunque de larga duración, no es una situación administrativa sino un derecho dentro del servicio activo → las situaciones básicas son servicio activo, servicios especiales, servicio en otras AP, excedencia y suspensión de funciones.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-35-q156",
+        "enunciado": "¿Se encuentra en situación de servicios especiales el funcionario que es nombrado miembro del Gobierno de la Nación o de un gobierno autonómico?",
+        "opciones": [
+          "Sí, pasa automáticamente a la situación de servicios especiales",
+          "No, pasa a la situación de excedencia voluntaria por interés particular",
+          "No, pasa a la situación de servicio en otras Administraciones Públicas",
+          "Sí, pero únicamente si renuncia previamente a su puesto de funcionario"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: pensar que un alto cargo exige renunciar o pasar a excedencia → los miembros del Gobierno y de gobiernos autonómicos quedan en servicios especiales, sin renuncia previa, conservando su plaza de origen.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-35-q157",
+        "enunciado": "Los funcionarios en situación de servicios especiales tienen derecho a:",
+        "opciones": [
+          "Percibir las retribuciones del puesto o cargo que desempeñan, conservar trienios y que el tiempo compute para ascensos",
+          "Percibir únicamente las retribuciones básicas correspondientes a su puesto de origen",
+          "No computar el tiempo servido en dicha situación a ningún efecto administrativo",
+          "Perder el derecho a reingresar en la misma localidad en la que prestaban servicio"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: confundir con la suspensión, donde se reducen o pierden retribuciones → en servicios especiales se perciben las del puesto desempeñado, se conservan trienios, el tiempo computa para la promoción y existe derecho a reingreso en la misma localidad.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-35-q158",
+        "enunciado": "Un funcionario es destinado en misión de cooperación internacional durante 8 meses. ¿En qué situación administrativa queda respecto de su Administración de origen?",
+        "opciones": [
+          "En servicios especiales, por tratarse de una misión en el extranjero de duración superior a 6 meses",
+          "En servicio en otras Administraciones Públicas, al tratarse de una misión fuera de España",
+          "En excedencia voluntaria por interés particular, al no desempeñar puesto en su cuerpo de origen",
+          "En servicio activo, ya que no cambia materialmente de puesto de trabajo"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: pensar que al no cambiar de Administración sigue en servicio activo → las misiones en el extranjero de cooperación internacional de duración superior a 6 meses dan lugar a servicios especiales, igual que la adscripción a organismos internacionales.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-35-q159",
+        "enunciado": "¿Cuál de los siguientes supuestos NO determina la situación de servicios especiales?",
+        "opciones": [
+          "Ser Diputado o Senador de las Cortes Generales con retribución periódica",
+          "Ser miembro del Consejo General del Poder Judicial durante su mandato",
+          "Pasar a prestar servicios en otra Administración Pública por transferencia de competencias",
+          "Ser personal eventual de confianza o de asesoramiento especial"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa: parece una situación similar por implicar cambio de destino → el destino en otra Administración por transferencia de competencias constituye servicio en otras Administraciones Públicas, no servicios especiales, que sí incluye a Diputados/Senadores, miembros del CGPJ y personal eventual.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-35-q160",
+        "enunciado": "El funcionario que pasa a prestar servicios en otra Administración Pública distinta de la de origen, por transferencia de competencias, se encuentra respecto de esta última Administración en situación de:",
+        "opciones": [
+          "Servicio activo",
+          "Servicios especiales",
+          "Excedencia por cuidado de familiares",
+          "Suspensión provisional de funciones"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: pensar que al cambiar de Administración deja de estar en activo → respecto de la Administración de destino se considera en servicio activo, rigiéndose por su legislación, aunque conserva su condición de origen.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-35-q161",
+        "enunciado": "En la situación de servicio en otras Administraciones Públicas, el funcionario:",
+        "opciones": [
+          "Pierde de forma definitiva su condición de funcionario de la Administración de origen",
+          "Conserva su condición de funcionario de origen y el derecho a participar en convocatorias de esa Administración",
+          "No puede computar el tiempo prestado a ningún efecto en su cuerpo de origen",
+          "Pasa automáticamente a excedencia voluntaria en su Administración de origen"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: creer que se pierde el vínculo con la Administración de origen → se conserva la condición de funcionario de origen, el derecho a participar en convocatorias de ésta, y el tiempo computa como servicio activo en el cuerpo de origen.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-35-q162",
+        "enunciado": "Para solicitar la excedencia voluntaria por interés particular se exige, entre otros requisitos:",
+        "opciones": [
+          "Haber prestado servicios efectivos en cualquier Administración durante al menos los 5 años inmediatamente anteriores",
+          "No haber prestado nunca con anterioridad servicios en la función pública",
+          "Encontrarse en situación de servicios especiales en el momento de formular la solicitud",
+          "Tener reconocida una incapacidad permanente de carácter parcial para el servicio"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: confundir con la excedencia por agrupación familiar, que no exige tiempo previo → la excedencia voluntaria por interés particular exige 5 años de servicios previos, con un mínimo de permanencia de 2 años en la situación.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-35-q163",
+        "enunciado": "¿Cuándo procede declarar de oficio la excedencia voluntaria por interés particular?",
+        "opciones": [
+          "Cuando, finalizada la causa que determinó el pase a una situación distinta de servicio activo, se incumpla la obligación de solicitar el reingreso en el plazo reglamentario de un mes",
+          "Cuando el funcionario cumpla cinco años continuados en la misma excedencia sin haberla solicitado expresamente",
+          "Cuando la Administración detecte que el funcionario ha superado un nuevo proceso selectivo en otra Administración Pública",
+          "Cuando el órgano competente lo considere conveniente para la organización del servicio, sin necesidad de causa adicional"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no es una decisión discrecional de la Administración ni depende de superar otro proceso selectivo → procede declararla de oficio cuando, finalizada la causa que motivó el paso a una situación distinta de servicio activo, se incumple la obligación de solicitar el reingreso dentro del plazo reglamentario de un mes.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-35-q164",
+        "enunciado": "¿Existe reserva del puesto de trabajo durante la excedencia voluntaria por agrupación familiar?",
+        "opciones": [
+          "No, al igual que en la excedencia voluntaria por interés particular, no hay reserva del puesto de trabajo",
+          "Sí, se reserva el puesto concreto durante los dos primeros años, igual que en la excedencia por cuidado de familiares",
+          "Sí, pero solo durante los seis primeros meses, igual que en la excedencia por violencia de género",
+          "Sí, se reserva el puesto durante toda la duración máxima de la excedencia, que es de quince años"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no hay que confundirla con la excedencia por cuidado de familiares (que sí reserva el puesto) ni con la de violencia de género (reserva de 6 meses prorrogable) → en la excedencia voluntaria por agrupación familiar, igual que en la de interés particular, no hay reserva del puesto de trabajo.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-35-q165",
+        "enunciado": "¿Cuál es la duración máxima de la excedencia voluntaria por agrupación familiar?",
+        "opciones": [
+          "Quince años como máximo",
+          "Tres años como máximo",
+          "Seis años como máximo",
+          "No tiene ninguna duración máxima establecida legalmente"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: confundir con el máximo de la excedencia por cuidado de familiares (3 años) → la excedencia por agrupación familiar tiene un máximo de 15 años, con mínimo de permanencia de 2 años y sin exigencia de tiempo previo.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-35-q166",
+        "enunciado": "En la excedencia por cuidado de familiares, la reserva exacta del puesto de trabajo se mantiene durante:",
+        "opciones": [
+          "Los dos primeros años, con un máximo total de 3 años por cada sujeto causante",
+          "Todo el periodo de excedencia, sin ningún límite temporal establecido",
+          "Los seis primeros meses, igual que en la excedencia por violencia de género",
+          "Un único año, con independencia de quién sea el sujeto causante"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: confundir el plazo de reserva con el de la excedencia por violencia de género (6 meses) → en el cuidado de familiares la reserva del puesto es exacta durante los dos primeros años, siendo el máximo total de la excedencia de 3 años por sujeto causante.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-35-q167",
+        "enunciado": "Durante la excedencia por cuidado de familiares, a diferencia de la excedencia por interés particular, el tiempo:",
+        "opciones": [
+          "Sí computa a efectos de trienios, consolidación de grado y Seguridad Social",
+          "No computa a ningún efecto, igual que en la excedencia por interés particular",
+          "Solo computa a efectos de Seguridad Social, pero nunca a efectos de trienios",
+          "Solo computa durante el primer año de la excedencia solicitada"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: aplicar por error el régimen de la excedencia por interés particular (sin cómputo) → en el cuidado de familiares el tiempo sí computa a efectos de trienios, consolidación de grado/carrera y Seguridad Social.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-35-q168",
+        "enunciado": "La excedencia por violencia de género o sexual, reservada a las funcionarias víctimas, se caracteriza porque:",
+        "opciones": [
+          "No exige tiempo mínimo previo de servicios y la reserva del puesto es de 6 meses, prorrogable hasta 18",
+          "Exige 5 años de servicios previos, igual que la excedencia por interés particular",
+          "La reserva del puesto es indefinida mientras se mantenga la situación de excedencia",
+          "Solo pueden solicitarla las funcionarias con más de diez años de antigüedad"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: aplicar el requisito de antigüedad propio de otras excedencias → la excedencia por violencia de género/sexual no exige tiempo mínimo previo, con reserva de puesto de 6 meses prorrogable hasta 18, y retribuciones íntegras los dos primeros meses.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-35-q169",
+        "enunciado": "La excedencia por violencia terrorista se diferencia de la excedencia por violencia de género en que:",
+        "opciones": [
+          "Se extiende también a víctimas con daños físicos o psíquicos o amenazadas, sin limitarse por el sexo de la víctima",
+          "Exige 5 años de servicios previos, a diferencia de la excedencia por violencia de género",
+          "La reserva del puesto de trabajo es inferior, de solo 3 meses de duración",
+          "No da derecho a percibir retribuciones íntegras en ningún momento de la excedencia"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: pensar que ambas excedencias son idénticas sin matiz alguno → comparten condiciones (sin tiempo mínimo, reserva de 6 meses prorrogable a 18, retribuciones íntegras los 2 primeros meses), pero la de violencia terrorista se extiende a víctimas con daños físicos/psíquicos o amenazadas, sin restringirse por sexo.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-35-q170",
+        "enunciado": "¿Cuál de las siguientes NO es una de las 5 modalidades de excedencia reguladas en el art. 89 del TREBEP?",
+        "opciones": [
+          "La excedencia voluntaria por interés particular",
+          "La excedencia por cuidado de familiares",
+          "La excedencia forzosa por expectativa de destino",
+          "La excedencia voluntaria por agrupación familiar"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa: la excedencia forzosa por expectativa de destino existió en la antigua Ley 30/1984, pero no es una de las 5 modalidades vigentes del art. 89 TREBEP, que son interés particular, agrupación familiar, cuidado de familiares, violencia de género/sexual y violencia terrorista.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-35-q171",
+        "enunciado": "La suspensión firme de funciones, impuesta por sentencia criminal o por sanción disciplinaria, tiene una duración máxima de:",
+        "opciones": [
+          "Seis años como máximo",
+          "Seis meses como máximo",
+          "Tres años como máximo",
+          "Dos años como máximo"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: confundir con el plazo de la suspensión provisional (6 meses) → la suspensión firme tiene una duración máxima de 6 años, y si excede de 6 meses conlleva la pérdida del puesto de trabajo, sin derecho a retribución alguna.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-35-q172",
+        "enunciado": "Si la suspensión firme de funciones se prolonga más de 6 meses, el funcionario:",
+        "opciones": [
+          "Pierde el puesto de trabajo que viniera desempeñando hasta ese momento",
+          "Mantiene reservado su puesto de trabajo hasta el final de la suspensión",
+          "Pasa de forma automática a la situación de excedencia voluntaria",
+          "Recupera el derecho a percibir sus retribuciones básicas de forma íntegra"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: pensar que, como en la suspensión provisional, se conserva el puesto → en la suspensión firme, si excede de 6 meses, se pierde el puesto de trabajo, y durante toda la suspensión no se percibe retribución alguna.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-35-q173",
+        "enunciado": "A diferencia de la suspensión firme, la suspensión provisional, como medida cautelar:",
+        "opciones": [
+          "Tiene como máximo 6 meses (salvo excepción en expediente disciplinario) y da derecho a retribuciones básicas y prestaciones familiares",
+          "Tiene una duración máxima de 6 años, exactamente igual que ocurre en la suspensión firme",
+          "Nunca da derecho a percibir retribución alguna mientras se mantiene esta situación cautelar",
+          "Conlleva siempre la pérdida definitiva del puesto de trabajo que viniera desempeñando el funcionario"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: aplicar a la provisional el régimen más severo de la firme → la suspensión provisional tiene un máximo de 6 meses (salvo excepción en expediente disciplinario, o según duración de la prisión/medidas judiciales), sin pérdida del puesto aunque se exceda en vía judicial, y con derecho a retribuciones básicas y prestaciones familiares.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-35-q174",
+        "enunciado": "Si la suspensión provisional se eleva a definitiva, el funcionario:",
+        "opciones": [
+          "Debe devolver las retribuciones básicas percibidas durante la suspensión provisional",
+          "Conserva sin devolución alguna todo lo percibido durante la suspensión provisional",
+          "Pasa a cobrar retribuciones íntegras con efectos retroactivos desde el inicio",
+          "Queda exento de cualquier ajuste económico derivado de la suspensión"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: pensar que lo cobrado durante la provisional queda consolidado sin más → si la suspensión provisional se eleva a definitiva, el funcionario debe devolver lo percibido; si no se confirma, la Administración le restituye la diferencia.",
+        "nivel": "repaso"
+      },
+      {
+        "id": "tema-35-q175",
+        "enunciado": "El tiempo de suspensión provisional cumplido por un funcionario, si posteriormente se le impone una suspensión firme por los mismos hechos, es:",
+        "opciones": [
+          "De abono para el cumplimiento de la suspensión firme posteriormente impuesta",
+          "Totalmente independiente, sin que compute en absoluto para la suspensión firme",
+          "Solo computable si la suspensión provisional duró menos de un mes",
+          "Computable únicamente a efectos de trienios, nunca a efectos de la suspensión"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: pensar que ambos periodos son independientes → el tiempo cumplido en suspensión provisional es de abono para el cumplimiento de la suspensión firme que posteriormente se imponga por los mismos hechos.",
+        "nivel": "repaso"
+      }
+    ]
+  },
+  {
+    "id": "tema-36",
+    "bloque": "Bloque II. Derecho Administrativo",
+    "titulo": "Tema 36. Provisión de puestos de trabajo en la Administración del Estado.",
+    "preguntas": [
+      {
+        "enunciado": "¿En qué texto normativo se regula la provisión de puestos de trabajo en la Administración del Estado?",
+        "opciones": [
+          "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el Texto Refundido del Estatuto del Empleado Público",
+          "Real Decreto Legislativo 781/1986, de 18 de abril, por el que se aprueba el Texto Refundido de Régimen Local",
+          "Ley 7/2007, de 12 de abril, por la que se aprueba otra redacción del Estatuto Básico del Empleado Público",
+          "Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y Procedimiento Común"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es la normativa de régimen local ni la de procedimiento administrativo → la provisión se regula en el Texto Refundido del Estatuto del Empleado Público (RD-Legislativo 5/2015, de 30 de octubre), que también regula la movilidad de funcionarios de carrera.",
+        "parte": 1,
+        "id": "tema-36-q1"
+      },
+      {
+        "enunciado": "Según el texto, ¿entre qué artículos del Estatuto se regula la movilidad de los funcionarios de carrera?",
+        "opciones": [
+          "A partir del artículo 78 y hasta el artículo 84",
+          "A partir del artículo 70 y hasta el artículo 76",
+          "A partir del artículo 60 y hasta el artículo 66",
+          "A partir del artículo 90 y hasta el artículo 96"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de otros tramos del articulado → la movilidad de los funcionarios de carrera se regula del artículo 78 al 84 del Estatuto, bloque en el que se inserta la provisión de puestos.",
+        "parte": 1,
+        "id": "tema-36-q2"
+      },
+      {
+        "enunciado": "¿Qué resolución reafirmó en 2007 la vigencia de la Ley 30/1984 de medidas para la reforma de la Función Pública, a efectos de provisión de vacantes en el ámbito de la AGE?",
+        "opciones": [
+          "Una resolución del Ministerio de Hacienda y Administraciones Públicas (MHAP) de 2007",
+          "Una resolución del Ministerio de Administraciones Públicas (MAP) de 2007",
+          "Una resolución del Ministerio para las Administraciones Territoriales (MAT) de 2007",
+          "Una resolución del Ministerio de Política Territorial y Función Pública (MPTFP) de 2007"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con las siglas de ministerios similares → el texto cita expresamente una resolución del MHAP (Ministerio de Hacienda y Administraciones Públicas) de 2007 que reafirma la vigencia de la Ley 30/1984 para la AGE.",
+        "parte": 1,
+        "id": "tema-36-q3"
+      },
+      {
+        "enunciado": "¿Qué relación existe entre el sistema de provisión de puestos de trabajo y los procesos de acceso al empleo público?",
+        "opciones": [
+          "Es independiente de los procesos de acceso al empleo público, pues trata el reparto de los funcionarios de carrera ya ingresados",
+          "Forma parte del proceso de acceso al empleo público, ya que ambos emplean oposición y concurso-oposición",
+          "Sustituye a los procesos de acceso al empleo público una vez superado el periodo de prácticas",
+          "Depende directamente del proceso de oposición, que determina el puesto definitivo a ocupar"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no hay dependencia entre ambos sistemas → la provisión de puestos es independiente de los procesos de acceso al empleo público, porque opera sobre funcionarios de carrera ya ingresados, no sobre aspirantes.",
+        "parte": 1,
+        "id": "tema-36-q4"
+      },
+      {
+        "enunciado": "¿Cuáles son los principios a los que debe ajustarse la provisión de puestos de trabajo, según el texto?",
+        "opciones": [
+          "Igualdad, mérito, capacidad y publicidad",
+          "Igualdad, mérito, eficacia y jerarquía",
+          "Mérito, capacidad, eficiencia y coordinación",
+          "Igualdad, publicidad, objetividad y economía"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con principios generales de la Administración → los que rigen específicamente la provisión de puestos son igualdad, mérito, capacidad y publicidad, los mismos que presiden el acceso al empleo público.",
+        "parte": 1,
+        "id": "tema-36-q5"
+      },
+      {
+        "enunciado": "¿Mediante qué dos procedimientos, con convocatoria pública, se lleva a efecto la provisión de puestos de trabajo?",
+        "opciones": [
+          "Concurso y libre designación",
+          "Oposición y concurso-oposición",
+          "Concurso-oposición y libre designación",
+          "Oposición y libre designación"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, oposición y concurso-oposición son sistemas de acceso al empleo público, no de provisión → la provisión se lleva a efecto por concurso y libre designación, ambos con convocatoria pública.",
+        "parte": 1,
+        "id": "tema-36-q6"
+      },
+      {
+        "enunciado": "De las siguientes, ¿cuál NO se menciona en el texto como ejemplo de 'otros' procedimientos de provisión que puedan determinar futuras leyes de Función Pública?",
+        "opciones": [
+          "La movilidad por motivos de salud o rehabilitación del funcionario",
+          "El reingreso al servicio activo",
+          "La excedencia voluntaria por interés particular",
+          "El cese o remoción en los puestos de trabajo"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa por parecer igualmente plausible → el texto cita permutas, movilidad por salud, reingreso al servicio activo, cese o remoción y supresión de puestos, pero no menciona la excedencia voluntaria por interés particular.",
+        "parte": 1,
+        "id": "tema-36-q7"
+      },
+      {
+        "enunciado": "¿Qué sistemas se emplean, con carácter general, para el acceso al empleo público, según el texto?",
+        "opciones": [
+          "Oposición, concurso-oposición y, de forma excepcional, concurso",
+          "Concurso, concurso-oposición y, de forma excepcional, oposición",
+          "Oposición y libre designación, exclusivamente",
+          "Concurso y oposición, en todo caso de forma conjunta"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de lo que ocurre en la provisión de puestos → para el acceso al empleo público se usa oposición, concurso-oposición y, excepcionalmente, concurso; el concurso y la libre designación son, en cambio, los sistemas de provisión.",
+        "parte": 1,
+        "id": "tema-36-q8"
+      },
+      {
+        "enunciado": "¿En qué consiste, según el texto, el procedimiento de provisión mediante concurso?",
+        "opciones": [
+          "Es el procedimiento ordinario o normal, basado en la comprobación y calificación de méritos y el establecimiento de un orden de prelación",
+          "Es un procedimiento extraordinario, basado exclusivamente en la libre apreciación de méritos por el órgano convocante",
+          "Es un procedimiento excepcional, basado en la superación de una prueba selectiva única de carácter teórico-práctico",
+          "Es un procedimiento ordinario, basado en el informe favorable preceptivo del titular del centro de destino"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, la libre apreciación es propia de la libre designación, no del concurso → el concurso es el procedimiento ordinario o normal, centrado en comprobar y calificar méritos y fijar un orden de prelación entre aspirantes.",
+        "parte": 1,
+        "id": "tema-36-q9"
+      },
+      {
+        "enunciado": "¿Qué normativa, junto al artículo 79 del TREBEP, regula el concurso para la provisión de puestos de trabajo?",
+        "opciones": [
+          "El Reglamento General de Ingreso del Personal al servicio de la AGE y de Provisión de Puestos de Trabajo y Promoción Profesional de los Funcionarios Civiles de la AGE (RD 364/1995)",
+          "El Reglamento de Situaciones Administrativas de los Funcionarios Civiles de la Administración del Estado (RD 365/1995)",
+          "El Reglamento de Régimen Disciplinario de los Funcionarios al Servicio de la Administración del Estado (RD 33/1986)",
+          "El Reglamento General de Recaudación de los Recursos del Sistema de la Seguridad Social (RD 1415/2004), aplicable supletoriamente"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con otros reales decretos de personal de nombre parecido → la norma complementaria al art. 79 TREBEP es el RD 364/1995, Reglamento General de Ingreso y de Provisión de Puestos de Trabajo y Promoción Profesional.",
+        "parte": 1,
+        "id": "tema-36-q10"
+      },
+      {
+        "enunciado": "De los siguientes méritos, ¿cuál NO se encuentra entre los que únicamente se tendrán en cuenta en el concurso, según el texto?",
+        "opciones": [
+          "El grado personal consolidado por el funcionario",
+          "La valoración del trabajo desarrollado hasta la fecha",
+          "La titulación académica superior a la exigida para el puesto",
+          "La antigüedad acreditada en el cuerpo o escala"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa por sonar razonable → el texto solo cita los méritos de la convocatoria, el grado personal, la valoración del trabajo desarrollado, los cursos de formación y la antigüedad; la titulación superior a la exigida no figura entre ellos.",
+        "parte": 1,
+        "id": "tema-36-q11"
+      },
+      {
+        "enunciado": "¿Qué información debe incluir, en primer lugar, el contenido de la convocatoria del concurso según el texto?",
+        "opciones": [
+          "La denominación, nivel, descripción y localización del puesto de trabajo",
+          "La composición de las comisiones de valoración y su régimen de funcionamiento",
+          "El baremo para calcular los méritos y la puntuación mínima exigida",
+          "La posible previsión de celebración de memorias o realización de entrevistas"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés del orden del texto → el primer contenido exigido es la denominación, nivel, descripción y localización del puesto; los demás elementos citados figuran en apartados posteriores de la convocatoria.",
+        "parte": 1,
+        "id": "tema-36-q12"
+      },
+      {
+        "enunciado": "¿Dónde debe publicarse la convocatoria del concurso, según el texto?",
+        "opciones": [
+          "En el BOC (Boletín Oficial Correspondiente)",
+          "En el Boletín Oficial del Estado, exclusivamente, sin posibilidad de otro boletín",
+          "En el tablón de anuncios del Ministerio de Hacienda y Función Pública",
+          "En la intranet corporativa del organismo convocante, sin más publicidad"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el texto no exige el BOE en exclusiva ni admite publicidad meramente interna → la convocatoria debe publicarse en el BOC, Boletín Oficial Correspondiente, que es el boletín que proceda según el ámbito del puesto.",
+        "parte": 1,
+        "id": "tema-36-q13"
+      },
+      {
+        "enunciado": "¿Distingue el Estatuto, para la valoración de méritos en el concurso, entre méritos preferentes y no preferentes?",
+        "opciones": [
+          "No, el Estatuto no distingue entre méritos preferentes y no preferentes, aunque permite que cada convocatoria precise méritos específicos",
+          "Sí, exige que al menos la mitad de la puntuación se reserve a méritos preferentes fijados reglamentariamente",
+          "Sí, distingue entre ambos tipos, otorgando a los preferentes el doble de puntuación",
+          "No se pronuncia sobre la cuestión, remitiéndola íntegramente a la negociación colectiva"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa al suponer una distinción reglada → el Estatuto no distingue entre méritos preferentes y no preferentes, dejando únicamente abierta la posibilidad de que cada convocatoria precise méritos específicos.",
+        "parte": 1,
+        "id": "tema-36-q14"
+      },
+      {
+        "enunciado": "Para la valoración de cursos de formación en el concurso, ¿qué exige el texto?",
+        "opciones": [
+          "Que solo se tengan en cuenta los expresamente previstos en la convocatoria y vinculados al puesto de trabajo",
+          "Que se valoren todos los cursos realizados por el funcionario, estén o no relacionados con el puesto",
+          "Que se valoren únicamente los cursos impartidos por el propio organismo convocante",
+          "Que se valoren solo los cursos realizados en los dos años anteriores a la convocatoria, cualquiera que sea su materia"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de una valoración abierta de cursos → solo se tienen en cuenta los cursos expresamente previstos en la convocatoria y que versen sobre materias vinculadas al puesto de trabajo convocado.",
+        "parte": 1,
+        "id": "tema-36-q15"
+      },
+      {
+        "enunciado": "¿Cómo se computa la antigüedad a efectos de su valoración en el concurso?",
+        "opciones": [
+          "Por años de servicio, computándose también los servicios reconocidos anteriores a la condición de funcionario",
+          "Por años de servicio, computándose únicamente los prestados tras la adquisición de la condición de funcionario de carrera",
+          "Por meses de servicio efectivo, excluyendo los periodos de excedencia aunque hayan sido reconocidos",
+          "Por años de servicio, computándose solo los prestados en el último puesto desempeñado"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se limita a los servicios como funcionario de carrera → la antigüedad se valora por años de servicio, computándose también los servicios reconocidos anteriores a la condición de funcionario.",
+        "parte": 1,
+        "id": "tema-36-q16"
+      },
+      {
+        "enunciado": "¿Cuál es el límite máximo y mínimo de valoración de la antigüedad respecto de la puntuación máxima total en el concurso?",
+        "opciones": [
+          "No superior al 40% ni inferior al 10%",
+          "No superior al 50% ni inferior al 20%",
+          "No superior al 30% ni inferior al 5%",
+          "No superior al 60% ni inferior al 15%"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con porcentajes parecidos → la antigüedad se valora con un límite no superior al 40% ni inferior al 10% de la puntuación máxima total, mismo límite que rige para el resto de conceptos a evaluar.",
+        "parte": 1,
+        "id": "tema-36-q17"
+      },
+      {
+        "enunciado": "El límite de valoración fijado para la antigüedad (no superior al 40% ni inferior al 10%), ¿a qué otros conceptos se aplica según el texto?",
+        "opciones": [
+          "Al mismo límite se somete el resto de conceptos a evaluar",
+          "Únicamente a la valoración del trabajo desarrollado, quedando los demás conceptos sin límite",
+          "Exclusivamente a los cursos de formación, que no podrán superponerse con la antigüedad",
+          "A ningún otro concepto, pues la antigüedad es el único mérito sujeto a límites porcentuales"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de pensar que es un límite exclusivo de la antigüedad → el texto señala expresamente que ese mismo límite (no superior al 40% ni inferior al 10%) rige también para el resto de conceptos a evaluar.",
+        "parte": 1,
+        "id": "tema-36-q18"
+      },
+      {
+        "enunciado": "¿Con referencia a qué fecha se valoran los méritos aportados en el concurso?",
+        "opciones": [
+          "Con referencia a la fecha de cierre del plazo de presentación de solicitudes",
+          "Con referencia a la fecha de publicación de la convocatoria en el BOC",
+          "Con referencia a la fecha de resolución definitiva del concurso",
+          "Con referencia a la fecha de toma de posesión en el nuevo destino"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con otras fechas del procedimiento → los méritos se valoran siempre con referencia a la fecha de cierre del plazo de presentación de solicitudes, no a la de publicación, resolución o toma de posesión.",
+        "parte": 1,
+        "id": "tema-36-q19"
+      },
+      {
+        "enunciado": "¿Cuál es el plazo de presentación de solicitudes en el concurso?",
+        "opciones": [
+          "15 días hábiles, contados a partir del día siguiente a la publicación de la convocatoria en el BOC",
+          "20 días naturales, contados a partir del día siguiente a la publicación de la convocatoria en el BOC",
+          "10 días hábiles, contados desde la misma fecha de publicación de la convocatoria en el BOC",
+          "1 mes, contado a partir del día siguiente a la publicación de la convocatoria en el BOC"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con confundir días hábiles y naturales → el plazo correcto es de 15 días hábiles, contados a partir del día siguiente a la publicación de la convocatoria en el Boletín Oficial Correspondiente.",
+        "parte": 1,
+        "id": "tema-36-q20"
+      },
+      {
+        "enunciado": "¿Qué funcionarios pueden presentarse a un concurso, según el texto?",
+        "opciones": [
+          "Todos los funcionarios, cualquiera que sea su situación administrativa, salvo los que estén en suspensión de manera firme",
+          "Únicamente los funcionarios en situación de servicio activo en el momento de la convocatoria",
+          "Todos los funcionarios sin excepción alguna, incluidos los suspensos de forma firme",
+          "Solo los funcionarios adscritos al mismo departamento ministerial que convoca el concurso"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de restringir a los que están en activo → pueden presentarse todos los funcionarios cualquiera que sea su situación administrativa, con la única salvedad de los que estén en suspensión de manera firme.",
+        "parte": 1,
+        "id": "tema-36-q21"
+      },
+      {
+        "enunciado": "¿En qué momento deben cumplirse los requisitos y condiciones generales exigidas para participar en el concurso?",
+        "opciones": [
+          "En la fecha de término del plazo de presentación de solicitudes",
+          "En la fecha de publicación de la convocatoria en el BOC",
+          "En la fecha de resolución del concurso por el órgano convocante",
+          "En la fecha de toma de posesión del nuevo puesto de trabajo"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con otras fechas clave del procedimiento → los requisitos y condiciones generales deben cumplirse en la fecha de término del plazo de presentación de solicitudes, no en otras fases posteriores del concurso.",
+        "parte": 1,
+        "id": "tema-36-q22"
+      },
+      {
+        "enunciado": "¿Cuál es el requisito supletorio de permanencia que exige el artículo 79.2 del Estatuto para optar a un concurso?",
+        "opciones": [
+          "Haber permanecido al menos dos años en el puesto de trabajo anterior",
+          "Haber permanecido al menos un año en el puesto de trabajo anterior",
+          "Haber permanecido al menos tres años en el puesto de trabajo anterior",
+          "Haber permanecido al menos cinco años en el puesto de trabajo anterior"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con confundir este plazo con otros de permanencia → el art. 79.2 exige, como requisito supletorio, haber permanecido al menos dos años en el puesto de trabajo anterior para poder optar al concurso.",
+        "parte": 1,
+        "id": "tema-36-q23"
+      },
+      {
+        "enunciado": "¿En qué supuesto no se exige el requisito de permanencia mínima de dos años en el puesto anterior para participar en el concurso?",
+        "opciones": [
+          "Cuando el concurso se circunscribe al ámbito de la Secretaría de Estado o Departamento ministerial donde está adscrito el candidato",
+          "Cuando el funcionario haya obtenido el puesto anterior por el sistema de libre designación",
+          "Cuando el funcionario acredite una antigüedad total superior a diez años en la Administración",
+          "Cuando el puesto convocado tenga un nivel igual o inferior al que ya desempeña el funcionario"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con excepciones inventadas → la única excepción que recoge el texto es que el concurso se limite al ámbito de la Secretaría de Estado o Departamento ministerial al que está adscrito el candidato.",
+        "parte": 1,
+        "id": "tema-36-q24"
+      },
+      {
+        "enunciado": "¿De cuántas fases puede constar el concurso, según el texto?",
+        "opciones": [
+          "De dos fases: una de valoración exclusiva de méritos y otra de comprobación mediante memorias o entrevistas",
+          "De tres fases: valoración de méritos, prueba teórica y prueba práctica",
+          "De una única fase, en la que se valoran los méritos y se realiza simultáneamente una entrevista",
+          "De cuatro fases: méritos, memoria, entrevista y prueba psicotécnica"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de multiplicar las fases → el concurso puede constar de dos fases: una de valoración exclusiva de méritos y otra de comprobación de los mismos mediante memorias o entrevistas personales.",
+        "parte": 1,
+        "id": "tema-36-q25"
+      },
+      {
+        "enunciado": "Una vez adjudicado el puesto en el concurso y tomada posesión, ¿qué carácter tiene el nuevo destino?",
+        "opciones": [
+          "Es irrenunciable",
+          "Es renunciable dentro del mes siguiente a la toma de posesión",
+          "Es provisional hasta la convocatoria del siguiente concurso",
+          "Es renunciable únicamente por motivos de salud debidamente acreditados"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa al suponer renuncias posteriores → una vez adjudicado el puesto y tomada posesión, el nuevo destino es irrenunciable, sin que se prevean excepciones por plazo o por motivos de salud.",
+        "parte": 1,
+        "id": "tema-36-q26"
+      },
+      {
+        "enunciado": "¿Cuál es el plazo de resolución del concurso?",
+        "opciones": [
+          "Dos meses, contados desde el día siguiente al de finalización de presentación de solicitudes",
+          "Un mes, contado desde el día siguiente al de finalización de presentación de solicitudes",
+          "Tres meses, contados desde la publicación de la convocatoria en el BOC",
+          "Seis meses, contados desde el día siguiente al de finalización de presentación de solicitudes"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con confundir el cómputo inicial → el plazo de resolución es de dos meses, contados desde el día siguiente al de finalización de presentación de solicitudes, no desde la publicación de la convocatoria.",
+        "parte": 1,
+        "id": "tema-36-q27"
+      },
+      {
+        "enunciado": "¿Qué debe incluir la convocatoria respecto a los requisitos para desempeñar el puesto?",
+        "opciones": [
+          "Los requisitos indispensables para desempeñarlo",
+          "Los requisitos y también los méritos meramente recomendables para desempeñarlo",
+          "Únicamente la titulación académica mínima exigida, sin más especificaciones",
+          "Los requisitos indispensables y las preferencias personales del titular del puesto"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa al añadir elementos subjetivos → la convocatoria debe recoger los requisitos indispensables para desempeñar el puesto, sin extenderse a méritos recomendables ni a preferencias personales.",
+        "parte": 1,
+        "id": "tema-36-q28"
+      },
+      {
+        "enunciado": "¿Qué debe recoger la convocatoria en relación con los méritos y la puntuación?",
+        "opciones": [
+          "El baremo para calcular los méritos y la puntuación mínima exigida para la adjudicación del destino",
+          "Únicamente la puntuación máxima posible, sin necesidad de establecer un baremo",
+          "El baremo de méritos, pero sin fijar puntuación mínima alguna para la adjudicación",
+          "La puntuación mínima exigida, remitiendo el baremo de méritos a una norma posterior"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de omitir alguno de los dos elementos → la convocatoria debe fijar tanto el baremo para calcular los méritos como la puntuación mínima exigida para la adjudicación del destino.",
+        "parte": 1,
+        "id": "tema-36-q29"
+      },
+      {
+        "enunciado": "¿Qué debe recoger la convocatoria en relación con el órgano encargado de valorar los méritos?",
+        "opciones": [
+          "La composición de las comisiones de valoración",
+          "El nombre del titular del puesto que será cesado si el concurso se resuelve favorablemente",
+          "La identidad nominal de todos los aspirantes admitidos al concurso",
+          "El escalafón completo de los funcionarios del cuerpo al que pertenece el puesto"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con contenidos ajenos a la convocatoria → entre su contenido obligatorio figura la composición de las comisiones de valoración, no la identidad de los aspirantes ni el escalafón del cuerpo.",
+        "parte": 1,
+        "id": "tema-36-q30"
+      },
+      {
+        "enunciado": "¿Qué posibilidad, de carácter potestativo, puede prever la convocatoria del concurso, según el texto?",
+        "opciones": [
+          "La posible celebración de memorias o la realización de entrevistas personales",
+          "La posible exigencia de una prueba psicotécnica eliminatoria",
+          "La posible exigencia de un examen médico previo a la adjudicación del destino",
+          "La posible celebración de un sorteo entre los aspirantes con igual puntuación, sin más trámite"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con pruebas no previstas en el texto → la convocatoria puede prever, de forma potestativa, la celebración de memorias o la realización de entrevistas personales, no pruebas psicotécnicas o médicas.",
+        "parte": 1,
+        "id": "tema-36-q31"
+      },
+      {
+        "enunciado": "¿Qué sucede si el funcionario que desea participar en el concurso se encuentra en suspensión de manera firme?",
+        "opciones": [
+          "No puede presentarse al concurso",
+          "Puede presentarse igual que el resto de funcionarios, sin ninguna limitación",
+          "Puede presentarse, pero su puntuación se reduce a la mitad",
+          "Puede presentarse solo si cuenta con el informe favorable del titular del puesto"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de admitir su participación con matices → el texto excluye expresamente del concurso a los funcionarios en suspensión de manera firme, sin prever reducción de puntuación ni informes habilitantes.",
+        "parte": 1,
+        "id": "tema-36-q32"
+      },
+      {
+        "enunciado": "¿Qué objeto tiene propiamente el procedimiento de concurso, según el texto?",
+        "opciones": [
+          "La comprobación y calificación de los méritos de los aspirantes y el establecimiento del orden de prelación de los mismos",
+          "La selección inicial de personal mediante pruebas de conocimientos generales y específicos",
+          "La valoración exclusivamente discrecional de la idoneidad personal de cada aspirante",
+          "La comprobación de la aptitud física y psicológica de los aspirantes al puesto"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con el objeto propio del acceso al empleo público → el concurso tiene por objeto comprobar y calificar los méritos de los aspirantes y establecer entre ellos un orden de prelación, no seleccionar personal nuevo.",
+        "parte": 1,
+        "id": "tema-36-q33"
+      },
+      {
+        "enunciado": "¿Qué significan las siglas BOC empleadas en el texto para la publicación de la convocatoria del concurso?",
+        "opciones": [
+          "Boletín Oficial Correspondiente",
+          "Boletín Oficial del Cuerpo",
+          "Boletín Oficial de la Comunidad",
+          "Boletín Oficial del Concurso"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con siglas inventadas de apariencia similar → BOC significa Boletín Oficial Correspondiente, es decir, el boletín oficial que proceda en función del ámbito territorial o funcional del puesto convocado.",
+        "parte": 1,
+        "id": "tema-36-q34"
+      },
+      {
+        "enunciado": "De los méritos exigidos por la convocatoria, ¿cuáles se tienen especialmente en cuenta según el texto?",
+        "opciones": [
+          "Los adecuados a las características de cada puesto",
+          "Los relacionados con la titulación académica superior a la exigida, sin más matices",
+          "Los acreditados mediante publicaciones científicas en revistas especializadas",
+          "Los relativos exclusivamente al conocimiento de idiomas extranjeros"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con méritos no citados por el texto → entre los méritos exigidos por la convocatoria, se destacan los adecuados a las características de cada puesto de trabajo concreto.",
+        "parte": 1,
+        "id": "tema-36-q35"
+      },
+      {
+        "enunciado": "¿Puede un funcionario con servicios prestados antes de adquirir la condición de funcionario ver reconocida esa antigüedad en el concurso?",
+        "opciones": [
+          "Sí, pues se computan también los servicios reconocidos anteriores a la condición de funcionario",
+          "No, solo se computan los servicios prestados ya con la condición de funcionario de carrera",
+          "Solo si esos servicios previos se prestaron en el mismo Ministerio convocante",
+          "Solo si esos servicios previos superan los cinco años de duración"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de limitar el cómputo a la condición de funcionario → la antigüedad se computa por años de servicio, incluyendo también los servicios reconocidos anteriores a la condición de funcionario.",
+        "parte": 1,
+        "id": "tema-36-q36"
+      },
+      {
+        "enunciado": "¿Qué nombre recibe, con carácter general, el procedimiento de concurso dentro de los sistemas de provisión de puestos de trabajo?",
+        "opciones": [
+          "El procedimiento ordinario o normal",
+          "El procedimiento extraordinario o excepcional",
+          "El procedimiento subsidiario o supletorio",
+          "El procedimiento transitorio o provisional"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con calificativos propios de otras formas de provisión → el concurso es, según el texto, el procedimiento ordinario o normal, frente al carácter extraordinario de la reasignación de efectivos o la permuta.",
+        "parte": 1,
+        "id": "tema-36-q37"
+      },
+      {
+        "enunciado": "¿A partir de qué momento comienza a computarse el plazo de dos meses para resolver el concurso?",
+        "opciones": [
+          "Desde el día siguiente al de finalización del plazo de presentación de solicitudes",
+          "Desde el mismo día de publicación de la convocatoria en el BOC",
+          "Desde el día siguiente a la constitución de la comisión de valoración",
+          "Desde el día en que se celebren las entrevistas o se presenten las memorias"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con otros hitos del procedimiento → el plazo de dos meses para resolver el concurso se computa desde el día siguiente al de finalización del plazo de presentación de solicitudes.",
+        "parte": 1,
+        "id": "tema-36-q38"
+      },
+      {
+        "enunciado": "¿En qué se fundamenta la provisión mediante libre designación?",
+        "opciones": [
+          "En la libre apreciación de los méritos alegados, previo informe favorable del titular del centro, organismo o entidad en que esté adscrito el puesto",
+          "En la comprobación objetiva de los méritos mediante un baremo previamente publicado en la convocatoria del puesto",
+          "En la superación de una prueba selectiva específica, de carácter teórico-práctico, para el puesto convocado",
+          "En el orden de prelación resultante de la antigüedad acreditada por cada uno de los aspirantes presentados"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de una valoración objetiva por baremo → la libre designación se fundamenta en la libre apreciación de los méritos alegados, requiriendo previo informe favorable del titular del centro, organismo o entidad de adscripción.",
+        "parte": 1,
+        "id": "tema-36-q39"
+      },
+      {
+        "enunciado": "¿Qué informe es necesario para la provisión por libre designación?",
+        "opciones": [
+          "El informe favorable del titular del centro, organismo o entidad en el que esté adscrito el puesto",
+          "El informe favorable de la Junta de Personal del organismo convocante",
+          "El informe vinculante del Consejo de Ministros, en todo caso",
+          "El informe favorable de la comisión de valoración de méritos del concurso"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con órganos colegiados de representación o de valoración → el informe exigido es el del titular del centro, organismo o entidad en que esté adscrito el puesto, no el de la Junta de Personal ni el del Consejo de Ministros.",
+        "parte": 1,
+        "id": "tema-36-q40"
+      },
+      {
+        "enunciado": "¿Por qué el procedimiento de libre designación es mirado con desconfianza, según el texto?",
+        "opciones": [
+          "Por su carácter discrecional, lo que determina que su existencia suela ser limitada",
+          "Porque exige la superación de una oposición previa que pocos funcionarios logran aprobar",
+          "Porque su plazo de resolución es sensiblemente más largo que el del concurso",
+          "Porque no permite la participación de funcionarios de carrera, solo de personal eventual"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el motivo no es de plazos ni de participación → la libre designación se mira con desconfianza por su propio carácter discrecional, lo que hace que su uso quede limitado a determinados supuestos.",
+        "parte": 1,
+        "id": "tema-36-q41"
+      },
+      {
+        "enunciado": "¿Para qué tipo de puestos se reserva, fundamentalmente, la libre designación según el texto?",
+        "opciones": [
+          "Para plazas de nueva creación o puestos de especial responsabilidad y confianza",
+          "Para todos los puestos base de cualquier organismo, sin distinción alguna",
+          "Para los puestos de menor nivel y complejidad dentro de cada Departamento",
+          "Exclusivamente para los puestos ya cubiertos previamente mediante concurso"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con una extensión generalizada → la libre designación solo se emplea, de forma limitada, para plazas de nueva creación o para puestos de especial responsabilidad y confianza.",
+        "parte": 1,
+        "id": "tema-36-q42"
+      },
+      {
+        "enunciado": "¿Qué puestos cita el texto como ejemplo de provisión por libre designación en la AGE?",
+        "opciones": [
+          "Subdirector General, Delegados, etc.",
+          "Jefe de Negociado y Auxiliar Administrativo",
+          "Funcionario interino y personal laboral temporal",
+          "Secretario de Estado y Ministro"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de puestos de base o de personal no funcionario de carrera → el texto cita, como ejemplo en la AGE, los puestos de Subdirector General, Delegados, etc., de especial responsabilidad y confianza.",
+        "parte": 1,
+        "id": "tema-36-q43"
+      },
+      {
+        "enunciado": "¿Dónde debe convocarse la libre designación, según el texto?",
+        "opciones": [
+          "En el BOC, con indicación de la descripción del puesto y los requisitos indispensables",
+          "En el tablón de anuncios interno, sin necesidad de publicación en boletín oficial alguno",
+          "En el BOC, pero sin necesidad de indicar los requisitos indispensables del puesto",
+          "Únicamente en la página web del organismo convocante, sin más trámite"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, la libre designación también exige publicidad en boletín oficial → debe convocarse en el BOC, indicando la descripción del puesto de trabajo y los requisitos indispensables para desempeñarlo.",
+        "parte": 1,
+        "id": "tema-36-q44"
+      },
+      {
+        "enunciado": "¿Qué plazo de presentación de solicitudes tiene la libre designación en comparación con el concurso?",
+        "opciones": [
+          "El mismo plazo que el concurso, es decir, 15 días hábiles",
+          "Un plazo más corto que el concurso, de 10 días hábiles",
+          "Un plazo más largo que el concurso, de 1 mes",
+          "Un plazo distinto fijado libremente por el órgano convocante en cada caso, sin mínimo legal"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa al suponer un plazo distinto por su carácter discrecional → la libre designación mantiene el mismo plazo de presentación de solicitudes que el concurso, es decir, 15 días hábiles.",
+        "parte": 1,
+        "id": "tema-36-q45"
+      },
+      {
+        "enunciado": "¿Cómo es la valoración de los méritos en la libre designación?",
+        "opciones": [
+          "Libérrima",
+          "Reglada, conforme a un baremo publicado en la convocatoria",
+          "Compartida entre el órgano convocante y una comisión de valoración paritaria",
+          "Sujeta a los mismos límites porcentuales que la antigüedad en el concurso"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de una valoración reglada por baremo → en la libre designación la valoración de los méritos alegados es libérrima, a diferencia de la valoración más objetivada propia del concurso.",
+        "parte": 1,
+        "id": "tema-36-q46"
+      },
+      {
+        "enunciado": "¿Qué carácter tiene el cese de quien ocupa un puesto obtenido por libre designación?",
+        "opciones": [
+          "Discrecional, conforme al artículo 80.4 del Estatuto",
+          "Reglado, exigiéndose la previa incoación de un expediente disciplinario",
+          "Vitalicio, de forma que no puede ser cesado salvo renuncia voluntaria",
+          "Sujeto a la misma causa tasada que la remoción por concurso, y a ninguna otra"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no requiere expediente disciplinario previo → el cese en un puesto de libre designación es, conforme al artículo 80.4 del Estatuto, de carácter discrecional, igual que su propia valoración.",
+        "parte": 1,
+        "id": "tema-36-q47"
+      },
+      {
+        "enunciado": "Al funcionario cesado de un puesto de libre designación, ¿qué debe asignársele?",
+        "opciones": [
+          "Un puesto de trabajo conforme al sistema de carrera profesional",
+          "Ningún puesto, pasando automáticamente a la situación de excedencia forzosa",
+          "El mismo puesto que ocupaba antes de acceder a la libre designación, en todo caso",
+          "Un puesto de nivel inferior al mínimo correspondiente a su cuerpo o escala"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa al suponer desamparo tras el cese → al funcionario cesado debe asignársele un puesto de trabajo conforme al sistema de carrera profesional, sin que quede en una situación de desamparo administrativo.",
+        "parte": 1,
+        "id": "tema-36-q48"
+      },
+      {
+        "enunciado": "¿Pueden ser removidos los funcionarios que obtuvieron su puesto por concurso?",
+        "opciones": [
+          "Sí, por causas sobrevenidas como falta de capacidad, rendimiento insuficiente o alteración del contenido del puesto",
+          "No, el puesto obtenido por concurso es inamovible salvo renuncia voluntaria del interesado",
+          "Sí, pero únicamente si así lo solicita expresamente el propio funcionario afectado",
+          "No, solo puede cesarse discrecionalmente a quienes ocupan puestos de libre designación"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de considerar inamovible el puesto de concurso → también pueden removerse quienes obtuvieron su puesto por concurso, por causas sobrevenidas como falta de capacidad, rendimiento insuficiente o alteración del contenido del puesto.",
+        "parte": 1,
+        "id": "tema-36-q49"
+      },
+      {
+        "enunciado": "¿Cuál de las siguientes NO se menciona en el texto como causa sobrevenida para remover a un funcionario de un puesto obtenido por concurso?",
+        "opciones": [
+          "La falta de capacidad para el desempeño del puesto",
+          "El rendimiento insuficiente en las funciones encomendadas",
+          "La incompatibilidad sobrevenida con otra actividad pública o privada",
+          "La alteración del contenido del puesto de trabajo ocupado"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa por sonar razonable → el texto cita como causas sobrevenidas de remoción la falta de capacidad, el rendimiento insuficiente y la alteración del contenido del puesto, pero no la incompatibilidad con otra actividad.",
+        "parte": 1,
+        "id": "tema-36-q50"
+      },
+      {
+        "enunciado": "¿Qué distingue, respecto a la libre designación, al informe exigido para su provisión?",
+        "opciones": [
+          "Debe ser favorable, emitido por el titular del centro, organismo o entidad en que esté adscrito el puesto",
+          "Debe ser desfavorable, para evitar la provisión arbitraria de puestos de confianza",
+          "Es meramente facultativo, pudiendo el órgano convocante prescindir de él libremente",
+          "Debe emitirlo, en todo caso, la Inspección General de Servicios del Departamento"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el informe no es facultativo ni ha de ser desfavorable → debe tratarse de un informe favorable, emitido por el titular del centro, organismo o entidad en que esté adscrito el puesto que se provee.",
+        "parte": 1,
+        "id": "tema-36-q51"
+      },
+      {
+        "enunciado": "¿Qué elemento debe contener, como mínimo, la convocatoria de libre designación, según el texto?",
+        "opciones": [
+          "La descripción del puesto de trabajo y los requisitos indispensables",
+          "El baremo de méritos y la puntuación mínima exigida para la adjudicación",
+          "La composición nominal de la comisión de valoración de méritos",
+          "La previsión expresa de la realización de una entrevista eliminatoria"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con contenidos propios del concurso → la convocatoria de libre designación solo exige indicar la descripción del puesto de trabajo y los requisitos indispensables, sin baremo de méritos ni comisión de valoración.",
+        "parte": 1,
+        "id": "tema-36-q52"
+      },
+      {
+        "enunciado": "¿Qué motiva la reasignación de efectivos, según el texto?",
+        "opciones": [
+          "La supresión de puestos de trabajo",
+          "La creación de nuevos puestos de trabajo de superior nivel",
+          "La solicitud voluntaria del funcionario interesado en cambiar de destino",
+          "La sanción disciplinaria impuesta al funcionario en vía firme"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de una creación de puestos o de una solicitud voluntaria → la reasignación de efectivos obedece a la supresión de puestos de trabajo, que provoca el traslado de los funcionarios afectados.",
+        "parte": 1,
+        "id": "tema-36-q53"
+      },
+      {
+        "enunciado": "¿A qué puestos pueden ser trasladados los funcionarios afectados por una reasignación de efectivos?",
+        "opciones": [
+          "A puestos distintos de los que desempeñaban, pero relacionados con su aptitud, antigüedad, experiencia y formación",
+          "A cualquier puesto vacante, sin relación alguna con su aptitud o formación previas",
+          "Únicamente a puestos de nivel inferior al que venían desempeñando hasta entonces",
+          "Exclusivamente a puestos situados en la misma localidad en la que residían"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el traslado no es arbitrario → los funcionarios son trasladados a puestos distintos de los que desempeñaban, pero relacionados con su aptitud, antigüedad, experiencia y formación.",
+        "parte": 1,
+        "id": "tema-36-q54"
+      },
+      {
+        "enunciado": "¿En qué consiste la permuta como forma de provisión de puestos de trabajo?",
+        "opciones": [
+          "En el intercambio de puestos de trabajo de igual naturaleza entre dos funcionarios",
+          "En el intercambio de puestos de distinta naturaleza entre tres o más funcionarios",
+          "En la cesión temporal y remunerada de un puesto de trabajo a otro funcionario",
+          "En el intercambio de puestos de igual naturaleza entre un funcionario y un interino"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa al ampliar sujetos o naturaleza de los puestos → la permuta consiste en el intercambio de puestos de trabajo de igual naturaleza entre dos funcionarios, no entre más sujetos ni de distinta naturaleza.",
+        "parte": 1,
+        "id": "tema-36-q55"
+      },
+      {
+        "enunciado": "¿A qué informe previo está condicionada la permuta de puestos de trabajo?",
+        "opciones": [
+          "Al informe previo de los respectivos jefes de los funcionarios que permutan",
+          "Al informe previo de la Junta de Personal del organismo de destino",
+          "Al informe previo del Consejo Superior de la Función Pública",
+          "Al informe previo de la comisión de valoración de méritos del concurso"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de órganos colegiados de representación o valoración → la permuta exige el informe previo de los respectivos jefes de ambos funcionarios, no el de la Junta de Personal ni el de una comisión de valoración.",
+        "parte": 1,
+        "id": "tema-36-q56"
+      },
+      {
+        "enunciado": "¿Qué límite de diferencia de años de servicio no puede superarse entre los dos funcionarios que permutan?",
+        "opciones": [
+          "Una diferencia superior a 5 años",
+          "Una diferencia superior a 10 años",
+          "Una diferencia superior a 3 años",
+          "Una diferencia superior a 2 años"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con cifras parecidas → la permuta exige que la diferencia de años de servicio entre ambos funcionarios no sea superior a 5 años.",
+        "parte": 1,
+        "id": "tema-36-q57"
+      },
+      {
+        "enunciado": "¿Qué condición relativa a la jubilación deben cumplir ambos funcionarios para poder permutar sus puestos?",
+        "opciones": [
+          "Que a ninguno de los dos le falten menos de 10 años para jubilarse",
+          "Que a ninguno de los dos le falten menos de 5 años para jubilarse",
+          "Que a ninguno de los dos le falten menos de 15 años para jubilarse",
+          "Que a ambos les falten más de 20 años para jubilarse, sin excepción"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con confundir este plazo con el de la diferencia de servicios → la condición exigida es que a ninguno de los dos funcionarios le falten menos de 10 años para jubilarse.",
+        "parte": 1,
+        "id": "tema-36-q58"
+      },
+      {
+        "enunciado": "¿Qué carácter tienen, en conjunto, la reasignación de efectivos y la permuta dentro de los sistemas de provisión de puestos de trabajo?",
+        "opciones": [
+          "Carácter extraordinario",
+          "Carácter ordinario o normal, al igual que el concurso",
+          "Carácter subsidiario del procedimiento de libre designación",
+          "Carácter transitorio, aplicable solo durante los dos primeros años de vigencia del Estatuto"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de equipararlas al concurso → tanto la reasignación de efectivos como la permuta tienen, según el texto, carácter extraordinario, frente al carácter ordinario o normal del concurso.",
+        "parte": 1,
+        "id": "tema-36-q59"
+      },
+      {
+        "enunciado": "¿Qué elementos deben tenerse en cuenta, junto con la aptitud, al asignar un nuevo puesto a un funcionario afectado por una reasignación de efectivos?",
+        "opciones": [
+          "La antigüedad, la experiencia y la formación",
+          "La antigüedad, el estado civil y el lugar de residencia habitual",
+          "La experiencia, la titulación superior a la exigida y el nivel de idiomas",
+          "La formación, la disponibilidad horaria y las cargas familiares"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con circunstancias personales ajenas al texto → junto con la aptitud, deben tenerse en cuenta la antigüedad, la experiencia y la formación del funcionario afectado.",
+        "parte": 1,
+        "id": "tema-36-q60"
+      },
+      {
+        "enunciado": "¿En qué parte del Texto Refundido del Estatuto Básico del Empleado Público (TREBEP) se regulan los derechos y deberes de los empleados públicos?",
+        "opciones": [
+          "En el título III del TREBEP",
+          "En el título II del TREBEP",
+          "En una disposición adicional del TREBEP",
+          "En el título IV del TREBEP"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no confundir con el título II, que regula la organización del personal → los derechos y deberes de los empleados públicos, con el Código de Conducta, se regulan en el título III del TREBEP.",
+        "parte": 2,
+        "id": "tema-36-q61"
+      },
+      {
+        "enunciado": "Los derechos y deberes del título III del TREBEP se aplican al personal funcionario y al personal laboral, con una excepción. ¿Cuál?",
+        "opciones": [
+          "El derecho a la inamovilidad en la condición de funcionario de carrera, exclusivo de este personal",
+          "El derecho a la formación continua, exclusivo del personal laboral",
+          "El derecho a las vacaciones retribuidas, exclusivo del personal laboral",
+          "El derecho a la no discriminación, exclusivo del personal funcionario"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: pensar que todos los derechos del título III son comunes a ambos colectivos → el único que queda reservado al funcionario de carrera es el derecho a la inamovilidad, que no se aplica al personal laboral.",
+        "parte": 2,
+        "id": "tema-36-q62"
+      },
+      {
+        "enunciado": "¿Qué norma introdujo el artículo 47 bis del TREBEP, relativo al teletrabajo?",
+        "opciones": [
+          "El Real Decreto-ley 29/2020, de 29 de septiembre",
+          "La Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común",
+          "El Real Decreto-ley 5/2015, de 30 de octubre",
+          "La Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: no se trata de la ley del procedimiento administrativo ni de la ley de igualdad → el artículo 47 bis fue introducido por el Real Decreto-ley 29/2020, de 29 de septiembre.",
+        "parte": 2,
+        "id": "tema-36-q63"
+      },
+      {
+        "enunciado": "Según el artículo 47 bis del TREBEP, ¿cómo se define el teletrabajo?",
+        "opciones": [
+          "Modalidad de prestación de servicios a distancia en la que el contenido competencial del puesto puede desarrollarse fuera de las dependencias de la Administración mediante tecnologías de la información y comunicación, si las necesidades del servicio lo permiten",
+          "Modalidad de reducción de la jornada laboral ordinaria que sustituye por completo a los permisos y licencias retribuidos ya reconocidos a todo el personal funcionario y laboral",
+          "Modalidad de comisión de servicios entre distintas Administraciones Públicas que no requiere autorización previa del órgano competente en materia de personal",
+          "Modalidad de prestación de servicios exclusivamente en horario nocturno, aplicable sin excepción alguna a cualquier puesto de trabajo de la Administración, cualquiera que sea su naturaleza"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no confundir con la reducción de jornada ni con la comisión de servicios → el teletrabajo es una modalidad de prestación de servicios a distancia mediante TIC, siempre que las necesidades del servicio lo permitan.",
+        "parte": 2,
+        "id": "tema-36-q64"
+      },
+      {
+        "enunciado": "¿Qué características tiene el teletrabajo regulado en el artículo 47 bis del TREBEP?",
+        "opciones": [
+          "Tiene carácter voluntario y reversible",
+          "Tiene carácter obligatorio y permanente una vez concedido",
+          "Tiene carácter voluntario pero irreversible",
+          "Tiene carácter obligatorio pero revisable únicamente cada cinco años"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: creer que, una vez concedido, no cabe volver a la presencialidad → el teletrabajo tiene carácter voluntario y reversible para el empleado público.",
+        "parte": 2,
+        "id": "tema-36-q65"
+      },
+      {
+        "enunciado": "El artículo 47 bis amplía el ámbito subjetivo del título III a todo el personal que teletrabaja. ¿Qué normativa adicional se incluye expresamente en dicha ampliación?",
+        "opciones": [
+          "La normativa de prevención de riesgos laborales que resulte aplicable",
+          "La normativa de protección de datos de carácter personal",
+          "La normativa de incompatibilidades del personal al servicio de las Administraciones Públicas",
+          "La normativa reguladora del régimen general de la Seguridad Social"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es la normativa de protección de datos ni de incompatibilidades → el artículo 47 bis incluye expresamente la normativa de prevención de riesgos laborales aplicable al personal que teletrabaja.",
+        "parte": 2,
+        "id": "tema-36-q66"
+      },
+      {
+        "enunciado": "Entre los derechos individuales de los empleados públicos del TREBEP, ¿cuál corresponde a la letra a)?",
+        "opciones": [
+          "El derecho a la inamovilidad en la condición de funcionario de carrera",
+          "El derecho al desempeño efectivo de las funciones propias de su condición profesional",
+          "El derecho a la progresión en la carrera profesional y a la promoción interna",
+          "El derecho a percibir las retribuciones e indemnizaciones por razón del servicio"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: desordenar las letras del listado → la letra a) es precisamente el derecho a la inamovilidad, coherente con que sea un derecho exclusivo del funcionario de carrera.",
+        "parte": 2,
+        "id": "tema-36-q67"
+      },
+      {
+        "enunciado": "¿Qué derecho individual reconoce el TREBEP en relación con el desempeño de las funciones del puesto?",
+        "opciones": [
+          "El derecho al desempeño efectivo de las funciones o tareas propias de su condición profesional, de acuerdo con la progresión alcanzada en su carrera",
+          "El derecho a elegir libremente el puesto de trabajo que se desee, sin sujeción a la progresión en la carrera",
+          "El derecho a desempeñar funciones de cualquier cuerpo o escala con independencia de su condición profesional",
+          "El derecho a rechazar las funciones asignadas por su superior cuando dichas funciones no coincidan exactamente con su formación académica inicial"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se trata de un derecho a elegir puesto libremente → el derecho es al desempeño efectivo de las funciones propias de la condición profesional, conforme a la progresión en la carrera.",
+        "parte": 2,
+        "id": "tema-36-q68"
+      },
+      {
+        "enunciado": "El derecho a la progresión en la carrera profesional y a la promoción interna reconocido en el TREBEP se articula conforme a determinados principios y mediante qué tipo de sistemas.",
+        "opciones": [
+          "Principios de igualdad, mérito y capacidad, mediante sistemas objetivos y transparentes de evaluación",
+          "Principios de antigüedad y jerarquía, mediante sistemas discrecionales de designación",
+          "Principios de confianza y afinidad, mediante sistemas de libre designación generalizada",
+          "Principios de disponibilidad horaria, mediante sistemas de sorteo entre candidatos"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: no se trata de criterios de antigüedad ni de confianza → la progresión en la carrera y la promoción interna se rigen por igualdad, mérito y capacidad, con sistemas objetivos y transparentes de evaluación.",
+        "parte": 2,
+        "id": "tema-36-q69"
+      },
+      {
+        "enunciado": "¿Cómo clasifica el TREBEP las retribuciones que el empleado público tiene derecho a percibir, además de las indemnizaciones por razón del servicio?",
+        "opciones": [
+          "En retribuciones básicas y complementarias",
+          "En retribuciones fijas y variables según el mercado laboral",
+          "En retribuciones ordinarias y extraordinarias de libre fijación por cada Administración",
+          "En retribuciones únicas, sin distinción de conceptos"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: inventar una clasificación de mercado laboral → el TREBEP distingue retribuciones básicas y complementarias, además de las indemnizaciones por razón del servicio.",
+        "parte": 2,
+        "id": "tema-36-q70"
+      },
+      {
+        "enunciado": "Según el TREBEP, ¿qué derecho se reconoce al empleado público en relación con los objetivos de su unidad administrativa?",
+        "opciones": [
+          "A participar en la consecución de los objetivos atribuidos a la unidad donde preste servicios y a ser informado por sus superiores de las tareas a desarrollar",
+          "A fijar unilateralmente los objetivos de su unidad administrativa sin intervención de sus superiores",
+          "A ser eximido de cualquier objetivo de unidad si no figura expresamente en su puesto de trabajo",
+          "A exigir que la unidad administrativa reasigne sus objetivos de servicio de forma automática cada seis meses, sin intervención de los superiores"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es un derecho a fijar objetivos por su cuenta → el derecho consiste en participar en la consecución de los objetivos de su unidad y en ser informado por sus superiores de las tareas a desarrollar.",
+        "parte": 2,
+        "id": "tema-36-q71"
+      },
+      {
+        "enunciado": "¿En qué consiste el derecho a la defensa jurídica reconocido a los empleados públicos por el TREBEP?",
+        "opciones": [
+          "En la defensa jurídica y protección de la Administración Pública en los procedimientos seguidos ante cualquier orden jurisdiccional como consecuencia del ejercicio legítimo de sus funciones o cargos públicos",
+          "En la defensa jurídica gratuita y generalizada para cualquier asunto personal del empleado público, incluso al margen por completo del ejercicio de sus funciones o cargos públicos",
+          "En la defensa jurídica únicamente ante la jurisdicción penal, quedando expresamente excluidas todas las demás jurisdicciones, incluida la contencioso-administrativa",
+          "En la defensa jurídica condicionada en todo caso a la previa autorización expresa del superior jerárquico inmediato, otorgada de forma individualizada"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: extenderlo a asuntos personales ajenos al servicio → el derecho cubre la defensa y protección por la Administración en procedimientos ante cualquier orden jurisdiccional derivados del ejercicio legítimo de funciones o cargos públicos.",
+        "parte": 2,
+        "id": "tema-36-q72"
+      },
+      {
+        "enunciado": "Respecto al derecho a la formación continua reconocido en el TREBEP, ¿en qué horario debe desarrollarse preferentemente?",
+        "opciones": [
+          "Preferentemente en horario laboral",
+          "Exclusivamente fuera del horario laboral y sin compensación",
+          "Indistintamente, sin preferencia alguna señalada por la norma",
+          "Únicamente durante los períodos vacacionales del empleado"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: no se exige fuera de jornada → el TREBEP reconoce el derecho a la formación continua y actualización de conocimientos, preferentemente en horario laboral.",
+        "parte": 2,
+        "id": "tema-36-q73"
+      },
+      {
+        "enunciado": "El TREBEP reconoce el derecho al respeto de la intimidad, la orientación sexual, la propia imagen y la dignidad en el trabajo. ¿Frente a qué conductas se protege especialmente este derecho?",
+        "opciones": [
+          "Frente al acoso sexual y por razón de sexo, moral y laboral",
+          "Frente a cualquier evaluación del desempeño realizada por la Administración",
+          "Frente a la movilidad geográfica dentro de la misma provincia",
+          "Frente a la aplicación de complementos retributivos variables"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se refiere a la evaluación del desempeño ni a la movilidad geográfica → la protección especial se dirige frente al acoso sexual y por razón de sexo, moral y laboral.",
+        "parte": 2,
+        "id": "tema-36-q74"
+      },
+      {
+        "enunciado": "¿Cuál de los siguientes motivos NO aparece entre las causas de no discriminación enumeradas en el TREBEP para los empleados públicos?",
+        "opciones": [
+          "La afiliación a un partido político concreto, mencionada de forma expresa y separada del resto de causas de discriminación prohibidas",
+          "El nacimiento y el origen racial o étnico, recogidos expresamente entre las causas de discriminación prohibidas",
+          "La religión o las convicciones personales, citadas expresamente como causa de discriminación prohibida",
+          "La discapacidad o la edad del empleado público, mencionadas expresamente entre las causas prohibidas"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: dar por hecho que la afiliación política figura como causa expresa y diferenciada → el listado del TREBEP cita nacimiento, origen racial o étnico, género, sexo, orientación sexual, religión o convicciones, opinión, discapacidad, edad u otra condición personal o social, sin mencionar aparte la afiliación política.",
+        "parte": 2,
+        "id": "tema-36-q75"
+      },
+      {
+        "enunciado": "¿Cuántos días hábiles de vacaciones anuales retribuidas corresponden, con carácter general, al empleado público según el TREBEP?",
+        "opciones": [
+          "Veintidós días hábiles, o los que proporcionalmente correspondan si el tiempo de servicio durante el año fue menor",
+          "Treinta días naturales de vacaciones anuales, sin posibilidad alguna de prorrateo por tiempo de servicio",
+          "Quince días hábiles de vacaciones anuales, ampliables únicamente mediante convenio colectivo específico",
+          "Veinticinco días laborables de vacaciones anuales, que se computan siempre como si fueran días naturales"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no son treinta días naturales ni quince hábiles → el período de vacaciones anuales retribuidas es de veintidós días hábiles, o la parte proporcional según el tiempo de servicio.",
+        "parte": 2,
+        "id": "tema-36-q76"
+      },
+      {
+        "enunciado": "Como regla general, ¿puede sustituirse el período de vacaciones del empleado público por una cuantía económica?",
+        "opciones": [
+          "No, el período de vacaciones no puede ser sustituido por una cuantía económica, salvo en los supuestos específicamente previstos",
+          "Sí, siempre que el empleado lo solicite expresamente al inicio de cada año natural ante su superior jerárquico",
+          "Sí, siempre que lo autorice el órgano de personal sin necesidad de causa alguna",
+          "No, salvo que el empleado público tenga la condición de personal laboral con contrato de duración determinada"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: pensar que basta la petición del empleado para cambiar vacaciones por dinero → la regla general es que no puede sustituirse por cuantía económica, con la excepción expresamente prevista en la norma.",
+        "parte": 2,
+        "id": "tema-36-q77"
+      },
+      {
+        "enunciado": "¿En qué supuesto reconoce el TREBEP el derecho a solicitar el abono de una compensación económica por las vacaciones devengadas y no disfrutadas?",
+        "opciones": [
+          "En los casos de conclusión de la relación de servicios por causas ajenas a la voluntad del funcionario",
+          "En los casos de traslado voluntario a otra Administración Pública",
+          "En los casos de concesión de una excedencia voluntaria por interés particular",
+          "En los casos de disfrute de un permiso retribuido de corta duración"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: no se trata de un traslado voluntario ni de una excedencia por interés particular → la compensación económica procede cuando la relación de servicios concluye por causas ajenas a la voluntad del funcionario.",
+        "parte": 2,
+        "id": "tema-36-q78"
+      },
+      {
+        "enunciado": "Según el artículo 50.3 del TREBEP, en los casos de jubilación por incapacidad permanente o de fallecimiento, ¿hasta qué límite temporal puede reconocerse la compensación económica por vacaciones no disfrutadas?",
+        "opciones": [
+          "Hasta un máximo de dieciocho meses",
+          "Hasta un máximo de seis meses",
+          "Hasta un máximo de treinta y seis meses",
+          "Sin límite temporal alguno, con independencia del tiempo transcurrido"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es seis ni treinta y seis meses → el artículo 50.3 fija como límite un máximo de dieciocho meses en los supuestos de jubilación por incapacidad permanente o fallecimiento.",
+        "parte": 2,
+        "id": "tema-36-q79"
+      },
+      {
+        "enunciado": "¿Desde cuándo se amplió a dieciséis semanas el permiso de paternidad, para equipararlo al de la mujer?",
+        "opciones": [
+          "Desde el 1 de enero de 2021",
+          "Desde el 1 de enero de 2019",
+          "Desde el 1 de enero de 2023",
+          "Desde el 1 de enero de 2015"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: adelantar o retrasar la fecha → la ampliación a dieciséis semanas, para equipararlo al permiso de la mujer, se produjo desde el 1 de enero de 2021.",
+        "parte": 2,
+        "id": "tema-36-q80"
+      },
+      {
+        "enunciado": "En relación con los permisos de maternidad y paternidad, ¿qué período resulta indisponible en ambos casos?",
+        "opciones": [
+          "Las seis primeras semanas",
+          "Las dos primeras semanas",
+          "Las diez primeras semanas",
+          "Las dieciséis semanas completas, sin excepción"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: no son las dos ni las diez primeras semanas, ni la totalidad del permiso → en ambos permisos son indisponibles exclusivamente las seis primeras semanas.",
+        "parte": 2,
+        "id": "tema-36-q81"
+      },
+      {
+        "enunciado": "Además de los derechos individuales, el TREBEP reconoce derechos individuales que se ejercen de forma colectiva. ¿Cuántos apartados comprende este segundo bloque de derechos?",
+        "opciones": [
+          "Cuatro, identificados con las letras a) a d)",
+          "Nueve, identificados con las letras a) a i)",
+          "Seis, identificados con las letras a) a f)",
+          "Dos, identificados con las letras a) y b)"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no hay que confundirlo con el listado de nueve derechos individuales (a-i) → los derechos ejercidos de forma colectiva son cuatro, de la letra a) a la d).",
+        "parte": 2,
+        "id": "tema-36-q82"
+      },
+      {
+        "enunciado": "Entre los derechos individuales ejercidos de forma colectiva, ¿cuál corresponde a la letra a)?",
+        "opciones": [
+          "El derecho a la libertad sindical",
+          "El derecho a la negociación colectiva",
+          "El derecho al ejercicio de la huelga",
+          "El derecho al planteamiento de conflictos colectivos de trabajo"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: situar la huelga en primer lugar → la letra a) de este listado es el derecho a la libertad sindical, antes de la negociación colectiva, la huelga y los conflictos colectivos.",
+        "parte": 2,
+        "id": "tema-36-q83"
+      },
+      {
+        "enunciado": "¿Qué derecho colectivo reconoce el TREBEP vinculado a la determinación de las condiciones de trabajo?",
+        "opciones": [
+          "El derecho a la negociación colectiva y a la participación en la determinación de las condiciones de trabajo",
+          "El derecho a fijar unilateralmente las condiciones de trabajo por parte de los representantes sindicales",
+          "El derecho a vetar cualquier modificación de las condiciones de trabajo sin negociación previa",
+          "El derecho a sustituir la negociación colectiva por la decisión exclusiva de cada empleado"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es una fijación unilateral ni un veto absoluto → el derecho reconocido es a la negociación colectiva y a la participación en la determinación de las condiciones de trabajo.",
+        "parte": 2,
+        "id": "tema-36-q84"
+      },
+      {
+        "enunciado": "El TREBEP reconoce el derecho al ejercicio de la huelga de los empleados públicos. ¿Con qué garantía se condiciona este derecho?",
+        "opciones": [
+          "Con la garantía del mantenimiento de los servicios esenciales de la comunidad",
+          "Con la garantía de preaviso de treinta días naturales en todo caso",
+          "Con la garantía de sustitución inmediata de todos los puestos afectados",
+          "Con la garantía de aprobación previa por la autoridad judicial competente"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: no exige aprobación judicial previa ni un preaviso fijo de treinta días como garantía citada en el texto → la garantía que se señala expresamente es el mantenimiento de los servicios esenciales de la comunidad.",
+        "parte": 2,
+        "id": "tema-36-q85"
+      },
+      {
+        "enunciado": "¿Qué derecho colectivo recoge la letra d) del listado de derechos individuales ejercidos de forma colectiva?",
+        "opciones": [
+          "El derecho al planteamiento de conflictos colectivos de trabajo, de acuerdo con la legislación aplicable en cada caso",
+          "El derecho a la libertad sindical, reconocido también para el personal directivo",
+          "El derecho a la negociación colectiva en todas las materias sin excepción",
+          "El derecho al ejercicio de la huelga sin limitación alguna, incluso respecto de los servicios esenciales de la comunidad"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: repetir la libertad sindical o la huelga, ya recogidas en letras anteriores → la letra d) cierra el listado con el derecho al planteamiento de conflictos colectivos de trabajo, según la legislación aplicable.",
+        "parte": 2,
+        "id": "tema-36-q86"
+      },
+      {
+        "enunciado": "Los deberes regulados en el título III del TREBEP, ¿a qué colectivo resultan aplicables?",
+        "opciones": [
+          "No solo al funcionario de carrera, sino también al personal laboral",
+          "Exclusivamente al funcionario de carrera, quedando excluido el personal laboral",
+          "Exclusivamente al personal laboral, quedando excluido el funcionario de carrera",
+          "Únicamente al personal directivo de las Administraciones Públicas"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no son exclusivos del funcionario de carrera → los deberes se aplican tanto al funcionario de carrera como al personal laboral.",
+        "parte": 2,
+        "id": "tema-36-q87"
+      },
+      {
+        "enunciado": "Los deberes de los empleados públicos del TREBEP están fundados en principios éticos y normas de comportamiento. ¿A qué da lugar esta construcción normativa?",
+        "opciones": [
+          "A un verdadero Código de Conducta",
+          "A un reglamento disciplinario autónomo e independiente del TREBEP",
+          "A un convenio colectivo específico para el personal funcionario",
+          "A una carta de servicios de obligada publicación anual"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: confundirlo con un convenio colectivo o una carta de servicios → los principios éticos y de comportamiento dan lugar a un verdadero Código de Conducta dentro del título III.",
+        "parte": 2,
+        "id": "tema-36-q88"
+      },
+      {
+        "enunciado": "Según el planteamiento del TREBEP sobre los deberes, la condición de empleado público, además de derechos, comporta...",
+        "opciones": [
+          "Una especial responsabilidad y obligaciones específicas para con los ciudadanos y las Administraciones Públicas",
+          "Únicamente una serie de prohibiciones de carácter económico, sin ninguna otra obligación adicional de comportamiento",
+          "La pérdida automática de los derechos individuales reconocidos en el título III",
+          "Una responsabilidad penal objetiva por cualquier error en el servicio"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: no implica perder derechos ni una responsabilidad penal objetiva → implica una especial responsabilidad y obligaciones específicas para con los ciudadanos y las Administraciones Públicas.",
+        "parte": 2,
+        "id": "tema-36-q89"
+      },
+      {
+        "enunciado": "¿Cuál de los siguientes se cita expresamente como principio ético de los empleados públicos en el TREBEP?",
+        "opciones": [
+          "El respeto a la Constitución Española y al resto del Ordenamiento Jurídico",
+          "La máxima rentabilidad económica en la gestión de cada expediente",
+          "La fidelidad exclusiva al superior jerárquico inmediato",
+          "La preferencia por la rapidez sobre cualquier otro criterio de actuación"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se trata de la rentabilidad económica ni de la fidelidad al jefe inmediato → el primer principio ético citado es el respeto a la Constitución Española y al resto del Ordenamiento Jurídico.",
+        "parte": 2,
+        "id": "tema-36-q90"
+      },
+      {
+        "enunciado": "Entre los principios éticos que cita el TREBEP para la actuación de los empleados públicos se encuentran la buena fe, la lealtad, la objetividad y otros similares. ¿Cuál de los siguientes NO figura entre los ejemplos citados en el texto?",
+        "opciones": [
+          "La rentabilidad financiera de las inversiones públicas, ajena por completo al listado",
+          "La responsabilidad en el ejercicio de las funciones públicas",
+          "La imparcialidad en el ejercicio de las funciones públicas",
+          "La confidencialidad en el tratamiento de la información"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: introducir un criterio económico ajeno al listado → entre los principios éticos citados están buena fe, lealtad, objetividad, responsabilidad, imparcialidad, confidencialidad, ejemplaridad, eficacia, honradez e igualdad, sin mencionar la rentabilidad financiera.",
+        "parte": 2,
+        "id": "tema-36-q91"
+      },
+      {
+        "enunciado": "Según Martín Rebollo, ¿qué principio ético debería situarse en primer lugar de la lista de principios éticos del TREBEP?",
+        "opciones": [
+          "El principio de eficacia",
+          "El principio de confidencialidad",
+          "El principio de honradez",
+          "El principio de ejemplaridad"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: no es la confidencialidad ni la honradez → según Martín Rebollo, el principio de eficacia debería encabezar la lista de principios éticos.",
+        "parte": 2,
+        "id": "tema-36-q92"
+      },
+      {
+        "enunciado": "¿Cuál de los siguientes se cita en el TREBEP como principio de conducta, frente a los principios éticos?",
+        "opciones": [
+          "El respeto a los ciudadanos",
+          "El respeto a la Constitución Española",
+          "La objetividad en la actuación administrativa",
+          "La confidencialidad en el tratamiento de la información"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el respeto a la Constitución, la objetividad y la confidencialidad son principios éticos, no de conducta → entre los principios de conducta se cita el respeto a los ciudadanos.",
+        "parte": 2,
+        "id": "tema-36-q93"
+      },
+      {
+        "enunciado": "Entre los principios de conducta del TREBEP se menciona el rechazo de cualquier regalo, favor o servicio. ¿Con qué figura se relaciona expresamente esta conducta?",
+        "opciones": [
+          "Con el cohecho impropio",
+          "Con la prevaricación administrativa",
+          "Con el tráfico de influencias agravado",
+          "Con la malversación de caudales públicos"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: confundirlo con la prevaricación o la malversación → el rechazo de regalos, favores o servicios se vincula expresamente con el cohecho impropio.",
+        "parte": 2,
+        "id": "tema-36-q94"
+      },
+      {
+        "enunciado": "¿Cuál es, según el texto, el principal problema de operatividad del Código de Conducta y los deberes de los empleados públicos?",
+        "opciones": [
+          "Que solo se tipifican por ley estatal las faltas muy graves, quedando las graves y leves a disposición de la legislación autonómica",
+          "Que no existe ninguna ley, estatal ni autonómica, que tipifique faltas disciplinarias de ningún tipo",
+          "Que las faltas leves son las únicas tipificadas por ley estatal, dejando el resto a las comunidades autónomas",
+          "Que la tipificación de todas las faltas corresponde en exclusiva a cada Administración local"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: no es que falten normas, ni que solo se tipifiquen las leves por ley estatal → el problema es que la ley estatal solo tipifica las faltas muy graves, dejando graves y leves a la legislación autonómica, lo que puede generar contradicciones territoriales.",
+        "parte": 2,
+        "id": "tema-36-q95"
+      },
+      {
+        "enunciado": "¿Qué consecuencia señala el texto como derivada de que solo las faltas muy graves se tipifiquen por ley estatal?",
+        "opciones": [
+          "Que puede dar lugar a contradicciones en los diferentes territorios",
+          "Que resulta imposible sancionar cualquier falta disciplinaria en la práctica",
+          "Que las comunidades autónomas quedan privadas de toda competencia disciplinaria",
+          "Que las faltas muy graves dejan de ser sancionables en el ámbito autonómico"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se trata de una imposibilidad de sancionar ni de una pérdida total de competencia autonómica → la consecuencia señalada es que pueden darse contradicciones entre los distintos territorios al regular faltas graves y leves.",
+        "parte": 2,
+        "id": "tema-36-q96"
+      },
+      {
+        "enunciado": "La promoción profesional es uno de los derechos reconocidos a los funcionarios de carrera. ¿Cómo se hace efectiva la promoción profesional del personal laboral, según el artículo 19 del Estatuto?",
+        "opciones": [
+          "A través de los procedimientos previstos en el Estatuto de los Trabajadores o en los convenios",
+          "A través de los mismos procesos selectivos que se aplican a los funcionarios de carrera, sin ninguna particularidad",
+          "A través de una decisión discrecional del órgano de personal, sin intervención de la negociación colectiva",
+          "A través de un sistema de libre designación generalizado para todo el personal laboral"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: aplicar al personal laboral el mismo régimen que a los funcionarios de carrera → el artículo 19 remite, para el personal laboral, a los procedimientos del Estatuto de los Trabajadores o de los convenios.",
+        "parte": 2,
+        "id": "tema-36-q97"
+      },
+      {
+        "enunciado": "¿Qué artículo del Estatuto Básico del Empleado Público define la carrera o promoción profesional?",
+        "opciones": [
+          "El artículo 16",
+          "El artículo 19",
+          "El artículo 47 bis",
+          "El artículo 50.3"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: el artículo 19 regula la promoción del personal laboral y el 47 bis el teletrabajo → la definición de la carrera o promoción profesional se encuentra en el artículo 16.",
+        "parte": 2,
+        "id": "tema-36-q98"
+      },
+      {
+        "enunciado": "Según el artículo 16 del Estatuto, ¿cómo se define la carrera o promoción profesional?",
+        "opciones": [
+          "Como el conjunto ordenado de oportunidades de ascenso y expectativas de progreso profesional conforme a los principios de igualdad, mérito y capacidad",
+          "Como el conjunto de complementos retributivos variables ligados exclusivamente a la antigüedad",
+          "Como el derecho a ocupar, sin proceso selectivo alguno, cualquier puesto vacante de superior nivel",
+          "Como el conjunto de medidas de movilidad geográfica forzosa dentro de la misma Administración"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se limita a complementos por antigüedad ni a movilidad forzosa → se define como el conjunto ordenado de oportunidades de ascenso y expectativas de progreso profesional, conforme a igualdad, mérito y capacidad.",
+        "parte": 2,
+        "id": "tema-36-q99"
+      },
+      {
+        "enunciado": "Las oportunidades de ascenso que integran la carrera profesional, según el artículo 16, ¿por quién son incentivadas?",
+        "opciones": [
+          "Por la propia Administración",
+          "Exclusivamente por los sindicatos más representativos",
+          "Exclusivamente por el propio empleado público interesado",
+          "Por los órganos jurisdiccionales competentes en materia de función pública"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: atribuir la iniciativa a los sindicatos o al propio empleado en exclusiva → el artículo 16 señala que estas oportunidades de ascenso son incentivadas por la propia Administración.",
+        "parte": 2,
+        "id": "tema-36-q100"
+      },
+      {
+        "enunciado": "¿Cuántas modalidades de promoción profesional contempla el artículo 16 del Estatuto Básico del Empleado Público?",
+        "opciones": [
+          "Cuatro: carrera vertical, carrera horizontal, promoción interna vertical y promoción interna horizontal",
+          "Dos: carrera vertical y carrera horizontal, sin más modalidades",
+          "Tres: carrera vertical, carrera horizontal y promoción interna general",
+          "Cinco: incluyendo además la movilidad interadministrativa como modalidad autónoma"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no son dos ni cinco modalidades → el artículo 16 contempla cuatro: carrera vertical, carrera horizontal, promoción interna vertical y promoción interna horizontal.",
+        "parte": 2,
+        "id": "tema-36-q101"
+      },
+      {
+        "enunciado": "¿En qué consiste la carrera vertical como modalidad de promoción profesional?",
+        "opciones": [
+          "En el ascenso con cambio de puesto, normalmente a través de un concurso de méritos",
+          "En la progresión retributiva sin cambio de puesto mediante avance de grado o categoría",
+          "En el ascenso de cuerpo o escala a otro de grado superior mediante proceso selectivo",
+          "En el ascenso a cuerpos o escalas del mismo subgrupo profesional mediante proceso selectivo"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: describir en realidad la carrera horizontal o la promoción interna → la carrera vertical consiste en el ascenso con cambio de puesto, normalmente mediante concurso de méritos.",
+        "parte": 2,
+        "id": "tema-36-q102"
+      },
+      {
+        "enunciado": "¿Qué mecanismo señala el texto como el habitual para acceder a la carrera vertical?",
+        "opciones": [
+          "Un concurso de méritos",
+          "Un sorteo público entre los aspirantes con igual puntuación",
+          "Una libre designación sin convocatoria pública previa",
+          "Un turno de antigüedad sin valoración de méritos"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: no se trata de un sorteo ni de un turno de antigüedad → la carrera vertical se materializa normalmente a través de un concurso de méritos.",
+        "parte": 2,
+        "id": "tema-36-q103"
+      },
+      {
+        "enunciado": "¿En qué consiste la carrera horizontal como modalidad de promoción profesional?",
+        "opciones": [
+          "En la progresión en la carrera, con incrementos retributivos pero sin cambio de puesto, mediante progresión de grado, categoría, etc.",
+          "En el ascenso con cambio de puesto de trabajo, materializado normalmente a través de un concurso de méritos",
+          "En el ascenso de cuerpo o escala a otro de grado superior mediante proceso selectivo",
+          "En el cambio voluntario de Administración Pública, manteniendo en todo caso el mismo puesto de trabajo"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el cambio de puesto corresponde a la carrera vertical, no a la horizontal → la carrera horizontal supone progresión con incrementos retributivos pero sin cambio de puesto, mediante progresión de grado o categoría.",
+        "parte": 2,
+        "id": "tema-36-q104"
+      },
+      {
+        "enunciado": "Según el texto, ¿qué carácter tiene la carrera horizontal dentro del sistema de promoción profesional?",
+        "opciones": [
+          "Es una novedad frente al resto de modalidades",
+          "Es la modalidad más antigua y tradicional del sistema",
+          "Es una modalidad exclusiva del personal laboral, no aplicable a funcionarios",
+          "Es una modalidad en vías de desaparición en la normativa vigente"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: calificarla de modalidad tradicional o en desuso → el texto la califica expresamente como una novedad dentro de las modalidades de promoción profesional.",
+        "parte": 2,
+        "id": "tema-36-q105"
+      },
+      {
+        "enunciado": "¿A través de qué mecanismos se materializan los incrementos retributivos de la carrera horizontal, según el texto?",
+        "opciones": [
+          "Mediante progresión de grado, categoría, etc.",
+          "Mediante la superación de un proceso selectivo de ascenso de cuerpo",
+          "Mediante concurso de méritos con cambio de puesto de trabajo",
+          "Mediante el abono de complementos de productividad de carácter discrecional"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: no exige proceso selectivo de ascenso de cuerpo ni cambio de puesto → los incrementos retributivos de la carrera horizontal se logran mediante progresión de grado, categoría u otros mecanismos similares.",
+        "parte": 2,
+        "id": "tema-36-q106"
+      },
+      {
+        "enunciado": "¿En qué consiste la promoción interna vertical como modalidad de promoción profesional?",
+        "opciones": [
+          "En el ascenso de cuerpo o escala a otro de grado superior, a través de procesos selectivos que garanticen el cumplimiento de los principios esenciales",
+          "En la progresión de grado o categoría profesional, sin que se produzca cambio alguno de cuerpo ni de escala",
+          "En el ascenso con cambio de puesto dentro del mismo cuerpo, normalmente por concurso de méritos",
+          "En el ascenso a cuerpos o escalas distintos, pero pertenecientes al mismo subgrupo profesional de origen"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se trata de progresión de grado ni de ascenso al mismo subgrupo → la promoción interna vertical implica el ascenso de cuerpo o escala a otro de grado superior, mediante procesos selectivos.",
+        "parte": 2,
+        "id": "tema-36-q107"
+      },
+      {
+        "enunciado": "¿Qué deben garantizar los procesos selectivos a través de los cuales se articula la promoción interna vertical?",
+        "opciones": [
+          "El cumplimiento de los principios esenciales que rigen el acceso al empleo público",
+          "La exención total de pruebas para el personal con mayor antigüedad",
+          "La reserva absoluta de plazas para el personal laboral fijo",
+          "La eliminación de cualquier fase de concurso en favor de la libre designación"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: suponer exenciones de pruebas por antigüedad → los procesos selectivos de la promoción interna vertical deben garantizar el cumplimiento de los principios esenciales (igualdad, mérito y capacidad, entre otros).",
+        "parte": 2,
+        "id": "tema-36-q108"
+      },
+      {
+        "enunciado": "¿En qué consiste la promoción interna horizontal como modalidad de promoción profesional?",
+        "opciones": [
+          "En el ascenso a cuerpos o escalas del mismo subgrupo profesional, a través de procesos selectivos",
+          "En el ascenso de cuerpo o escala a otro de grado superior, a través de procesos selectivos",
+          "En la progresión retributiva sin cambio de puesto, mediante progresión de grado o categoría",
+          "En el ascenso con cambio de puesto, normalmente a través de un concurso de méritos"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: el ascenso a grado superior es la promoción interna vertical, y la progresión sin cambio de puesto es la carrera horizontal → la promoción interna horizontal consiste en el ascenso a cuerpos o escalas del mismo subgrupo profesional.",
+        "parte": 2,
+        "id": "tema-36-q109"
+      },
+      {
+        "enunciado": "¿Mediante qué vía se accede a la promoción interna horizontal, según el texto?",
+        "opciones": [
+          "A través de procesos selectivos",
+          "A través de un simple cambio administrativo de denominación del puesto",
+          "A través de la antigüedad acumulada, sin prueba selectiva alguna",
+          "A través de la negociación colectiva exclusivamente, sin convocatoria pública"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no basta un cambio de denominación ni la mera antigüedad → la promoción interna horizontal se articula, como la vertical, a través de procesos selectivos.",
+        "parte": 2,
+        "id": "tema-36-q110"
+      },
+      {
+        "enunciado": "¿Cuál es la principal diferencia entre la carrera vertical y la carrera horizontal como modalidades de promoción profesional?",
+        "opciones": [
+          "La carrera vertical implica cambio de puesto, mientras que la carrera horizontal no implica cambio de puesto",
+          "La carrera vertical es exclusiva del personal laboral y la carrera horizontal del personal funcionario",
+          "La carrera vertical no conlleva incremento retributivo alguno, a diferencia de la carrera horizontal",
+          "La carrera vertical se articula siempre por procesos selectivos y la carrera horizontal nunca los exige"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: atribuir la distinción a la naturaleza del vínculo o a la ausencia de retribución → la diferencia esencial es que la carrera vertical supone cambio de puesto, mientras que la horizontal mantiene el puesto y progresa en grado o categoría.",
+        "parte": 2,
+        "id": "tema-36-q111"
+      },
+      {
+        "enunciado": "¿Cuál es la diferencia esencial entre la promoción interna vertical y la promoción interna horizontal?",
+        "opciones": [
+          "La vertical supone ascenso a un cuerpo o escala de grado superior, mientras que la horizontal supone ascenso a un cuerpo o escala del mismo subgrupo profesional",
+          "La vertical es siempre voluntaria para el empleado, mientras que la horizontal resulta obligatoria para todo el personal funcionario de carrera",
+          "La vertical no exige en ningún caso proceso selectivo, mientras que la horizontal lo exige siempre y sin excepción alguna",
+          "La vertical se aplica solo al personal laboral y la horizontal solo a los funcionarios de carrera"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: ambas exigen proceso selectivo y ambas pueden referirse a funcionarios de carrera → la diferencia es el nivel de destino: grado superior en la vertical, mismo subgrupo profesional en la horizontal.",
+        "parte": 2,
+        "id": "tema-36-q112"
+      },
+      {
+        "enunciado": "¿Mediante qué criterios debe evaluar la Administración, en todo caso, la promoción profesional de los empleados públicos?",
+        "opciones": [
+          "Criterios de transparencia, objetividad, imparcialidad y no discriminación",
+          "Criterios de rentabilidad económica y reducción del gasto de personal",
+          "Criterios de antigüedad exclusiva, sin valoración de otros factores",
+          "Criterios de afinidad política con el equipo de gobierno correspondiente"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no son criterios económicos ni de afinidad política → la promoción profesional debe evaluarse con sistemas que se adecuen a transparencia, objetividad, imparcialidad y no discriminación.",
+        "parte": 2,
+        "id": "tema-36-q113"
+      },
+      {
+        "enunciado": "¿A quién corresponde evaluar la promoción profesional mediante el establecimiento de sistemas adecuados a los criterios señalados por el texto?",
+        "opciones": [
+          "A la Administración",
+          "Exclusivamente a los órganos de representación sindical",
+          "Exclusivamente al tribunal calificador de cada proceso selectivo",
+          "Exclusivamente al propio empleado público, mediante autoevaluación"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: desplazar la evaluación a la autoevaluación del empleado o a los sindicatos → es la Administración quien debe establecer los sistemas de evaluación de la promoción profesional.",
+        "parte": 2,
+        "id": "tema-36-q114"
+      },
+      {
+        "enunciado": "La carrera vertical, como modalidad de promoción profesional, guarda relación directa con cuál de los derechos individuales del empleado público citados en el TREBEP.",
+        "opciones": [
+          "Con el derecho a la progresión en la carrera profesional y promoción interna según igualdad, mérito y capacidad",
+          "Con el derecho a la inamovilidad en la condición de funcionario de carrera",
+          "Con el derecho a la formación continua y a la actualización permanente de conocimientos en horario laboral",
+          "Con el derecho a la defensa jurídica y protección de la Administración"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: no se corresponde con la inamovilidad ni con la defensa jurídica → la carrera vertical desarrolla el derecho individual a la progresión en la carrera y promoción interna conforme a igualdad, mérito y capacidad.",
+        "parte": 2,
+        "id": "tema-36-q115"
+      },
+      {
+        "enunciado": "¿Cuál de las siguientes afirmaciones distingue correctamente la carrera profesional de la promoción interna, dentro de las cuatro modalidades del artículo 16?",
+        "opciones": [
+          "La carrera (vertical u horizontal) no implica necesariamente cambio de cuerpo o escala, mientras que la promoción interna (vertical u horizontal) sí implica ese cambio",
+          "La carrera, tanto vertical como horizontal, siempre implica cambio de cuerpo o escala, mientras que la promoción interna nunca conlleva ese cambio",
+          "La carrera es exclusiva del personal laboral y la promoción interna exclusiva del funcionario de carrera",
+          "La carrera, en sus dos modalidades, exige siempre un proceso selectivo formal, mientras que la promoción interna nunca exige dicho proceso"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, es justo lo contrario de atribuir a la carrera el cambio de cuerpo → la carrera (vertical u horizontal) puede implicar cambio de puesto o de grado, pero la promoción interna es la que conlleva cambio de cuerpo o escala.",
+        "parte": 2,
+        "id": "tema-36-q116"
+      },
+      {
+        "enunciado": "De las cuatro modalidades de promoción profesional, ¿cuál es la que NO implica cambio de puesto ni cambio de cuerpo o escala?",
+        "opciones": [
+          "La carrera horizontal",
+          "La carrera vertical",
+          "La promoción interna vertical",
+          "La promoción interna horizontal"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: confundirla con la carrera vertical, que sí implica cambio de puesto → la única modalidad sin cambio de puesto ni de cuerpo es la carrera horizontal, basada en la progresión de grado o categoría.",
+        "parte": 2,
+        "id": "tema-36-q117"
+      },
+      {
+        "enunciado": "De las cuatro modalidades de promoción profesional, ¿cuál implica el ascenso a un cuerpo o escala del mismo subgrupo profesional?",
+        "opciones": [
+          "La promoción interna horizontal",
+          "La promoción interna vertical",
+          "La carrera vertical",
+          "La carrera horizontal"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: el ascenso a grado superior corresponde a la promoción interna vertical → el ascenso dentro del mismo subgrupo profesional corresponde a la promoción interna horizontal.",
+        "parte": 2,
+        "id": "tema-36-q118"
+      },
+      {
+        "enunciado": "De las cuatro modalidades de promoción profesional, ¿cuál implica el ascenso de cuerpo o escala a otro de grado superior?",
+        "opciones": [
+          "La promoción interna vertical",
+          "La promoción interna horizontal",
+          "La carrera horizontal",
+          "La carrera vertical"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el ascenso al mismo subgrupo profesional es la promoción interna horizontal → el ascenso a un cuerpo o escala de grado superior corresponde a la promoción interna vertical.",
+        "parte": 2,
+        "id": "tema-36-q119"
+      },
+      {
+        "enunciado": "En síntesis, ¿cómo se articula la promoción profesional según el régimen jurídico del personal afectado?",
+        "opciones": [
+          "Para los funcionarios de carrera se articula mediante las cuatro modalidades del artículo 16, mientras que para el personal laboral se hace efectiva por los procedimientos del Estatuto de los Trabajadores o los convenios",
+          "Se articula de forma idéntica para los funcionarios de carrera y para el personal laboral, sin que exista ninguna remisión a normativa laboral específica ni a los convenios colectivos",
+          "Solo está reconocida como derecho para los funcionarios de carrera, sin previsión alguna aplicable al personal laboral ni a sus convenios",
+          "Solo está reconocida para el personal laboral mediante convenio, al no mencionarse en absoluto en el Estatuto Básico del Empleado Público"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: igualar ambos regímenes o excluir a uno de los dos colectivos → el funcionario de carrera dispone de las cuatro modalidades del artículo 16, mientras que el personal laboral se rige por el Estatuto de los Trabajadores o los convenios, conforme al artículo 19.",
+        "parte": 2,
+        "id": "tema-36-q120"
+      },
+      {
+        "enunciado": "En el concurso del art. 79 TREBEP, la valoración de la antigüedad no podrá ser superior al 40% ni inferior al 10% de la puntuación máxima total. ¿A qué otros elementos del baremo se aplica exactamente ese mismo límite porcentual?",
+        "opciones": [
+          "Ninguno; la antigüedad es el único concepto sujeto a límites porcentuales en el concurso",
+          "Solo la valoración del trabajo desarrollado, por ser el concepto de mayor peso habitual",
+          "Todos los demás conceptos del baremo (méritos exigidos, grado personal, valoración del trabajo desarrollado y cursos de formación)",
+          "Únicamente el grado personal, ya que los cursos de formación no tienen límite porcentual"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa: pensar que el tope 40%/10% es exclusivo de la antigüedad. Al revés: el RD 364/1995 precisa que ese mismo límite rige para los demás conceptos del baremo (méritos, grado personal, trabajo desarrollado y cursos). Contexto: evita que un único factor desequilibre la puntuación total del concurso.",
+        "nivel": "avanzado",
+        "id": "tema-36-q121"
+      },
+      {
+        "enunciado": "¿Cuál es el plazo ordinario de presentación de solicitudes en el procedimiento de concurso, y qué requisito de permanencia previa exige con carácter supletorio el art. 79.2 TREBEP?",
+        "opciones": [
+          "20 días naturales desde la publicación en el BOC; permanencia mínima de 3 años en el puesto de origen, sin excepciones",
+          "15 días hábiles desde el día siguiente a la publicación en el BOC; permanencia mínima de 2 años en el puesto de origen, salvo dentro de la misma Secretaría de Estado o Departamento",
+          "15 días hábiles desde la publicación; permanencia mínima de 2 años, aplicable incluso dentro de la misma Secretaría de Estado",
+          "1 mes natural desde el día siguiente a la publicación de la convocatoria; permanencia mínima de 1 año en el puesto de origen, sin excepción alguna"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo: la opción C repite bien el plazo y los 2 años pero olvida la excepción de la misma Secretaría de Estado o Departamento ministerial. Dato correcto: 15 días hábiles desde el siguiente a la publicación en el BOC, y permanencia mínima de 2 años salvo esa excepción expresa del art. 79.2. Contexto: es un requisito supletorio, aplicable si la convocatoria no dice otra cosa.",
+        "nivel": "avanzado",
+        "id": "tema-36-q122"
+      },
+      {
+        "enunciado": "¿Desde qué momento comienza a computarse el plazo de 2 meses para resolver el concurso, y qué consecuencia tiene la adjudicación del puesto?",
+        "opciones": [
+          "Desde la publicación de la convocatoria en el BOC; la toma de posesión puede renunciarse si el funcionario alega causa justificada",
+          "Desde la constitución de la comisión de valoración; la toma de posesión es irrenunciable salvo acuerdo con el órgano convocante",
+          "Desde el cierre del plazo de solicitudes; la toma de posesión es voluntaria y puede demorarse hasta 2 meses",
+          "Desde el día siguiente a la finalización del plazo de presentación de solicitudes; la toma de posesión es irrenunciable una vez adjudicado el puesto"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa: suponer que la toma de posesión admite renuncia por causa justificada. Al revés: una vez adjudicado el puesto en el concurso, la toma de posesión es irrenunciable. Dato correcto: el plazo de resolución es de 2 meses desde el día siguiente a la finalización de la presentación de solicitudes.",
+        "nivel": "avanzado",
+        "id": "tema-36-q123"
+      },
+      {
+        "enunciado": "En el procedimiento de concurso regulado por el RD 364/1995, ¿qué fases pueden preverse en la convocatoria?",
+        "opciones": [
+          "Una fase de oposición teórica y una fase de valoración de méritos, ambas obligatorias",
+          "Una fase exclusiva de valoración de méritos y, en su caso, una fase de comprobación mediante memorias o entrevistas",
+          "Una única fase de entrevista personal ante la comisión de valoración, sin baremo previo",
+          "Una fase de concurso-oposición y una fase de período de prácticas obligatorio"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: confundir las fases del concurso con los sistemas de acceso al empleo público (oposición, concurso-oposición), que son independientes de la provisión de puestos. Dato correcto: el concurso prevé una fase de valoración exclusiva de méritos y, opcionalmente, memorias o entrevistas de comprobación.",
+        "nivel": "avanzado",
+        "id": "tema-36-q124"
+      },
+      {
+        "enunciado": "Respecto a la distinción entre méritos preferentes y no preferentes en el concurso de provisión de puestos, ¿cuál es la regla general?",
+        "opciones": [
+          "No se distingue entre méritos preferentes y no preferentes, salvo que la convocatoria precise méritos específicos para el puesto",
+          "Siempre se distingue, otorgando el doble de puntuación a los méritos preferentes frente a los no preferentes",
+          "La distinción es obligatoria por ley y debe figurar en toda convocatoria de concurso",
+          "Solo se distingue en los concursos de libre designación, nunca en los concursos ordinarios"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: no asumir que la distinción preferente/no preferente es siempre obligatoria. Dato correcto: por regla general no se distingue, a menos que la propia convocatoria precise méritos específicos vinculados al puesto convocado.",
+        "nivel": "avanzado",
+        "id": "tema-36-q125"
+      },
+      {
+        "enunciado": "¿Qué cursos de formación pueden valorarse como mérito en el procedimiento de concurso?",
+        "opciones": [
+          "Cualquier curso realizado por el funcionario en los últimos 5 años, con independencia de su relación con el puesto",
+          "Todos los cursos impartidos por el INAP, aunque no guarden relación con el puesto convocado",
+          "Únicamente los cursos previstos en la propia convocatoria y vinculados directamente al puesto de trabajo",
+          "Los cursos de formación son un requisito indispensable, no un mérito valorable en el baremo"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa: pensar que cualquier curso realizado, sin relación con el puesto, suma puntos. Al revés: solo se valoran los cursos previstos expresamente en la convocatoria y vinculados al puesto convocado, no cualquier formación genérica.",
+        "nivel": "avanzado",
+        "id": "tema-36-q126"
+      },
+      {
+        "enunciado": "¿A qué fecha deben referirse los méritos valorados en el procedimiento de concurso?",
+        "opciones": [
+          "A la fecha de publicación de la convocatoria en el BOC",
+          "A la fecha de constitución de la comisión de valoración",
+          "A la fecha de resolución definitiva del concurso",
+          "A la fecha de cierre del plazo de presentación de solicitudes"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo: no confundir con la fecha de publicación de la convocatoria, que es anterior. Dato correcto: los méritos se valoran con referencia a la fecha de cierre del plazo de presentación de solicitudes, momento que fija la situación del candidato.",
+        "nivel": "avanzado",
+        "id": "tema-36-q127"
+      },
+      {
+        "enunciado": "¿Qué funcionarios quedan excluidos de participar en un concurso de provisión de puestos, y en qué momento deben cumplirse los demás requisitos?",
+        "opciones": [
+          "Los funcionarios que se encuentren en la situación administrativa de servicios especiales en el momento de la convocatoria",
+          "Los funcionarios con menos de 2 años de antigüedad en el Cuerpo o Escala de procedencia, sin posibilidad de excepción alguna",
+          "Los funcionarios suspensos de forma firme, debiendo el resto cumplir los requisitos a la fecha de término del plazo de presentación",
+          "Los funcionarios que ya ocuparon el puesto convocado en algún momento dentro de los cinco años anteriores a la convocatoria"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa: inventar exclusiones no previstas, como estar en servicios especiales. Dato correcto: solo quedan excluidos los suspensos de forma firme; el resto de funcionarios deben cumplir los requisitos exigidos a la fecha de término del plazo de presentación de solicitudes.",
+        "nivel": "avanzado",
+        "id": "tema-36-q128"
+      },
+      {
+        "enunciado": "¿Qué elementos debe contener necesariamente la convocatoria de un concurso de provisión de puestos publicada en el BOC?",
+        "opciones": [
+          "Denominación, nivel, descripción y localización del puesto; requisitos indispensables; baremo de méritos y puntuación mínima; composición de la comisión de valoración",
+          "Únicamente la denominación del puesto y el órgano convocante, remitiendo el resto a una normativa de desarrollo posterior",
+          "El nombre completo del titular saliente del puesto y la fecha prevista de efectividad de su cese en el mismo",
+          "La relación de puestos de trabajo (RPT) completa del organismo convocante, con todos sus puestos vacantes y ocupados"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: no basta con la denominación y el órgano convocante. Dato correcto: la convocatoria debe detallar denominación, nivel, descripción y localización del puesto, los requisitos indispensables, el baremo de méritos con su puntuación mínima y la composición de la comisión de valoración.",
+        "nivel": "avanzado",
+        "id": "tema-36-q129"
+      },
+      {
+        "enunciado": "La provisión por libre designación exige, con carácter previo a la resolución, ¿qué trámite específico?",
+        "opciones": [
+          "Informe vinculante de la Comisión de Valoración de méritos",
+          "Ratificación por el Consejo de Ministros en todo caso",
+          "Informe preceptivo del Consejo Fiscal, por tratarse de puestos de confianza",
+          "Informe favorable del titular del centro, organismo o entidad donde esté el puesto"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa: confundir la libre designación con el concurso, que sí exige comisión de valoración de méritos. Dato correcto: la libre designación requiere informe favorable previo del titular del centro, organismo o entidad al que esté adscrito el puesto, dada la libre apreciación de méritos.",
+        "nivel": "avanzado",
+        "id": "tema-36-q130"
+      },
+      {
+        "enunciado": "¿Qué tipo de puestos se cubren habitualmente mediante libre designación, dado el uso limitado de este sistema por su discrecionalidad?",
+        "opciones": [
+          "Puestos base de nueva creación en cualquier escala administrativa, sin excepción alguna prevista",
+          "Plazas de nueva creación, puestos de especial responsabilidad y confianza, como Subdirector General o Delegados en la AGE",
+          "Todos los puestos de nivel 26 o superior, sin necesidad de valorar en ningún caso su contenido funcional",
+          "Exclusivamente puestos de personal laboral fijo adscritos a la Administración General del Estado"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo: no generalizar la libre designación a cualquier puesto de nivel alto. Dato correcto: su uso es limitado a plazas de nueva creación y puestos de especial responsabilidad y confianza, como Subdirector General o los Delegados en la Administración General del Estado, precisamente por mirarse con desconfianza su discrecionalidad.",
+        "nivel": "avanzado",
+        "id": "tema-36-q131"
+      },
+      {
+        "enunciado": "Tras el cese discrecional (art. 80.4) de un funcionario que ocupaba un puesto por libre designación, ¿qué ocurre con su situación administrativa?",
+        "opciones": [
+          "Se le asigna un puesto conforme al sistema de carrera profesional que tuviera reconocido",
+          "Pasa automáticamente a la situación de excedencia voluntaria",
+          "Pierde la condición de funcionario de carrera hasta superar un nuevo proceso selectivo",
+          "Queda en comisión de servicios indefinida hasta la siguiente convocatoria de concurso"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: pensar que el cese discrecional deja al funcionario sin destino o en excedencia forzosa. Dato correcto: tras el cese se le asigna un puesto conforme al sistema de carrera profesional que tuviera reconocido, sin perder su condición de funcionario de carrera.",
+        "nivel": "avanzado",
+        "id": "tema-36-q132"
+      },
+      {
+        "enunciado": "¿Cuál es la diferencia esencial entre el 'cese' y la 'remoción' como formas de dejar un puesto de trabajo?",
+        "opciones": [
+          "El cese se aplica siempre a puestos obtenidos por concurso y la remoción exclusivamente a puestos de libre designación, invirtiendo así por completo la regla general que realmente rige la materia",
+          "Ambos términos son completamente sinónimos y se aplican de forma indistinta a cualquier modalidad de provisión de puestos de trabajo, sin que existan diferencias de régimen jurídico entre ellos",
+          "El cese es discrecional y afecta a puestos de libre designación (art. 80.4); la remoción afecta a puestos de concurso y exige causas sobrevenidas (falta de capacidad, rendimiento insuficiente, alteración del contenido del puesto)",
+          "El cese solo puede acordarlo el Consejo de Ministros en pleno, mientras que la remoción la acuerda siempre el jefe inmediato directo del funcionario afectado, sin intervención de ningún otro órgano"
+        ],
+        "correcta": 2,
+        "explicacion": "Al revés: la opción A invierte los términos. Dato correcto: el cese es discrecional y propio de la libre designación (art. 80.4); la remoción afecta a quien obtuvo el puesto por concurso y exige causas sobrevenidas (falta de capacidad, rendimiento insuficiente, alteración del contenido del puesto).",
+        "nivel": "avanzado",
+        "id": "tema-36-q133"
+      },
+      {
+        "enunciado": "En la convocatoria de un puesto por libre designación, ¿qué plazo rige para la presentación de solicitudes?",
+        "opciones": [
+          "10 días naturales, por tratarse de un procedimiento más ágil que el concurso",
+          "No existe plazo de solicitudes, al tratarse de una apreciación discrecional sin convocatoria pública",
+          "1 mes natural desde la publicación, duplicando el plazo ordinario previsto para el concurso",
+          "El mismo plazo que en el concurso: 15 días hábiles desde el día siguiente a la publicación en el BOC"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa: suponer que la discrecionalidad de la libre designación elimina la convocatoria pública o acorta el plazo. Dato correcto: la convocatoria también se publica en el BOC y rige el mismo plazo de 15 días hábiles que en el concurso.",
+        "nivel": "avanzado",
+        "id": "tema-36-q134"
+      },
+      {
+        "enunciado": "Para que proceda una permuta entre dos funcionarios, ¿qué condiciones deben cumplirse simultáneamente?",
+        "opciones": [
+          "Puestos de distinta naturaleza, autorización del Ministerio de Hacienda, y diferencia de edad no superior a 10 años",
+          "Puestos de igual naturaleza, informe previo de los jefes respectivos, diferencia de antigüedad no superior a 5 años, y que a ninguno le falten menos de 10 años para la jubilación",
+          "Puestos de igual naturaleza, informe previo de los jefes respectivos, diferencia de antigüedad no superior a 10 años, y que a ninguno le falten menos de 5 años para la jubilación",
+          "Puestos de igual nivel retributivo, sin necesidad de informe previo, y diferencia de antigüedad no superior a 5 años"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo: la opción C invierte las dos cifras (5 y 10 años). Dato correcto: puestos de igual naturaleza, informe previo de los jefes respectivos, diferencia de años de servicio no superior a 5 años, y que a ninguno le falten menos de 10 años para jubilarse.",
+        "nivel": "avanzado",
+        "id": "tema-36-q135"
+      },
+      {
+        "enunciado": "¿En qué supuesto procede la reasignación de efectivos como forma extraordinaria de provisión, y qué criterios se siguen para el nuevo destino?",
+        "opciones": [
+          "Procede por supresión de puestos, trasladando al funcionario a puestos relacionados con su aptitud, antigüedad, experiencia y formación",
+          "Procede únicamente por petición voluntaria del funcionario, sin relación con la aptitud ni la antigüedad",
+          "Procede por sanción disciplinaria firme, asignando el puesto de menor nivel disponible en el organismo",
+          "Procede por fusión de departamentos ministeriales, asignando siempre el puesto de mayor nivel disponible"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: confundir la reasignación de efectivos con una sanción o con una petición voluntaria. Dato correcto: procede por supresión de puestos, y el traslado se hace a puestos relacionados con la aptitud, antigüedad, experiencia y formación del funcionario afectado.",
+        "nivel": "avanzado",
+        "id": "tema-36-q136"
+      },
+      {
+        "enunciado": "¿En qué se diferencian la carrera vertical y la promoción interna vertical, dos de las cuatro modalidades de promoción profesional reguladas en el art. 16 TREBEP?",
+        "opciones": [
+          "La carrera vertical consiste en el ascenso con cambio de puesto normalmente mediante concurso de méritos; la promoción interna vertical consiste en el ascenso de un cuerpo o escala a otro de grado superior mediante procesos selectivos",
+          "Ambas modalidades son equivalentes y se diferencian solo en el nombre que les da cada Administración Pública, sin que existan diferencias reales de procedimiento entre ellas",
+          "La carrera vertical exige siempre un proceso selectivo de acceso a un cuerpo superior, mientras que la promoción interna vertical se obtiene exclusivamente por concurso de méritos sin proceso selectivo",
+          "La carrera vertical no implica cambio de puesto ni de retribución, mientras que la promoción interna vertical sí implica cambio de puesto sin necesidad de proceso selectivo"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: la opción C intercambia los procedimientos propios de cada modalidad. Dato correcto: la carrera vertical es ascenso con cambio de puesto normalmente por concurso de méritos, mientras que la promoción interna vertical es el ascenso de cuerpo o escala a otro de grado superior mediante procesos selectivos.",
+        "nivel": "avanzado",
+        "id": "tema-36-q137"
+      },
+      {
+        "enunciado": "Respecto a la promoción profesional del personal laboral y a los criterios de evaluación de las modalidades de promoción en general, ¿qué establece el TREBEP?",
+        "opciones": [
+          "El personal laboral queda excluido de cualquier posibilidad de promoción profesional, ya que el art. 16 se aplica únicamente a los funcionarios de carrera",
+          "Para el personal laboral la promoción se rige también directamente por el art. 16 TREBEP, sin ninguna remisión al Estatuto de los Trabajadores ni a los convenios colectivos",
+          "Los criterios de evaluación de la promoción profesional son el mérito y la antigüedad exclusivamente, sin referencia a la transparencia ni a la no discriminación",
+          "Para el personal laboral la promoción se rige por el Estatuto de los Trabajadores o los convenios colectivos (art. 19), y toda modalidad de promoción debe evaluarse conforme a criterios de transparencia, objetividad, imparcialidad y no discriminación"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa: pensar que el personal laboral queda sin regulación o que se rige por el mismo art. 16 que los funcionarios. Dato correcto: su promoción se remite al Estatuto de los Trabajadores o a los convenios colectivos (art. 19), y toda modalidad se evalúa con transparencia, objetividad, imparcialidad y no discriminación.",
+        "nivel": "avanzado",
+        "id": "tema-36-q138"
+      },
+      {
+        "enunciado": "Respecto al Título III TREBEP, ¿a qué colectivos se aplican los derechos y deberes allí regulados, y qué derecho constituye la excepción?",
+        "opciones": [
+          "Se aplican únicamente al personal funcionario de carrera, quedando excluido el personal laboral en todo caso",
+          "Se aplican por igual a personal funcionario y laboral, salvo la inamovilidad, que corresponde únicamente a los funcionarios de carrera",
+          "Se aplican a todo el personal por igual, incluida la inamovilidad, sin excepciones de ningún tipo",
+          "Se aplican al personal laboral y a los funcionarios interinos, pero no a los funcionarios de carrera"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo: la inamovilidad no es un derecho común a todo el personal. Dato correcto: los derechos y deberes del Título III se aplican por igual a funcionarios y personal laboral, salvo la inamovilidad, que es exclusiva de los funcionarios de carrera.",
+        "nivel": "avanzado",
+        "id": "tema-36-q139"
+      },
+      {
+        "enunciado": "El art. 47 bis TREBEP, introducido por el RD-ley 29/2020, ¿qué amplía respecto al ámbito de derechos y deberes del personal?",
+        "opciones": [
+          "Amplía el permiso de paternidad hasta 20 semanas, pero únicamente para el personal que preste servicios en teletrabajo",
+          "Amplía la jornada laboral máxima para el personal que presta servicios en modalidad de teletrabajo",
+          "Amplía el ámbito de aplicación al personal en teletrabajo, que debe ser voluntario y reversible, incluyendo la normativa de prevención de riesgos laborales",
+          "Amplía el derecho de huelga al personal en teletrabajo, excluyéndolo del mantenimiento de servicios esenciales"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa: vincular el art. 47 bis con el permiso de paternidad o con la huelga, que son cuestiones distintas. Dato correcto: amplía el ámbito de aplicación al personal en teletrabajo (voluntario y reversible), incluida la normativa de prevención de riesgos laborales.",
+        "nivel": "avanzado",
+        "id": "tema-36-q140"
+      },
+      {
+        "enunciado": "Sobre las vacaciones de los funcionarios, ¿en qué supuesto cabe compensación económica por vacaciones no disfrutadas, y hasta qué límite temporal?",
+        "opciones": [
+          "Nunca cabe compensación económica alguna, ya que las vacaciones se pierden siempre si no se disfrutan dentro del año natural correspondiente",
+          "Cabe en cualquier supuesto de cese, sea voluntario o no, con un límite máximo de 12 meses desde que se produjo el cese del funcionario",
+          "Cabe únicamente en caso de excedencia voluntaria solicitada por el funcionario, con un límite temporal de hasta 24 meses desde su concesión",
+          "Cabe en caso de cese por causas ajenas a la voluntad del funcionario, incluida la jubilación por incapacidad permanente o el fallecimiento, con un límite de hasta 18 meses (art. 50.3)"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo: no es cualquier cese el que da derecho a compensación, ni se trata de 12 ni de 24 meses. Dato correcto: cabe compensación económica en caso de cese por causas ajenas a la voluntad del funcionario, incluidas la jubilación por incapacidad permanente y el fallecimiento, con un límite de hasta 18 meses (art. 50.3).",
+        "nivel": "avanzado",
+        "id": "tema-36-q141"
+      },
+      {
+        "enunciado": "¿Cuántos días hábiles de vacaciones corresponden con carácter general al personal funcionario, y pueden sustituirse por compensación económica durante la prestación activa de servicios?",
+        "opciones": [
+          "22 días hábiles, no sustituibles por compensación económica salvo en los supuestos de cese por causa ajena a la voluntad del funcionario",
+          "30 días naturales, sustituibles por compensación económica a petición del interesado",
+          "22 días naturales, sustituibles libremente por retribución económica adicional a petición del funcionario",
+          "25 días hábiles, nunca sustituibles por compensación económica bajo ningún supuesto"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: confundir días hábiles con días naturales, o pensar que pueden sustituirse libremente por dinero. Dato correcto: son 22 días hábiles, no sustituibles por compensación económica salvo en los supuestos tasados de cese por causa ajena a la voluntad del funcionario.",
+        "nivel": "avanzado",
+        "id": "tema-36-q142"
+      },
+      {
+        "enunciado": "¿Desde qué fecha se amplió el permiso de paternidad a 16 semanas, y qué particularidad comparten ambos progenitores respecto a las primeras semanas?",
+        "opciones": [
+          "Desde el 1 de enero de 2020, sin que exista ninguna semana de disfrute obligatorio",
+          "Desde el 1 de enero de 2021, igualándose al permiso de la mujer; las 6 primeras semanas son indisponibles en ambos casos",
+          "Desde el 1 de enero de 2021, pero solo para el padre, manteniéndose en 16 semanas el permiso de la madre desde antes de esa fecha",
+          "Desde el 1 de enero de 2022, con 4 semanas indisponibles para cada progenitor"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés: la opción C invierte quién se igualó a quién. Dato correcto: desde el 1 de enero de 2021 el permiso de paternidad se amplió a 16 semanas, igualándose al de la mujer, con las 6 primeras semanas indisponibles en ambos casos.",
+        "nivel": "avanzado",
+        "id": "tema-36-q143"
+      },
+      {
+        "enunciado": "¿Cuál es el problema de operatividad señalado respecto al Código de Conducta y el régimen disciplinario de los deberes del funcionario?",
+        "opciones": [
+          "Todas las faltas, sin distinción de gravedad, se tipifican exclusivamente por ley estatal, sin margen alguno para las comunidades autónomas",
+          "El Código de Conducta carece de cualquier valor normativo y no puede fundamentar nunca una sanción disciplinaria efectiva",
+          "Solo las faltas muy graves se tipifican por ley estatal, mientras que las faltas graves y leves quedan remitidas a la legislación autonómica, con riesgo de contradicciones territoriales",
+          "Las faltas leves se tipifican siempre por ley estatal y las muy graves quedan remitidas por completo a la legislación autonómica"
+        ],
+        "correcta": 2,
+        "explicacion": "Al revés: la opción D invierte qué nivel de gravedad corresponde a cada legislación. Dato correcto: solo las faltas muy graves se tipifican por ley estatal; las graves y leves quedan a la legislación autonómica, con el consiguiente riesgo de contradicciones territoriales.",
+        "nivel": "avanzado",
+        "id": "tema-36-q144"
+      },
+      {
+        "enunciado": "¿Qué diferencia esencial existe entre la carrera horizontal y la promoción interna horizontal, dentro de las cuatro modalidades de promoción profesional del art. 16 TREBEP?",
+        "opciones": [
+          "Ambas modalidades son idénticas en su contenido y efectos jurídicos, y solo se diferencian en la denominación que utiliza cada Administración Pública para referirse a ellas",
+          "La carrera horizontal implica progresión de grado o categoría con incrementos retributivos sin cambio de puesto; la promoción interna horizontal supone el ascenso a cuerpos o escalas del mismo subgrupo profesional mediante procesos selectivos",
+          "La carrera horizontal exige necesariamente un proceso selectivo con cambio de puesto, mientras que la promoción interna horizontal no requiere proceso selectivo alguno",
+          "La carrera horizontal supone ascenso de cuerpo a otro de grado superior, mientras que la promoción interna horizontal mantiene el mismo grado sin incrementos retributivos"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: atribuir a la carrera horizontal un cambio de puesto o un ascenso de cuerpo, que son rasgos de otras modalidades. Dato correcto: la carrera horizontal es progresión de grado/categoría con incrementos retributivos SIN cambio de puesto; la promoción interna horizontal es el ascenso a cuerpos o escalas del mismo subgrupo profesional mediante procesos selectivos.",
+        "nivel": "avanzado",
+        "id": "tema-36-q145"
+      },
+      {
+        "enunciado": "¿Qué norma reafirmó la vigencia de la Ley 30/1984 en materia de provisión de puestos de trabajo?",
+        "opciones": [
+          "El RD-Ley 5/2015, por el que se aprueba el Texto Refundido del EBEP",
+          "El Real Decreto 364/1995, por el que se aprueba el Reglamento General de Ingreso",
+          "Una resolución del Ministerio de Hacienda y Administraciones Públicas (MHAP) de 2007",
+          "Una Instrucción de la Secretaría de Estado de Función Pública del año 2010"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, no fue el TREBEP quien reafirmó la vigencia de la Ley 30/1984 → fue una resolución del MHAP de 2007 la que confirmó expresamente que seguía vigente en materia de provisión de puestos → dato de la introducción del tema.",
+        "nivel": "repaso",
+        "id": "tema-36-q146"
+      },
+      {
+        "enunciado": "¿Cuál de las siguientes afirmaciones sobre la provisión de puestos de trabajo NO es correcta?",
+        "opciones": [
+          "Es un sistema independiente de los procesos de acceso al empleo público",
+          "Se rige por los principios de igualdad, mérito, capacidad y publicidad",
+          "Solo puede realizarse mediante concurso, sin admitir la libre designación",
+          "Las formas de provisión pueden ampliarse por futuras leyes de Función Pública"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa: la provisión no se agota en el concurso → el texto señala que se realiza por concurso y libre designación, además de otras formas futuras (permutas, movilidad por salud, etc.) → por eso la opción C es la falsa.",
+        "nivel": "repaso",
+        "id": "tema-36-q147"
+      },
+      {
+        "enunciado": "La provisión mediante concurso se regula, junto con el art. 79 TREBEP, en...",
+        "opciones": [
+          "el Real Decreto 456/1986",
+          "la Ley 30/1984 de forma exclusiva y excluyente",
+          "el Real Decreto 364/1995",
+          "el Real Decreto 2271/2004"
+        ],
+        "correcta": 2,
+        "explicacion": "Dato directo: el concurso se regula por el art. 79 TREBEP en combinación con el RD 364/1995, que desarrolla el procedimiento → norma reglamentaria clave de este apartado del tema.",
+        "nivel": "repaso",
+        "id": "tema-36-q148"
+      },
+      {
+        "enunciado": "En el procedimiento de concurso, ¿qué méritos se valoran según el texto?",
+        "opciones": [
+          "Únicamente la antigüedad y el grado personal, sin posibilidad de valorar cursos de formación",
+          "Los méritos exigidos por la convocatoria, el grado personal, el trabajo desarrollado, los cursos de formación y la antigüedad",
+          "Solo los méritos preferentes que fije la convocatoria, excluyendo el grado personal",
+          "Exclusivamente el resultado de una entrevista personal ante el órgano convocante"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no se valoran solo la antigüedad o el grado personal → se valoran conjuntamente los méritos de la convocatoria, el grado personal, el trabajo desarrollado, los cursos de formación y la antigüedad → conjunto completo de méritos del concurso.",
+        "nivel": "repaso",
+        "id": "tema-36-q149"
+      },
+      {
+        "enunciado": "La valoración de la antigüedad en el concurso (y de los demás conceptos) no podrá ser...",
+        "opciones": [
+          "superior al 50% ni inferior al 5% de la puntuación máxima",
+          "superior al 30% ni inferior al 15% de la puntuación máxima",
+          "un criterio puntuable, pues solo sirve como requisito de admisión",
+          "superior al 40% ni inferior al 10% de la puntuación máxima"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa con los porcentajes: no son 50/5 ni 30/15 → la valoración de la antigüedad, como la de los demás conceptos, no puede superar el 40% ni ser inferior al 10% de la puntuación máxima → límite común para todos los méritos.",
+        "nivel": "repaso",
+        "id": "tema-36-q150"
+      },
+      {
+        "enunciado": "Un funcionario quiere presentar su solicitud al concurso. ¿De cuánto tiempo dispone desde el día siguiente a la publicación de la convocatoria en el BOC?",
+        "opciones": [
+          "20 días hábiles",
+          "1 mes natural",
+          "10 días hábiles",
+          "15 días hábiles"
+        ],
+        "correcta": 3,
+        "explicacion": "Al revés, no son 20 días ni un mes → el plazo de presentación de solicitudes al concurso es de 15 días hábiles desde el día siguiente a la publicación en el BOC → plazo general del procedimiento.",
+        "nivel": "repaso",
+        "id": "tema-36-q151"
+      },
+      {
+        "enunciado": "Como requisito supletorio para participar en un concurso, ¿qué permanencia mínima se exige en el puesto anterior, salvo que el nuevo destino esté en la misma Secretaría de Estado o Departamento ministerial?",
+        "opciones": [
+          "2 años",
+          "1 año",
+          "3 años",
+          "6 meses"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es 1 año ni 3 años → se exige una permanencia mínima de 2 años en el puesto anterior, salvo que el destino sea en la misma Secretaría de Estado o Departamento ministerial → excepción a recordar.",
+        "nivel": "repaso",
+        "id": "tema-36-q152"
+      },
+      {
+        "enunciado": "¿Cuál de las siguientes afirmaciones sobre los cursos de formación valorables en el concurso es FALSA?",
+        "opciones": [
+          "Solo se valoran los cursos previstos en la convocatoria y vinculados al puesto",
+          "Se valora cualquier curso de formación realizado por el funcionario, esté o no vinculado al puesto",
+          "Los cursos forman parte de los méritos a valorar junto con el grado personal y la antigüedad",
+          "La convocatoria debe precisar qué cursos son objeto de valoración"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: no vale cualquier curso realizado → solo se valoran los cursos previstos expresamente en la convocatoria y vinculados al puesto → por eso la opción B es la falsa.",
+        "nivel": "repaso",
+        "id": "tema-36-q153"
+      },
+      {
+        "enunciado": "¿En cuántas fases puede dividirse el procedimiento de concurso según el texto?",
+        "opciones": [
+          "En dos: valoración de méritos y, en su caso, comprobación mediante memorias o entrevistas",
+          "En tres: valoración de méritos, entrevista y prueba práctica",
+          "En una única fase de valoración de méritos, sin posibilidad de entrevista",
+          "En dos: un examen teórico y un examen práctico sucesivos"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no son tres fases ni un examen teórico-práctico → el concurso puede dividirse en dos fases: valoración de méritos y, en su caso, comprobación mediante memorias o entrevistas → estructura habitual del procedimiento.",
+        "nivel": "repaso",
+        "id": "tema-36-q154"
+      },
+      {
+        "enunciado": "¿Cuál es el plazo máximo de resolución del concurso desde el día siguiente a la finalización del plazo de presentación de solicitudes?",
+        "opciones": [
+          "1 mes",
+          "2 meses",
+          "3 meses",
+          "15 días hábiles"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no es 1 mes ni 15 días → el plazo máximo de resolución del concurso es de 2 meses desde el día siguiente a la finalización del plazo de presentación de solicitudes → plazo de resolución administrativa.",
+        "nivel": "repaso",
+        "id": "tema-36-q155"
+      },
+      {
+        "enunciado": "¿Qué funcionarios NO pueden participar en un concurso de provisión de puestos, según el texto?",
+        "opciones": [
+          "Los que llevan menos de 5 años en su puesto actual",
+          "Los que ya participaron en un concurso anterior ese mismo año",
+          "Los suspensos de forma firme",
+          "Los funcionarios que se encuentran en comisión de servicios"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa: la antigüedad en el puesto o estar en comisión de servicios no excluyen la participación → solo quedan excluidos los funcionarios suspensos de forma firme → único supuesto de exclusión que recoge el texto.",
+        "nivel": "repaso",
+        "id": "tema-36-q156"
+      },
+      {
+        "enunciado": "La provisión por libre designación requiere, según el texto...",
+        "opciones": [
+          "la superación de una fase de valoración de méritos baremada",
+          "informe favorable previo del titular del centro, organismo o entidad",
+          "la publicación de una lista de admitidos tras un examen",
+          "la aprobación de una comisión de valoración de méritos"
+        ],
+        "correcta": 1,
+        "explicacion": "Dato directo: la libre designación exige informe favorable previo del titular del centro, organismo o entidad → a diferencia del concurso, no hay baremo de méritos ni comisión de valoración → rasgo diferencial frente al concurso.",
+        "nivel": "repaso",
+        "id": "tema-36-q157"
+      },
+      {
+        "enunciado": "¿Para qué tipo de puestos se reserva, con carácter limitado, la provisión por libre designación?",
+        "opciones": [
+          "Cualquier puesto vacante de la Administración, sin ningún tipo de restricción",
+          "Exclusivamente los puestos de nivel base de cada cuerpo o escala funcionarial",
+          "Los puestos ocupados de forma interina durante más de un año por el mismo funcionario",
+          "Plazas de nueva creación y puestos de especial responsabilidad y confianza, como Subdirector General o Delegados"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, la libre designación no es la regla general → su uso es limitado a plazas de nueva creación y puestos de especial responsabilidad y confianza, como Subdirector General o Delegados → excepcionalidad del procedimiento.",
+        "nivel": "repaso",
+        "id": "tema-36-q158"
+      },
+      {
+        "enunciado": "¿Cómo se produce el cese en un puesto obtenido por libre designación?",
+        "opciones": [
+          "Solo puede producirse mediante una sanción disciplinaria firme",
+          "Es discrecional (art. 80.4 TREBEP), asignándose un puesto conforme al sistema de carrera profesional",
+          "Requiere el mismo procedimiento que la remoción de un puesto de concurso",
+          "Es irrevocable una vez transcurridos dos años en el puesto de trabajo"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés, el cese en libre designación no es disciplinario ni irrevocable → es discrecional conforme al art. 80.4 TREBEP, asignándose al funcionario un puesto según el sistema de carrera profesional → consecuencia típica de este sistema.",
+        "nivel": "repaso",
+        "id": "tema-36-q159"
+      },
+      {
+        "enunciado": "¿Qué diferencia existe entre el cese y la remoción, según el texto?",
+        "opciones": [
+          "Ambos términos son sinónimos y se aplican indistintamente a cualquier forma de provisión de puestos, sin que exista diferencia real entre ellos",
+          "El cese solo se aplica a los puestos obtenidos por concurso, y la remoción únicamente a los puestos de libre designación",
+          "El cese es discrecional y propio de la libre designación; la remoción afecta a quienes obtuvieron el puesto por concurso, por causas sobrevenidas como falta de capacidad o rendimiento insuficiente",
+          "La remoción únicamente puede acordarse como sanción disciplinaria tras la tramitación de un expediente por falta muy grave"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa: cese y remoción no son sinónimos → el cese es discrecional y propio de la libre designación, mientras que la remoción afecta a quienes obtuvieron su puesto por concurso, por causas sobrevenidas (falta de capacidad, rendimiento insuficiente, alteración del contenido del puesto) → distinción clave del tema.",
+        "nivel": "repaso",
+        "id": "tema-36-q160"
+      },
+      {
+        "enunciado": "La convocatoria de un puesto de libre designación se publica en el BOC con descripción y requisitos. ¿Cuál es el plazo de presentación de solicitudes?",
+        "opciones": [
+          "1 mes natural, al no existir baremo de méritos que aplicar",
+          "10 días hábiles, al tratarse de un procedimiento abreviado",
+          "El mismo que el establecido para el concurso, es decir, 15 días hábiles",
+          "20 días hábiles, al exigirse entrevista personal obligatoria"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, el plazo no cambia por tratarse de libre designación → la convocatoria se publica en el BOC con el mismo plazo que el concurso (15 días hábiles) → coincidencia procedimental entre ambas formas de provisión.",
+        "nivel": "repaso",
+        "id": "tema-36-q161"
+      },
+      {
+        "enunciado": "La reasignación de efectivos se produce, entre otras causas, por...",
+        "opciones": [
+          "la solicitud voluntaria del funcionario, sin que sea necesario acreditar ninguna causa específica",
+          "la imposición de una sanción disciplinaria tras la tramitación de un expediente contradictorio",
+          "un acuerdo exclusivo entre dos funcionarios de distintos departamentos ministeriales",
+          "la supresión de puestos, trasladando al funcionario a otro relacionado con su aptitud, antigüedad, experiencia o formación"
+        ],
+        "correcta": 3,
+        "explicacion": "Dato directo: la reasignación de efectivos obedece, entre otras causas, a la supresión de puestos, trasladando al funcionario a otro relacionado con su aptitud, antigüedad, experiencia o formación → forma extraordinaria de provisión.",
+        "nivel": "repaso",
+        "id": "tema-36-q162"
+      },
+      {
+        "enunciado": "Dos funcionarios desean permutar sus puestos, de igual naturaleza. Al funcionario A le faltan 8 años para jubilarse y al B le faltan 12; la diferencia de años de servicio entre ambos es de 4 años. ¿Sería posible la permuta?",
+        "opciones": [
+          "No, porque al funcionario A le faltan menos de 10 años para la jubilación",
+          "Sí, porque cumple los dos requisitos: diferencia de servicio no superior a 5 años y a ninguno le faltan menos de 10 años para jubilarse",
+          "No, porque la diferencia de años de servicio supera el límite de 5 años establecido",
+          "Sí, siempre que exista informe previo favorable de los jefes, sin ninguna otra condición"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: aunque la diferencia de servicio (4 años) cumple el límite de 5, falla el otro requisito → la permuta exige que a ninguno le falten menos de 10 años para jubilarse, y al funcionario A le faltan solo 8 → por eso no sería posible.",
+        "nivel": "repaso",
+        "id": "tema-36-q163"
+      },
+      {
+        "enunciado": "Para que proceda una permuta entre dos funcionarios, además de los límites de años de servicio y de jubilación, el texto exige...",
+        "opciones": [
+          "autorización expresa del Consejo de Ministros",
+          "informe previo de los jefes de ambos funcionarios",
+          "la superación de un concurso de méritos conjunto",
+          "que ambos pertenezcan al mismo Departamento ministerial"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no basta con los límites de años de servicio y jubilación → también se exige informe previo de los jefes de ambos funcionarios → requisito adicional de la permuta.",
+        "nivel": "repaso",
+        "id": "tema-36-q164"
+      },
+      {
+        "enunciado": "El Título III del TREBEP, relativo a derechos y deberes, es aplicable a...",
+        "opciones": [
+          "personal funcionario y laboral, salvo la inamovilidad, que solo corresponde a los funcionarios de carrera",
+          "exclusivamente al personal funcionario de carrera, excluyendo a los funcionarios interinos",
+          "todo el personal, incluida la inamovilidad, sin distinción entre funcionarios y laborales",
+          "únicamente al personal laboral fijo de la Administración, sin extenderse a los funcionarios"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no se aplica solo a los funcionarios ni incluye la inamovilidad para todos → el Título III TREBEP rige para personal funcionario y laboral, salvo la inamovilidad, reservada a los funcionarios de carrera → matiz importante del régimen de derechos.",
+        "nivel": "repaso",
+        "id": "tema-36-q165"
+      },
+      {
+        "enunciado": "El art. 47 bis del TREBEP amplía el ámbito de los derechos y deberes al personal en situación de...",
+        "opciones": [
+          "excedencia voluntaria por interés particular",
+          "comisión de servicios en otro Departamento",
+          "teletrabajo, que tiene carácter voluntario y reversible",
+          "suspensión provisional de funciones"
+        ],
+        "correcta": 2,
+        "explicacion": "Dato directo: el art. 47 bis TREBEP extiende el ámbito de aplicación al personal en teletrabajo, que es voluntario y reversible → novedad normativa recogida en el tema.",
+        "nivel": "repaso",
+        "id": "tema-36-q166"
+      },
+      {
+        "enunciado": "En relación con las vacaciones de los funcionarios, ¿cuál de las siguientes afirmaciones es correcta?",
+        "opciones": [
+          "Son 22 días naturales, siempre sustituibles por compensación económica a simple petición del funcionario",
+          "Son 30 días hábiles, de disfrute obligatorio dentro de cada año natural completo",
+          "Son 22 días hábiles, ampliables indefinidamente según la antigüedad del funcionario",
+          "Son 22 días hábiles, no sustituibles por compensación económica salvo cese por causas ajenas a la voluntad del funcionario"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa: las vacaciones no se compensan libremente en dinero → son 22 días hábiles, sustituibles económicamente solo en caso de cese por causas ajenas a la voluntad del funcionario → regla general y su excepción.",
+        "nivel": "repaso",
+        "id": "tema-36-q167"
+      },
+      {
+        "enunciado": "La compensación económica de vacaciones no disfrutadas, en caso de jubilación por incapacidad permanente o fallecimiento, puede alcanzar hasta...",
+        "opciones": [
+          "18 meses",
+          "6 meses",
+          "24 meses",
+          "12 meses"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no son 6, 12 ni 24 meses → la compensación por vacaciones no disfrutadas en caso de jubilación por incapacidad permanente o fallecimiento puede alcanzar hasta 18 meses → dato numérico específico del tema.",
+        "nivel": "repaso",
+        "id": "tema-36-q168"
+      },
+      {
+        "enunciado": "El permiso de paternidad, desde el 1 de enero de 2021, tiene una duración de...",
+        "opciones": [
+          "12 semanas, todas ellas de disfrute obligatorio",
+          "16 semanas, con las 10 primeras semanas indisponibles",
+          "20 semanas, sin ninguna semana indisponible",
+          "16 semanas, con las 6 primeras semanas indisponibles"
+        ],
+        "correcta": 3,
+        "explicacion": "Al revés, no son 12 ni 20 semanas sin indisponibles → el permiso de paternidad, desde el 1 de enero de 2021, dura 16 semanas, con las 6 primeras indisponibles → ampliación normativa recogida en el tema.",
+        "nivel": "repaso",
+        "id": "tema-36-q169"
+      },
+      {
+        "enunciado": "¿Cuál de los siguientes NO es un derecho colectivo de los funcionarios según el texto?",
+        "opciones": [
+          "La libertad sindical del personal funcionario y laboral",
+          "La inamovilidad en el puesto de trabajo que ocupa el funcionario",
+          "La negociación colectiva de las condiciones de trabajo",
+          "El derecho de huelga, con los servicios esenciales garantizados"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: la inamovilidad es un derecho individual, no colectivo → los derechos colectivos recogidos en el texto son la libertad sindical, la negociación colectiva y la huelga, con servicios esenciales garantizados → distinción entre ambos tipos de derechos.",
+        "nivel": "repaso",
+        "id": "tema-36-q170"
+      },
+      {
+        "enunciado": "Según Martín Rebollo, ¿qué principio ético figura en primer lugar dentro del Código de Conducta?",
+        "opciones": [
+          "La honradez",
+          "La eficacia",
+          "La lealtad",
+          "La buena fe"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no es la honradez ni la lealtad las que encabezan la lista → según Martín Rebollo, el primer principio ético del Código de Conducta es la eficacia → dato de autor citado en el tema.",
+        "nivel": "repaso",
+        "id": "tema-36-q171"
+      },
+      {
+        "enunciado": "En materia disciplinaria vinculada a los deberes, ¿cómo se tipifican las faltas de los funcionarios?",
+        "opciones": [
+          "Todas las faltas, muy graves, graves y leves, se tipifican exclusivamente por ley estatal",
+          "Todas las faltas se tipifican por legislación autonómica, sin intervención del Estado",
+          "Las faltas muy graves y graves se tipifican por ley estatal, y solo las leves por legislación autonómica",
+          "Solo las faltas muy graves se tipifican por ley estatal; las graves y leves, por legislación autonómica"
+        ],
+        "correcta": 3,
+        "explicacion": "Al revés, no todas las faltas se tipifican por ley estatal → solo las muy graves se tipifican por ley estatal, mientras que las graves y leves corresponden a la legislación autonómica → reparto competencial en materia disciplinaria.",
+        "nivel": "repaso",
+        "id": "tema-36-q172"
+      },
+      {
+        "enunciado": "¿Cuál es la diferencia esencial entre la carrera vertical y la carrera horizontal?",
+        "opciones": [
+          "La carrera vertical implica cambio de puesto mediante concurso de méritos; la horizontal es progresión de grado o categoría, con mejora retributiva, sin cambiar de puesto",
+          "La carrera vertical no implica cambio de puesto, mientras que la horizontal sí exige cambio de puesto mediante concurso",
+          "Ambas implican necesariamente un cambio de puesto de trabajo, diferenciándose solo en el procedimiento selectivo aplicable",
+          "La carrera horizontal solo está prevista para el personal laboral, no para los funcionarios de carrera"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no es al revés → la carrera vertical implica cambio de puesto mediante concurso de méritos, mientras que la horizontal consiste en progresar de grado o categoría, con mejora retributiva, sin cambiar de puesto → distinción central de la promoción profesional.",
+        "nivel": "repaso",
+        "id": "tema-36-q173"
+      },
+      {
+        "enunciado": "La promoción interna horizontal consiste en...",
+        "opciones": [
+          "el ascenso a cuerpos o escalas del mismo subgrupo profesional mediante procesos selectivos",
+          "el ascenso de un cuerpo o escala a otro de grupo superior mediante procesos selectivos",
+          "la progresión de grado personal, sin cambio de cuerpo ni de escala",
+          "el cambio de puesto de trabajo mediante concurso de méritos, sin proceso selectivo alguno"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es el ascenso a un grupo superior → la promoción interna horizontal consiste en ascender a cuerpos o escalas del mismo subgrupo profesional mediante procesos selectivos; el ascenso a un grupo superior es la promoción interna vertical → diferencia entre ambas modalidades.",
+        "nivel": "repaso",
+        "id": "tema-36-q174"
+      },
+      {
+        "enunciado": "La evaluación de las modalidades de promoción profesional debe realizarse conforme a los criterios de...",
+        "opciones": [
+          "rapidez, eficiencia económica y jerarquía departamental",
+          "antigüedad exclusiva y disponibilidad presupuestaria",
+          "transparencia, objetividad, imparcialidad y no discriminación",
+          "discrecionalidad técnica del órgano convocante, sin más límites"
+        ],
+        "correcta": 2,
+        "explicacion": "Dato directo: la evaluación de las modalidades de promoción profesional debe hacerse conforme a los principios de transparencia, objetividad, imparcialidad y no discriminación → criterios de garantía recogidos en el art. 16.",
+        "nivel": "repaso",
+        "id": "tema-36-q175"
+      }
+    ]
+  },
+  {
+    "id": "cont-1",
+    "bloque": "Bloque III. Contabilidad",
+    "titulo": "Tema 1. Contabilidad General. Marco conceptual de la contabilidad.",
+    "preguntas": [
+      {
+        "id": "cont-1-q1",
+        "enunciado": "¿Mediante qué Real Decreto se aprobó el Plan General de Contabilidad (PGC) actualmente vigente?",
+        "opciones": [
+          "RD 1/2021, de 12 de enero",
+          "RD 1514/2007, de 16 de noviembre",
+          "Ley 16/2007, de 4 de julio",
+          "RD 1643/1990, de 20 de diciembre"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, el RD 1643/1990 es el PGC anterior, ya derogado → el vigente se aprobó por el RD 1514/2007, de 16 de noviembre, como consecuencia de la pertenencia de España a la UE."
+      },
+      {
+        "id": "cont-1-q2",
+        "enunciado": "¿Qué norma dio inicio a la reforma y adaptación de la legislación mercantil española en materia contable para su armonización internacional?",
+        "opciones": [
+          "El RD 1643/1990, de 20 de diciembre",
+          "El RD 1/2021, de 12 de enero",
+          "El RD 1514/2007, de 16 de noviembre",
+          "La Ley 16/2007, de 4 de julio"
+        ],
+        "correcta": 3,
+        "explicacion": "Al revés, el RD 1514/2007 es el resultado de la reforma, no su inicio → fue la Ley 16/2007, de 4 de julio, la que dio comienzo a dicha armonización con la normativa de la UE."
+      },
+      {
+        "id": "cont-1-q3",
+        "enunciado": "Las últimas modificaciones del PGC introducidas por el RD 1/2021, de 12 de enero, resultan aplicables a los ejercicios iniciados a partir de...",
+        "opciones": [
+          "1 de enero de 2021",
+          "1 de enero de 1990",
+          "1 de enero de 2007",
+          "1 de enero de 2016"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no confundir con la fecha desde la que se igualan los límites del PGC-PYMES (2016) → las modificaciones del RD 1/2021 se aplican a ejercicios iniciados desde el 1 de enero de 2021."
+      },
+      {
+        "id": "cont-1-q4",
+        "enunciado": "El objetivo principal de la reforma contable introducida por el RD 1/2021 es adaptar la normativa española a...",
+        "opciones": [
+          "la NIIF-UE 9 (Instrumentos financieros) y la NIIF-UE 15 (Ingresos de contratos con clientes)",
+          "la NIIF-UE 13 (Valor razonable) y la NIIF-UE 9 (Instrumentos financieros)",
+          "la NIIF-UE 16 (Arrendamientos) y la NIIF-UE 17 (Contratos de seguro)",
+          "la NIIF-UE 15 (Ingresos) y la NIIF-UE 17 (Contratos de seguro)"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con otras NIIF-UE habituales → la reforma del RD 1/2021 adapta la normativa española a la NIIF-UE 9 (instrumentos financieros) y a la NIIF-UE 15 (ingresos de actividades ordinarias procedentes de contratos con clientes)."
+      },
+      {
+        "id": "cont-1-q5",
+        "enunciado": "De las 5 partes del PGC, ¿cuáles tienen carácter obligatorio para todas las empresas?",
+        "opciones": [
+          "Las Normas de Registro y Valoración y las Cuentas Anuales",
+          "El Marco Conceptual y el Cuadro de Cuentas",
+          "Las Cuentas Anuales y las Definiciones y relaciones contables",
+          "El Cuadro de Cuentas y las Definiciones y relaciones contables"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el Cuadro de Cuentas y las Definiciones y relaciones contables (4ª y 5ª parte) son voluntarias → las obligatorias son las Normas de Registro y Valoración (2ª) y las Cuentas Anuales (3ª)."
+      },
+      {
+        "id": "cont-1-q6",
+        "enunciado": "¿Cuál es la primera de las cinco partes en que se estructura el PGC?",
+        "opciones": [
+          "El Marco Conceptual de la Contabilidad",
+          "Las Definiciones y relaciones contables",
+          "El Cuadro de Cuentas, como parte voluntaria del plan",
+          "Las Normas de Registro y Valoración"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, las Normas de Registro y Valoración son la 2ª parte → la 1ª parte del PGC es el Marco Conceptual de la Contabilidad."
+      },
+      {
+        "id": "cont-1-q7",
+        "enunciado": "¿Por cuántos conceptos está integrado el Marco Conceptual del PGC?",
+        "opciones": [
+          "6 conceptos",
+          "7 conceptos",
+          "5 conceptos",
+          "4 conceptos"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no son 5 ni 6 → el Marco Conceptual está integrado por 7 conceptos."
+      },
+      {
+        "id": "cont-1-q8",
+        "enunciado": "De los 7 conceptos del Marco Conceptual, ¿cuántos se dedican a detallar las características de las cuentas anuales?",
+        "opciones": [
+          "4",
+          "2",
+          "7",
+          "3"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, no son los 7 conceptos completos → únicamente 4 de los 7 se dedican a detallar las características de las cuentas anuales."
+      },
+      {
+        "id": "cont-1-q9",
+        "enunciado": "¿Cuál de las siguientes opciones NO figura entre los 7 conceptos del Marco Conceptual del PGC?",
+        "opciones": [
+          "Los criterios de valoración",
+          "Los modelos abreviados de cuentas anuales",
+          "Los criterios de registro contable",
+          "Los principios y normas generalmente aceptados"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, los modelos abreviados se regulan en la Norma 4ª de elaboración de las cuentas anuales, no en el Marco Conceptual → este sí incluye los criterios de valoración, de registro y los principios y normas generalmente aceptados."
+      },
+      {
+        "id": "cont-1-q10",
+        "enunciado": "El concepto básico del Marco Conceptual pretende transmitir la doble noción de...",
+        "opciones": [
+          "Imparcialidad y objetividad",
+          "Uniformidad y fiabilidad",
+          "Prudencia y devengo",
+          "Relevancia y comparabilidad"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con requisitos y principios concretos → el concepto básico transmite la doble noción de imparcialidad y objetividad, propia de la imagen fiel empresarial."
+      },
+      {
+        "id": "cont-1-q11",
+        "enunciado": "La obligación de que las cuentas anuales muestren la imagen fiel del patrimonio, la situación financiera y los resultados se recoge en...",
+        "opciones": [
+          "El artículo 34 del Código de Comercio",
+          "El artículo 254 del TRLSC",
+          "El artículo 1514 del TRLSC",
+          "El artículo 164 del TRLSC"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo con otros artículos del TRLSC → la imagen fiel se regula en el artículo 254 del TRLSC."
+      },
+      {
+        "id": "cont-1-q12",
+        "enunciado": "Si, aplicando correctamente requisitos, principios y criterios, la información resultase insuficiente para mostrar la imagen fiel, ¿qué procede hacer?",
+        "opciones": [
+          "Elaborar directamente un balance abreviado",
+          "Suministrar en la memoria las informaciones complementarias necesarias",
+          "Reformular las cuentas del ejercicio anterior",
+          "Aplicar de forma improcedente dichos principios"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés, considerar improcedente la aplicación es la solución para el caso de incompatibilidad, no de insuficiencia → ante insuficiencia se suministran en la memoria las informaciones complementarias precisas."
+      },
+      {
+        "id": "cont-1-q13",
+        "enunciado": "Cuando, en casos excepcionales, el cumplimiento de algún principio sea incompatible con la imagen fiel, ¿qué debe hacerse?",
+        "opciones": [
+          "Consultar previamente al ICAC antes de formular las cuentas",
+          "Considerar improcedente dicha aplicación, motivándolo en la memoria y explicando su influencia",
+          "Suministrar informaciones complementarias en la memoria, sin más matizaciones",
+          "Aplicar igualmente el principio, por tratarse de una norma obligatoria"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no se trata de añadir información adicional sin más (eso es para la insuficiencia) → se considera improcedente su aplicación, motivándolo en la memoria."
+      },
+      {
+        "id": "cont-1-q14",
+        "enunciado": "Las cuentas anuales deben redactarse con claridad y mostrar la imagen fiel atendiendo a...",
+        "opciones": [
+          "la realidad económica de las operaciones, y no solo a su forma jurídica",
+          "el criterio de caja utilizado por la empresa",
+          "el criterio fiscal aplicable a cada operación",
+          "la forma jurídica de las operaciones, exclusivamente"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no basta con la forma jurídica → debe atenderse a la realidad económica de las operaciones."
+      },
+      {
+        "id": "cont-1-q15",
+        "enunciado": "¿Cuántos requisitos debe reunir la información para que las cuentas anuales muestren la imagen fiel?",
+        "opciones": [
+          "6",
+          "5",
+          "7",
+          "4"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no son 6 ni 7 → son 5 requisitos: relevante, fiable, íntegra, comparable y clara."
+      },
+      {
+        "id": "cont-1-q16",
+        "enunciado": "El requisito de que la información esté libre de errores materiales y sea neutral, sin sesgos, corresponde al requisito de ser...",
+        "opciones": [
+          "comparable en el tiempo y entre empresas",
+          "relevante, mostrando los riesgos de la empresa",
+          "íntegra, sin omisiones significativas de datos",
+          "fiable, es decir, estar libre de errores materiales"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa con 'relevante' → estar libre de errores materiales y ser neutral define el requisito de ser fiable."
+      },
+      {
+        "id": "cont-1-q17",
+        "enunciado": "¿Qué requisito de la información exige que ésta ayude a evaluar sucesos pasados, presentes o futuros y muestre los riesgos de la empresa?",
+        "opciones": [
+          "El requisito de ser clara para la toma de decisiones",
+          "El requisito de ser íntegra en cuanto a los datos",
+          "El requisito de ser relevante para las decisiones económicas",
+          "El requisito de ser comparable entre distintos ejercicios"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, no es 'comparable' ni 'clara' → ese papel corresponde al requisito de ser relevante."
+      },
+      {
+        "id": "cont-1-q18",
+        "enunciado": "El requisito que exige que la información contenga de forma completa todos los datos relevantes, sin omisiones significativas, es el de ser...",
+        "opciones": [
+          "fiable, libre de errores materiales",
+          "íntegra, sin omitir información relevante",
+          "clara, facilitando un examen diligente",
+          "comparable, con tratamiento similar entre empresas"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa con 'fiable' (que habla de ausencia de errores, no de omisiones) → la ausencia de omisiones significativas corresponde al requisito de ser íntegra."
+      },
+      {
+        "id": "cont-1-q19",
+        "enunciado": "¿Cuántos principios contables obligatorios recoge el Marco Conceptual del PGC?",
+        "opciones": [
+          "4",
+          "7",
+          "6",
+          "5"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, no son 5 ni 7 → el Marco Conceptual recoge 6 principios contables obligatorios."
+      },
+      {
+        "id": "cont-1-q20",
+        "enunciado": "El principio contable según el cual los efectos de las transacciones se registran cuando ocurren, con independencia del momento de su cobro o pago, es el de...",
+        "opciones": [
+          "Empresa en funcionamiento, que presume la continuidad de la actividad empresarial",
+          "Devengo, que registra las operaciones en el momento en que se producen",
+          "Uniformidad, que mantiene en el tiempo el criterio contable adoptado",
+          "Prudencia, que exige ser cauteloso en las estimaciones bajo incertidumbre"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa con 'empresa en funcionamiento' → registrar las operaciones cuando ocurren, no cuando se cobran o pagan, es el principio de devengo."
+      },
+      {
+        "id": "cont-1-q21",
+        "enunciado": "¿Qué principio contable presume, salvo prueba en contrario, que la gestión de la empresa continuará en un futuro previsible, sin que proceda aplicar criterios de liquidación?",
+        "opciones": [
+          "El principio de devengo, que registra las operaciones cuando ocurren",
+          "El principio de empresa en funcionamiento, que presume la continuidad de la actividad",
+          "El principio de uniformidad, que mantiene en el tiempo el criterio contable adoptado",
+          "El principio de importancia relativa, que permite agrupar partidas poco significativas"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no es el devengo → la presunción de continuidad de la empresa corresponde al principio de empresa en funcionamiento."
+      },
+      {
+        "id": "cont-1-q22",
+        "enunciado": "El principio de uniformidad establece que...",
+        "opciones": [
+          "no pueden compensarse partidas de activo y pasivo salvo que una norma lo permita expresamente",
+          "pueden agruparse las partidas de importancia relativa escasa",
+          "se es prudente en las estimaciones realizadas en condiciones de incertidumbre",
+          "el criterio contable adoptado se mantiene en el tiempo, indicándose en la memoria cualquier cambio"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa con la no compensación y la prudencia → la uniformidad exige mantener en el tiempo el criterio adoptado, señalando en memoria cualquier cambio."
+      },
+      {
+        "id": "cont-1-q23",
+        "enunciado": "Según el principio de no compensación, ¿qué está prohibido, salvo que una norma lo autorice de forma expresa?",
+        "opciones": [
+          "Compensar partidas del activo y del pasivo, o de gastos e ingresos",
+          "Valorar un pasivo financiero a coste amortizado",
+          "Cambiar el criterio contable adoptado en ejercicios anteriores",
+          "Agrupar partidas de importancia relativa escasa"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, agrupar partidas escasas se admite por el principio de importancia relativa, no de no compensación → lo que prohíbe este principio es compensar partidas de activo/pasivo o de gastos/ingresos."
+      },
+      {
+        "id": "cont-1-q24",
+        "enunciado": "Cuando entran en conflicto dos principios contables, ¿cuál debe prevalecer?",
+        "opciones": [
+          "El que mejor conduzca a mostrar la imagen fiel",
+          "El principio de uniformidad, por motivos de continuidad",
+          "El principio de prudencia, en todo caso",
+          "El principio de devengo, por ser el más general"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, no prevalece automáticamente la prudencia ni el devengo → en caso de conflicto, prevalece el principio que mejor refleje la imagen fiel."
+      },
+      {
+        "id": "cont-1-q25",
+        "enunciado": "Para que un activo se reconozca contablemente es necesario, básicamente, que...",
+        "opciones": [
+          "se haya formalizado ya el cobro o la utilización efectiva del elemento correspondiente",
+          "exista certeza absoluta de obtener beneficios económicos futuros derivados del mismo",
+          "sea probable la obtención de beneficios o rendimientos económicos futuros derivados del mismo",
+          "figure inscrito en un registro público de bienes o derechos de la empresa"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, no se exige certeza absoluta → basta con que sea probable la obtención de beneficios o rendimientos económicos futuros."
+      },
+      {
+        "id": "cont-1-q26",
+        "enunciado": "El reconocimiento de un pasivo lleva implícito, de forma simultánea, el reconocimiento de...",
+        "opciones": [
+          "un activo, la disminución de otro pasivo o un gasto",
+          "la baja automática de un activo del mismo importe",
+          "otro pasivo adicional de igual importe, siempre",
+          "un ingreso extraordinario del ejercicio"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, no implica otro pasivo adicional → el reconocimiento de un pasivo implica el de un activo, la disminución de otro pasivo o un gasto."
+      },
+      {
+        "id": "cont-1-q27",
+        "enunciado": "Un ingreso se reconoce cuando surge un incremento de los recursos de la empresa y, además...",
+        "opciones": [
+          "lo decide discrecionalmente la dirección",
+          "se ha emitido la factura correspondiente",
+          "su cuantía puede determinarse con fiabilidad",
+          "se ha producido ya el cobro efectivo correspondiente"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, no depende del cobro efectivo ni de la emisión de factura → basta con que su cuantía pueda determinarse con fiabilidad."
+      },
+      {
+        "id": "cont-1-q28",
+        "enunciado": "Además de cumplir la definición del elemento, ¿qué dos criterios deben satisfacerse para su reconocimiento contable?",
+        "opciones": [
+          "Prudencia valorativa y uniformidad en el criterio aplicado",
+          "Relevancia de la información y comparabilidad entre ejercicios",
+          "Legalidad formal y devengo temporal de la operación",
+          "Probabilidad de beneficios o recursos y fiabilidad en la valoración"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa con principios contables generales → los criterios adicionales exigidos son la probabilidad (de obtener beneficios o ceder recursos) y la fiabilidad en la valoración."
+      },
+      {
+        "id": "cont-1-q29",
+        "enunciado": "¿Cuál es la ecuación fundamental que define el Patrimonio Neto según el Marco Conceptual?",
+        "opciones": [
+          "Pasivo = Activo + Patrimonio Neto",
+          "Patrimonio Neto = Activo - Pasivo",
+          "Patrimonio Neto = Activo + Pasivo",
+          "Activo = Patrimonio Neto - Pasivo"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no se suman activo y pasivo → el Patrimonio Neto es la parte residual que resulta de Activo menos Pasivo."
+      },
+      {
+        "id": "cont-1-q30",
+        "enunciado": "Como regla general, ¿dónde se imputan los ingresos y gastos del ejercicio?",
+        "opciones": [
+          "Directamente en el ECPN, salvo excepción expresa",
+          "En la Cuenta de Pérdidas y Ganancias, como parte del resultado del ejercicio",
+          "En el Balance, incrementando el activo o el pasivo",
+          "En la memoria, sin afectar al resultado del ejercicio"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés, el ECPN es la excepción, no la regla → la regla general es imputarlos en la Cuenta de Pérdidas y Ganancias, formando parte del resultado del ejercicio."
+      },
+      {
+        "id": "cont-1-q31",
+        "enunciado": "Según el eje temporal, ¿cómo se distingue un Activo de un Pasivo?",
+        "opciones": [
+          "Activo: obligación presente; Pasivo: derecho futuro probable",
+          "Activo: suceso futuro con beneficio pasado; Pasivo: suceso futuro con salida pasada",
+          "Activo: recurso líquido inmediato; Pasivo: recurso líquido diferido",
+          "Activo: suceso pasado con beneficios futuros; Pasivo: suceso pasado con salida de recursos futura"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa invirtiendo el orden temporal → el Activo nace de un suceso pasado con beneficios futuros, y el Pasivo de un suceso pasado con salida de recursos futura."
+      },
+      {
+        "id": "cont-1-q32",
+        "enunciado": "El coste histórico o coste de un activo adquirido a título oneroso se corresponde, básicamente, con...",
+        "opciones": [
+          "el valor razonable estimado a la fecha de cierre del ejercicio",
+          "el valor actual de los flujos de efectivo que generará",
+          "el valor neto realizable en el mercado en que opera la empresa",
+          "el precio de adquisición o el coste de producción del elemento"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, no se trata del valor razonable a cierre → el coste histórico de un activo es su precio de adquisición o su coste de producción."
+      },
+      {
+        "id": "cont-1-q33",
+        "enunciado": "Para un pasivo, el coste histórico o coste se corresponde con...",
+        "opciones": [
+          "el valor en uso de los recursos financieros comprometidos en la operación de financiación",
+          "el valor de la contrapartida recibida a cambio de incurrir en la deuda, o el efectivo esperado para liquidarla",
+          "el valor razonable determinado en una transacción forzada o de liquidación urgente",
+          "el valor contable neto de la deuda registrado en el balance del ejercicio anterior"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa con el valor en uso, propio de los activos → para un pasivo, el coste histórico es el valor de la contrapartida recibida o el efectivo que se espera entregar para liquidarlo."
+      },
+      {
+        "id": "cont-1-q34",
+        "enunciado": "El valor razonable se define como el precio que se recibiría por la venta de un activo (o se pagaría por transferir un pasivo) en...",
+        "opciones": [
+          "una transacción ordenada entre participantes del mercado en la fecha de valoración",
+          "una transacción fijada por la Administración tributaria",
+          "una transacción forzada o de liquidación urgente entre las partes",
+          "una transacción interna entre empresas del mismo grupo"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, nunca es el resultado de una transacción forzada o urgente → el valor razonable se determina en una transacción ordenada entre participantes del mercado."
+      },
+      {
+        "id": "cont-1-q35",
+        "enunciado": "El valor neto realizable es el importe que la empresa puede obtener por la enajenación de un activo en el mercado...",
+        "opciones": [
+          "actualizado a un tipo de interés de mercado sin riesgo",
+          "deduciendo los costes estimados necesarios para llevarla a cabo",
+          "sin deducir ningún tipo de coste de venta",
+          "incluyendo los costes financieros derivados de la operación"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés, sí se deducen costes → el valor neto realizable descuenta los costes estimados necesarios para la enajenación (y, en su caso, para terminar la producción)."
+      },
+      {
+        "id": "cont-1-q36",
+        "enunciado": "El valor actual se define como el importe de los flujos de efectivo a recibir o pagar en el curso normal del negocio...",
+        "opciones": [
+          "actualizados a un tipo de descuento adecuado",
+          "multiplicados por el tipo de interés efectivo del instrumento",
+          "deducidos los costes de venta estimados del activo",
+          "sin ningún tipo de actualización ni descuento aplicado"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, el valor actual sí requiere actualización → se trata de los flujos de efectivo del negocio actualizados a un tipo de descuento adecuado."
+      },
+      {
+        "id": "cont-1-q37",
+        "enunciado": "El valor en uso actualiza los flujos de efectivo futuros esperados por la utilización del activo a...",
+        "opciones": [
+          "un tipo de interés de mercado sin riesgo, ajustado por los riesgos específicos del activo",
+          "el tipo de interés legal del dinero vigente en cada ejercicio económico",
+          "el coste medio ponderado de capital calculado por la propia empresa",
+          "el tipo de interés efectivo pactado en la operación financiera correspondiente"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con otros tipos de interés de referencia → el valor en uso se actualiza a un tipo de interés de mercado sin riesgo, ajustado por los riesgos específicos del activo."
+      },
+      {
+        "id": "cont-1-q38",
+        "enunciado": "Los costes de venta de un activo incluyen los gastos legales de transferencia de propiedad y las comisiones de venta, pero excluyen expresamente...",
+        "opciones": [
+          "los costes incrementales directamente atribuibles a la venta",
+          "los gastos de transporte hasta las instalaciones del comprador",
+          "los gastos financieros y los impuestos sobre beneficios",
+          "las comisiones pagadas a intermediarios de la operación"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa, los costes incrementales directos sí se incluyen → lo que se excluye expresamente son los gastos financieros y los impuestos sobre beneficios."
+      },
+      {
+        "id": "cont-1-q39",
+        "enunciado": "El coste amortizado de un activo financiero se calcula partiendo de su valoración inicial, menos los reembolsos de principal, más o menos la parte imputada en PyG mediante el tipo de interés efectivo y, adicionalmente...",
+        "opciones": [
+          "menos cualquier corrección de valor por deterioro reconocida",
+          "más el valor razonable del instrumento a la fecha de cierre",
+          "menos los costes de venta estimados del activo",
+          "más los costes de transacción pendientes de devengar"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se suma el valor razonable a cierre (ese es otro criterio de valoración) → para activos financieros se resta además cualquier deterioro de valor reconocido."
+      },
+      {
+        "id": "cont-1-q40",
+        "enunciado": "El tipo de interés efectivo es aquel que iguala el valor en libros de un instrumento financiero con...",
+        "opciones": [
+          "el valor neto realizable que se obtendría por su venta inmediata en el mercado",
+          "la totalidad de los flujos de efectivo estimados a lo largo de la vida esperada del instrumento",
+          "el importe total de los costes de transacción soportados en el momento de su emisión",
+          "su valor razonable estimado en el mercado en la fecha de cierre del ejercicio"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa con el valor razonable → el tipo de interés efectivo iguala el valor en libros con la totalidad de los flujos de efectivo estimados durante la vida esperada del instrumento."
+      },
+      {
+        "id": "cont-1-q41",
+        "enunciado": "Entre los costes de transacción atribuibles a un activo o pasivo financiero se incluyen los honorarios y las comisiones de corretaje, pero se excluyen...",
+        "opciones": [
+          "las comisiones pagadas a intermediarios financieros",
+          "los impuestos sobre la transacción correspondiente",
+          "los gastos de fedatario público de la operación",
+          "las primas o descuentos obtenidos en la compra o emisión"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, los gastos de fedatario público y los impuestos sobre la transacción sí se incluyen → lo que se excluye son las primas o descuentos de la compra/emisión, los gastos financieros y los costes administrativos internos."
+      },
+      {
+        "id": "cont-1-q42",
+        "enunciado": "El valor contable o en libros de un activo es el importe neto por el que figura registrado en balance, una vez deducida...",
+        "opciones": [
+          "el valor residual estimado al final de su vida útil",
+          "únicamente la amortización acumulada, sin considerar el deterioro",
+          "la amortización acumulada y el deterioro de valor acumulado",
+          "los costes de venta estimados en el momento de la enajenación"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa, no basta con restar solo la amortización → el valor contable se obtiene deduciendo tanto la amortización acumulada como el deterioro de valor acumulado."
+      },
+      {
+        "id": "cont-1-q43",
+        "enunciado": "El valor residual de un activo es el importe que la empresa estima que podría obtener, en el momento actual, por su venta u otra forma de disposición...",
+        "opciones": [
+          "incluyendo los costes de transacción que se espera soportar en la venta futura del activo",
+          "deducidos los costes de venta y considerando la antigüedad y condiciones esperadas al final de su vida útil",
+          "actualizado a un tipo de interés de mercado sin riesgo, sin deducir ningún coste de venta",
+          "sin tener en cuenta en ningún caso la antigüedad ni el estado futuro del activo en el mercado"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, sí se tiene en cuenta el estado futuro del activo → el valor residual se calcula deduciendo los costes de venta y considerando la antigüedad y condiciones que se espera tenga al final de su vida útil."
+      },
+      {
+        "id": "cont-1-q44",
+        "enunciado": "¿En qué se diferencia la vida útil de la vida económica de un activo?",
+        "opciones": [
+          "La vida útil depende únicamente del número de unidades físicas producidas, y la vida económica depende solo del paso del tiempo transcurrido",
+          "La vida útil es el periodo en que el activo resulta utilizable por cualquier usuario, y la vida económica es el periodo concreto en que la empresa prevé usarlo",
+          "La vida útil coincide siempre con la vida económica del activo, salvo en los casos de activos sometidos a un contrato de arrendamiento financiero",
+          "La vida útil es el periodo durante el que la empresa concreta espera utilizar el activo, y la vida económica es el periodo en que resulta utilizable por uno o más usuarios"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa invirtiendo las definiciones → la vida útil es el periodo durante el que la empresa concreta espera utilizar el activo, mientras que la vida económica es el periodo en que resulta utilizable por uno o más usuarios."
+      },
+      {
+        "id": "cont-1-q45",
+        "enunciado": "Para poder formular modelos abreviados de cuentas anuales, ¿qué regla debe cumplirse respecto de las circunstancias de activo, cifra de negocios y trabajadores?",
+        "opciones": [
+          "Deben concurrir al menos 2 de las 3 circunstancias y repetirse durante 2 ejercicios consecutivos",
+          "Deben concurrir las 3 circunstancias durante un único ejercicio",
+          "Deben concurrir las 3 circunstancias durante 3 ejercicios consecutivos",
+          "Basta con cumplir 1 de las 3 circunstancias en el ejercicio de cierre"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no basta con 1 circunstancia ni con un solo ejercicio → deben concurrir al menos 2 de las 3 circunstancias, repitiéndose durante 2 ejercicios consecutivos."
+      },
+      {
+        "id": "cont-1-q46",
+        "enunciado": "¿Cuáles son los límites para poder formular balance y memoria abreviados (Norma 4ª.1.a del PGC)?",
+        "opciones": [
+          "Activo ≤ 2.850.000 €; cifra de negocios ≤ 5.700.000 €; trabajadores ≤ 25",
+          "Activo ≤ 11.400.000 €; cifra de negocios ≤ 22.800.000 €; trabajadores ≤ 250",
+          "Activo ≤ 4.000.000 €; cifra de negocios ≤ 11.400.000 €; trabajadores ≤ 100",
+          "Activo ≤ 4.000.000 €; cifra de negocios ≤ 8.000.000 €; trabajadores ≤ 50"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa con los límites del modelo de PyG abreviada → para balance y memoria abreviados los límites son 4.000.000 € de activo, 8.000.000 € de cifra de negocios y 50 trabajadores."
+      },
+      {
+        "id": "cont-1-q47",
+        "enunciado": "¿Cuáles son los límites para poder formular la cuenta de pérdidas y ganancias abreviada (Norma 4ª.1.b del PGC)?",
+        "opciones": [
+          "Activo ≤ 22.800.000 €; cifra de negocios ≤ 11.400.000 €; trabajadores ≤ 500",
+          "Activo ≤ 11.400.000 €; cifra de negocios ≤ 22.800.000 €; trabajadores ≤ 250",
+          "Activo ≤ 8.000.000 €; cifra de negocios ≤ 16.000.000 €; trabajadores ≤ 100",
+          "Activo ≤ 4.000.000 €; cifra de negocios ≤ 8.000.000 €; trabajadores ≤ 50"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés, esos son los límites del balance y memoria abreviados → para la cuenta de pérdidas y ganancias abreviada los límites son 11.400.000 € de activo, 22.800.000 € de cifra de negocios y 250 trabajadores."
+      },
+      {
+        "id": "cont-1-q48",
+        "enunciado": "¿Cómo se relacionan los límites del modelo abreviado de la cuenta de pérdidas y ganancias respecto de los del modelo abreviado de balance y memoria?",
+        "opciones": [
+          "Los límites de activo y cifra de negocios son exactamente el doble, y el de trabajadores es 3 veces superior",
+          "Los límites de activo y cifra de negocios son 5 veces superiores, y el de trabajadores es 2,85 veces superior",
+          "Los límites de activo y cifra de negocios son 2,85 veces superiores, y el de trabajadores es 5 veces superior",
+          "Los límites son idénticos en activo y cifra de negocios, y únicamente se multiplica por 5 el de trabajadores"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, la proporción no es igual para todos los límites → en activo y cifra de negocios la PyG abreviada permite 2,85 veces más, y en trabajadores el salto es de 5 veces (de 50 a 250)."
+      },
+      {
+        "id": "cont-1-q49",
+        "enunciado": "¿Qué entidades no podrán, en ningún caso, formular cuentas anuales abreviadas?",
+        "opciones": [
+          "Las sociedades que se encuentran en su primer ejercicio de constitución o transformación",
+          "Los empresarios individuales que facturan por debajo de los límites legales establecidos",
+          "Las Entidades de Interés Público (EIP), según la Ley 22/2015 de Auditoría de Cuentas",
+          "Las sociedades que cumplen 2 de las 3 circunstancias del modelo abreviado de pérdidas y ganancias"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa con los empresarios individuales, que sí pueden formular abreviadas como mínimo → las que no pueden en ningún caso son las Entidades de Interés Público (EIP), definidas en la Ley 22/2015."
+      },
+      {
+        "id": "cont-1-q50",
+        "enunciado": "Desde el 1 de enero de 2016, ¿con qué límites se igualaron los umbrales para poder aplicar el PGC-PYMES, y qué ocurre si se incumplen 2 de las 3 circunstancias durante 2 ejercicios consecutivos?",
+        "opciones": [
+          "Se igualan a los del modelo abreviado de balance y memoria (4 M€ / 8 M€ / 50 trabajadores), y se pierde la facultad de aplicarlo, pasando al régimen normal a partir del tercer año",
+          "Se igualan a los del modelo abreviado de balance y memoria, y la pérdida de la facultad es automática en el mismo ejercicio en que se incumple",
+          "No existen límites específicos para el PGC-PYMES, por lo que puede aplicarse a cualquier empresa que lo solicite, sin ningún tipo de restricción",
+          "Se igualan a los del modelo abreviado de PyG (11,4 M€ / 22,8 M€ / 250 trabajadores), y se pierde la facultad de aplicar el PGC-PYMES de inmediato"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el cambio no es inmediato ni usa los límites de la PyG abreviada → desde 2016 el PGC-PYMES usa los límites del balance y memoria abreviados (4 M€/8 M€/50 trabajadores), y tras 2 ejercicios de incumplimiento el paso al régimen normal es obligatorio a partir del tercer año."
+      }
+    ]
+  },
+  {
+    "id": "cont-3",
+    "bloque": "Bloque III. Contabilidad",
+    "titulo": "Tema 3. El inmovilizado material e intangible.",
+    "preguntas": [
+      {
+        "enunciado": "¿En qué grupo del PGC se encuadra el Inmovilizado Material?",
+        "opciones": [
+          "Grupo 2, Activo No Corriente",
+          "Grupo 1, Financiación Básica",
+          "Grupo 3, Existencias",
+          "Grupo 4, Acreedores y Deudores"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no confundir con el grupo 1 (financiación) → el IM se ubica en el grupo 2, denominado Activo No Corriente → dentro de este grupo coexisten también las inversiones inmobiliarias y el intangible.",
+        "id": "cont-3-q1"
+      },
+      {
+        "enunciado": "El Activo No Corriente se caracteriza por servir a la actividad de la empresa y por...",
+        "opciones": [
+          "estar destinado a la venta en el ejercicio",
+          "hacerlo de forma duradera, superior a un año",
+          "carecer de función productiva específica",
+          "formar parte del ciclo normal de explotación a corto plazo"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés, no es para la venta a corto plazo (eso sería circulante) → la segunda característica es la permanencia superior a un año → de ahí el nombre «fijo» o «no corriente».",
+        "id": "cont-3-q2"
+      },
+      {
+        "enunciado": "Según la definición del PGC, el Inmovilizado Material está formado por elementos patrimoniales de carácter tangible destinados a servir de forma duradera a la actividad de la empresa, excepto los que deban calificarse en...",
+        "opciones": [
+          "el subgrupo 30, Existencias comerciales",
+          "el subgrupo 22, Inversiones Inmobiliarias",
+          "el subgrupo 54, Otras inversiones financieras temporales",
+          "el subgrupo 58, Activos no corrientes mantenidos para la venta"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa, existencias y activos mantenidos para la venta no son la excepción expresa de la definición → la norma excluye expresamente el subgrupo 22 (Inversiones Inmobiliarias) → porque comparte naturaleza tangible pero distinto destino productivo.",
+        "id": "cont-3-q3"
+      },
+      {
+        "enunciado": "Dentro de las cuentas del subgrupo 21, ¿qué recoge la cuenta 213?",
+        "opciones": [
+          "Utillaje",
+          "Instalaciones técnicas",
+          "Maquinaria",
+          "Elementos de transporte"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, no confundir con la 214 (Utillaje) ni con la 212 (Instalaciones técnicas) → la cuenta 213 corresponde a Maquinaria → siguiendo el orden correlativo 210 a 219 del subgrupo.",
+        "id": "cont-3-q4"
+      },
+      {
+        "enunciado": "¿Qué cuenta del subgrupo 21 recoge los Equipos para procesos de información?",
+        "opciones": [
+          "219",
+          "215",
+          "217",
+          "216"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa, la 216 es Mobiliario y la 215 Otras instalaciones → los Equipos para procesos de información se recogen en la cuenta 217 → inmediatamente antes de los Elementos de transporte (218).",
+        "id": "cont-3-q5"
+      },
+      {
+        "enunciado": "¿Qué normas regulan el Inmovilizado Material en el PGC, además de la RICAC de 1/03/2013?",
+        "opciones": [
+          "NRyV 15º (provisiones) y NRyV 19º (combinaciones de negocios)",
+          "NRyV 2º (generalidades) y NRyV 3º (asuntos particulares)",
+          "NRyV 5º (reconocimiento) y NRyV 6º (normas particulares del intangible)",
+          "NRyV 9º (provisiones) y NRyV 11º (moneda extranjera)"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, la NRyV 5º y 6º son las del Intangible, no del Material → el IM se regula por la NRyV 2º (valoración general) y la NRyV 3º (cuestiones particulares) → complementadas por la RICAC de 1/03/2013.",
+        "id": "cont-3-q6"
+      },
+      {
+        "enunciado": "En la valoración inicial del Inmovilizado Material, el IVA soportado...",
+        "opciones": [
+          "se registra como un gasto financiero del subgrupo 66 del ejercicio",
+          "siempre se incluye en su totalidad como mayor valor del activo adquirido",
+          "no forma parte del valor, salvo que no sea recuperable de la Hacienda Pública",
+          "se imputa directamente a las reservas voluntarias de la empresa"
+        ],
+        "correcta": 2,
+        "explicacion": "Al revés, lo habitual no es incluirlo → la regla general es que el IVA deducible no forma parte del coste, y solo se incluye como mayor valor cuando no es recuperable directamente de la Hacienda Pública.",
+        "id": "cont-3-q7"
+      },
+      {
+        "enunciado": "La estimación inicial del valor actual de las obligaciones de desmantelamiento o retiro del inmovilizado forma parte de su valor inicial siempre que...",
+        "opciones": [
+          "el proveedor lo exija expresamente por contrato",
+          "se trate de obligaciones meramente probables sin provisión",
+          "el bien tenga una vida útil superior a 20 años",
+          "den lugar a provisiones conforme a la NRyV 15º"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa, no basta con que sea «probable» sin más → solo se capitaliza cuando esas obligaciones dan lugar efectivamente a provisiones (cuentas 529/143) según la NRyV 15º → los cambios posteriores en la estimación son mayor o menor valor del activo.",
+        "id": "cont-3-q8"
+      },
+      {
+        "enunciado": "Cuando se entregan anticipos a cuenta de adquisiciones futuras de inmovilizado material a largo plazo, estos anticipos deben actualizarse financieramente utilizando...",
+        "opciones": [
+          "el tipo de interés incremental del proveedor fijado en el momento inicial, sin modificarse después",
+          "el tipo medio del mercado interbancario del día de la baja del anticipo",
+          "el tipo de interés legal del dinero revisado cada ejercicio",
+          "el tipo de interés pactado por la empresa con sus propias entidades financieras"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se revisa anualmente → se fija el tipo de interés incremental del proveedor en el momento inicial y permanece invariable → salvo anticipos a corto plazo sin efecto financiero significativo, que no se actualizan.",
+        "id": "cont-3-q9"
+      },
+      {
+        "enunciado": "La RICAC de 1/03/2013 sobre gastos financieros capitalizables en el inmovilizado exige, entre otros requisitos, que el activo necesite un periodo de tiempo superior a...",
+        "opciones": [
+          "un año para estar en condiciones de funcionamiento",
+          "seis meses para estar en condiciones de funcionamiento",
+          "dos años para estar en condiciones de funcionamiento",
+          "tres meses para iniciar su producción comercial"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con plazos más cortos o más largos → el requisito exacto es que el tiempo necesario para la puesta en condiciones de funcionamiento sea superior a un año → si no se cumple, los gastos financieros van al subgrupo 66.",
+        "id": "cont-3-q10"
+      },
+      {
+        "enunciado": "A efectos de capitalizar gastos financieros, se entiende que un inmovilizado está «en condiciones de funcionamiento» cuando...",
+        "opciones": [
+          "ya ha generado su primera venta comercial efectiva a un cliente externo de la empresa",
+          "el proveedor ha emitido la factura definitiva correspondiente a la obra ya finalizada",
+          "es capaz de producir rendimientos con regularidad, tras el periodo de pruebas, aunque no esté funcionando realmente",
+          "ha superado ya la mitad de su vida útil económica total estimada inicialmente para el bien"
+        ],
+        "correcta": 2,
+        "explicacion": "Al revés, no se exige que esté funcionando de hecho → basta que sea capaz de funcionar con regularidad tras el periodo de prueba → es el mismo criterio que determina el inicio de la amortización.",
+        "id": "cont-3-q11"
+      },
+      {
+        "enunciado": "Según la NRyV 2º, la valoración posterior del Inmovilizado Material se obtiene restando al precio de adquisición o coste de producción...",
+        "opciones": [
+          "los gastos de venta estimados y el valor residual",
+          "únicamente el deterioro de valor, nunca la amortización",
+          "la amortización acumulada y, en su caso, el deterioro de valor acumulado",
+          "solo la amortización acumulada, nunca el deterioro"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, son dos correcciones distintas que se aplican ambas, no solo una → la valoración posterior es coste menos amortización acumulada menos, en su caso, deterioro acumulado.",
+        "id": "cont-3-q12"
+      },
+      {
+        "enunciado": "¿Cuál es la diferencia esencial entre amortización y deterioro de valor del inmovilizado?",
+        "opciones": [
+          "ambas son igualmente sistemáticas e irreversibles, sin diferencia reconocida entre ellas",
+          "la amortización es reversible y el deterioro es irreversible, exactamente al contrario",
+          "la amortización es sistemática e irreversible, el deterioro es esporádico y reversible si desaparecen sus causas",
+          "la amortización solo afecta al intangible y el deterioro solo al inmovilizado material"
+        ],
+        "correcta": 2,
+        "explicacion": "Al revés de lo que a veces se cree → es la amortización la que es sistemática e irreversible, mientras que el deterioro es puntual y puede revertir si cesan las circunstancias que lo motivaron.",
+        "id": "cont-3-q13"
+      },
+      {
+        "enunciado": "El importe recuperable de un elemento del inmovilizado, a efectos de deterioro, es el mayor entre el valor razonable menos los costes de venta y...",
+        "opciones": [
+          "el precio de adquisición histórico",
+          "el valor contable neto de amortizaciones",
+          "el valor en uso",
+          "el valor de reposición a nuevo"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa con el valor contable, que es precisamente el término de comparación y no parte de la fórmula del importe recuperable → este es el mayor entre valor razonable menos costes de venta y valor en uso.",
+        "id": "cont-3-q14"
+      },
+      {
+        "enunciado": "Cuando no es posible estimar el importe recuperable de un elemento individual del inmovilizado, la norma permite evaluar el deterioro agrupando los activos en...",
+        "opciones": [
+          "una Unidad Generadora de Efectivo (UGE)",
+          "el conjunto del subgrupo 68 de amortizaciones",
+          "el Patrimonio Neto total de la empresa",
+          "una cuenta puente transitoria de regularización"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se trata de patrimonio neto ni de una cuenta de amortización → cuando un activo no genera flujos de forma individualizada, se analiza como parte de una Unidad Generadora de Efectivo (ejemplo típico: una mina).",
+        "id": "cont-3-q15"
+      },
+      {
+        "enunciado": "La reversión de un deterioro de valor del inmovilizado material se contabiliza como un ingreso en la cuenta...",
+        "opciones": [
+          "791",
+          "771",
+          "671",
+          "659"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con el 671 (pérdidas procedentes del inmovilizado) y el 771 (beneficios por enajenación) → la reversión del deterioro se imputa específicamente a la cuenta 791, con cargo a la 291.",
+        "id": "cont-3-q16"
+      },
+      {
+        "enunciado": "El límite máximo de la reversión de un deterioro del inmovilizado material es...",
+        "opciones": [
+          "el importe íntegro del deterioro inicialmente dotado, sin tener en cuenta las amortizaciones posteriores",
+          "el valor razonable de mercado del bien en la fecha de reversión, sin ningún límite adicional",
+          "el valor contable que tendría el elemento en la fecha de la reversión si nunca se hubiese contabilizado el deterioro",
+          "el precio de adquisición histórico original, sin deducir ninguna amortización practicada desde la compra"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, no es ilimitado ni es simplemente el deterioro dotado → el límite es el valor contable que tendría el bien a esa fecha si solo se hubiese amortizado, sin haber existido nunca deterioro.",
+        "id": "cont-3-q17"
+      },
+      {
+        "enunciado": "La base amortizable de un elemento del inmovilizado material se calcula como...",
+        "opciones": [
+          "el valor razonable menos los costes de venta estimados",
+          "el precio de adquisición más los gastos financieros capitalizados",
+          "el valor contable más el deterioro acumulado",
+          "el valor neto contable menos el valor residual"
+        ],
+        "correcta": 3,
+        "explicacion": "Al revés, los gastos financieros y el deterioro no forman parte de esta resta → la base a amortizar es el valor neto contable (o el valor inicial) menos el valor residual estimado.",
+        "id": "cont-3-q18"
+      },
+      {
+        "enunciado": "La amortización de un elemento del inmovilizado material debe comenzar a contabilizarse...",
+        "opciones": [
+          "desde el momento mismo de la firma del contrato de compra",
+          "únicamente cuando se agote por completo su vida útil estimada",
+          "desde que se clasifique como activo no corriente mantenido para la venta",
+          "cuando el activo esté en condiciones de funcionamiento, tras el periodo de pruebas"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa, un activo mantenido para la venta precisamente deja de amortizarse → el inicio de la amortización coincide con el momento en que el bien está en condiciones de funcionamiento regular, tras el periodo de prueba.",
+        "id": "cont-3-q19"
+      },
+      {
+        "enunciado": "El método de amortización por porcentaje constante sobre valores decrecientes tiene como particularidad que...",
+        "opciones": [
+          "exige repartir la base entre el sumatorio de los años de vida útil",
+          "se aplica exclusivamente a edificios con valor residual nulo",
+          "asigna cuotas en función exclusiva de las unidades físicas producidas",
+          "solo se aplica si existe valor residual y nunca se utiliza para edificios"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, el reparto por sumatorio de años es el método de números dígitos, y el basado en unidades producidas es el de actividad → el porcentaje constante exige valor residual y expresamente no se aplica a edificios.",
+        "id": "cont-3-q20"
+      },
+      {
+        "enunciado": "El método de los números dígitos para amortizar el inmovilizado material admite dos variantes, que son...",
+        "opciones": [
+          "creciente (progresivo) y decreciente (regresivo)",
+          "lineal y degresivo exponencial compuesto",
+          "proporcional constante y fijo durante toda la vida útil",
+          "acumulativo y residual sobre el valor de mercado"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con términos de otros métodos que no corresponden a este esquema → las dos variantes reconocidas son la creciente o progresiva y la decreciente o regresiva, repartiendo la base según el sumatorio de la vida útil.",
+        "id": "cont-3-q21"
+      },
+      {
+        "enunciado": "La baja de un elemento del inmovilizado material por enajenación genera un beneficio o una pérdida que se imputa, respectivamente, a las cuentas...",
+        "opciones": [
+          "791 (beneficios) y 659 (pérdidas)",
+          "774 (beneficios) y 670 (pérdidas)",
+          "771 (beneficios) y 671 (pérdidas)",
+          "129 (beneficios) y 121 (pérdidas)"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, el 791 es para reversión de deterioro y el 774/670 son cuentas propias del intangible y de combinaciones de negocios → en el inmovilizado material, el beneficio por baja va a la 771 y la pérdida a la 671.",
+        "id": "cont-3-q22"
+      },
+      {
+        "enunciado": "El precio de adquisición de un solar sin edificar (cuenta 210) incluye, entre otros conceptos, los gastos de...",
+        "opciones": [
+          "mantenimiento ordinario de jardines colindantes",
+          "formalización de hipotecas sobre construcciones ya existentes",
+          "publicidad institucional del proyecto urbanístico",
+          "cierres, movimiento de tierras, saneamiento y drenaje"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa con gastos ajenos al acondicionamiento del solar → el precio de adquisición del solar incluye gastos como cierres, movimiento de tierras, saneamiento y drenaje, inspección previa y, en su caso, derribo de construcciones.",
+        "id": "cont-3-q23"
+      },
+      {
+        "enunciado": "La estimación inicial del valor actual de las obligaciones de rehabilitación de un solar...",
+        "opciones": [
+          "se amortiza en los mismos plazos que la construcción que se levante sobre el solar",
+          "se contabiliza siempre directamente como un gasto financiero del subgrupo 66",
+          "nunca forma parte del valor del solar, se imputa directamente a gastos del ejercicio",
+          "es la única parte del coste del solar que se amortiza, durante el periodo en que se obtengan beneficios por esos costes"
+        ],
+        "correcta": 3,
+        "explicacion": "Al revés, no va a gastos del ejercicio ni sigue el plazo de la construcción → es precisamente la única parte del coste del solar susceptible de amortización, durante el periodo en que genere beneficios esos costes de rehabilitación.",
+        "id": "cont-3-q24"
+      },
+      {
+        "enunciado": "Terrenos y edificaciones adquiridos de forma conjunta deben contabilizarse...",
+        "opciones": [
+          "en una cuenta puente hasta su segregación definitiva",
+          "siempre por separado, como activos diferentes",
+          "siempre de forma conjunta en la cuenta 210",
+          "siempre de forma conjunta en la cuenta 211"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, aunque se compren juntos en una sola operación, no se funden en una sola cuenta → terrenos y construcciones se registran siempre por separado, al tratarse de activos de naturaleza distinta.",
+        "id": "cont-3-q25"
+      },
+      {
+        "enunciado": "Las instalaciones técnicas (cuenta 212) se definen como unidades complejas de uso especializado que, aun siendo separables por naturaleza...",
+        "opciones": [
+          "nunca pueden incluir sistemas informáticos entre sus elementos",
+          "se amortizan siempre de manera independiente a distinto ritmo que el conjunto",
+          "se registran obligatoriamente de forma separada, elemento por elemento, en distintas cuentas",
+          "están ligadas de forma definitiva para su funcionamiento y sometidas al mismo ritmo de amortización"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa, no se amortizan por separado ni se excluyen los sistemas informáticos → aunque sus elementos sean separables por naturaleza, quedan ligados de forma definitiva al funcionamiento conjunto y se amortizan al mismo ritmo.",
+        "id": "cont-3-q26"
+      },
+      {
+        "enunciado": "La cuenta 213, Maquinaria, incluye expresamente...",
+        "opciones": [
+          "el mobiliario de oficina destinado al personal administrativo de producción",
+          "los elementos de transporte externo utilizados para la distribución comercial de productos",
+          "los elementos de transporte interno para traslado de personal, materiales o mercaderías dentro de talleres y factorías",
+          "los equipos informáticos destinados exclusivamente a la gestión administrativa de la planta"
+        ],
+        "correcta": 2,
+        "explicacion": "Al revés, el transporte externo de distribución iría a la cuenta 218 → la cuenta 213 incluye el conjunto de máquinas de extracción o elaboración, junto con los elementos de transporte interno dentro de talleres y factorías.",
+        "id": "cont-3-q27"
+      },
+      {
+        "enunciado": "En la cuenta 214, Utillaje, cuando el recuento físico anual revela que el número de utensilios es menor que a principios de año, la baja se contabiliza...",
+        "opciones": [
+          "con cargo a la cuenta 622 y abono a la 602",
+          "exclusivamente a través de una regularización de existencias en el subgrupo 30",
+          "con cargo a la cuenta 214 y abono a la 659",
+          "con cargo a la cuenta 659 y abono a la 214"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, el sentido del asiento es el inverso al que a veces se supone → la disminución detectada por recuento se carga en la 659 (gasto) con abono a la 214, dando de baja el utillaje desaparecido.",
+        "id": "cont-3-q28"
+      },
+      {
+        "enunciado": "Para utensilios y herramientas del subgrupo de utillaje con un periodo de utilización no superior a un año, las bajas se contabilizan...",
+        "opciones": [
+          "capitalizándolas como mayor valor del inmovilizado en curso",
+          "exclusivamente a través de la cuenta 791 de reversión",
+          "directamente como gasto, en cuentas como la 659, 622 o 602",
+          "siempre mediante recuento físico anual con cargo a la 214"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa, el recuento físico anual es el procedimiento para los de utilización superior a un año → cuando el periodo no supera el año, las bajas se tratan directamente como gasto (659, 622, 602).",
+        "id": "cont-3-q29"
+      },
+      {
+        "enunciado": "Los gastos de obras o trabajos que la propia empresa realiza para sí misma, dentro del inmovilizado material, se registran...",
+        "opciones": [
+          "directamente como mayor valor del inmovilizado, sin pasar por ninguna cuenta de gastos",
+          "como un ingreso financiero más del ejercicio en curso, sin relación alguna con el inmovilizado",
+          "cargando las cuentas de gastos por naturaleza, con abono a trabajos realizados por la empresa para sí misma en inmovilizaciones en curso",
+          "exclusivamente con cargo a las reservas voluntarias acumuladas por la propia empresa cada año"
+        ],
+        "correcta": 2,
+        "explicacion": "Al revés, no se capitalizan directamente sin pasar por gastos → primero se cargan las cuentas de gastos por naturaleza, y las de inmovilizaciones en curso se cargan por ese importe con abono a trabajos realizados para la propia empresa.",
+        "id": "cont-3-q30"
+      },
+      {
+        "enunciado": "Según la NRyV 3º, los costes de una mejora o ampliación del inmovilizado se incorporan al activo como mayor valor cuando suponen...",
+        "opciones": [
+          "la sustitución de elementos de escaso valor relativo respecto al conjunto",
+          "aumento de capacidad de producción, productividad o alargamiento de la vida útil",
+          "una reparación menor sin cambio de rendimiento del bien",
+          "un simple mantenimiento del nivel de rendimiento ya existente"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, el mero mantenimiento o una reparación menor no capitaliza, va a gasto → solo se activa como mayor valor cuando hay aumento de capacidad productiva, de productividad, o alargamiento de la vida útil del bien.",
+        "id": "cont-3-q31"
+      },
+      {
+        "enunciado": "Si al realizar una mejora o ampliación existen costes de destrucción o eliminación de los elementos sustituidos, dichos costes se valoran...",
+        "opciones": [
+          "como mayor valor, minorados por el importe recuperado de su venta",
+          "siempre como gasto financiero del ejercicio, sin relación con el activo",
+          "como menor valor de las reservas voluntarias de la empresa",
+          "exclusivamente a través de la cuenta 791 de reversión de deterioro"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, no es un gasto financiero ni afecta a reservas → según la RICAC 1/03/2013, estos costes de destrucción se valoran como mayor valor del activo, minorados por lo recuperado en la venta de los elementos sustituidos.",
+        "id": "cont-3-q32"
+      },
+      {
+        "enunciado": "Los costes de las grandes reparaciones del inmovilizado material se amortizan...",
+        "opciones": [
+          "de forma separada respecto del bien, durante el periodo hasta la siguiente gran reparación",
+          "siempre junto con el bien principal, al mismo ritmo y durante toda su vida útil",
+          "nunca, puesto que se consideran mantenimiento ordinario no capitalizable",
+          "de una sola vez, como gasto del ejercicio en que se produce la reparación"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de un gasto de mantenimiento ordinario → las grandes reparaciones se capitalizan y se amortizan de forma separada del bien, durante el periodo que transcurre hasta la siguiente gran reparación.",
+        "id": "cont-3-q33"
+      },
+      {
+        "enunciado": "Si el coste de una gran reparación no está especificado en el momento de la adquisición del bien, la norma establece que se utilice...",
+        "opciones": [
+          "el precio actual de mercado de una reparación similar",
+          "el importe medio de las amortizaciones practicadas hasta la fecha",
+          "el valor contable íntegro del bien en ese momento",
+          "el valor residual estimado para el bien al final de su vida útil"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se recurre al valor contable completo ni al valor residual → cuando el coste no está especificado, se toma como referencia el precio actual de mercado de una reparación similar.",
+        "id": "cont-3-q34"
+      },
+      {
+        "enunciado": "Al incorporar el coste de una gran reparación al valor contable del bien como una sustitución, debe darse de baja...",
+        "opciones": [
+          "la totalidad del valor contable del bien principal sin excepción",
+          "únicamente el valor residual estimado del bien al final de su vida útil",
+          "el importe correspondiente a la amortización acumulada de los últimos cinco ejercicios",
+          "cualquier importe asociado a la reparación anterior que permaneciera en el valor contable"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa, no se da de baja el bien entero ni solo el valor residual → se da de baja específicamente el importe de la reparación anterior que aún quedase pendiente en el valor contable, al tratarse de una sustitución.",
+        "id": "cont-3-q35"
+      },
+      {
+        "enunciado": "Cuando las inversiones de un arrendatario en un local arrendado en régimen de arrendamiento operativo no son separables del activo arrendado, su vida útil a efectos de amortización será...",
+        "opciones": [
+          "la vida útil media de las instalaciones técnicas según tablas de amortización",
+          "un plazo fijo de diez años, igual que el aplicable a los intangibles de vida útil no estimable",
+          "siempre la vida económica total del inmueble arrendado, con independencia del contrato",
+          "la duración del contrato de arrendamiento, incluido el plazo de renovación si es evidente que se producirá"
+        ],
+        "correcta": 3,
+        "explicacion": "Al revés, no se amortiza según la vida económica del inmueble completo ni según tablas de instalaciones técnicas → se amortiza en el plazo del contrato de arrendamiento, incluyendo la renovación si es evidente que se producirá y la vida económica de la inversión lo permite.",
+        "id": "cont-3-q36"
+      },
+      {
+        "enunciado": "El Inmovilizado Intangible, además de la NRyV 6º (criterios particulares), se regula con carácter general en...",
+        "opciones": [
+          "la NRyV 15º",
+          "la NRyV 2º",
+          "la NRyV 5º",
+          "la NRyV 19º"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, la NRyV 2º regula el inmovilizado material, no el intangible → los criterios generales del intangible están en la NRyV 5º, y los particulares en la NRyV 6º, completados por Resoluciones del ICAC de 2013.",
+        "id": "cont-3-q37"
+      },
+      {
+        "enunciado": "El Inmovilizado Intangible se define como activos...",
+        "opciones": [
+          "financieros, representativos de deuda o capital de terceros",
+          "corrientes, integrados en el ciclo normal de explotación",
+          "no monetarios, sin apariencia física, susceptibles de valoración económica",
+          "monetarios, con apariencia física, destinados a la venta a corto plazo"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa con activos financieros o corrientes, que son categorías distintas → el intangible son activos no monetarios y sin apariencia física, aunque susceptibles de valoración económica (fondo de comercio, propiedad intelectual, etc.).",
+        "id": "cont-3-q38"
+      },
+      {
+        "enunciado": "¿Qué cuenta recoge los Anticipos para inmovilizaciones intangibles?",
+        "opciones": [
+          "209",
+          "207",
+          "219",
+          "229"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no confundir con cuentas del inmovilizado material (219) o inversiones inmobiliarias (229) → los anticipos para intangibles se recogen en la cuenta 209, última del subgrupo 20.",
+        "id": "cont-3-q39"
+      },
+      {
+        "enunciado": "¿Qué cuenta del subgrupo 20 recoge el Fondo de comercio?",
+        "opciones": [
+          "204",
+          "200",
+          "202",
+          "206"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con la 200 (Investigación) y la 202 (Concesiones administrativas) → el Fondo de comercio corresponde específicamente a la cuenta 204, que no figura en el PGC-PYMES salvo excepción.",
+        "id": "cont-3-q40"
+      },
+      {
+        "enunciado": "Para que un activo intangible se reconozca como tal, además de cumplir la definición de activo, debe satisfacer el criterio de identificabilidad, consistente en que sea separable o...",
+        "opciones": [
+          "que la empresa tenga intención de venderlo en el corto plazo",
+          "que surja de derechos legales o contractuales, con independencia de que sea transferible o separable",
+          "que haya sido generado internamente mediante publicidad y promoción de la marca",
+          "que su coste de adquisición supere un umbral mínimo fijado expresamente por el PGC"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés, la generación interna por publicidad no basta para el reconocimiento → el criterio alternativo de identificabilidad es que el activo surja de derechos legales o contractuales, aunque no sea transferible ni separable.",
+        "id": "cont-3-q41"
+      },
+      {
+        "enunciado": "Según la NRyV 5º, nunca se reconocen como inmovilizado intangible...",
+        "opciones": [
+          "los gastos de primer establecimiento ni las marcas generadas internamente",
+          "las concesiones administrativas otorgadas por el Estado",
+          "los gastos de desarrollo que cumplan las condiciones de activación",
+          "las aplicaciones informáticas cuya utilización se prevea durante varios ejercicios"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el desarrollo que cumple condiciones sí se activa, igual que las concesiones o las aplicaciones informáticas duraderas → lo que la norma excluye expresamente son los gastos de primer establecimiento y las marcas u otras partidas similares generadas internamente.",
+        "id": "cont-3-q42"
+      },
+      {
+        "enunciado": "En la valoración inicial del inmovilizado intangible, se aplican los criterios del inmovilizado material salvo lo dispuesto en las normas particulares del intangible y lo previsto para...",
+        "opciones": [
+          "el utillaje, en la NRyV 3º de normas particulares del material",
+          "las inversiones inmobiliarias, en la NRyV 4º",
+          "el fondo de comercio, en la NRyV 19º de combinaciones de negocios",
+          "los activos financieros disponibles para la venta"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa, el utillaje e inversiones inmobiliarias no son la excepción referida aquí → la excepción específica de valoración inicial es la del fondo de comercio, regulada en la NRyV 19º de combinaciones de negocios.",
+        "id": "cont-3-q43"
+      },
+      {
+        "enunciado": "El valor residual de un activo intangible se presume, con carácter general...",
+        "opciones": [
+          "igual al cien por cien del valor inicial de adquisición, salvo prueba en contrario",
+          "nulo, salvo compromiso de compra de un tercero o existencia de un mercado activo que subsista al final de la vida útil",
+          "siempre superior al diez por ciento del coste de adquisición original del activo",
+          "equivalente al valor residual medio del inmovilizado material de la empresa"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés de lo que ocurre con el inmovilizado material, donde el valor residual puede estimarse con más facilidad → en el intangible se presume nulo, salvo compromiso de un tercero de comprarlo o existencia de un mercado activo que subsista al final de su vida útil.",
+        "id": "cont-3-q44"
+      },
+      {
+        "enunciado": "Desde el 1 de enero de 2016, los intangibles cuya vida útil no pueda estimarse de manera fiable se amortizan...",
+        "opciones": [
+          "en un plazo de cinco años, igual que los gastos de investigación",
+          "en un plazo de diez años, sin perjuicio de lo previsto en las normas particulares",
+          "en el plazo medio de vida útil del resto del inmovilizado material de la empresa",
+          "de forma indefinida, sin límite temporal alguno, como ocurría antes de 2016"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, la vida útil indefinida sin amortizar es precisamente el régimen anterior a 2016, ya superado → desde 2016 estos intangibles se amortizan en un plazo de diez años, salvo que una norma particular diga otra cosa.",
+        "id": "cont-3-q45"
+      },
+      {
+        "enunciado": "El cambio normativo de 2016 sobre la amortización de los intangibles de vida útil no estimable se aplica...",
+        "opciones": [
+          "solo a los intangibles adquiridos a partir de esa fecha, nunca a los anteriores",
+          "de forma retroactiva en todos los casos, recalculando ejercicios anteriores",
+          "únicamente a las aplicaciones informáticas, dejando fuera a los demás intangibles",
+          "de forma prospectiva, sin amortización retroactiva, salvo para el fondo de comercio"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa, no es retroactivo con carácter general ni se limita a un tipo de intangible concreto → el cambio se aplica de forma prospectiva, salvo la excepción expresamente prevista para el fondo de comercio.",
+        "id": "cont-3-q46"
+      },
+      {
+        "enunciado": "La baja de un inmovilizado intangible por pérdida de valor irreversible no sistemática, o por incumplimiento de las condiciones para su mantenimiento, se registra con cargo a la cuenta...",
+        "opciones": [
+          "671",
+          "774",
+          "670",
+          "791"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, el 671 es la pérdida propia del inmovilizado material y el 791/774 son ingresos → la pérdida procedente del inmovilizado intangible se registra específicamente en la cuenta 670.",
+        "id": "cont-3-q47"
+      },
+      {
+        "enunciado": "Los gastos de investigación se consideran, por prudencia, gastos del ejercicio en que se producen, salvo que se activen cumpliendo, entre otras, la condición de...",
+        "opciones": [
+          "estar específicamente individualizados por proyectos con coste claramente establecido y distribuible en el tiempo",
+          "superar un importe económico mínimo fijado expresamente por el plan contable",
+          "contar con la aprobación expresa y formal de la junta general de socios",
+          "haber generado ya ingresos comerciales efectivos durante el ejercicio"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no se exige que ya generen ingresos ni aprobación societaria específica → las condiciones son que estén individualizados por proyectos con coste distribuible en el tiempo, y que existan motivos fundados de éxito técnico y rentabilidad.",
+        "id": "cont-3-q48"
+      },
+      {
+        "enunciado": "Si se activan los gastos de investigación, se amortizan de forma individualizada por proyecto, dentro de un plazo de...",
+        "opciones": [
+          "veinte años",
+          "diez años",
+          "tres años",
+          "cinco años"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa con el plazo de diez años, que corresponde a los intangibles de vida útil no estimable → los gastos de investigación activados se amortizan dentro de un plazo máximo de cinco años.",
+        "id": "cont-3-q49"
+      },
+      {
+        "enunciado": "En relación con los gastos de investigación, la norma precisa que...",
+        "opciones": [
+          "se activan automáticamente sin necesidad de individualizarlos por proyecto",
+          "nunca se activan desembolsos ya reconocidos como gasto del ejercicio que luego cumplan las condiciones de activación",
+          "los gastos financieros del proyecto se activan siempre, aunque dure más de un año",
+          "siempre pueden activarse retroactivamente en cuanto se cumplan las condiciones, aunque ya fueran gasto"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés, no cabe activación retroactiva de lo ya llevado a gasto, ni se activan los gastos financieros del proyecto → una vez contabilizado como gasto, un desembolso de investigación no se reactiva aunque después se cumplan las condiciones.",
+        "id": "cont-3-q50"
+      },
+      {
+        "enunciado": "Los gastos de desarrollo se activan desde que se cumplen todas las condiciones exigidas, entre ellas...",
+        "opciones": [
+          "tener financiación razonablemente asegurada y recursos técnicos adecuados para completar el proyecto",
+          "haber superado ya el periodo de pruebas de producción comercial",
+          "contar con un informe pericial independiente sobre su valor razonable",
+          "haber transcurrido al menos un ejercicio completo desde el inicio del proyecto"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se exige informe pericial ni un plazo mínimo de un ejercicio → entre las condiciones de activación del desarrollo están la financiación razonablemente asegurada y los recursos técnicos adecuados, junto con la intención de usarlo o venderlo.",
+        "id": "cont-3-q51"
+      },
+      {
+        "enunciado": "La vida útil de los gastos de desarrollo activados se presume, salvo prueba en contrario, no superior a...",
+        "opciones": [
+          "tres años, desde la obtención de la patente",
+          "diez años, desde la fecha de inicio del proyecto",
+          "veinte años, desde la puesta en condiciones de funcionamiento",
+          "cinco años, desde la fecha de terminación del proyecto"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa con el plazo de diez años de los intangibles de vida útil no estimable → para el desarrollo se presume una vida útil no superior a cinco años, contada desde la terminación del proyecto, salvo que en memoria se justifique un plazo mayor.",
+        "id": "cont-3-q52"
+      },
+      {
+        "enunciado": "A diferencia de los gastos de investigación, los gastos de desarrollo...",
+        "opciones": [
+          "se amortizan siempre en un plazo fijo de diez años sin excepción",
+          "nunca pueden traspasarse a otra cuenta de inmovilizado intangible",
+          "sí pueden formar parte del coste de la Propiedad Industrial cuando se obtenga la patente o derecho similar",
+          "no pueden activarse bajo ninguna circunstancia, siempre son gasto del ejercicio"
+        ],
+        "correcta": 2,
+        "explicacion": "Al revés, el desarrollo sí admite activación y traspaso bajo condiciones → cuando se obtiene la patente, el valor contable de los gastos de desarrollo, incrementado por los costes de registro, se traspasa al coste de la Propiedad Industrial.",
+        "id": "cont-3-q53"
+      },
+      {
+        "enunciado": "Cuando existen dudas sobre si los desembolsos de un proyecto interno corresponden a la fase de investigación o a la de desarrollo, la norma establece que se tratarán...",
+        "opciones": [
+          "como si hubiesen sido soportados solo en fase de desarrollo",
+          "como gastos financieros capitalizables en el subgrupo 66",
+          "repartidos a partes iguales entre investigación y desarrollo",
+          "como si hubiesen sido soportados solo en fase de investigación"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, no se reparten a partes iguales ni se tratan como desarrollo por defecto → ante la duda, los desembolsos se consideran soportados únicamente en fase de investigación, criterio más prudente.",
+        "id": "cont-3-q54"
+      },
+      {
+        "enunciado": "Las concesiones administrativas (cuenta 202) pueden clasificarse en dos tipos, según sean...",
+        "opciones": [
+          "de dominio público marítimo, o de dominio público terrestre",
+          "concedidas a perpetuidad, o concedidas por plazo determinado renovable",
+          "nacionales, o concedidas por organismos internacionales",
+          "concedidas directamente por el Estado, o traspasadas a título oneroso por un tercero"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa con clasificaciones por tipo de dominio o ámbito territorial, que no son las que recoge la norma → la distinción relevante es entre las concedidas directamente por el Estado y las traspasadas a título oneroso por un tercero.",
+        "id": "cont-3-q55"
+      },
+      {
+        "enunciado": "La cuenta 203, Propiedad Industrial, se valora por los costes incurridos para la obtención de la propiedad o el derecho de uso, e incluye entre otros conceptos...",
+        "opciones": [
+          "las patentes de invención y los certificados de protección de modelos de utilidad",
+          "los derechos de traspaso de locales de negocio arrendados",
+          "los anticipos entregados a proveedores de intangibles",
+          "el fondo de comercio generado en una combinación de negocios"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, los traspasos, el fondo de comercio y los anticipos tienen cuenta propia distinta (205, 204 y 209) → la Propiedad Industrial incluye patentes de invención, modelos de utilidad, diseño industrial y patentes de introducción.",
+        "id": "cont-3-q56"
+      },
+      {
+        "enunciado": "El Fondo de comercio surge cuando, en una combinación de negocios, el coste pagado...",
+        "opciones": [
+          "coincide exactamente con el valor contable de los activos netos adquiridos",
+          "supera al valor de los activos identificables adquiridos menos los pasivos asumidos",
+          "se fija únicamente por el valor nominal de las acciones entregadas en la operación",
+          "es inferior al valor de los activos identificables adquiridos menos los pasivos asumidos"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés, cuando el coste pagado es inferior surge una diferencia negativa (ingreso en la 774), no fondo de comercio → el fondo de comercio aparece precisamente cuando lo pagado excede el valor de los activos identificables menos los pasivos asumidos.",
+        "id": "cont-3-q57"
+      },
+      {
+        "enunciado": "Los derechos de traspaso (cuenta 205) se definen, a efectos contables, como la cesión de un local de negocio por el arrendatario a un tercero mediante contraprestación, de forma que el tercero...",
+        "opciones": [
+          "queda subrogado en los derechos y obligaciones del contrato de arrendamiento primitivo",
+          "adquiere la propiedad plena del inmueble sin necesidad de contrato de arrendamiento",
+          "queda liberado de cualquier obligación derivada del contrato original",
+          "se convierte automáticamente en el nuevo propietario registral del local"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no implica adquirir la propiedad del inmueble ni liberarse de obligaciones → el tercero queda subrogado, es decir, asume los derechos y obligaciones del contrato de arrendamiento original, aunque jurídicamente esta figura haya desaparecido.",
+        "id": "cont-3-q58"
+      },
+      {
+        "enunciado": "Los gastos de desarrollo de una página web se contabilizan en la cuenta 206, Aplicaciones informáticas, cuando...",
+        "opciones": [
+          "se trate de una página meramente promocional de uso puntual en un solo ejercicio",
+          "su utilización está prevista durante varios ejercicios",
+          "el coste de desarrollo sea inferior al de una aplicación informática estándar",
+          "la página se destine exclusivamente a fines publicitarios internos"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés, cuando el uso es puntual de un solo ejercicio se lleva a gasto (623, 620, 629), no a la 206 → solo se activa en Aplicaciones informáticas cuando se prevé su utilización durante varios ejercicios.",
+        "id": "cont-3-q59"
+      },
+      {
+        "enunciado": "La Resolución del ICAC de 28/05/2013 reconoce, entre otros, como inmovilizados intangibles «otros»...",
+        "opciones": [
+          "las listas de clientes elaboradas internamente por el departamento comercial",
+          "las marcas generadas internamente mediante campañas de publicidad",
+          "los derechos de adquisición de jugadores y los derechos de participación en competiciones deportivas",
+          "los gastos de primer establecimiento de una nueva línea de actividad"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, los gastos de primer establecimiento, las marcas y las listas de clientes generadas internamente están expresamente excluidos del reconocimiento como intangible → la Resolución de 2013 sí reconoce, en cambio, derechos de adquisición de jugadores y de participación en competiciones deportivas, entre otros.",
+        "id": "cont-3-q60"
+      }
+    ]
+  },
+  {
+    "id": "cont-13",
+    "bloque": "Bloque III. Contabilidad",
+    "titulo": "Tema 13. Cuentas anuales I. Requisitos y elementos.",
+    "preguntas": [
+      {
+        "enunciado": "¿Qué documentos integran las cuentas anuales según el texto?",
+        "opciones": [
+          "El balance, la cuenta de pérdidas y ganancias, el estado de cambios en el patrimonio neto, el estado de flujos de efectivo y la memoria",
+          "El balance, la cuenta de pérdidas y ganancias, el informe de gestión, el estado de flujos de efectivo y la memoria",
+          "El balance, la cuenta de pérdidas y ganancias, el estado de cambios en el patrimonio neto y la memoria, sin el estado de flujos de efectivo",
+          "El balance, la cuenta de pérdidas y ganancias, el estado de cambios en el patrimonio neto, el estado de flujos de efectivo y el informe de auditoría"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el informe de gestión y el informe de auditoría no son cuentas anuales → las cuentas anuales comprenden balance, PyG, ECPN, EFE y memoria, formando una unidad.",
+        "id": "cont-13-q1"
+      },
+      {
+        "enunciado": "Cuando una empresa puede formular el balance y la memoria en modelo abreviado, ¿qué documentos deja de ser obligatorio presentar?",
+        "opciones": [
+          "El estado de cambios en el patrimonio neto (ECPN) y el estado de flujos de efectivo (EFE)",
+          "La cuenta de pérdidas y ganancias y el estado de flujos de efectivo (EFE)",
+          "El estado de cambios en el patrimonio neto (ECPN) y el informe de gestión",
+          "El balance y la memoria, que pasan a integrarse en la cuenta de pérdidas y ganancias"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no desaparecen la cuenta de PyG ni el balance → cuando cabe el modelo abreviado de balance y memoria, el ECPN y el EFE dejan de ser obligatorios.",
+        "id": "cont-13-q2"
+      },
+      {
+        "enunciado": "¿Qué papel desempeña el conjunto de documentos que integran las cuentas anuales?",
+        "opciones": [
+          "Forman una unidad, por lo que deben analizarse e interpretarse conjuntamente, siendo base para otros estados complementarios",
+          "Son documentos independientes entre sí, que se analizan e interpretan por separado, sin relación entre ellos",
+          "Forman una unidad únicamente a efectos de depósito en el Registro Mercantil, no a efectos de análisis",
+          "Constituyen una unidad solo cuando la empresa presenta modelo normal, no en el modelo abreviado"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: no se interpretan por separado → el texto dice expresamente que forman una unidad y así deben analizarse e interpretarse.",
+        "id": "cont-13-q3"
+      },
+      {
+        "enunciado": "¿Cuál es el objetivo fundamental de las cuentas anuales según el texto?",
+        "opciones": [
+          "Reflejar una imagen fiel del patrimonio, la situación financiera y los resultados de la empresa",
+          "Reflejar la imagen fiel del patrimonio y la situación financiera, sin incluir los resultados del ejercicio",
+          "Garantizar el cumplimiento de las obligaciones fiscales y tributarias de la empresa",
+          "Facilitar exclusivamente la labor de auditoría externa de las cuentas de la empresa"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el objetivo no se limita al patrimonio y la situación financiera → también incluye los resultados; es la imagen fiel de las tres dimensiones.",
+        "id": "cont-13-q4"
+      },
+      {
+        "enunciado": "¿Cuáles son los cinco requisitos que debe cumplir la información de las cuentas anuales?",
+        "opciones": [
+          "Relevante, fiable, íntegra, comparable y clara",
+          "Relevante, fiable, íntegra, comparable y oportuna",
+          "Relevante, verificable, íntegra, comparable y clara",
+          "Relevante, fiable, completa, consistente y clara"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con sinónimos parecidos (oportuna, verificable, completa, consistente) → los cinco requisitos literales son relevante, fiable, íntegra, comparable y clara.",
+        "id": "cont-13-q5"
+      },
+      {
+        "enunciado": "¿Qué significa que la información de las cuentas anuales sea «fiable»?",
+        "opciones": [
+          "Que esté libre de errores materiales y sea neutral",
+          "Que esté libre de errores materiales y sea comparable con ejercicios anteriores",
+          "Que sea útil para la toma de decisiones económicas de los usuarios",
+          "Que derive de la integridad y no omita información relevante"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, eso describe otros requisitos (relevante, comparable, íntegra) → fiable significa libre de errores materiales y neutral.",
+        "id": "cont-13-q6"
+      },
+      {
+        "enunciado": "El requisito de que la información sea «íntegra», ¿de qué otro requisito deriva y qué implica?",
+        "opciones": [
+          "Deriva de la fiabilidad y supone no omitir información relevante",
+          "Deriva de la relevancia y supone no omitir información relevante",
+          "Deriva de la comparabilidad y supone no omitir información relevante",
+          "Deriva de la fiabilidad y supone facilitar un análisis razonable para la toma de decisiones"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no deriva de la relevancia ni de la comparabilidad → el texto dice que la integridad deriva de la fiabilidad y supone no omitir información relevante.",
+        "id": "cont-13-q7"
+      },
+      {
+        "enunciado": "¿Cómo define el texto los activos?",
+        "opciones": [
+          "Bienes, derechos y otros recursos controlados económicamente por la empresa, resultantes de sucesos pasados, de los que se espera obtener beneficios o rendimientos económicos futuros",
+          "Obligaciones actuales surgidas de sucesos pasados, para cuya extinción la empresa espera desprenderse de recursos que puedan producir beneficios futuros",
+          "Bienes, derechos y otros recursos controlados económicamente por la empresa, resultantes de sucesos futuros, de los que se espera obtener beneficios pasados",
+          "La parte residual de los activos de la empresa una vez deducidos todos los pasivos existentes, incluyendo aportaciones de socios"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, esa es la definición de pasivo o de patrimonio neto → el activo son bienes, derechos y recursos controlados, resultantes de sucesos pasados, con beneficios futuros esperados.",
+        "id": "cont-13-q8"
+      },
+      {
+        "enunciado": "¿Cómo define el texto los pasivos?",
+        "opciones": [
+          "Obligaciones actuales surgidas de sucesos pasados, para cuya extinción la empresa espera desprenderse de recursos que puedan producir beneficios o rendimientos futuros, incluyendo las provisiones",
+          "Obligaciones actuales surgidas de sucesos futuros, para cuya extinción la empresa espera desprenderse de recursos que puedan producir beneficios pasados, excluyendo las provisiones",
+          "Bienes, derechos y otros recursos controlados económicamente por la empresa, resultantes de sucesos pasados, que generan beneficios futuros",
+          "Aportaciones de socios o propietarios que no tengan la consideración de pasivos, más los resultados acumulados u otras variaciones del patrimonio"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no excluyen las provisiones → el pasivo son obligaciones actuales por sucesos pasados que exigirán desprenderse de recursos, e incluye expresamente las provisiones.",
+        "id": "cont-13-q9"
+      },
+      {
+        "enunciado": "¿Qué es el patrimonio neto según el texto?",
+        "opciones": [
+          "La parte residual de los activos una vez deducidos todos los pasivos; incluye aportaciones de socios que no sean pasivos y resultados acumulados u otras variaciones",
+          "La parte residual de los pasivos una vez deducidos todos los activos existentes en la empresa al cierre",
+          "El conjunto de obligaciones actuales surgidas de sucesos pasados que la empresa debe liquidar en el futuro",
+          "Exclusivamente las aportaciones realizadas por los socios o propietarios de la empresa, sin otras partidas"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es solo las aportaciones de socios → el patrimonio neto es la parte residual de los activos tras deducir los pasivos, incluyendo también resultados acumulados.",
+        "id": "cont-13-q10"
+      },
+      {
+        "enunciado": "¿Dónde se registran, con carácter general, los ingresos y gastos del ejercicio?",
+        "opciones": [
+          "En la cuenta de pérdidas y ganancias, excepto cuando proceda su imputación directa al patrimonio neto, en cuyo caso se presentan en el ECPN",
+          "En el balance, excepto cuando proceda su imputación directa a resultados, en cuyo caso se presentan en la memoria",
+          "Siempre en la cuenta de pérdidas y ganancias, sin excepción alguna, independientemente de su naturaleza",
+          "En el estado de flujos de efectivo, excepto cuando proceda su imputación directa al patrimonio neto"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, sí existe una excepción → la regla general es la cuenta de PyG, salvo la imputación directa al patrimonio neto, que se presenta en el ECPN.",
+        "id": "cont-13-q11"
+      },
+      {
+        "enunciado": "¿Cómo define el texto los ingresos?",
+        "opciones": [
+          "Incrementos en el patrimonio neto durante el ejercicio, por entradas o aumentos en el valor de activos o disminución de pasivos, siempre que no tengan origen en aportaciones de socios",
+          "Decrementos en el patrimonio neto durante el ejercicio, por salidas o disminuciones en el valor de activos o aumento de pasivos",
+          "Incrementos en el patrimonio neto durante el ejercicio, siempre que tengan origen en aportaciones de socios o propietarios",
+          "Incrementos en el activo durante el ejercicio, por entradas de efectivo procedentes de la actividad de explotación"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, las aportaciones de socios quedan excluidas, no incluidas → los ingresos son incrementos de patrimonio neto que no procedan de aportaciones de socios.",
+        "id": "cont-13-q12"
+      },
+      {
+        "enunciado": "¿Cómo define el texto los gastos?",
+        "opciones": [
+          "Decrementos en el patrimonio neto durante el ejercicio, por salidas o disminuciones en el valor de activos o aumento de pasivos, siempre que no tengan origen en distribuciones a socios",
+          "Incrementos en el patrimonio neto durante el ejercicio, por entradas o aumentos en el valor de activos o disminución de pasivos",
+          "Decrementos en el patrimonio neto durante el ejercicio, siempre que tengan origen en distribuciones a socios o propietarios",
+          "Decrementos en el pasivo durante el ejercicio, por disminuciones en las obligaciones asumidas frente a terceros"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, las distribuciones a socios quedan excluidas, no incluidas → los gastos son decrementos de patrimonio neto que no procedan de distribuciones a socios.",
+        "id": "cont-13-q13"
+      },
+      {
+        "enunciado": "¿Qué sección del Código de Comercio regula las cuentas anuales?",
+        "opciones": [
+          "La sección 2ª «De las cuentas anuales» (art. 34 a 41) del Título III del Libro Primero",
+          "La sección 3ª «Presentación de las cuentas de los grupos de sociedades» (art. 42 a 49) del Título III del Libro Primero",
+          "La sección 1ª «De los empresarios y de la contabilidad» (art. 25 a 33) del Título III del Libro Primero",
+          "La sección 2ª «De las cuentas anuales» (art. 42 a 49) del Título III del Libro Primero"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa de artículos, los art. 42 a 49 corresponden a la sección 3ª → la sección 2ª «De las cuentas anuales» comprende los art. 34 a 41.",
+        "id": "cont-13-q14"
+      },
+      {
+        "enunciado": "¿Qué regula la sección 3ª del Título III del Libro Primero del Código de Comercio?",
+        "opciones": [
+          "La presentación de las cuentas de los grupos de sociedades (art. 42 a 49)",
+          "Las cuentas anuales de los empresarios individuales (art. 34 a 41)",
+          "La formulación y contenido de las cuentas anuales según la LSC (art. 253 a 284)",
+          "Las normas de elaboración de las cuentas anuales (art. 34 a 41)"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, eso es la sección 2ª o la LSC → la sección 3ª del Código de Comercio regula la presentación de las cuentas de los grupos de sociedades.",
+        "id": "cont-13-q15"
+      },
+      {
+        "enunciado": "¿Qué Título de la Ley de Sociedades de Capital (RDLeg 1/2010) se dedica a las cuentas anuales?",
+        "opciones": [
+          "El Título VII (art. 253 a 284)",
+          "El Título III (art. 34 a 41)",
+          "El Título VII (art. 42 a 49)",
+          "El Título V (art. 253 a 284)"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa de numeración, ni el Título ni los artículos coinciden en las demás opciones → la LSC dedica el Título VII, art. 253 a 284, a las cuentas anuales.",
+        "id": "cont-13-q16"
+      },
+      {
+        "enunciado": "¿Qué aspectos regula el Título VII de la LSC en materia de cuentas anuales?",
+        "opciones": [
+          "Formulación y contenido, informe de gestión, auditoría o verificación, aprobación, depósito y publicidad",
+          "Exclusivamente la formulación y el contenido de las cuentas anuales, sin referencia a su depósito",
+          "Únicamente la auditoría y verificación de las cuentas anuales de la sociedad",
+          "La estructura de los modelos normales y abreviados de las cuentas anuales"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se limita a un solo aspecto → el Título VII abarca formulación, contenido, informe de gestión, auditoría, aprobación, depósito y publicidad.",
+        "id": "cont-13-q17"
+      },
+      {
+        "enunciado": "¿En cuántas secciones se divide la Parte 3ª del PGC dedicada a las cuentas anuales?",
+        "opciones": [
+          "Tres secciones: normas de elaboración, modelos normales y modelos abreviados",
+          "Dos secciones: normas de elaboración y modelos de cuentas anuales",
+          "Cuatro secciones: normas de elaboración, modelos normales, modelos abreviados y modelos de PYMES",
+          "Tres secciones: normas de elaboración, modelos normales y modelos sectoriales"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, esas tres o dos secciones no coinciden con el PGC general → el PGC (no el de PYMES) divide su Parte 3ª en tres secciones: elaboración, modelos normales y modelos abreviados.",
+        "id": "cont-13-q18"
+      },
+      {
+        "enunciado": "¿Qué asume y desarrolla el PGC respecto del Código de Comercio y la LSC?",
+        "opciones": [
+          "Asume íntegramente sus disposiciones, desarrolla la estructura mediante modelos normalizados obligatorios y precisa los principios contables y normas de registro y valoración",
+          "Sustituye íntegramente sus disposiciones, estableciendo modelos normalizados de carácter voluntario para las empresas",
+          "Asume parcialmente sus disposiciones, sin desarrollar modelos normalizados de carácter obligatorio para las empresas",
+          "Asume íntegramente sus disposiciones, pero remite la estructura de los modelos a cada sector económico concreto"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no los sustituye ni los asume solo parcialmente → el PGC asume íntegramente el CCom y la LSC, y añade modelos obligatorios y normas de valoración.",
+        "id": "cont-13-q19"
+      },
+      {
+        "enunciado": "¿En cuántas secciones se divide la Parte 3ª del PGC de PYMES?",
+        "opciones": [
+          "Dos secciones: normas de elaboración y modelos de cuentas anuales de PYMES",
+          "Tres secciones: normas de elaboración, modelos normales y modelos abreviados",
+          "Una sola sección que agrupa normas de elaboración y modelos de cuentas anuales",
+          "Dos secciones: modelos normales de cuentas anuales y modelos abreviados de cuentas anuales"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, las tres secciones son del PGC general, no del de PYMES → el PGC de PYMES solo tiene dos secciones: normas de elaboración y modelos de cuentas anuales de PYMES.",
+        "id": "cont-13-q20"
+      },
+      {
+        "enunciado": "¿Dónde se encuentran las Normas para la Formulación de las Cuentas Anuales Consolidadas (NOFCAC)?",
+        "opciones": [
+          "En el RD 1159/2010",
+          "En el RDLeg 1/2010",
+          "En el PGC, Parte 3ª, sección III",
+          "En el Código de Comercio, Título III del Libro Primero"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con otras normas citadas en el tema → las NOFCAC están reguladas específicamente en el RD 1159/2010, distinto de la LSC o el PGC.",
+        "id": "cont-13-q21"
+      },
+      {
+        "enunciado": "¿Qué tipo de empresas se rigen por normas sectoriales con modelos de obligatoria aplicación, según el texto?",
+        "opciones": [
+          "Empresas financieras: entidades de crédito, aseguradoras y empresas de los mercados de valores",
+          "Exclusivamente empresas inmobiliarias, constructoras y concesionarias de infraestructuras",
+          "Exclusivamente las sociedades cotizadas en mercados secundarios oficiales de valores",
+          "Empresas públicas sometidas a control parlamentario y fiscalización del Tribunal de Cuentas"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, las inmobiliarias y constructoras son adaptaciones del PGC para sectores no financieros → las normas sectoriales con modelos obligatorios son propias de entidades de crédito, aseguradoras y empresas de mercados de valores.",
+        "id": "cont-13-q22"
+      },
+      {
+        "enunciado": "¿Con qué periodicidad se elaboran las cuentas anuales, salvo excepciones?",
+        "opciones": [
+          "Con periodicidad de doce meses, salvo constitución, modificación de la fecha de cierre o disolución",
+          "Con periodicidad de seis meses, salvo constitución, modificación de la fecha de cierre o disolución",
+          "Con periodicidad de doce meses, sin excepción alguna prevista en la normativa aplicable",
+          "Con periodicidad de dieciocho meses, salvo constitución o disolución de la sociedad"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa de plazos → la periodicidad general es de doce meses, con las excepciones de constitución, cambio de fecha de cierre o disolución.",
+        "id": "cont-13-q23"
+      },
+      {
+        "enunciado": "¿En qué plazo máximo deben formularse las cuentas anuales desde el cierre del ejercicio?",
+        "opciones": [
+          "En el plazo máximo de tres meses",
+          "En el plazo máximo de un mes",
+          "En el plazo máximo de seis meses",
+          "En el plazo máximo de cuatro meses"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no confundir con el plazo de aprobación o depósito posterior → la formulación debe hacerse en el plazo máximo de tres meses desde el cierre del ejercicio.",
+        "id": "cont-13-q24"
+      },
+      {
+        "enunciado": "¿Quiénes deben formular las cuentas anuales y son responsables de su veracidad?",
+        "opciones": [
+          "El empresario o los administradores",
+          "Exclusivamente los auditores externos de la sociedad",
+          "Exclusivamente la junta general de socios o accionistas",
+          "El empresario o los administradores, junto con el registrador mercantil"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, los auditores no formulan las cuentas, las verifican → la formulación y la responsabilidad de su veracidad corresponden al empresario o a los administradores.",
+        "id": "cont-13-q25"
+      },
+      {
+        "enunciado": "Si en las cuentas anuales falta alguna firma, ¿qué debe hacerse según las normas de elaboración?",
+        "opciones": [
+          "Indicar la causa de la falta de esa firma",
+          "Formular de nuevo las cuentas anuales hasta reunir todas las firmas completas",
+          "Dejar constancia de la falta de firma sin necesidad de indicar la causa",
+          "Depositar las cuentas anuales sin firma en el Registro Mercantil, sin más trámite"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no basta con dejar constancia sin más → el texto exige expresamente que se indique la causa de la firma que falte.",
+        "id": "cont-13-q26"
+      },
+      {
+        "enunciado": "¿En qué unidad monetaria se expresan las cuentas anuales, con carácter general?",
+        "opciones": [
+          "En euros, salvo que se indique en miles o millones de euros cuando la magnitud lo aconseje",
+          "En euros, sin posibilidad alguna de expresarlas en miles o millones de euros",
+          "En miles de euros, salvo que se indique en euros cuando la magnitud lo aconseje",
+          "En la moneda funcional de la empresa, que puede no coincidir con el euro"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, no se invierte la regla general → la unidad general es el euro, admitiéndose miles o millones de euros cuando la magnitud lo aconseje.",
+        "id": "cont-13-q27"
+      },
+      {
+        "enunciado": "Según las normas comunes a todos los estados, ¿qué información debe figurar en cada partida?",
+        "opciones": [
+          "Las cifras del ejercicio que se cierra y las del ejercicio inmediatamente anterior",
+          "Únicamente las cifras del ejercicio que se cierra, sin referencia a ejercicios anteriores",
+          "Las cifras del ejercicio que se cierra y las de los dos ejercicios inmediatamente anteriores",
+          "Las cifras del ejercicio que se cierra y las previstas para el ejercicio siguiente"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, solo se exige un ejercicio de comparación, no dos ni previsiones futuras → cada partida debe mostrar las cifras del ejercicio que se cierra y las del inmediatamente anterior.",
+        "id": "cont-13-q28"
+      },
+      {
+        "enunciado": "Según las normas comunes a todos los estados, ¿puede modificarse la estructura de un ejercicio a otro?",
+        "opciones": [
+          "No, salvo casos excepcionales que se indicarán en la memoria",
+          "Sí, libremente, siempre que se mantenga la comparabilidad de la información",
+          "No, en ningún caso, ni siquiera en supuestos excepcionales",
+          "Sí, siempre que lo apruebe previamente la junta general de socios o accionistas"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no es libre ni absolutamente rígida → la estructura no puede modificarse de un ejercicio a otro salvo casos excepcionales, que se indicarán en la memoria.",
+        "id": "cont-13-q29"
+      },
+      {
+        "enunciado": "Según las normas comunes a todos los estados, ¿cómo deben presentarse los créditos y deudas con empresas del grupo y asociadas?",
+        "opciones": [
+          "En las partidas correspondientes, separados de los que no correspondan a empresas del grupo o asociadas",
+          "Integrados sin distinción con los créditos y deudas del resto de terceros ajenos",
+          "Exclusivamente en la memoria, sin reflejo alguno en las partidas del balance",
+          "En las partidas correspondientes, separados de las deudas con terceros, pero no de las asociadas"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, sí deben separarse también de las asociadas, no solo de terceros → deben figurar en sus partidas, separados de los que no correspondan a grupo o asociadas.",
+        "id": "cont-13-q30"
+      },
+      {
+        "enunciado": "¿Qué es el balance según el texto?",
+        "opciones": [
+          "Estado contable que proporciona información sobre la situación económica y financiera de la empresa en un momento determinado, síntesis de las cuentas patrimoniales al cierre del ejercicio",
+          "Estado contable que recoge el resultado del ejercicio, formado por los gastos e ingresos del mismo clasificados por naturaleza",
+          "Estado contable que informa de los cobros y pagos de la empresa durante el ejercicio, clasificados por actividades",
+          "Estado contable que recoge las variaciones del patrimonio neto no incluidas en la cuenta de pérdidas y ganancias del ejercicio"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, esas son definiciones de la PyG o del EFE/ECPN → el balance es el estado contable que informa de la situación económica y financiera en un momento determinado.",
+        "id": "cont-13-q31"
+      },
+      {
+        "enunciado": "¿De qué informa la situación financiera reflejada en el balance?",
+        "opciones": [
+          "Del origen de los fondos, patrimonio neto y fondos ajenos, en la columna de patrimonio neto y pasivo",
+          "De los bienes y derechos de la empresa, localizados en la columna del activo",
+          "Del resultado del ejercicio, obtenido por diferencia entre ingresos y gastos",
+          "De los flujos de efectivo generados por las actividades de explotación, inversión y financiación"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, los bienes y derechos son la situación económica (activo) → la situación financiera es el origen de los fondos, en patrimonio neto y pasivo.",
+        "id": "cont-13-q32"
+      },
+      {
+        "enunciado": "En el modelo de balance en forma de lista del PGC, ¿en qué orden se presentan las masas patrimoniales?",
+        "opciones": [
+          "Primero el activo, luego el patrimonio neto, finalmente el pasivo",
+          "Primero el pasivo, luego el patrimonio neto, finalmente el activo",
+          "Primero el activo, luego el pasivo, finalmente el patrimonio neto",
+          "Primero el patrimonio neto, luego el activo, finalmente el pasivo"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el pasivo no va antes del patrimonio neto → el orden del modelo de lista es activo, patrimonio neto y, finalmente, pasivo.",
+        "id": "cont-13-q33"
+      },
+      {
+        "enunciado": "¿Qué tres masas patrimoniales comprende el balance, con la debida separación?",
+        "opciones": [
+          "El activo, el pasivo y el patrimonio neto",
+          "El activo corriente, el activo no corriente y el patrimonio neto",
+          "El activo, el pasivo y el resultado del ejercicio",
+          "El activo, el patrimonio neto y el estado de flujos de efectivo"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, el resultado del ejercicio y el EFE no son masas del balance como tales → el balance comprende activo, pasivo y patrimonio neto.",
+        "id": "cont-13-q34"
+      },
+      {
+        "enunciado": "¿Qué activos vinculados al ciclo normal de explotación se incluyen en el activo corriente?",
+        "opciones": [
+          "Los que se espera vender, consumir o realizar en el transcurso de dicho ciclo, que con carácter general no puede exceder del año",
+          "Los que se espera vender, consumir o realizar en un plazo superior a dos años desde el cierre del ejercicio",
+          "Los que se espera vender, consumir o realizar en el transcurso del ciclo normal, que no puede exceder de seis meses",
+          "Únicamente el efectivo y otros activos líquidos equivalentes de uso restringido"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el ciclo normal de explotación no se limita a seis meses ni a más de dos años → con carácter general, dicho ciclo no puede exceder del año.",
+        "id": "cont-13-q35"
+      },
+      {
+        "enunciado": "¿Qué ocurre con los activos financieros no corrientes cuyo vencimiento se espera en el plazo máximo de un año desde el cierre?",
+        "opciones": [
+          "Se reclasifican en corrientes en la parte que corresponda",
+          "Permanecen clasificados como no corrientes hasta que se produzca su vencimiento efectivo",
+          "Se reclasifican en corrientes solo si la empresa lo decide expresamente en la memoria",
+          "Se eliminan del balance y se incorporan directamente a la cuenta de pérdidas y ganancias"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no siguen como no corrientes ni es una opción voluntaria → se reclasifican en corrientes en la parte que corresponda, de forma obligatoria.",
+        "id": "cont-13-q36"
+      },
+      {
+        "enunciado": "¿Qué obligaciones vinculadas al ciclo normal de explotación incluye el pasivo corriente?",
+        "opciones": [
+          "Las que se esperan liquidar en el transcurso de dicho ciclo normal de explotación",
+          "Únicamente las obligaciones con vencimiento superior al año desde la fecha de cierre",
+          "Las vinculadas al ciclo normal de explotación que se esperan liquidar en un plazo superior a dos años",
+          "Exclusivamente los pasivos financieros mantenidos para negociar con vencimiento superior al año"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, eso describe pasivo no corriente → el pasivo corriente incluye las obligaciones del ciclo normal de explotación que se esperan liquidar en su transcurso.",
+        "id": "cont-13-q37"
+      },
+      {
+        "enunciado": "¿Cuándo se reclasifican en el pasivo corriente las obligaciones con vencimiento máximo de un año?",
+        "opciones": [
+          "Cuando la empresa no tenga derecho incondicional a diferir el pago más allá del año",
+          "Siempre, independientemente de que la empresa tenga o no derecho a diferir el pago",
+          "Únicamente cuando la empresa tenga derecho incondicional a diferir el pago más allá del año",
+          "Solo cuando así se determine expresamente en la memoria de las cuentas anuales"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, si existe ese derecho incondicional no se reclasifican → se reclasifican como corrientes cuando la empresa NO tiene derecho incondicional a diferir el pago.",
+        "id": "cont-13-q38"
+      },
+      {
+        "enunciado": "¿Qué exige el Código de Comercio respecto a la diferenciación dentro del patrimonio neto?",
+        "opciones": [
+          "Diferenciar, como mínimo, los fondos propios de las restantes partidas",
+          "Diferenciar, como mínimo, las subvenciones de los ajustes por cambio de valor",
+          "Diferenciar exclusivamente entre capital social y reservas, sin ninguna otra subdivisión",
+          "Diferenciar, como mínimo, el patrimonio neto del pasivo no corriente"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, la exigencia mínima del CCom se refiere a los fondos propios, no a subvenciones o pasivo no corriente → debe diferenciarse, como mínimo, los fondos propios de las restantes partidas.",
+        "id": "cont-13-q39"
+      },
+      {
+        "enunciado": "¿Cuáles son las subagrupaciones del patrimonio neto comunes a los modelos normal, abreviado y de PYMES?",
+        "opciones": [
+          "Fondos propios, ajustes por cambio de valor, y subvenciones, donaciones y legados recibidos",
+          "Fondos propios, pasivo corriente y pasivo no corriente del balance",
+          "Capital social, reservas y resultados de ejercicios anteriores, exclusivamente",
+          "Fondos propios, ajustes por cambio de valor y resultado del ejercicio"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, el pasivo no forma parte del patrimonio neto → las tres subagrupaciones comunes son fondos propios, ajustes por cambio de valor y subvenciones/donaciones/legados recibidos.",
+        "id": "cont-13-q40"
+      },
+      {
+        "enunciado": "¿Qué es la cuenta de pérdidas y ganancias según el texto?",
+        "opciones": [
+          "Estado contable que recoge el resultado del ejercicio, formado por los gastos e ingresos del mismo (excepto los de imputación directa al patrimonio neto), clasificados según su naturaleza",
+          "Estado contable que proporciona información sobre la situación económica y financiera de la empresa en un momento determinado",
+          "Estado contable que recoge el resultado del ejercicio, formado exclusivamente por ingresos y gastos de imputación directa al patrimonio neto",
+          "Estado contable que informa de los cobros y pagos de la empresa, clasificados en actividades de explotación, inversión y financiación"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, esa descripción corresponde al balance o al EFE → la cuenta de PyG recoge el resultado del ejercicio por sus gastos e ingresos, salvo los de imputación directa al patrimonio neto.",
+        "id": "cont-13-q41"
+      },
+      {
+        "enunciado": "En el modelo normalizado del PGC, ¿cómo se presenta la cuenta de pérdidas y ganancias?",
+        "opciones": [
+          "En forma de lista, con los números de cuenta a la izquierda, la denominación en la columna central y, a la derecha, tres columnas: nota de memoria, saldo del ejercicio y saldo del ejercicio anterior",
+          "En forma de dos columnas enfrentadas, debe y haber, como en un balance de comprobación de sumas y saldos del ejercicio cerrado",
+          "En forma de lista, con los números de cuenta a la derecha y la denominación y los saldos en la columna central del modelo",
+          "En forma de lista, con una única columna de saldos referida exclusivamente al ejercicio que se cierra, sin comparación alguna"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, no es en forma de debe/haber ni con una sola columna de saldos → se presenta en forma de lista, con cuentas a la izquierda y tres columnas de datos a la derecha.",
+        "id": "cont-13-q42"
+      },
+      {
+        "enunciado": "En la cuenta de pérdidas y ganancias, ¿cómo se identifican las partidas principales y su desglose?",
+        "opciones": [
+          "Las partidas principales con números árabes, con desglose en partidas identificadas con letras",
+          "Las partidas principales con letras, con desglose en partidas identificadas con números árabes",
+          "Las partidas principales con números romanos, con desglose en partidas identificadas con números árabes",
+          "Las partidas principales con números árabes, con desglose en partidas también identificadas con números árabes"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no se invierte el criterio ni se repite el mismo tipo de numeración → las partidas principales van con números árabes y su desglose con letras.",
+        "id": "cont-13-q43"
+      },
+      {
+        "enunciado": "¿En qué dos bloques se distingue la columna central de la cuenta de pérdidas y ganancias?",
+        "opciones": [
+          "A) Operaciones continuadas; B) Operaciones interrumpidas",
+          "A) Resultado de explotación; B) Resultado financiero",
+          "A) Operaciones continuadas; B) Operaciones no recurrentes de explotación",
+          "A) Operaciones ordinarias; B) Operaciones extraordinarias"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el resultado de explotación y el financiero son subapartados del bloque A, no los dos bloques → los bloques son A) operaciones continuadas y B) operaciones interrumpidas.",
+        "id": "cont-13-q44"
+      },
+      {
+        "enunciado": "¿Cómo se calcula el A.1 Resultado de explotación en la cuenta de pérdidas y ganancias?",
+        "opciones": [
+          "Por diferencia entre los ingresos de explotación y los gastos de igual naturaleza",
+          "Por diferencia entre los ingresos financieros y los gastos financieros del ejercicio",
+          "Por suma algebraica del resultado de explotación y el resultado financiero del ejercicio",
+          "Por diferencia entre los ingresos de explotación y el gasto por impuesto sobre beneficios"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, eso describe el resultado financiero o el resultado antes de impuestos → el resultado de explotación es la diferencia entre ingresos y gastos de explotación.",
+        "id": "cont-13-q45"
+      },
+      {
+        "enunciado": "¿Cómo se obtiene el A.3 Resultado antes de impuestos en la cuenta de pérdidas y ganancias?",
+        "opciones": [
+          "Por suma algebraica del resultado de explotación (A.1) y el resultado financiero (A.2)",
+          "Por diferencia entre el resultado de explotación y el resultado financiero del ejercicio",
+          "Por suma algebraica del resultado antes de impuestos y el resultado de las operaciones interrumpidas",
+          "Restando al resultado financiero el gasto por impuesto sobre beneficios del ejercicio"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es una diferencia sino una suma algebraica de A.1 y A.2 → el resultado antes de impuestos resulta de sumar algebraicamente explotación y financiero.",
+        "id": "cont-13-q46"
+      },
+      {
+        "enunciado": "¿Cómo se obtiene el A.4 Resultado neto del ejercicio de operaciones continuadas?",
+        "opciones": [
+          "El resultado antes de impuestos (A.3) menos el gasto por impuesto sobre beneficios",
+          "El resultado de explotación (A.1) menos el gasto por impuesto sobre beneficios del ejercicio",
+          "El resultado antes de impuestos (A.3) más el gasto por impuesto sobre beneficios del ejercicio",
+          "El resultado antes de impuestos (A.3) menos el resultado de las operaciones interrumpidas"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, el impuesto se resta, no se suma, y se parte de A.3, no de A.1 → el A.4 es el A.3 menos el gasto por impuesto sobre beneficios.",
+        "id": "cont-13-q47"
+      },
+      {
+        "enunciado": "¿Cómo se presenta el resultado del bloque B (operaciones interrumpidas) en la cuenta de pérdidas y ganancias?",
+        "opciones": [
+          "Se presenta el resultado neto, sin desglose, de las operaciones interrumpidas",
+          "Se presenta desglosado en resultado de explotación, financiero y antes de impuestos, igual que el bloque A",
+          "Se presenta el resultado bruto, antes de impuestos, de las operaciones interrumpidas, sin desglosar",
+          "Se presenta únicamente en la memoria, sin reflejo alguno en la cuenta de pérdidas y ganancias"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, no se desglosa como el bloque A ni es un resultado bruto ni queda fuera de la cuenta → el bloque B muestra directamente el resultado neto, sin desglose.",
+        "id": "cont-13-q48"
+      },
+      {
+        "enunciado": "¿Con qué cuenta coincide el resultado final del ejercicio en la cuenta de pérdidas y ganancias?",
+        "opciones": [
+          "Con el saldo de la cuenta 129 «Resultado del ejercicio», que se incorpora al epígrafe del mismo nombre en el balance",
+          "Con el saldo de la cuenta 129 «Resultado del ejercicio», que se incorpora al activo corriente del balance",
+          "Con el saldo de la cuenta 120 «Remanente», que se incorpora al epígrafe del mismo nombre en el balance",
+          "Con el saldo de la cuenta 129 «Resultado del ejercicio», exclusivamente a efectos de la memoria"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es la cuenta 120 ni se incorpora al activo corriente → coincide con la cuenta 129, que se incorpora al epígrafe homónimo del patrimonio neto en el balance.",
+        "id": "cont-13-q49"
+      },
+      {
+        "enunciado": "¿Cómo se obtiene el resultado final del ejercicio en la cuenta de pérdidas y ganancias?",
+        "opciones": [
+          "Es la suma del resultado del bloque A (operaciones continuadas) y del bloque B (operaciones interrumpidas)",
+          "Es la diferencia entre el resultado del bloque A y el resultado del bloque B",
+          "Es exclusivamente el resultado del bloque A, sin considerar el resultado del bloque B",
+          "Es la suma del resultado de explotación y el resultado financiero, sin incluir el impuesto sobre beneficios"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no se resta el bloque B ni se ignora → el resultado final del ejercicio es la suma del resultado del bloque A y del bloque B.",
+        "id": "cont-13-q50"
+      }
+    ]
+  },
+  {
+    "id": "cont-14",
+    "bloque": "Bloque III. Contabilidad",
+    "titulo": "Tema 14. Cuentas anuales II. Estado de cambios en el patrimonio y estado de flujos de efectivo.",
+    "preguntas": [
+      {
+        "enunciado": "Las cuentas anuales -balance, cuenta de pérdidas y ganancias, ECPN, EFE y memoria- ¿qué relación guardan entre sí según la norma?",
+        "opciones": [
+          "Son documentos independientes y pueden presentarse por separado sin pérdida de información",
+          "Forman una unidad, de modo que no pueden entenderse ni presentarse de forma independiente",
+          "Solo el balance y la memoria están vinculados entre sí; el resto son documentos autónomos",
+          "Se rigen por normativas distintas y no existe obligación de coherencia entre sus importes"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no son documentos sueltos que se puedan presentar por separado → las cuentas anuales forman una unidad; este es el principio de partida del Tema 14, previo a desarrollar ECPN y EFE.",
+        "id": "cont-14-q1"
+      },
+      {
+        "enunciado": "¿Qué dos documentos de las cuentas anuales NO son obligatorios para las empresas que pueden formular balance y memoria abreviados?",
+        "opciones": [
+          "El balance y la cuenta de pérdidas y ganancias",
+          "La cuenta de pérdidas y ganancias y la memoria",
+          "El estado de cambios en el patrimonio neto y el estado de flujos de efectivo",
+          "La memoria y el estado de flujos de efectivo, pero no el ECPN"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa: el balance y la memoria son precisamente los que SÍ existen en versión abreviada → los dos documentos dispensables son el ECPN y el EFE, no obligatorios para quien pueda formular balance y memoria abreviados.",
+        "id": "cont-14-q2"
+      },
+      {
+        "enunciado": "Según el texto, ¿con arreglo a qué cuerpo normativo deben redactarse las cuentas anuales, en el orden de referencia citado?",
+        "opciones": [
+          "Solo la legislación europea aplicable en materia contable, dejando fuera el Código de Comercio, el PGC y las normas del ICAC",
+          "Código de Comercio y legislación mercantil, PGC y adaptaciones sectoriales, normas de desarrollo del ICAC y demás legislación española o europea aplicable",
+          "Únicamente el Plan General de Contabilidad y sus adaptaciones sectoriales, sin otras referencias legales complementarias",
+          "Las normas internacionales de información financiera (NIIF), de forma exclusiva y excluyente de la normativa española"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés: no es solo el PGC ni solo normativa europea → el elenco completo es Código de Comercio y legislación mercantil, PGC y adaptaciones sectoriales, normas del ICAC y demás legislación española o europea aplicable.",
+        "id": "cont-14-q3"
+      },
+      {
+        "enunciado": "¿Qué cinco documentos integran, en conjunto, las cuentas anuales de una empresa?",
+        "opciones": [
+          "Balance, cuenta de pérdidas y ganancias, ECPN, EFE y memoria",
+          "Balance, cuenta de pérdidas y ganancias, memoria, informe de gestión y auditoría",
+          "Balance, ECPN, EFE, memoria e informe de auditoría de cuentas",
+          "Cuenta de pérdidas y ganancias, ECPN, EFE, memoria e inventario de bienes"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, ni el informe de gestión ni el de auditoría ni el inventario forman parte de las cuentas anuales en sentido estricto → las cuentas anuales son balance, PyG, ECPN, EFE y memoria.",
+        "id": "cont-14-q4"
+      },
+      {
+        "enunciado": "Según las normas comunes al ECPN y al EFE, ¿qué ocurre con las partidas que no tienen importe ni en el ejercicio que se cierra ni en el anterior?",
+        "opciones": [
+          "Deben figurar igualmente, indicando el importe cero de forma expresa",
+          "No figurarán dichas partidas en ninguno de los dos estados",
+          "Figurarán solo si se trata de partidas de la agrupación A) del estado de ingresos y gastos",
+          "Se trasladan automáticamente a la memoria en sustitución de su mención en el estado"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: no se trata de poner un cero explícito ni de desplazarlas a la memoria → la norma común establece que no figurarán partidas que no tengan importe en ninguno de los dos ejercicios comparados.",
+        "id": "cont-14-q5"
+      },
+      {
+        "enunciado": "De acuerdo con las normas comunes al ECPN y al EFE, ¿puede modificarse la estructura de estos estados de un ejercicio a otro?",
+        "opciones": [
+          "Sí, siempre que se comunique el cambio a la memoria sin más requisitos",
+          "No, la estructura de un ejercicio a otro no podrá modificarse",
+          "Sí, pero únicamente si lo autoriza expresamente el ICAC caso por caso",
+          "No, salvo en el primer ejercicio de aplicación de un nuevo modelo abreviado"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés: no es una cuestión de autorización puntual del ICAC ni de aviso en memoria → la norma común es tajante, la estructura no podrá modificarse de un ejercicio a otro.",
+        "id": "cont-14-q6"
+      },
+      {
+        "enunciado": "Entre las normas comunes al ECPN y al EFE, ¿qué posibilidades se contemplan respecto a las partidas de los modelos?",
+        "opciones": [
+          "Solo cabe agrupar partidas, nunca añadir otras nuevas ni subdividirlas",
+          "Pueden añadirse nuevas partidas, subdividirse de forma más detallada o agruparse determinadas partidas",
+          "Únicamente puede subdividirse una partida si afecta a empresas del grupo",
+          "No se permite ninguna alteración respecto al contenido exacto de los modelos oficiales"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no es una única posibilidad aislada → las normas comunes permiten simultáneamente añadir nuevas partidas, subdividirlas con mayor detalle y agrupar determinadas partidas de los modelos.",
+        "id": "cont-14-q7"
+      },
+      {
+        "enunciado": "¿Cuándo debe incluirse en una partida del ECPN o del EFE una referencia cruzada con la memoria, según las normas comunes?",
+        "opciones": [
+          "Nunca, la memoria se elabora de forma totalmente independiente de estos estados",
+          "Solo cuando la partida corresponda a operaciones con empresas del grupo o asociadas",
+          "Cuando proceda, la partida tendrá una referencia cruzada con la memoria",
+          "Únicamente en el estado de flujos de efectivo, nunca en el ECPN"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa: no se limita a operaciones con el grupo ni a uno solo de los dos estados → la norma común dice, de forma general, que cuando proceda la partida tendrá una referencia cruzada con la memoria.",
+        "id": "cont-14-q8"
+      },
+      {
+        "enunciado": "¿Qué norma común especial recoge el texto respecto a los créditos y deudas con empresas del grupo o asociadas en el ECPN y el EFE?",
+        "opciones": [
+          "Que no es necesario reflejarlos si su importe es poco significativo",
+          "Que deben compensarse con las deudas y créditos con terceros ajenos al grupo",
+          "Que figurarán de forma separada de los correspondientes a otras empresas",
+          "Que se trasladan íntegramente a una nota específica de la memoria y se omiten del estado"
+        ],
+        "correcta": 2,
+        "explicacion": "Al revés: no se compensan ni se omiten del estado por razón de importe → la norma común exige que los créditos y deudas con empresas del grupo o asociadas figuren separadas del resto.",
+        "id": "cont-14-q9"
+      },
+      {
+        "enunciado": "¿Qué información proporciona, con carácter general, el Estado de Cambios en el Patrimonio Neto (ECPN)?",
+        "opciones": [
+          "La variación cuantitativa y cualitativa del patrimonio neto durante el ejercicio y el anterior",
+          "Exclusivamente el saldo final del patrimonio neto al cierre del ejercicio corriente",
+          "Los movimientos de tesorería clasificados por actividades de explotación, inversión y financiación",
+          "El detalle de las políticas contables aplicadas, sin referencia a variaciones del patrimonio"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el saldo final aislado no es lo que aporta este documento, y los flujos de tesorería son el EFE → el ECPN informa de la variación, cuantitativa y cualitativa, del patrimonio neto en el ejercicio y en el anterior.",
+        "id": "cont-14-q10"
+      },
+      {
+        "enunciado": "¿Qué preceptos cita el texto como fundamento de que el ECPN no sea obligatorio para empresas que puedan formular balance y memoria abreviados?",
+        "opciones": [
+          "El artículo 34.1 del Código de Comercio y el artículo 257.3 de la Ley de Sociedades de Capital",
+          "El artículo 253 del Código de Comercio y el artículo 34 de la Ley de Sociedades de Capital",
+          "Únicamente el artículo 257.3 de la Ley de Sociedades de Capital, sin referencia al Código de Comercio",
+          "El artículo 34.1 del Código de Comercio exclusivamente, sin apoyo en la Ley de Sociedades de Capital"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no se trata de un único precepto aislado → la dispensa se apoya conjuntamente en el artículo 34.1 del Código de Comercio y en el artículo 257.3 de la Ley de Sociedades de Capital.",
+        "id": "cont-14-q11"
+      },
+      {
+        "enunciado": "Entre los motivos que explican las variaciones del patrimonio neto reflejadas en el ECPN, ¿cómo se define el motivo a)?",
+        "opciones": [
+          "Las aportaciones no reintegrables realizadas por los socios de la sociedad actuando como tales",
+          "El resultado del ejercicio, obtenido por diferencia entre ingresos y gastos de la cuenta de pérdidas y ganancias",
+          "Los cambios de criterio contable aplicados con carácter retroactivo en el ejercicio que se cierra",
+          "Las correcciones de errores detectados en ejercicios anteriores al que ahora se cierra"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, aportaciones de socios, cambios de criterio y corrección de errores son otros motivos distintos (e, c y d) → el motivo a) es el resultado del ejercicio, diferencia entre ingresos y gastos de la cuenta de pérdidas y ganancias.",
+        "id": "cont-14-q12"
+      },
+      {
+        "enunciado": "Respecto al motivo b) de variación del patrimonio neto -ingresos y gastos imputados directamente a patrimonio neto-, ¿qué excepción señala expresamente el texto?",
+        "opciones": [
+          "Las subvenciones de capital quedan excluidas y se imputan siempre a resultados del ejercicio",
+          "Las pérdidas o ganancias actuariales, que se registran directamente como reservas sin pasar por la cuenta de pérdidas y ganancias",
+          "Las operaciones de cobertura de flujos de efectivo, que nunca afectan al patrimonio neto",
+          "Los ajustes por activos financieros disponibles para la venta, que se imputan siempre a resultados"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: ni las subvenciones ni la cobertura de flujos ni los activos disponibles para la venta son la excepción citada → la excepción son las pérdidas o ganancias actuariales, registradas como reservas sin pasar por la cuenta de pérdidas y ganancias.",
+        "id": "cont-14-q13"
+      },
+      {
+        "enunciado": "Dentro del motivo b), ¿qué se entiende por los ajustes por cambios de valor de activos financieros disponibles para la venta?",
+        "opciones": [
+          "Las rectificaciones necesarias para que, al cierre, dichos activos luzcan en balance por su valor razonable",
+          "La baja contable íntegra de los activos financieros disponibles para la venta al cierre del ejercicio",
+          "El traspaso automático de dichos activos a la categoría de inversiones mantenidas hasta el vencimiento",
+          "La provisión por deterioro que se dota con cargo directo a la cuenta de pérdidas y ganancias"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: no implica baja contable ni reclasificación ni provisión con cargo a resultados → son las rectificaciones para que, al cierre, estos activos figuren en balance por su valor razonable.",
+        "id": "cont-14-q14"
+      },
+      {
+        "enunciado": "¿Qué ejemplo recoge el texto dentro del motivo b) en relación con las operaciones de cobertura de flujos de efectivo?",
+        "opciones": [
+          "Las variaciones de valor del instrumento de cobertura, en la parte eficaz, se imputan directamente al patrimonio neto",
+          "Las variaciones de valor del instrumento de cobertura se imputan siempre íntegramente a resultados",
+          "Las operaciones de cobertura solo generan ajustes en la cuenta de pérdidas y ganancias, nunca en patrimonio neto",
+          "Las operaciones de cobertura de flujos de efectivo se excluyen del ECPN por no afectar al patrimonio"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se imputan íntegramente a resultados ni quedan fuera del ECPN → únicamente la parte determinada como cobertura eficaz del instrumento se imputa directamente al patrimonio neto.",
+        "id": "cont-14-q15"
+      },
+      {
+        "enunciado": "El texto cita, dentro del motivo b), la obtención de cantidades no reintegrables de terceros que no son socios ni propietarios. ¿A qué se refiere este supuesto?",
+        "opciones": [
+          "A las ampliaciones de capital suscritas por terceros ajenos a la sociedad",
+          "A los préstamos participativos concedidos por entidades financieras no vinculadas",
+          "A las subvenciones, donaciones y legados recibidos",
+          "A la conversión de pasivos financieros en instrumentos de patrimonio neto"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa: ampliaciones de capital, préstamos participativos y conversión de pasivos son otras figuras distintas → el supuesto citado son las subvenciones, donaciones y legados recibidos de terceros no socios.",
+        "id": "cont-14-q16"
+      },
+      {
+        "enunciado": "¿Cómo describe el texto el tratamiento del motivo c) -cambios en criterios contables- dentro del ECPN?",
+        "opciones": [
+          "Se aplica de forma prospectiva, afectando únicamente a los ejercicios futuros que aún no se han cerrado",
+          "Se aplica de forma retroactiva e implica variaciones en la valoración de activos o pasivos que suponen aumentos o disminuciones del patrimonio neto",
+          "Se aplica solo cuando la normativa contable prevé una única alternativa posible de valoración o registro",
+          "No produce ningún efecto en el patrimonio neto, al tratarse de un simple cambio de presentación en la memoria"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés: no es un efecto prospectivo ni neutro para el patrimonio → el cambio de criterio contable, cuando la norma permite más de una alternativa, se aplica retroactivamente y genera aumentos o disminuciones del patrimonio neto.",
+        "id": "cont-14-q17"
+      },
+      {
+        "enunciado": "¿Qué efecto produce, según el texto, la corrección de errores de ejercicios anteriores (motivo d) sobre el resultado del ejercicio en curso?",
+        "opciones": [
+          "Se refleja íntegramente como ingreso o gasto extraordinario del ejercicio en curso",
+          "Si afecta a operaciones de ejercicios pasados, no incide en el resultado del ejercicio sino en las reservas",
+          "Incrementa automáticamente el resultado del ejercicio en curso, nunca las reservas",
+          "Obliga a reformular por completo las cuentas anuales del ejercicio en curso"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no se contabiliza como partida del resultado del ejercicio corriente → si la corrección afecta a operaciones de ejercicios anteriores, el ajuste se traduce en las reservas, no en el resultado del ejercicio.",
+        "id": "cont-14-q18"
+      },
+      {
+        "enunciado": "Respecto al motivo e) -operaciones con los socios-, ¿qué efecto producen sobre el patrimonio neto las aportaciones no reintegrables de los socios y las distribuciones como dividendos?",
+        "opciones": [
+          "Ambas incrementan el patrimonio neto por igual, sin distinción entre aportación y distribución",
+          "Las aportaciones no reintegrables incrementan el patrimonio y las distribuciones lo disminuyen",
+          "Las aportaciones no reintegrables disminuyen el patrimonio, mientras que las distribuciones lo incrementan",
+          "Ninguna de las dos operaciones afecta al patrimonio neto, al tratarse de operaciones de tesorería"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés: no tienen el mismo signo ni son neutras para el patrimonio → las aportaciones no reintegrables de los socios incrementan el patrimonio neto y las distribuciones, como dividendos o devolución de aportaciones, lo disminuyen.",
+        "id": "cont-14-q19"
+      },
+      {
+        "enunciado": "¿Cuál es, según el texto, la razón última para elaborar un ECPN además del balance y la cuenta de pérdidas y ganancias?",
+        "opciones": [
+          "Porque el balance ya recoge con todo detalle las variaciones del patrimonio neto producidas durante el ejercicio",
+          "Porque esas operaciones suponen variaciones del patrimonio neto que no se recogen como tales ni en el balance -que solo muestra el saldo- ni en la cuenta de pérdidas y ganancias",
+          "Porque la normativa europea exige un documento adicional que no guarda relación alguna con el patrimonio neto",
+          "Porque la cuenta de pérdidas y ganancias ya refleja por sí sola todas las variaciones patrimoniales relevantes"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: ni el balance ni la cuenta de pérdidas y ganancias recogen esas variaciones como tales → precisamente por eso es en el ECPN donde figuran las variaciones del patrimonio neto que no aparecen en ninguno de los otros dos documentos.",
+        "id": "cont-14-q20"
+      },
+      {
+        "enunciado": "Según el modelo normalizado, ¿cuáles son las dos partes en que se estructura el ECPN?",
+        "opciones": [
+          "Estado de situación patrimonial y estado de resultados acumulados",
+          "Estado de ingresos y gastos reconocidos y estado total de cambios en el patrimonio neto",
+          "Estado de origen y aplicación de fondos y estado de reservas disponibles",
+          "Estado de flujos de explotación y estado de flujos de financiación"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no se trata de un estado de origen y aplicación de fondos ni de flujos de explotación/financiación, eso es propio del EFE → el ECPN se divide en estado de ingresos y gastos reconocidos y estado total de cambios en el patrimonio neto.",
+        "id": "cont-14-q21"
+      },
+      {
+        "enunciado": "¿Qué distinción establece la primera parte del ECPN -el estado de ingresos y gastos reconocidos-?",
+        "opciones": [
+          "Distingue entre las operaciones realizadas con empresas del grupo y las realizadas con terceros ajenos al grupo",
+          "Distingue entre los ingresos y gastos reconocidos en la cuenta de pérdidas y ganancias y los registrados directamente en el patrimonio neto",
+          "Distingue únicamente entre las partidas corrientes y las partidas no corrientes del balance de situación",
+          "Distingue entre los ejercicios cerrados con beneficio y los ejercicios cerrados con pérdida contable"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés: no es una distinción por tipo de contraparte ni por naturaleza corriente/no corriente → el estado de ingresos y gastos reconocidos distingue entre lo reconocido en la cuenta de pérdidas y ganancias y lo registrado directamente en el patrimonio neto.",
+        "id": "cont-14-q22"
+      },
+      {
+        "enunciado": "En el estado de ingresos y gastos reconocidos, ¿qué contiene la agrupación A)?",
+        "opciones": [
+          "El importe íntegro de los gastos e ingresos imputados directamente al patrimonio neto",
+          "El saldo de la cuenta de pérdidas y ganancias, es decir, el resultado del ejercicio",
+          "El total de transferencias a la cuenta de pérdidas y ganancias de ejercicios anteriores",
+          "Las variaciones del patrimonio neto derivadas de operaciones con los socios"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: el importe íntegro de ingresos y gastos directos a patrimonio y las transferencias a PyG corresponden a las agrupaciones B) y C) → la agrupación A) recoge el saldo de la cuenta de pérdidas y ganancias, el resultado del ejercicio.",
+        "id": "cont-14-q23"
+      },
+      {
+        "enunciado": "¿Cómo se recogen en la agrupación B) del estado de ingresos y gastos reconocidos los gastos e ingresos imputados directamente al patrimonio neto?",
+        "opciones": [
+          "Por su importe neto del efecto fiscal correspondiente, sin ningún desglose adicional en la agrupación",
+          "Por su importe íntegro, recogiendo el efecto fiscal correspondiente en un epígrafe independiente de la misma agrupación",
+          "Exclusivamente por el importe del efecto fiscal, omitiendo por completo el importe bruto de la operación",
+          "Compensados directamente con el resultado del ejercicio que se recoge en la agrupación A) anterior"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no se presenta ya neto de impuestos ni compensado con el resultado → se recogen por su importe íntegro, mostrando el efecto fiscal en un epígrafe independiente dentro de la misma agrupación B).",
+        "id": "cont-14-q24"
+      },
+      {
+        "enunciado": "¿Qué recoge la agrupación C) \"Total de transferencias a la cuenta de pérdidas y ganancias\" del estado de ingresos y gastos reconocidos?",
+        "opciones": [
+          "Los importes de partidas previamente imputadas al patrimonio neto que se traspasan a resultados al producirse determinadas circunstancias",
+          "El importe total de las aportaciones no reintegrables realizadas por los socios durante el ejercicio",
+          "El saldo acumulado de todas las reservas voluntarias dotadas por la sociedad hasta la fecha",
+          "Los ajustes derivados de los cambios de criterios contables aplicados durante el ejercicio en curso"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: no son aportaciones de socios, reservas voluntarias ni ajustes por cambio de criterio → la agrupación C) recoge los importes de ingresos y gastos imputados inicialmente al patrimonio neto que se traspasan a la cuenta de pérdidas y ganancias cuando se dan determinadas circunstancias.",
+        "id": "cont-14-q25"
+      },
+      {
+        "enunciado": "Cuando la moneda funcional de la empresa es, excepcionalmente, distinta del euro, ¿qué epígrafe específico se crea dentro de las agrupaciones B) y C) del estado de ingresos y gastos reconocidos?",
+        "opciones": [
+          "\"Activos no corrientes y pasivos vinculados, mantenidos para la venta\"",
+          "\"Activos financieros disponibles para la venta\"",
+          "\"Diferencias de conversión\"",
+          "\"Subvenciones, donaciones y legados recibidos\""
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa: los activos mantenidos para la venta, los disponibles para la venta y las subvenciones son otros epígrafes específicos distintos → el que corresponde a la conversión a moneda de presentación distinta del euro es \"Diferencias de conversión\".",
+        "id": "cont-14-q26"
+      },
+      {
+        "enunciado": "El estado total de cambios en el patrimonio neto (segunda parte del ECPN) informa, entre otras cuestiones, de las variaciones originadas por operaciones con los socios actuando como tales. ¿Cuál de las siguientes NO aparece citada entre esos ejemplos del texto?",
+        "opciones": [
+          "Las ampliaciones y las reducciones de capital social realizadas por la sociedad",
+          "La conversión de pasivos financieros en instrumentos de patrimonio neto de la empresa",
+          "Las operaciones realizadas con acciones o participaciones propias de la sociedad",
+          "Las variaciones del tipo de interés legal del dinero fijado por el Banco de España"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, ampliaciones/reducciones de capital, conversión de pasivos y operaciones con acciones propias sí son ejemplos citados de operaciones con socios → la variación del tipo de interés legal del dinero no figura entre los ejemplos del estado total de cambios en el patrimonio neto.",
+        "id": "cont-14-q27"
+      },
+      {
+        "enunciado": "¿Para qué está diseñado, con carácter general, el Estado de Flujos de Efectivo (EFE)?",
+        "opciones": [
+          "Para mostrar, ordenados por tipos de actividades, los flujos de efectivo, poniendo de manifiesto el origen (cobros) y la utilización (pagos) del efectivo y otras partidas líquidas equivalentes",
+          "Para mostrar exclusivamente el resultado contable del ejercicio, ya depurado de todas las partidas no monetarias registradas",
+          "Para mostrar la composición detallada y pormenorizada del patrimonio neto de la empresa al cierre del ejercicio económico",
+          "Para mostrar únicamente las variaciones contables producidas en el inmovilizado material y en las inversiones financieras a largo plazo"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: no es un documento sobre el resultado contable ni sobre el patrimonio neto ni limitado al inmovilizado → el EFE muestra, por tipos de actividad, el origen (cobros) y la utilización (pagos) del efectivo y otras partidas líquidas equivalentes.",
+        "id": "cont-14-q28"
+      },
+      {
+        "enunciado": "¿En qué tres tipos de actividades clasifica el EFE los flujos de efectivo según su procedencia?",
+        "opciones": [
+          "Actividades ordinarias, extraordinarias y de regularización",
+          "Actividades de explotación, de inversión y de financiación",
+          "Actividades corrientes, no corrientes y de patrimonio neto",
+          "Actividades operativas, administrativas y comerciales"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: no se habla de ordinarias/extraordinarias ni de corrientes/no corrientes, esa terminología corresponde a otros documentos → el EFE clasifica los flujos según procedan de actividades de explotación, de inversión o de financiación.",
+        "id": "cont-14-q29"
+      },
+      {
+        "enunciado": "Según el texto, ¿qué permite enjuiciar la interpretación del EFE junto con el resto de documentos de las cuentas anuales?",
+        "opciones": [
+          "Únicamente el cumplimiento de obligaciones fiscales pendientes de la empresa",
+          "La gestión financiera, derivada de la gestión de las operaciones, y la viabilidad de la empresa a largo plazo",
+          "La composición accionarial de la sociedad y los derechos políticos de los socios",
+          "El cumplimiento de la normativa laboral aplicable a la plantilla de la empresa"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no se trata de cuestiones fiscales, laborales ni de composición accionarial → el EFE, junto con el resto de documentos, permite enjuiciar la gestión financiera y determinar la viabilidad de la empresa a largo plazo.",
+        "id": "cont-14-q30"
+      },
+      {
+        "enunciado": "¿Es el EFE obligatorio para todas las empresas, según el texto?",
+        "opciones": [
+          "Sí, es obligatorio en todo caso, sin ninguna excepción prevista en la norma",
+          "No, no es obligatorio para las empresas que puedan formular el Modelo Abreviado de Balance y Memoria",
+          "No es obligatorio para ninguna empresa, al tener carácter meramente informativo",
+          "Solo es obligatorio para empresas cotizadas en mercados regulados"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés: no es obligatorio sin excepción, ni tampoco es voluntario para todas las empresas → el EFE no resulta obligatorio para las empresas que puedan formular el Modelo Abreviado de Balance y Memoria.",
+        "id": "cont-14-q31"
+      },
+      {
+        "enunciado": "Formalmente, ¿cómo se define el EFE en el texto?",
+        "opciones": [
+          "Como una conciliación entre los saldos inicial y final de las partidas de efectivo y otros activos equivalentes al efectivo",
+          "Como un desglose detallado de todas las cuentas del grupo 6 y 7 del Plan General de Contabilidad",
+          "Como una relación de los activos y pasivos financieros valorados a valor razonable",
+          "Como un resumen de las variaciones del capital social y las reservas durante el ejercicio"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no es un desglose de cuentas de gastos e ingresos, ni una relación de activos a valor razonable, ni un resumen de capital y reservas → formalmente, el EFE es una conciliación entre los saldos inicial y final de las partidas de efectivo y otros activos equivalentes.",
+        "id": "cont-14-q32"
+      },
+      {
+        "enunciado": "¿En qué epígrafe del activo del balance figuran el efectivo y otros activos líquidos equivalentes que recoge el EFE?",
+        "opciones": [
+          "En el epígrafe A.III del activo no corriente",
+          "En el epígrafe B.VII del activo",
+          "En el epígrafe B.II del activo corriente",
+          "En el epígrafe A.VI del activo no corriente"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no corresponde a un epígrafe del activo no corriente ni a otros epígrafes del corriente → el efectivo y otros activos líquidos equivalentes son los que figuran en el epígrafe B.VII del activo del balance.",
+        "id": "cont-14-q33"
+      },
+      {
+        "enunciado": "Para que un instrumento financiero convertible en efectivo se considere incluido en el EFE como efectivo equivalente, ¿qué requisito de plazo establece el texto en el momento de su adquisición?",
+        "opciones": [
+          "Que su vencimiento no sea superior a doce meses desde su adquisición",
+          "Que su vencimiento, en el momento de su adquisición, no sea superior a tres meses",
+          "Que su vencimiento coincida exactamente con el cierre del ejercicio económico",
+          "Que su vencimiento no sea superior a seis meses desde su adquisición"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: ni doce meses, ni seis meses, ni coincidir con el cierre del ejercicio → el requisito es que el vencimiento, en el momento de la adquisición, no sea superior a tres meses.",
+        "id": "cont-14-q34"
+      },
+      {
+        "enunciado": "Además del plazo de vencimiento, ¿qué otros dos requisitos exige el texto para que un instrumento financiero convertible se considere efectivo equivalente?",
+        "opciones": [
+          "Que cotice en un mercado secundario oficial y que esté denominado en moneda extranjera",
+          "Que no exista riesgo significativo de cambios de valor y que forme parte de la política de gestión normal de la tesorería de la empresa",
+          "Que haya sido emitido por una entidad financiera del grupo y que devengue un tipo de interés fijo",
+          "Que esté garantizado por un aval bancario y que su importe supere una cierta cuantía mínima"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés: no depende de cotización en mercado oficial, de moneda extranjera ni de avales → se exige que no exista riesgo significativo de cambios de valor y que forme parte de la política de gestión normal de la tesorería.",
+        "id": "cont-14-q35"
+      },
+      {
+        "enunciado": "¿Cómo describe el texto la relación entre el procedimiento directo y el procedimiento indirecto para presentar los flujos de efectivo?",
+        "opciones": [
+          "Son formas excluyentes entre sí, de modo que elegir una impide usar la otra en cualquier ejercicio futuro",
+          "Son formas sustitutivas, entendidas además como complementarias entre sí",
+          "El procedimiento indirecto ha quedado derogado por la normativa vigente en favor del directo",
+          "Solo el procedimiento directo está admitido por el Plan General de Contabilidad"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no es que una excluya a la otra para siempre ni que una esté derogada → el texto las presenta como dos formas sustitutivas, aunque realmente complementarias, de presentar los flujos.",
+        "id": "cont-14-q36"
+      },
+      {
+        "enunciado": "El EFE formalmente clasifica las variaciones (aumentos y disminuciones) del efectivo en tres partes. ¿Cuáles son?",
+        "opciones": [
+          "Flujos de actividades de explotación, de inversión y de financiación",
+          "Flujos de capital social, de reservas y de resultados pendientes de aplicación",
+          "Flujos corrientes, flujos no corrientes y flujos extraordinarios",
+          "Flujos de ingresos, flujos de gastos y flujos de impuestos"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no se clasifican por capital/reservas/resultados ni por ingresos/gastos/impuestos → las tres partes en que el EFE clasifica las variaciones de efectivo son explotación, inversión y financiación.",
+        "id": "cont-14-q37"
+      },
+      {
+        "enunciado": "¿Qué función cumple la memoria respecto a los demás documentos de las cuentas anuales?",
+        "opciones": [
+          "Sustituye al balance y a la cuenta de pérdidas y ganancias cuando estos resultan insuficientes",
+          "Completa, amplía y comenta la información contenida en los demás documentos de las cuentas anuales",
+          "Se limita a repetir literalmente los importes ya recogidos en el balance, sin aportar nada adicional",
+          "Solo resulta aplicable cuando la empresa formula cuentas anuales consolidadas"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés: la memoria no sustituye a otros documentos ni los repite sin más → su función es completar, ampliar y comentar la información recogida en el resto de documentos de las cuentas anuales.",
+        "id": "cont-14-q38"
+      },
+      {
+        "enunciado": "Si la información solicitada en el modelo de memoria no resulta significativa, ¿qué debe hacerse con los apartados correspondientes?",
+        "opciones": [
+          "Deben cumplimentarse igualmente, indicando de forma expresa que no son significativos",
+          "No se cumplimentan los apartados correspondientes",
+          "Deben trasladarse al informe de gestión en sustitución de la memoria",
+          "Deben cumplimentarse solo si la empresa cotiza en un mercado regulado"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no hay que rellenarlos igualmente ni trasladarlos a otro documento → cuando la información no es significativa, no se cumplimentan los apartados correspondientes del modelo de memoria.",
+        "id": "cont-14-q39"
+      },
+      {
+        "enunciado": "¿Qué información, no prevista en el modelo de memoria, debe indicarse igualmente según el texto?",
+        "opciones": [
+          "Solo la información exigida por normativa extranjera no aplicable en España",
+          "Cualquier otra información necesaria para facilitar la comprensión de las cuentas anuales, aunque no figure en el modelo",
+          "Únicamente los datos cuantitativos del ejercicio en curso, nunca del anterior",
+          "Exclusivamente la información relativa a empresas del grupo, nunca a asociadas"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: no se limita a datos cuantitativos del ejercicio actual ni a información de empresas del grupo → debe indicarse cualquier información necesaria para la comprensión de las cuentas anuales, aunque no esté prevista en el modelo.",
+        "id": "cont-14-q40"
+      },
+      {
+        "enunciado": "¿A qué ejercicios debe referirse, con carácter general, la información cuantitativa incluida en la memoria?",
+        "opciones": [
+          "Únicamente al ejercicio de las cuentas anuales que se están presentando en ese momento concreto",
+          "Al ejercicio de las cuentas anuales y al ejercicio anterior del que se ofrece información comparativa, salvo que la norma o nota indique lo contrario",
+          "A los tres últimos ejercicios cerrados por la empresa, sin ningún tipo de excepción admitida",
+          "Solo al ejercicio anterior, como información puramente comparativa del ejercicio ya cerrado"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés: no se limita al ejercicio corriente ni se extiende sin más a tres ejercicios → la información cuantitativa debe referirse al ejercicio de las cuentas anuales y al anterior, salvo indicación en contrario de la norma o nota.",
+        "id": "cont-14-q41"
+      },
+      {
+        "enunciado": "¿Cómo deben entenderse, según el texto, las referencias a empresas asociadas contenidas en la normativa de la memoria?",
+        "opciones": [
+          "Referidas en exclusiva a las empresas asociadas, sin extenderse a otro tipo de empresas",
+          "Extendidas también a las empresas multigrupo",
+          "Extendidas también a las empresas del grupo en sentido estricto, pero no a las multigrupo",
+          "Referidas únicamente a empresas cotizadas, excluyendo a las no cotizadas"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no se limita de forma estricta a las asociadas ni se extiende al grupo en sentido estricto → lo establecido para empresas asociadas se entiende también referido a las empresas multigrupo.",
+        "id": "cont-14-q42"
+      },
+      {
+        "enunciado": "¿En cuántos epígrafes generales de información clasifica el PGC el contenido de la memoria, que comienza con la descripción de la actividad de la empresa?",
+        "opciones": [
+          "Hasta 15 epígrafes generales de información",
+          "Hasta 27 epígrafes generales de información",
+          "Hasta 35 epígrafes generales de información",
+          "Hasta 22 epígrafes generales de información"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: ni 15, ni 35, ni 22 → el PGC clasifica hasta 27 epígrafes distintos generales de información en la memoria, comenzando por la descripción de la actividad de la empresa.",
+        "id": "cont-14-q43"
+      },
+      {
+        "enunciado": "El apartado 22 de la memoria, situado entre los 27 epígrafes generales, ¿a qué aspecto se refiere?",
+        "opciones": [
+          "Al número medio de empleados de la empresa durante el ejercicio",
+          "A los hechos posteriores al cierre del ejercicio",
+          "A los honorarios percibidos por los auditores de cuentas",
+          "A la descripción general de la actividad de la empresa"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés: el número medio de empleados, los honorarios de auditores y la descripción de la actividad son otros epígrafes distintos → el apartado 22 se refiere específicamente a los hechos posteriores al cierre del ejercicio.",
+        "id": "cont-14-q44"
+      },
+      {
+        "enunciado": "¿Cuántas notas contiene el modelo de memoria aprobado por la Orden JUS/616/2022, de 30 de junio, y qué hoja mantuvo con carácter excepcional y transitorio para las cuentas del ejercicio 2022?",
+        "opciones": [
+          "127 notas, manteniendo la hoja de declaración COVID-19 introducida por primera vez en el ejercicio 2020",
+          "127 notas, suprimiendo definitivamente la hoja de declaración COVID-19 desde el ejercicio 2022",
+          "27 notas, manteniendo la hoja de declaración COVID-19 introducida en el ejercicio 2021",
+          "227 notas, sin ninguna referencia a la hoja de declaración COVID-19"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no son 27 ni 227 notas, ni se suprimió la hoja COVID-19 en 2022 → el modelo de la Orden JUS/616/2022 contiene 127 notas y mantuvo, con carácter excepcional y transitorio, la hoja de declaración COVID-19 introducida por primera vez en el ejercicio 2020.",
+        "id": "cont-14-q45"
+      }
+    ]
   }
 ];
 const SIMULACROS = [
