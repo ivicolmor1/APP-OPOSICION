@@ -1,4 +1,3 @@
-// Banco de preguntas generado a partir del temario del usuario
 const TEMAS = [
   {
     "id": "tema-1",
@@ -76891,6 +76890,11026 @@ const TEMAS = [
     ]
   },
   {
+    "id": "tema-37",
+    "bloque": "Bloque II. Derecho Administrativo",
+    "titulo": "Tema 37. Las incompatibilidades.",
+    "preguntas": [
+      {
+        "enunciado": "¿Cuál es la denominación completa de la norma que regula actualmente el sistema de incompatibilidades del personal al servicio de las Administraciones Públicas?",
+        "opciones": [
+          "Ley 53/1984, de 26 de diciembre, de Incompatibilidades del Personal al Servicio de las Administraciones Públicas",
+          "Ley 30/1984, de 2 de agosto, de Medidas para la Reforma de la Función Pública",
+          "Ley 7/2007, de 12 de abril, del Estatuto Básico del Empleado Público",
+          "Ley 53/1984, de 26 de diciembre, del Régimen Jurídico de las Administraciones Públicas"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no confundir con la Ley 30/1984 de reforma de la función pública ni con el TREBEP → la norma de incompatibilidades es la Ley 53/1984, de 26 de diciembre, dictada en cumplimiento de los arts. 103.3 y 149.1.18 CE.",
+        "parte": 1,
+        "id": "tema-37-q1"
+      },
+      {
+        "enunciado": "¿A qué personal desarrolla específicamente el Real Decreto 598/1985, de 30 de abril, las previsiones de la Ley 53/1984?",
+        "opciones": [
+          "Personal al servicio de la Administración del Estado, de la Seguridad Social y de los Entes, Organismos y Empresas dependientes",
+          "Personal al servicio exclusivamente de las corporaciones locales y de las entidades que de ellas dependan",
+          "Personal al servicio exclusivamente de las comunidades autónomas y de los organismos que de ellas dependan",
+          "Personal al servicio exclusivamente de los órganos constitucionales y de sus órganos de apoyo administrativo"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: la Ley 53/1984 es aplicable a todas las Administraciones Públicas, pero el RD 598/1985 desarrolla específicamente el régimen del personal de la Administración del Estado, la Seguridad Social y sus Entes, Organismos y Empresas dependientes.",
+        "parte": 1,
+        "id": "tema-37-q2"
+      },
+      {
+        "enunciado": "¿En qué fecha se aprobó el Real Decreto que desarrolla la Ley 53/1984 para el personal de la Administración del Estado?",
+        "opciones": [
+          "30 de abril de 1985",
+          "26 de diciembre de 1984",
+          "5 de agosto de 1994",
+          "30 de abril de 1994"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no confundir con la fecha de la propia Ley 53/1984 (26 de diciembre de 1984) → el Real Decreto de desarrollo es el RD 598/1985, de 30 de abril.",
+        "parte": 1,
+        "id": "tema-37-q3"
+      },
+      {
+        "enunciado": "La Ley 53/1984 vino a cumplimentar el mandato de qué artículos de la Constitución española?",
+        "opciones": [
+          "Artículos 103.3 y 149.1.18 CE",
+          "Artículos 23.2 y 103.1 CE",
+          "Artículos 14 y 35 CE",
+          "Artículos 149.1.18 y 150.1 CE"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no son los artículos genéricos sobre función pública o igualdad → la Ley 53/1984 cumplimenta el mandato de los arts. 103.3 (estatuto de los funcionarios) y 149.1.18 CE (bases del régimen estatutario).",
+        "parte": 1,
+        "id": "tema-37-q4"
+      },
+      {
+        "enunciado": "¿A qué personal resultan aplicables los preceptos de la Ley 53/1984 en cuanto a su ámbito de aplicación?",
+        "opciones": [
+          "Al personal de las distintas Administraciones Públicas, cualquiera que sea la naturaleza jurídica de su relación de empleo",
+          "Únicamente al personal funcionario de carrera de la Administración del Estado",
+          "Únicamente al personal laboral fijo de las Administraciones Públicas territoriales",
+          "Únicamente al personal eventual y de confianza de las Administraciones Públicas"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no se limita a funcionarios de carrera ni a laborales → la Ley 53/1984 se aplica al personal de las distintas AAPP sea cual sea la naturaleza jurídica de la relación de empleo.",
+        "parte": 1,
+        "id": "tema-37-q5"
+      },
+      {
+        "enunciado": "Como regla general, ¿qué prohíbe la Ley 53/1984 respecto al desempeño de puestos en el sector público?",
+        "opciones": [
+          "Compatibilizar, por sí o mediante sustitución, un segundo puesto de trabajo, cargo o actividad en el sector público, salvo supuestos legalmente establecidos",
+          "Desempeñar cualquier actividad docente en centros públicos, sin excepción ni limitación alguna",
+          "Ejercer cargos electivos en corporaciones locales, sin ninguna excepción ni condición posible en ningún caso",
+          "Percibir cualquier tipo de dieta o indemnización por asistencia a órganos colegiados de toda clase"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: la prohibición no es absoluta para toda actividad docente ni para cargos electivos (que tienen régimen propio) → la regla general es no compatibilizar un segundo puesto, cargo o actividad en el sector público salvo los supuestos legales.",
+        "parte": 1,
+        "id": "tema-37-q6"
+      },
+      {
+        "enunciado": "Según la Ley 53/1984, salvo en los supuestos legalmente previstos, ¿qué no se podrá percibir?",
+        "opciones": [
+          "Más de una remuneración con cargo a los presupuestos de las Administraciones Públicas, de sus entes dependientes o de los órganos constitucionales",
+          "Más de una gratificación por servicios extraordinarios prestados fuera de la jornada ordinaria",
+          "Más de una indemnización por razón del servicio devengada durante un mismo trimestre natural",
+          "Más de un complemento de productividad reconocido anualmente por cada ejercicio presupuestario en curso"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no se trata de gratificaciones ni complementos puntuales → la ley impide percibir más de una remuneración con cargo a los presupuestos de las AAPP y sus entes, organismos y empresas dependientes, o de los órganos constitucionales.",
+        "parte": 1,
+        "id": "tema-37-q7"
+      },
+      {
+        "enunciado": "Además de no percibir más de una remuneración, ¿qué otra prohibición establece la Ley 53/1984?",
+        "opciones": [
+          "No ejercer opción por percepciones correspondientes a puestos incompatibles",
+          "No solicitar nunca el reconocimiento de trienios en el segundo puesto",
+          "No percibir dietas por asistencia a tribunales de oposiciones",
+          "No acumular complementos de destino de distinto nivel"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no habla de trienios ni de dietas por tribunales → la ley prohíbe ejercer opción por percepciones correspondientes a puestos incompatibles.",
+        "parte": 1,
+        "id": "tema-37-q8"
+      },
+      {
+        "enunciado": "¿Cuál es el criterio general que determina la incompatibilidad de un puesto de trabajo con otro cargo, profesión o actividad?",
+        "opciones": [
+          "Que pueda impedir o menoscabar el estricto cumplimiento de sus deberes o comprometer su imparcialidad o independencia",
+          "Que suponga una retribución claramente superior a la del puesto de trabajo principal",
+          "Que la actividad se desarrolle fuera del territorio nacional durante parte del año",
+          "Que implique relación comercial con empresas de capital mayoritariamente extranjero"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: el criterio no depende de la cuantía retributiva ni de la ubicación geográfica → la incompatibilidad surge cuando la actividad puede impedir o menoscabar el cumplimiento de deberes o comprometer la imparcialidad o independencia.",
+        "parte": 1,
+        "id": "tema-37-q9"
+      },
+      {
+        "enunciado": "¿En qué condiciones puede desempeñarse un puesto de trabajo como profesor universitario asociado de forma compatible, según el art. 4.1 de la Ley 53/1984?",
+        "opciones": [
+          "En régimen de dedicación no superior a la de tiempo parcial y con duración determinada",
+          "En régimen de dedicación exclusiva y con duración indefinida",
+          "En régimen de jornada completa y con duración determinada",
+          "En régimen de dedicación no superior a tiempo parcial y con duración indefinida"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no se exige dedicación exclusiva ni duración indefinida → el art. 4.1 exige dedicación no superior a tiempo parcial y duración determinada.",
+        "parte": 1,
+        "id": "tema-37-q10"
+      },
+      {
+        "enunciado": "¿A qué segundo puesto de trabajo en el sector público puede autorizarse la compatibilidad del personal docente e investigador de la Universidad?",
+        "opciones": [
+          "Un puesto en el sector público sanitario o de carácter exclusivamente investigador en centros de investigación del sector público",
+          "Un puesto en cualquier departamento ministerial, sin necesidad de más condiciones específicas",
+          "Un puesto directivo en cualquier empresa pública de carácter mercantil estatal o autonómico",
+          "Un puesto docente en centros públicos de educación secundaria obligatoria o bachillerato"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no vale cualquier puesto ministerial ni uno docente de secundaria → solo se permite para un segundo puesto en el sector público sanitario o de carácter exclusivamente investigador en centros públicos.",
+        "parte": 1,
+        "id": "tema-37-q11"
+      },
+      {
+        "enunciado": "¿Qué condición común deben cumplir ambos puestos para que el personal docente e investigador universitario compatibilice con el sector sanitario o investigador público?",
+        "opciones": [
+          "Que los dos puestos vengan reglamentariamente autorizados como de prestación a tiempo parcial",
+          "Que ambos puestos tengan asignado idéntico nivel de complemento de destino",
+          "Que ambos puestos se encuentren ubicados en la misma provincia administrativa",
+          "Que ambos puestos exijan exactamente la misma titulación académica superior"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no se exige igual nivel retributivo ni misma ubicación → la condición es que los dos puestos estén reglamentariamente autorizados como de prestación a tiempo parcial.",
+        "parte": 1,
+        "id": "tema-37-q12"
+      },
+      {
+        "enunciado": "¿Qué prevé la Ley 53/1984 de forma recíproca para quienes desempeñan el segundo puesto sanitario o investigador?",
+        "opciones": [
+          "Que pueda autorizárseles la compatibilidad para desempeñar uno de los puestos docentes universitarios referidos",
+          "Que queden automáticamente exentos de solicitar la autorización de compatibilidad",
+          "Que pasen directamente a la situación administrativa de servicios especiales",
+          "Que se les reconozca de oficio la dedicación exclusiva en el ámbito universitario"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no hay exención automática ni servicios especiales → la reciprocidad consiste en que también a ellos puede autorizárseles la compatibilidad para desempeñar uno de los puestos docentes universitarios.",
+        "parte": 1,
+        "id": "tema-37-q13"
+      },
+      {
+        "enunciado": "¿Para qué colectivo específico prevé también la Ley 53/1984 la compatibilidad con un segundo puesto en el sector público sanitario?",
+        "opciones": [
+          "Profesores titulares de escuelas universitarias de enfermería",
+          "Profesores titulares de escuelas universitarias de ingeniería técnica",
+          "Catedráticos de universidad de cualquier especialidad",
+          "Profesores asociados de ciencias de la salud en general"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no se extiende a cualquier especialidad ni a catedráticos en general → la ley lo prevé específicamente para los profesores titulares de escuelas universitarias de enfermería.",
+        "parte": 1,
+        "id": "tema-37-q14"
+      },
+      {
+        "enunciado": "Según la Ley 53/1984, ¿cuántas horas semanales como máximo no debe superar un puesto de trabajo para considerarse de jornada a tiempo parcial?",
+        "opciones": [
+          "30 horas semanales",
+          "20 horas semanales",
+          "35 horas semanales",
+          "40 horas semanales"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no coincide con la jornada ordinaria completa ni con cifras menores → se entiende por tiempo parcial aquella jornada que no supera las 30 horas semanales.",
+        "parte": 1,
+        "id": "tema-37-q15"
+      },
+      {
+        "enunciado": "¿Qué cargo electivo recoge el art. 5 de la Ley 53/1984 entre los compatibles por excepción con el desempeño de actividades?",
+        "opciones": [
+          "Miembros de las Asambleas Legislativas de las comunidades autónomas",
+          "Miembros del Parlamento Europeo en representación de España",
+          "Miembros de las Cortes Generales, diputados y senadores",
+          "Miembros de los consejos de administración de sociedades mercantiles"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no se refiere a las Cortes Generales ni al Parlamento Europeo → el art. 5 incluye a los miembros de las Asambleas Legislativas de las comunidades autónomas.",
+        "parte": 1,
+        "id": "tema-37-q16"
+      },
+      {
+        "enunciado": "¿En qué caso deja de ser compatible el cargo de miembro de una Asamblea Legislativa autonómica con el puesto de trabajo?",
+        "opciones": [
+          "Cuando perciba retribuciones periódicas por el desempeño de la función o la propia asamblea establezca la incompatibilidad",
+          "Cuando resida habitualmente en una comunidad autónoma distinta a la de su puesto",
+          "Cuando el puesto de trabajo pertenezca a una corporación local y no al Estado",
+          "Cuando el mandato parlamentario tenga una duración superior a cuatro años naturales"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no depende de la residencia ni de la duración del mandato → deja de ser compatible cuando se perciban retribuciones periódicas por la función o la propia asamblea establezca la incompatibilidad.",
+        "parte": 1,
+        "id": "tema-37-q17"
+      },
+      {
+        "enunciado": "¿Qué otro cargo electivo recoge el art. 5 de la Ley 53/1984 como compatible por excepción?",
+        "opciones": [
+          "Miembros de las corporaciones locales",
+          "Miembros de las Juntas Generales de los territorios históricos forales",
+          "Miembros de los consejos sociales de las universidades públicas",
+          "Miembros de las juntas de gobierno de los colegios profesionales"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no se refiere a consejos sociales ni a colegios profesionales → el art. 5 incluye también a los miembros de las corporaciones locales.",
+        "parte": 1,
+        "id": "tema-37-q18"
+      },
+      {
+        "enunciado": "¿Cuándo deja de ser compatible el cargo de miembro de una corporación local con el puesto de trabajo?",
+        "opciones": [
+          "Cuando desempeñe en la corporación cargos retribuidos en régimen de dedicación exclusiva",
+          "Cuando perciba cualquier tipo de dieta por asistencia a los plenos municipales",
+          "Cuando el municipio correspondiente tenga más de 20.000 habitantes censados",
+          "Cuando el mandato corporativo coincida en el tiempo con un año electoral"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: las dietas por asistencia no generan incompatibilidad → deja de ser compatible cuando desempeñe cargos retribuidos en régimen de dedicación exclusiva.",
+        "parte": 1,
+        "id": "tema-37-q19"
+      },
+      {
+        "enunciado": "En los supuestos del art. 5 de la Ley 53/1984, ¿qué ocurre con las retribuciones de ambas actividades?",
+        "opciones": [
+          "Solo podrá percibirse la retribución correspondiente a una de las dos actividades, sin perjuicio de dietas, indemnizaciones o asistencias",
+          "Podrán percibirse ambas retribuciones íntegramente, sin ningún tipo de limitación legal",
+          "Se percibirá únicamente la retribución del puesto, perdiendo cualquier dieta del cargo electivo",
+          "Se percibirá únicamente la retribución del cargo electivo, perdiendo todo complemento del puesto"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no se pierden dietas ni asistencias, y tampoco se cobran ambas retribuciones íntegras → solo puede percibirse la retribución de una de las dos actividades, sin perjuicio de dietas, indemnizaciones o asistencias de la otra.",
+        "parte": 1,
+        "id": "tema-37-q20"
+      },
+      {
+        "enunciado": "Si no se cumplen las condiciones de compatibilidad del art. 5, ¿a qué situación administrativa pasa el funcionario?",
+        "opciones": [
+          "Servicios especiales",
+          "Excedencia voluntaria por interés particular",
+          "Suspensión firme de funciones",
+          "Expectativa de destino"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no se trata de una excedencia voluntaria ni de una suspensión → cuando no se cumplen esas condiciones, el funcionario pasa a la situación de servicios especiales.",
+        "parte": 1,
+        "id": "tema-37-q21"
+      },
+      {
+        "enunciado": "Cuando el que incumple las condiciones del art. 5 es personal laboral, ¿qué sucede en cualquier caso según el texto?",
+        "opciones": [
+          "Debe estarse a lo que disponga el convenio aplicable, procediendo en cualquier caso la excedencia forzosa (ET art. 46.1)",
+          "Se le aplica de forma automática el despido disciplinario sin expediente",
+          "Se le reconoce de oficio la jubilación anticipada en ese mismo momento procesal",
+          "Se le traslada forzosamente a otro centro de trabajo distinto de la empresa"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no implica despido ni jubilación anticipada → debe estarse al convenio aplicable, procediendo en cualquier caso la excedencia forzosa conforme al art. 46.1 del Estatuto de los Trabajadores.",
+        "parte": 1,
+        "id": "tema-37-q22"
+      },
+      {
+        "enunciado": "¿Qué órgano determina los supuestos de compatibilidad por razón de interés público mediante real decreto, en el ámbito estatal?",
+        "opciones": [
+          "El Consejo de Ministros",
+          "El Congreso de los Diputados",
+          "El Consejo General del Poder Judicial",
+          "El Consejo de Estado"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no interviene el Congreso ni el Consejo de Estado en esta determinación → es el Consejo de Ministros, mediante real decreto, quien determina estos supuestos por razón de interés público (en el ámbito autonómico, el órgano de gobierno de la comunidad autónoma).",
+        "parte": 1,
+        "id": "tema-37-q23"
+      },
+      {
+        "enunciado": "En los supuestos de interés público del art. 3.1, ¿en qué condiciones solo podrá prestarse la segunda actividad?",
+        "opciones": [
+          "En régimen laboral, a tiempo parcial y con duración determinada",
+          "En régimen funcionarial, a tiempo completo y con duración indefinida",
+          "En régimen estatutario, a tiempo parcial y con duración indefinida",
+          "En régimen mercantil, a tiempo completo y con duración determinada"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no se permite en régimen funcionarial ni a tiempo completo → la segunda actividad solo puede prestarse en régimen laboral, a tiempo parcial y con duración determinada.",
+        "parte": 1,
+        "id": "tema-37-q24"
+      },
+      {
+        "enunciado": "Según el art. 3 de la Ley 53/1984, ¿qué requisito es indispensable para el ejercicio de la segunda actividad en los supuestos susceptibles de compatibilidad?",
+        "opciones": [
+          "La previa y expresa autorización de compatibilidad",
+          "La comunicación posterior al órgano competente en un mes",
+          "El informe favorable del comité de empresa correspondiente",
+          "La ratificación anual por el órgano de personal competente"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no basta una comunicación posterior ni un informe de comité de empresa → el art. 3 exige la previa y expresa autorización de compatibilidad.",
+        "parte": 1,
+        "id": "tema-37-q25"
+      },
+      {
+        "enunciado": "¿A través de qué órgano se tramita la autorización de compatibilidad cuando el puesto principal pertenece a la Administración del Estado?",
+        "opciones": [
+          "La Oficina de Conflictos de Intereses",
+          "La Dirección General de la Función Pública",
+          "El Registro Central de Personal",
+          "La Inspección General de Servicios"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no es la Dirección General de la Función Pública ni el Registro Central de Personal → la competencia se ejerce, para el Ministerio de Hacienda y Administraciones Públicas, a través de la Oficina de Conflictos de Intereses.",
+        "parte": 1,
+        "id": "tema-37-q26"
+      },
+      {
+        "enunciado": "¿De qué órgano depende la Oficina de Conflictos de Intereses?",
+        "opciones": [
+          "De la Secretaría de Estado de Administraciones Públicas",
+          "De la Secretaría General Técnica del Ministerio de Justicia",
+          "De la Intervención General de la Administración del Estado",
+          "Del Consejo de Transparencia y Buen Gobierno"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no depende de Justicia ni de la Intervención General → la Oficina de Conflictos de Intereses depende de la Secretaría de Estado de Administraciones Públicas.",
+        "parte": 1,
+        "id": "tema-37-q27"
+      },
+      {
+        "enunciado": "¿Qué efecto NO produce la autorización de compatibilidad sobre los dos puestos, según el texto?",
+        "opciones": [
+          "No supone modificación de la jornada de trabajo y horario de los dos puestos",
+          "No supone la pérdida del complemento de destino del puesto principal",
+          "No supone la pérdida de antigüedad reconocida en el puesto principal",
+          "No supone la pérdida del derecho a vacaciones en ninguno de los puestos"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: el texto no habla de complemento de destino, antigüedad ni vacaciones → expresamente señala que la autorización no supondrá modificación de jornada de trabajo y horario de los dos puestos.",
+        "parte": 1,
+        "id": "tema-37-q28"
+      },
+      {
+        "enunciado": "¿Qué diferencia esencial existe entre los supuestos del art. 5 y los demás supuestos de compatibilidad de actividades públicas?",
+        "opciones": [
+          "El art. 5 establece directamente la compatibilidad, sin autorización, con las solas condiciones que el propio artículo fija",
+          "El art. 5 exige en todo caso una autorización reforzada del Consejo de Ministros",
+          "El art. 5 exige siempre informe previo vinculante de la Oficina de Conflictos de Intereses",
+          "El art. 5 remite íntegramente al procedimiento general de autorización del art. 3"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no exige autorización reforzada ni informe vinculante → el art. 5 establece directamente la compatibilidad, sin más condicionamientos que los fijados en el propio artículo.",
+        "parte": 1,
+        "id": "tema-37-q29"
+      },
+      {
+        "enunciado": "¿Qué efecto tiene, según la nota del texto, la retribución de la segunda actividad como diputado autonómico en los casos de compatibilidad sin autorización?",
+        "opciones": [
+          "No computa a efectos de trienios ni de derechos pasivos",
+          "Computa a efectos de trienios pero no de derechos pasivos",
+          "Computa a efectos de derechos pasivos pero no de trienios",
+          "Computa íntegramente a efectos de trienios y de derechos pasivos"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no computa parcialmente, sino en ninguno de los dos conceptos → esa retribución no computa ni a efectos de trienios ni de derechos pasivos.",
+        "parte": 1,
+        "id": "tema-37-q30"
+      },
+      {
+        "enunciado": "¿Cuál es el primer supuesto en que NO opera la compatibilidad directa del art. 5 para un diputado autonómico?",
+        "opciones": [
+          "Cuando perciba retribución periódica como miembro de la asamblea y esta establezca la incompatibilidad",
+          "Cuando resida habitualmente fuera de la comunidad autónoma correspondiente",
+          "Cuando su mandato parlamentario supere los ocho años de duración",
+          "Cuando pertenezca a un grupo parlamentario de carácter minoritario"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no depende de la residencia ni de la duración del mandato → la compatibilidad directa decae cuando se percibe retribución periódica y la propia asamblea establece la incompatibilidad.",
+        "parte": 1,
+        "id": "tema-37-q31"
+      },
+      {
+        "enunciado": "¿Cuál es el segundo supuesto en que no opera la compatibilidad directa del art. 5 para un miembro de corporación local?",
+        "opciones": [
+          "Cuando desempeñe cargo retribuido y con dedicación exclusiva",
+          "Cuando el municipio correspondiente tenga menos de 5.000 habitantes",
+          "Cuando forme parte de la oposición política en el municipio",
+          "Cuando asista a menos de la mitad de los plenos convocados"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no depende del tamaño del municipio ni de la asistencia a plenos → la compatibilidad directa decae cuando se desempeña cargo retribuido con dedicación exclusiva.",
+        "parte": 1,
+        "id": "tema-37-q32"
+      },
+      {
+        "enunciado": "¿Cuál es el tercer supuesto genérico en que no opera la compatibilidad directa del art. 5?",
+        "opciones": [
+          "Cuando por cualquier circunstancia no sea posible simultanear las dos actividades sin menoscabo de una de ellas",
+          "Cuando el puesto principal esté situado en una comunidad autónoma diferente",
+          "Cuando el cargo electivo se obtenga tras repetirse la votación electoral",
+          "Cuando el puesto de trabajo tenga carácter interino en vez de definitivo"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no depende de la ubicación geográfica ni del carácter interino del puesto → decae cuando por cualquier circunstancia no sea posible simultanear ambas actividades sin menoscabo de una de ellas.",
+        "parte": 1,
+        "id": "tema-37-q33"
+      },
+      {
+        "enunciado": "¿Cómo califica el texto la compatibilidad directa establecida en el art. 5 de la Ley 53/1984?",
+        "opciones": [
+          "Como un derecho establecido por la ley, que no puede condicionarse a la obtención de una autorización administrativa",
+          "Como una potestad discrecional que corresponde a la Administración de origen",
+          "Como un beneficio graciable que puede revocarse por la Administración en cualquier momento",
+          "Como una situación provisional sujeta a ratificación administrativa anual"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no es discrecional ni graciable → se trata de un derecho establecido por la ley que no puede condicionarse a la obtención de autorización administrativa.",
+        "parte": 1,
+        "id": "tema-37-q34"
+      },
+      {
+        "enunciado": "Según el RD 1777/1994, de 5 de agosto, ¿en qué plazo se entienden estimadas las solicitudes de compatibilidad para un segundo puesto o actividad en el sector público si no hay resolución expresa?",
+        "opciones": [
+          "4 meses",
+          "3 meses",
+          "6 meses",
+          "2 meses"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no es el plazo de 3 meses de las actividades privadas → para las actividades públicas el silencio positivo opera a los 4 meses según el RD 1777/1994.",
+        "parte": 1,
+        "id": "tema-37-q35"
+      },
+      {
+        "enunciado": "¿Qué prohíbe con carácter general la Ley 53/1984 respecto a las actividades privadas?",
+        "opciones": [
+          "Ejercer, por sí o mediante sustitución, actividades privadas que se relacionen directamente con las que desarrolle el departamento, organismo o entidad donde se esté destinado",
+          "Ejercer cualquier actividad privada, aunque dicha actividad no guarde relación alguna con el puesto público que se viene desempeñando",
+          "Ejercer actividades privadas únicamente fuera del horario laboral habitual, sin que exista ninguna otra condición adicional",
+          "Ejercer actividades privadas retribuidas exclusivamente con fondos procedentes de organismos internacionales extranjeros"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: la prohibición no alcanza a toda actividad privada sin relación con el puesto → se prohíbe específicamente la que se relacione directamente con lo que desarrolle el departamento, organismo o entidad de destino.",
+        "parte": 1,
+        "id": "tema-37-q36"
+      },
+      {
+        "enunciado": "¿Qué excepción general existe a la prohibición de actividades privadas?",
+        "opciones": [
+          "Las actividades particulares que, en ejercicio de un derecho legalmente reconocido, realicen para sí los directamente interesados",
+          "Las actividades privadas que se desarrollen únicamente en fines de semana y festivos",
+          "Las actividades privadas cuya cuantía sea inferior al salario mínimo interprofesional",
+          "Las actividades privadas que se desarrollen físicamente en otra comunidad autónoma"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: la excepción no depende del día de la semana ni de la cuantía → se exceptúan las actividades particulares que, en ejercicio de un derecho legalmente reconocido, realicen para sí los directamente interesados.",
+        "parte": 1,
+        "id": "tema-37-q37"
+      },
+      {
+        "enunciado": "¿Qué ejemplo pone el texto de actividad particular exceptuada de la prohibición de actividades privadas?",
+        "opciones": [
+          "La administración de su propio patrimonio o de una herencia",
+          "La impartición de conferencias remuneradas sobre su especialidad",
+          "La prestación de servicios de asesoría a empresas del sector",
+          "La participación en consejos de administración de sociedades mercantiles"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no se refiere a conferencias remuneradas ni a asesorías a empresas → el ejemplo que da el texto es la administración del propio patrimonio o de una herencia.",
+        "parte": 1,
+        "id": "tema-37-q38"
+      },
+      {
+        "enunciado": "¿En qué caso no podrá reconocerse compatibilidad para actividades privadas a quien ya tiene autorizado un segundo puesto o actividad públicos?",
+        "opciones": [
+          "Cuando la suma de jornadas de ambos sea igual o superior a la máxima en las Administraciones Públicas",
+          "Cuando el segundo puesto público esté situado en una comunidad autónoma diferente",
+          "Cuando el segundo puesto público tenga naturaleza estrictamente docente",
+          "Cuando el segundo puesto público se haya autorizado hace menos de un año"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no depende de la ubicación, del carácter docente ni de la antigüedad de la autorización → no se reconoce compatibilidad privada cuando la suma de jornadas de ambos puestos sea igual o superior a la máxima en las AAPP.",
+        "parte": 1,
+        "id": "tema-37-q39"
+      },
+      {
+        "enunciado": "¿Qué requiere el ejercicio de actividades profesionales, laborales, mercantiles o industriales fuera de las AAPP compatibles con el ejercicio público?",
+        "opciones": [
+          "El previo reconocimiento de compatibilidad",
+          "Únicamente una declaración responsable sin trámite posterior",
+          "La autorización del comité de empresa del centro de trabajo",
+          "El visto bueno verbal del superior jerárquico inmediato"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no basta una declaración responsable ni un visto bueno verbal → se exige el previo reconocimiento de compatibilidad por el órgano competente.",
+        "parte": 1,
+        "id": "tema-37-q40"
+      },
+      {
+        "enunciado": "¿En qué plazo se entienden estimadas las solicitudes de compatibilidad para actividades privadas si no recae resolución expresa, según el RD 1777/1994?",
+        "opciones": [
+          "3 meses",
+          "4 meses",
+          "1 mes",
+          "6 meses"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no es el plazo de 4 meses de las actividades públicas → para las actividades privadas el silencio positivo opera a los 3 meses conforme al RD 1777/1994.",
+        "parte": 1,
+        "id": "tema-37-q41"
+      },
+      {
+        "enunciado": "¿Cuál es el órgano competente para resolver las solicitudes de compatibilidad de actividades privadas?",
+        "opciones": [
+          "El mismo órgano competente que para las actividades públicas",
+          "El Consejo de Ministros reunido en pleno, sin posibilidad de delegación",
+          "La Intervención General de la Administración del Estado",
+          "El Tribunal de Cuentas del Reino de España"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no interviene el Tribunal de Cuentas ni se exige pleno del Consejo de Ministros → el órgano competente es el mismo que el previsto para las actividades públicas.",
+        "parte": 1,
+        "id": "tema-37-q42"
+      },
+      {
+        "enunciado": "Según el árbol de decisión de la infografía, si un funcionario elegido diputado autonómico cobra sueldo periódico, ¿qué situación resulta?",
+        "opciones": [
+          "Incompatible, pasa a servicios especiales",
+          "Compatible, permanece en servicio activo",
+          "Compatible, pasa a excedencia voluntaria",
+          "Incompatible, pasa a excedencia forzosa"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: cobrar sueldo periódico no es compatible ni da lugar a excedencia → según la infografía, si cobra sueldo periódico de cualquier tipo, resulta incompatible y pasa a servicios especiales.",
+        "parte": 1,
+        "id": "tema-37-q43"
+      },
+      {
+        "enunciado": "Según la infografía, si el diputado autonómico solo percibe dietas, sin sueldo periódico, ¿qué situación resulta?",
+        "opciones": [
+          "Compatible, permanece en servicio activo",
+          "Incompatible, pasa a servicios especiales",
+          "Incompatible, pasa a excedencia forzosa",
+          "Compatible, pasa a excedencia voluntaria"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: percibir solo dietas no genera incompatibilidad → si solo cobra dietas, el resultado es compatible y permanece en servicio activo.",
+        "parte": 1,
+        "id": "tema-37-q44"
+      },
+      {
+        "enunciado": "Según la infografía, si un concejal o alcalde tiene dedicación exclusiva en el cargo, ¿qué situación resulta?",
+        "opciones": [
+          "Incompatible, pasa a servicios especiales",
+          "Compatible, servicio activo con sueldo parcial",
+          "Compatible, servicio activo sin percibir sueldo",
+          "Incompatible, pasa a excedencia voluntaria"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: la dedicación exclusiva no es compatible → según la infografía, la dedicación exclusiva implica incompatibilidad y paso a servicios especiales.",
+        "parte": 1,
+        "id": "tema-37-q45"
+      },
+      {
+        "enunciado": "Según la infografía, si un concejal o alcalde tiene dedicación parcial, ¿qué situación resulta?",
+        "opciones": [
+          "Compatible, servicio activo con sueldo parcial",
+          "Incompatible, pasa a servicios especiales",
+          "Compatible, servicio activo sin percibir ningún sueldo",
+          "Incompatible, pasa a excedencia forzosa"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: la dedicación parcial no es incompatible, a diferencia de la exclusiva → con dedicación parcial resulta compatible, permaneciendo en servicio activo con sueldo parcial.",
+        "parte": 1,
+        "id": "tema-37-q46"
+      },
+      {
+        "enunciado": "Según la infografía, si un concejal o alcalde no tiene ninguna dedicación retribuida, ¿qué situación resulta?",
+        "opciones": [
+          "Compatible, servicio activo",
+          "Incompatible, servicios especiales",
+          "Compatible, excedencia voluntaria",
+          "Incompatible, excedencia forzosa"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: la ausencia de dedicación no implica incompatibilidad → sin dedicación retribuida, el resultado es compatible y se permanece en servicio activo.",
+        "parte": 1,
+        "id": "tema-37-q47"
+      },
+      {
+        "enunciado": "Según la 'regla de oro' de la infografía, aunque el resultado del árbol de decisión sea compatible, ¿qué es obligatorio hacer?",
+        "opciones": [
+          "Solicitar siempre la autorización de compatibilidad, pues nunca es automática",
+          "No es necesario ningún trámite, pues la compatibilidad opera de oficio",
+          "Comunicarlo únicamente de forma verbal al superior jerárquico",
+          "Esperar a que la Administración lo compruebe de oficio en nómina"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: la compatibilidad nunca opera de oficio ni basta una comunicación verbal → la regla de oro señala que siempre hay que solicitar la autorización de compatibilidad, aunque el resultado sea compatible.",
+        "parte": 1,
+        "id": "tema-37-q48"
+      },
+      {
+        "enunciado": "Según la infografía, si el resultado es incompatible y el funcionario pasa a servicios especiales, ¿qué deberá solicitar al cesar en el cargo electo?",
+        "opciones": [
+          "El reingreso al servicio activo",
+          "Una nueva autorización de compatibilidad para el cargo ya cesado",
+          "El pase a la situación de excedencia voluntaria",
+          "El pase a la situación de jubilación anticipada"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: al cesar no se solicita una nueva compatibilidad ni la jubilación anticipada → deberá solicitar el reingreso al servicio activo.",
+        "parte": 1,
+        "id": "tema-37-q49"
+      },
+      {
+        "enunciado": "¿Qué norma, según la infografía, regula la situación de servicios especiales junto con la Ley 53/1984?",
+        "opciones": [
+          "El TREBEP, en su artículo 87",
+          "El Estatuto de los Trabajadores, en su artículo 46",
+          "La Ley 30/1984, en su artículo 29",
+          "La Constitución española, en su artículo 103"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no es el Estatuto de los Trabajadores, que regula la excedencia forzosa del personal laboral → la infografía remite al TREBEP, art. 87, para los servicios especiales.",
+        "parte": 1,
+        "id": "tema-37-q50"
+      },
+      {
+        "enunciado": "¿Cómo califica la doctrina, según el texto, el sistema de incompatibilidades regulado por la Ley 53/1984?",
+        "opciones": [
+          "Severo y rígido",
+          "Flexible y garantista",
+          "Permisivo y discrecional",
+          "Transitorio y provisional"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no se describe como flexible ni permisivo → la doctrina lo califica como un sistema severo y rígido.",
+        "parte": 1,
+        "id": "tema-37-q51"
+      },
+      {
+        "enunciado": "¿Qué distinción fundamental establece el texto al analizar las excepciones a la regla general de incompatibilidad?",
+        "opciones": [
+          "Entre actividades públicas y actividades privadas",
+          "Entre personal funcionario y personal estatutario sanitario",
+          "Entre Administración central y Administración periférica estatal",
+          "Entre puestos de libre designación y puestos de concurso general"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: la distinción no es entre tipos de personal ni de provisión de puestos → el texto distingue entre actividades públicas y actividades privadas.",
+        "parte": 1,
+        "id": "tema-37-q52"
+      },
+      {
+        "enunciado": "¿En qué artículo de la Ley 53/1984 se regula la compatibilidad del profesor universitario asociado?",
+        "opciones": [
+          "Art. 4.1",
+          "Art. 5.1",
+          "Art. 3.1",
+          "Art. 6.2"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no se regula en el art. 5 (cargos electivos) ni en el art. 3 (interés público) → el profesor universitario asociado se regula en el art. 4.1.",
+        "parte": 1,
+        "id": "tema-37-q53"
+      },
+      {
+        "enunciado": "¿En qué artículo de la Ley 53/1984 se regulan los cargos electivos compatibles por excepción?",
+        "opciones": [
+          "Art. 5",
+          "Art. 4",
+          "Art. 3",
+          "Art. 6"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no se regulan en el art. 4 (docencia universitaria) ni en el art. 3 (interés público) → los cargos electivos compatibles se regulan en el art. 5.",
+        "parte": 1,
+        "id": "tema-37-q54"
+      },
+      {
+        "enunciado": "¿En qué precepto de la Ley 53/1984 se regulan los supuestos de compatibilidad por razón de interés público?",
+        "opciones": [
+          "Art. 3.1",
+          "Art. 5.2",
+          "Art. 4.2",
+          "Art. 2.1"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no están en el art. 5 (cargos electivos) ni en el art. 4 (docencia) → los supuestos de interés público se regulan en el art. 3.1.",
+        "parte": 1,
+        "id": "tema-37-q55"
+      },
+      {
+        "enunciado": "¿Qué artículo de la Ley 53/1984 exige la previa y expresa autorización de compatibilidad para la segunda actividad?",
+        "opciones": [
+          "Art. 3",
+          "Art. 5",
+          "Art. 7",
+          "Art. 4"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: la exigencia de autorización previa no está en el art. 5, que establece compatibilidad directa → es el art. 3 el que exige la previa y expresa autorización.",
+        "parte": 1,
+        "id": "tema-37-q56"
+      },
+      {
+        "enunciado": "¿Qué precepto regula la excedencia forzosa a la que, en todo caso, debe pasar el personal laboral que incumple las condiciones del art. 5?",
+        "opciones": [
+          "Art. 46.1 del Estatuto de los Trabajadores",
+          "Art. 87 del TREBEP, sobre servicios especiales",
+          "Art. 3 de la Ley 53/1984, sobre autorización previa",
+          "Art. 5 de la Ley 53/1984, sobre cargos electivos"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no es el art. 87 del TREBEP, que regula servicios especiales para funcionarios → para el personal laboral se remite al art. 46.1 del Estatuto de los Trabajadores.",
+        "parte": 1,
+        "id": "tema-37-q57"
+      },
+      {
+        "enunciado": "¿A qué Ministerio corresponde la competencia para la autorización de compatibilidad, según el texto?",
+        "opciones": [
+          "Ministerio de Hacienda y Administraciones Públicas",
+          "Ministerio de Justicia y de las relaciones con las Cortes",
+          "Ministerio de Trabajo y Economía Social del Estado",
+          "Ministerio de Política Territorial y Función Pública"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no corresponde a Justicia ni a Trabajo → la competencia corresponde al Ministerio de Hacienda y Administraciones Públicas, a través de la Oficina de Conflictos de Intereses.",
+        "parte": 1,
+        "id": "tema-37-q58"
+      },
+      {
+        "enunciado": "¿Qué expresión emplea la Ley 53/1984 para precisar que la prohibición alcanza también al desempeño indirecto de un segundo puesto?",
+        "opciones": [
+          "\"Por sí o mediante sustitución\"",
+          "\"De forma directa o a través de terceros interpuestos\"",
+          "\"Personalmente o por medio de representación legal\"",
+          "\"De manera ordinaria o de forma extraordinaria\""
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: el texto no usa la fórmula de 'terceros interpuestos' ni 'representación legal' → la expresión literal de la ley es 'por sí o mediante sustitución'.",
+        "parte": 1,
+        "id": "tema-37-q59"
+      },
+      {
+        "enunciado": "Además de los presupuestos de las AAPP y sus entes dependientes, ¿con cargo a qué otros conceptos tampoco se podrá percibir más de una remuneración?",
+        "opciones": [
+          "Los presupuestos de los órganos constitucionales o lo que resulte de la aplicación de arancel",
+          "Los presupuestos de organizaciones internacionales de las que España forma parte",
+          "Los presupuestos de fundaciones privadas que carecen de ánimo de lucro",
+          "Los presupuestos de los partidos políticos con representación parlamentaria"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no se refiere a organizaciones internacionales ni a fundaciones privadas → la ley extiende la prohibición a lo percibido con cargo a los órganos constitucionales o a lo que resulte de la aplicación de arancel.",
+        "parte": 1,
+        "id": "tema-37-q60"
+      },
+      {
+        "enunciado": "El régimen disciplinario de los funcionarios públicos, regulado en el Título VII (arts. 93 a 98), se contiene en:",
+        "opciones": [
+          "El Real Decreto Legislativo 5/2015, de 30 de octubre (TREBEP)",
+          "La Ley 7/2007, de 12 de abril, del Estatuto Básico del Empleado Público",
+          "La Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común",
+          "La Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con confundirlo con la Ley 7/2007 (EBEP original, ya refundido): el régimen disciplinario vigente está en el texto refundido aprobado por el Real Decreto Legislativo 5/2015. Las Leyes 39/2015 y 40/2015 regulan el procedimiento administrativo común y el régimen jurídico del sector público, no el régimen disciplinario del empleado público.",
+        "parte": 2,
+        "id": "tema-37-q61"
+      },
+      {
+        "enunciado": "¿Qué artículos del TREBEP integran el Título VII, dedicado al régimen disciplinario?",
+        "opciones": [
+          "Los artículos 93 a 98",
+          "Los artículos 85 a 90",
+          "Los artículos 95 a 100",
+          "Los artículos 90 a 95"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con desplazar la numeración: el régimen disciplinario no arranca en el art. 85 ni en el 90, sino en el art. 93, y termina en el art. 98, no en el 95 ni en el 100.",
+        "parte": 2,
+        "id": "tema-37-q62"
+      },
+      {
+        "enunciado": "En lo no previsto en el Título VII del TREBEP, ¿por qué normativa se rige el régimen disciplinario del personal laboral?",
+        "opciones": [
+          "Por la legislación laboral",
+          "Por la Ley 39/2015 del procedimiento administrativo común",
+          "Por el Reglamento disciplinario RD 33/1986 con carácter exclusivo",
+          "Por las normas de función pública de las comunidades autónomas"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con aplicar la Ley 39/2015 (pensada para el procedimiento sancionador común de personal no funcionario) o el RD 33/1986 (supletorio solo para faltas graves de funcionarios): lo no previsto en el Título VII para el personal laboral se rige por la legislación laboral.",
+        "parte": 2,
+        "id": "tema-37-q63"
+      },
+      {
+        "enunciado": "Cuando de la instrucción de un expediente disciplinario resulten indicios fundados de criminalidad, la Administración debe:",
+        "opciones": [
+          "Suspender la tramitación y ponerlo en conocimiento del Ministerio Fiscal",
+          "Archivar definitivamente el expediente disciplinario sin más trámite",
+          "Continuar la tramitación hasta su resolución sin informar a nadie",
+          "Remitirlo directamente a la Abogacía del Estado sin suspenderlo"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se archiva ni se tramita como si nada: ante indicios fundados de criminalidad se suspende la tramitación del expediente disciplinario y se pone en conocimiento del Ministerio Fiscal, sin perjuicio de la posterior responsabilidad disciplinaria.",
+        "parte": 2,
+        "id": "tema-37-q64"
+      },
+      {
+        "enunciado": "El principio de legalidad y tipicidad de faltas y sanciones se articula mediante la predeterminación normativa o, para el personal laboral, mediante:",
+        "opciones": [
+          "Los convenios colectivos",
+          "El Reglamento disciplinario estatal RD 33/1986",
+          "Las instrucciones internas de cada organismo",
+          "Los acuerdos de la Mesa General de Negociación"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con pensar en el RD 33/1986 (supletorio solo para funcionarios): para el personal laboral, la tipicidad se concreta a través de los convenios colectivos, no de instrucciones internas ni de acuerdos de negociación.",
+        "parte": 2,
+        "id": "tema-37-q65"
+      },
+      {
+        "enunciado": "Respecto al principio de (ir)retroactividad en el régimen disciplinario, el texto establece:",
+        "opciones": [
+          "Irretroactividad de las disposiciones no favorables y retroactividad de las favorables al infractor",
+          "Retroactividad de las disposiciones no favorables e irretroactividad de las favorables al infractor",
+          "Irretroactividad absoluta de cualquier disposición sancionadora, sea o no favorable",
+          "Retroactividad absoluta de cualquier disposición sancionadora, sea o no favorable"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de lo que podría parecer: no todo es irretroactivo ni todo retroactivo; lo desfavorable para el presunto infractor es irretroactivo y lo favorable es retroactivo, como en el derecho sancionador general.",
+        "parte": 2,
+        "id": "tema-37-q66"
+      },
+      {
+        "enunciado": "El principio de proporcionalidad en el régimen disciplinario resulta aplicable a:",
+        "opciones": [
+          "Tanto a la clasificación de infracciones y sanciones como a su aplicación",
+          "Únicamente a la clasificación de las infracciones y sanciones",
+          "Únicamente a la aplicación de las sanciones ya clasificadas",
+          "Únicamente a la fase instructora del procedimiento disciplinario"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se limita a una sola fase: el principio de proporcionalidad se proyecta tanto sobre la clasificación de infracciones y sanciones como sobre su aplicación concreta al caso.",
+        "parte": 2,
+        "id": "tema-37-q67"
+      },
+      {
+        "enunciado": "¿Qué principio de la potestad disciplinaria exige que solo pueda sancionarse al empleado público por hechos que le sean imputables?",
+        "opciones": [
+          "El principio de culpabilidad",
+          "El principio de legalidad",
+          "El principio de presunción de inocencia",
+          "El principio de proporcionalidad"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con confundirlo con la presunción de inocencia (exige prueba de la conducta) o la legalidad (exige tipificación previa): el que exige imputabilidad personal de los hechos es el principio de culpabilidad.",
+        "parte": 2,
+        "id": "tema-37-q68"
+      },
+      {
+        "enunciado": "El principio según el cual el presunto responsable se considera inocente mientras no se acredite lo contrario en el expediente disciplinario es el de:",
+        "opciones": [
+          "Presunción de inocencia",
+          "Tipicidad de las faltas y sanciones",
+          "Proporcionalidad de la sanción",
+          "Irretroactividad de la norma sancionadora"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, la tipicidad, la proporcionalidad y la irretroactividad regulan otros aspectos (predeterminación de faltas, graduación de sanciones y aplicación temporal): el que protege al presunto infractor hasta que se demuestre su responsabilidad es la presunción de inocencia.",
+        "parte": 2,
+        "id": "tema-37-q69"
+      },
+      {
+        "enunciado": "Según el art. 95.2 del TREBEP, ¿cuál de las siguientes conductas es la tipificada como falta muy grave en relación con el deber de respeto a la Constitución?",
+        "opciones": [
+          "El incumplimiento del deber de respeto a la Constitución y a los Estatutos de Autonomía en el ejercicio de la función pública",
+          "El abandono del servicio o no hacerse cargo voluntariamente de las tareas encomendadas",
+          "El notorio incumplimiento de las funciones esenciales inherentes al puesto de trabajo",
+          "La violación del deber de imparcialidad en el ejercicio de las funciones públicas"
+        ],
+        "correcta": 0,
+        "explicacion": "Las cuatro son faltas muy graves del art. 95.2, pero la referida específicamente al deber de respeto a la Constitución y los Estatutos de Autonomía es la letra a); las otras corresponden a las letras c), g) y h).",
+        "parte": 2,
+        "id": "tema-37-q70"
+      },
+      {
+        "enunciado": "¿Cuál de las siguientes es la falta muy grave del art. 95.2 del TREBEP relativa a la discriminación?",
+        "opciones": [
+          "Toda actuación que suponga discriminación por razón de origen racial, religión, discapacidad, edad u orientación sexual",
+          "La publicación o utilización indebida de documentación a la que se tenga acceso por razón del cargo",
+          "La negligencia en la custodia de secretos oficiales que provoque su difusión indebida",
+          "La obstaculización al ejercicio de las libertades públicas y los derechos sindicales"
+        ],
+        "correcta": 0,
+        "explicacion": "Las cuatro figuran en el art. 95.2, pero la que tipifica expresamente la discriminación por origen racial, religión, discapacidad, edad u orientación sexual, entre otras causas, es la letra b); las demás son las letras e), f) e i).",
+        "parte": 2,
+        "id": "tema-37-q71"
+      },
+      {
+        "enunciado": "El abandono del servicio, así como no hacerse cargo voluntariamente de las tareas o funciones encomendadas, se tipifica en el art. 95.2 del TREBEP como:",
+        "opciones": [
+          "Falta muy grave",
+          "Falta grave",
+          "Falta leve",
+          "Infracción penal, no disciplinaria"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es una falta grave ni leve ni una cuestión puramente penal: el abandono del servicio y no hacerse cargo de las tareas encomendadas está expresamente recogido como falta muy grave en la letra c) del art. 95.2.",
+        "parte": 2,
+        "id": "tema-37-q72"
+      },
+      {
+        "enunciado": "¿Cuál de las siguientes conductas es la falta muy grave del art. 95.2 relativa a la adopción de acuerdos ilegales?",
+        "opciones": [
+          "La adopción de acuerdos manifiestamente ilegales que causen perjuicio grave a la Administración o a los ciudadanos",
+          "El notorio incumplimiento de las funciones esenciales inherentes al puesto de trabajo",
+          "La negligencia en la custodia de secretos oficiales que provoque su difusión indebida",
+          "La obstaculización al ejercicio de las libertades públicas y los derechos sindicales"
+        ],
+        "correcta": 0,
+        "explicacion": "Las cuatro son faltas muy graves, pero la referida a la adopción de acuerdos manifiestamente ilegales con perjuicio grave es la letra d); las otras corresponden a las letras g), f) e i).",
+        "parte": 2,
+        "id": "tema-37-q73"
+      },
+      {
+        "enunciado": "La publicación o utilización indebida de documentación o información a la que se tenga o haya tenido acceso por razón del cargo o función se tipifica en el art. 95.2 del TREBEP como:",
+        "opciones": [
+          "Falta muy grave",
+          "Falta grave",
+          "Falta leve",
+          "Causa de responsabilidad civil, no disciplinaria"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no queda rebajada a falta grave ni leve: usar o publicar indebidamente información obtenida por razón del cargo está tipificado como falta muy grave en la letra e) del art. 95.2.",
+        "parte": 2,
+        "id": "tema-37-q74"
+      },
+      {
+        "enunciado": "¿Cuál de las siguientes conductas es la falta muy grave del art. 95.2 relativa a la custodia de secretos oficiales?",
+        "opciones": [
+          "La negligencia en la custodia de secretos oficiales que sea causa de su publicación o difusión indebida",
+          "La adopción de acuerdos manifiestamente ilegales que causen perjuicio grave a la Administración",
+          "El notorio incumplimiento de las funciones esenciales inherentes al puesto de trabajo",
+          "La violación del deber de imparcialidad en el ejercicio de las funciones públicas"
+        ],
+        "correcta": 0,
+        "explicacion": "Las cuatro son faltas muy graves del art. 95.2, pero la que se refiere a la negligencia en la custodia de secretos oficiales es la letra f); las otras corresponden a las letras d), g) y h).",
+        "parte": 2,
+        "id": "tema-37-q75"
+      },
+      {
+        "enunciado": "El notorio incumplimiento de las funciones esenciales inherentes al puesto de trabajo o funciones encomendadas se tipifica en el art. 95.2 del TREBEP como:",
+        "opciones": [
+          "Falta muy grave",
+          "Falta grave",
+          "Falta leve",
+          "Causa automática de jubilación forzosa"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se trata de una mera falta grave ni leve: el notorio incumplimiento de las funciones esenciales del puesto está recogido como falta muy grave en la letra g) del art. 95.2.",
+        "parte": 2,
+        "id": "tema-37-q76"
+      },
+      {
+        "enunciado": "¿Cuál de las siguientes conductas es la falta muy grave del art. 95.2 relativa a las libertades públicas y los derechos sindicales?",
+        "opciones": [
+          "La obstaculización al ejercicio de las libertades públicas y los derechos sindicales",
+          "La violación del deber de imparcialidad en el ejercicio de las funciones públicas",
+          "El acoso laboral a compañeros o subordinados en el ejercicio del puesto de trabajo",
+          "El abandono del servicio o no hacerse cargo voluntariamente de las tareas encomendadas"
+        ],
+        "correcta": 0,
+        "explicacion": "Las cuatro son faltas muy graves del art. 95.2, pero la que recoge la obstaculización al ejercicio de libertades públicas y derechos sindicales es la letra i); las otras corresponden a las letras h), j) y c).",
+        "parte": 2,
+        "id": "tema-37-q77"
+      },
+      {
+        "enunciado": "El acoso laboral, tal y como lo recoge el art. 95.2 del TREBEP, se tipifica como:",
+        "opciones": [
+          "Falta muy grave",
+          "Falta grave",
+          "Falta leve",
+          "Infracción exclusivamente penal, no disciplinaria"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se trata de una falta grave, leve ni de una cuestión puramente penal: el acoso laboral está expresamente recogido como falta muy grave en la letra j) del art. 95.2.",
+        "parte": 2,
+        "id": "tema-37-q78"
+      },
+      {
+        "enunciado": "¿Cuántas faltas muy graves enumera expresamente el art. 95.2 del TREBEP, de la letra a) a la j)?",
+        "opciones": [
+          "Diez",
+          "Ocho",
+          "Doce",
+          "Siete"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con quedarse corto o pasarse: el art. 95.2 enumera exactamente diez faltas muy graves, de la a) a la j), sin perjuicio de otras que puedan tipificarse por ley o convenio colectivo.",
+        "parte": 2,
+        "id": "tema-37-q79"
+      },
+      {
+        "enunciado": "Además de las enumeradas en el art. 95.2, ¿qué otras conductas pueden tipificarse como faltas muy graves según el TREBEP?",
+        "opciones": [
+          "Las que tipifique como tales una ley de las Cortes Generales, de la asamblea legislativa autonómica o un convenio colectivo",
+          "Las que determine unilateralmente cada jefatura de personal mediante instrucción interna",
+          "Las que establezca el Consejo de Ministros mediante real decreto, sin necesidad de rango de ley",
+          "Las que fije cada subsecretaría ministerial en su reglamento de régimen interior"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no basta una instrucción interna ni un real decreto del Gobierno sin rango de ley: también serán faltas muy graves las que tipifiquen como tales una ley de las Cortes Generales, de la asamblea legislativa autonómica, o los convenios colectivos para el personal laboral.",
+        "parte": 2,
+        "id": "tema-37-q80"
+      },
+      {
+        "enunciado": "¿Quién establece las faltas graves de los funcionarios públicos según el TREBEP?",
+        "opciones": [
+          "Ley de las Cortes Generales o de la asamblea legislativa autonómica, o convenio colectivo para el personal laboral",
+          "Exclusivamente el Reglamento de Régimen Disciplinario estatal, aprobado por el RD 33/1986",
+          "Cada Administración mediante circular interna, sin necesidad de norma con rango de ley",
+          "El Ministerio Fiscal, en coordinación con la Abogacía del Estado y el Consejo de Ministros"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con atribuirlo al RD 33/1986 o a una simple circular: las faltas graves se establecen por ley de las Cortes Generales o de la asamblea legislativa autonómica, o por convenio colectivo para el personal laboral; el RD 33/1986 solo actúa de forma supletoria.",
+        "parte": 2,
+        "id": "tema-37-q81"
+      },
+      {
+        "enunciado": "¿Qué norma actúa con carácter supletorio a nivel estatal para regular las faltas graves, criticada por la doctrina por no cumplir la exigencia de ley?",
+        "opciones": [
+          "El Reglamento de Régimen Disciplinario, aprobado por RD 33/1986",
+          "La Ley 39/2015, del Procedimiento Administrativo Común",
+          "El Real Decreto Legislativo 5/2015, Texto Refundido del EBEP",
+          "La Ley 30/1992, de Régimen Jurídico de las Administraciones Públicas"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con confundirlo con el TREBEP o con la Ley 39/2015: la norma supletoria y criticada por la doctrina por carecer de rango de ley es el Reglamento de Régimen Disciplinario, aprobado por el RD 33/1986, de 10 de enero.",
+        "parte": 2,
+        "id": "tema-37-q82"
+      },
+      {
+        "enunciado": "¿Cuándo se admite la aplicación del RD 33/1986, pese a la crítica doctrinal por no cumplir la exigencia de ley?",
+        "opciones": [
+          "Cuando no exista otra norma autonómica que regule ese comportamiento dañoso, que quedaría impune de no aplicarse",
+          "Nunca, porque su aplicación está expresamente prohibida por el TREBEP",
+          "Solo cuando lo solicite expresamente el funcionario interesado en el expediente",
+          "Únicamente respecto del personal laboral, nunca respecto de los funcionarios de carrera"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no está prohibido ni depende de que lo pida el interesado: se admite su aplicación siempre que no exista otra norma autonómica que regule ese comportamiento dañoso, pues de lo contrario quedaría impune.",
+        "parte": 2,
+        "id": "tema-37-q83"
+      },
+      {
+        "enunciado": "¿Cuál de las siguientes NO es una de las circunstancias que, según el texto, deben valorarse para establecer las faltas graves?",
+        "opciones": [
+          "La antigüedad del funcionario en el cuerpo o escala al que pertenece",
+          "El grado en que se haya vulnerado la legalidad",
+          "La gravedad de los daños causados al interés público, patrimonio o bienes",
+          "El descrédito para la imagen pública de la Administración"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, la antigüedad no aparece como criterio en el texto: las circunstancias a valorar son el grado de vulneración de la legalidad, la gravedad de los daños causados y el descrédito para la imagen pública de la Administración.",
+        "parte": 2,
+        "id": "tema-37-q84"
+      },
+      {
+        "enunciado": "¿Quién determina el régimen aplicable a las faltas leves de los funcionarios públicos según el TREBEP?",
+        "opciones": [
+          "Las leyes de función pública que se dicten en desarrollo del Estatuto",
+          "Exclusivamente el Reglamento disciplinario estatal RD 33/1986",
+          "El Ministerio de Hacienda y Función Pública mediante orden ministerial",
+          "Cada jefatura de personal mediante instrucción de servicio"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se deja a una orden ministerial ni a una instrucción interna: son las leyes de función pública que se dicten en desarrollo del Estatuto las que determinan el régimen aplicable a las faltas leves, atendiendo a las mismas circunstancias que para las graves.",
+        "parte": 2,
+        "id": "tema-37-q85"
+      },
+      {
+        "enunciado": "¿Qué artículo del TREBEP regula las sanciones disciplinarias de los funcionarios públicos?",
+        "opciones": [
+          "El artículo 96",
+          "El artículo 93",
+          "El artículo 95",
+          "El artículo 98"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con confundirlo con el art. 95 (faltas) o el 93 (régimen disciplinario general): las sanciones se regulan específicamente en el artículo 96 del TREBEP.",
+        "parte": 2,
+        "id": "tema-37-q86"
+      },
+      {
+        "enunciado": "¿Cuál es la sanción disciplinaria más leve prevista en el art. 96 del TREBEP?",
+        "opciones": [
+          "El apercibimiento",
+          "El traslado forzoso",
+          "La suspensión de funciones",
+          "El demérito"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el traslado forzoso, la suspensión y el demérito son sanciones más graves que preceden en intensidad a la separación del servicio: la sanción más leve del catálogo del art. 96 es el apercibimiento.",
+        "parte": 2,
+        "id": "tema-37-q87"
+      },
+      {
+        "enunciado": "¿Cuál es la sanción disciplinaria más grave del art. 96 del TREBEP, reservada exclusivamente a las faltas muy graves?",
+        "opciones": [
+          "La separación del servicio",
+          "El apercibimiento",
+          "El traslado forzoso",
+          "El demérito, de menor intensidad"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el apercibimiento, el traslado forzoso y el demérito son sanciones de menor entidad: la más grave, reservada solo a faltas muy graves, es la separación del servicio.",
+        "parte": 2,
+        "id": "tema-37-q88"
+      },
+      {
+        "enunciado": "La sanción de separación del servicio, impuesta por la comisión de una falta muy grave, conlleva además:",
+        "opciones": [
+          "La prohibición de reingreso en la función pública",
+          "El reintegro automático de todos los haberes percibidos",
+          "La obligación de indemnizar al interés general con el doble del sueldo",
+          "El ascenso automático de los compañeros del puesto afectado"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no implica ni reintegro de haberes ni indemnizaciones automáticas: la separación del servicio conlleva la prohibición de reingresar en la función pública.",
+        "parte": 2,
+        "id": "tema-37-q89"
+      },
+      {
+        "enunciado": "Para el personal laboral, la sanción equivalente a la separación del servicio de los funcionarios es:",
+        "opciones": [
+          "El despido disciplinario",
+          "El traslado forzoso con cambio de residencia",
+          "La suspensión de empleo y sueldo",
+          "El apercibimiento por escrito"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con confundirlo con el traslado forzoso o la suspensión de empleo y sueldo, que son sanciones de menor entidad: la equivalente a la separación del servicio para el personal laboral es el despido disciplinario.",
+        "parte": 2,
+        "id": "tema-37-q90"
+      },
+      {
+        "enunciado": "El despido disciplinario del personal laboral, equivalente a la separación del servicio, solo puede sancionar:",
+        "opciones": [
+          "La comisión de faltas muy graves",
+          "La comisión de faltas graves o muy graves indistintamente",
+          "La comisión de faltas leves reiteradas en el tiempo",
+          "Cualquier falta, con independencia de su calificación"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no vale para faltas graves ni leves por reiteración: igual que la separación del servicio, el despido disciplinario del personal laboral solo puede sancionar la comisión de faltas muy graves.",
+        "parte": 2,
+        "id": "tema-37-q91"
+      },
+      {
+        "enunciado": "¿Qué sanción del art. 96 del TREBEP consiste en el traslado del puesto de trabajo, con o sin cambio de residencia?",
+        "opciones": [
+          "El traslado forzoso",
+          "La separación del servicio",
+          "La suspensión de funciones",
+          "El demérito, de menor intensidad"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, la separación del servicio y la suspensión de funciones son sanciones distintas que no implican necesariamente cambio de puesto: la que consiste en trasladar al funcionario, con o sin cambio de residencia, es el traslado forzoso.",
+        "parte": 2,
+        "id": "tema-37-q92"
+      },
+      {
+        "enunciado": "¿Cuál es la duración máxima de la sanción de suspensión de funciones prevista en el art. 96 del TREBEP?",
+        "opciones": [
+          "6 años",
+          "3 años",
+          "2 años",
+          "10 años"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con confundirla con los plazos de prescripción de las infracciones y sanciones (3, 2 o 1 año): la duración máxima de la sanción de suspensión de funciones es de 6 años.",
+        "parte": 2,
+        "id": "tema-37-q93"
+      },
+      {
+        "enunciado": "¿Qué sanción del art. 96 del TREBEP consiste en una pérdida de consideración, sin llegar a las consecuencias del traslado, la suspensión o la separación?",
+        "opciones": [
+          "El demérito",
+          "El apercibimiento",
+          "El despido disciplinario",
+          "La suspensión de empleo y sueldo"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el apercibimiento es menos intenso y el despido o la suspensión de empleo y sueldo son propios del personal laboral y de mayor gravedad: la sanción intermedia que consiste en demérito es precisamente la llamada «el demérito».",
+        "parte": 2,
+        "id": "tema-37-q94"
+      },
+      {
+        "enunciado": "¿A los cuántos años prescriben las infracciones calificadas como faltas muy graves según el TREBEP?",
+        "opciones": [
+          "A los 3 años",
+          "A los 2 años",
+          "A los 6 meses",
+          "Al cabo de un año"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con confundirlo con las infracciones graves (2 años) o leves (6 meses): las infracciones muy graves prescriben a los 3 años.",
+        "parte": 2,
+        "id": "tema-37-q95"
+      },
+      {
+        "enunciado": "¿A los cuántos años prescriben las infracciones calificadas como faltas graves según el TREBEP?",
+        "opciones": [
+          "A los 2 años",
+          "A los 3 años",
+          "A los 6 meses",
+          "Al cabo de un año"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con confundirlo con las infracciones muy graves (3 años) o leves (6 meses): las infracciones graves prescriben a los 2 años.",
+        "parte": 2,
+        "id": "tema-37-q96"
+      },
+      {
+        "enunciado": "¿En qué plazo prescriben las infracciones calificadas como faltas leves según el TREBEP?",
+        "opciones": [
+          "A los 6 meses",
+          "Al cabo de un año",
+          "A los 2 años",
+          "A los 3 años"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con confundirlo con las infracciones graves (2 años) o muy graves (3 años): las infracciones leves prescriben al plazo más corto, 6 meses.",
+        "parte": 2,
+        "id": "tema-37-q97"
+      },
+      {
+        "enunciado": "¿A los cuántos años prescriben las sanciones impuestas por la comisión de faltas muy graves?",
+        "opciones": [
+          "A los 3 años",
+          "A los 2 años",
+          "Al cabo de un año",
+          "A los 6 meses"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con confundirlo con las sanciones por faltas graves (2 años) o leves (1 año): las sanciones impuestas por faltas muy graves prescriben a los 3 años, igual plazo que las infracciones muy graves.",
+        "parte": 2,
+        "id": "tema-37-q98"
+      },
+      {
+        "enunciado": "¿A los cuántos años prescriben las sanciones impuestas por la comisión de faltas graves?",
+        "opciones": [
+          "A los 2 años",
+          "A los 3 años",
+          "Al cabo de un año",
+          "A los 6 meses"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con confundirlo con las sanciones por faltas muy graves (3 años) o leves (1 año): las sanciones impuestas por faltas graves prescriben a los 2 años.",
+        "parte": 2,
+        "id": "tema-37-q99"
+      },
+      {
+        "enunciado": "¿En qué plazo prescriben las sanciones impuestas por la comisión de faltas leves?",
+        "opciones": [
+          "Al cabo de un año",
+          "A los 6 meses",
+          "A los 2 años",
+          "A los 3 años"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, las sanciones por faltas leves no prescriben a los 6 meses (ese es el plazo de las infracciones leves, no de las sanciones): las sanciones por faltas leves prescriben al año.",
+        "parte": 2,
+        "id": "tema-37-q100"
+      },
+      {
+        "enunciado": "¿Desde cuándo comienza a contarse el plazo de prescripción de las faltas disciplinarias?",
+        "opciones": [
+          "Desde que se hubieran cometido, o desde el cese de su comisión en el caso de faltas continuadas",
+          "Desde la firmeza de la resolución sancionadora que las declara",
+          "Desde la notificación del pliego de cargos formulado al interesado",
+          "Desde la fecha de ingreso del funcionario en el cuerpo o escala"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se cuenta desde la resolución sancionadora (ese es el cómputo de la prescripción de las sanciones) ni desde el pliego de cargos: el plazo de las faltas se cuenta desde que se cometieron, o desde el cese de la comisión si son continuadas.",
+        "parte": 2,
+        "id": "tema-37-q101"
+      },
+      {
+        "enunciado": "¿Desde cuándo comienza a contarse el plazo de prescripción de las sanciones disciplinarias ya impuestas?",
+        "opciones": [
+          "Desde la firmeza de la resolución sancionadora",
+          "Desde que se cometió la falta sancionada",
+          "Desde el cese en la comisión de la falta continuada",
+          "Desde la apertura del expediente disciplinario"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se cuenta desde que se cometió la falta ni desde la apertura del expediente (eso es propio del cómputo de las faltas): el plazo de prescripción de las sanciones se cuenta desde la firmeza de la resolución sancionadora.",
+        "parte": 2,
+        "id": "tema-37-q102"
+      },
+      {
+        "enunciado": "¿Puede imponerse una sanción por la comisión de una falta muy grave o grave sin seguir un procedimiento?",
+        "opciones": [
+          "No, solo puede imponerse mediante el procedimiento previamente establecido",
+          "Sí, siempre que el superior jerárquico lo autorice verbalmente",
+          "Sí, cuando el funcionario reconozca los hechos por escrito",
+          "Sí, si existe urgencia debidamente motivada por el órgano sancionador"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, ni el reconocimiento de hechos ni la urgencia motivada eximen del trámite: no podrá imponerse sanción por falta muy grave o grave sino mediante el procedimiento previamente establecido.",
+        "parte": 2,
+        "id": "tema-37-q103"
+      },
+      {
+        "enunciado": "¿Cómo se tramita la imposición de sanciones por faltas leves según el texto?",
+        "opciones": [
+          "Mediante procedimiento sumario, con audiencia al interesado",
+          "Mediante el mismo procedimiento extenso que para las faltas muy graves",
+          "Sin necesidad de ningún trámite ni audiencia al interesado",
+          "Mediante resolución directa del Ministerio Fiscal"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se prescinde de la audiencia ni se exige el mismo trámite extenso que para las faltas muy graves: las faltas leves se sancionan por procedimiento sumario, con audiencia al interesado.",
+        "parte": 2,
+        "id": "tema-37-q104"
+      },
+      {
+        "enunciado": "¿A qué principios debe atender la estructura del procedimiento disciplinario, sea sumario o no, según el texto?",
+        "opciones": [
+          "Eficacia, celeridad y economía procesal",
+          "Jerarquía, competencia y coordinación",
+          "Publicidad, contradicción y oralidad",
+          "Especialidad, subsidiariedad y supletoriedad"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con confundirlos con los principios generales de organización administrativa (jerarquía, competencia, coordinación): el procedimiento disciplinario se estructura atendiendo a eficacia, celeridad y economía procesal, con respeto a las garantías de defensa.",
+        "parte": 2,
+        "id": "tema-37-q105"
+      },
+      {
+        "enunciado": "En el procedimiento disciplinario debe existir separación entre la fase instructora y la sancionadora, encomendadas a:",
+        "opciones": [
+          "Órganos distintos",
+          "El mismo órgano, en fases temporales diferentes",
+          "El Ministerio Fiscal en ambas fases",
+          "La Abogacía del Estado en ambas fases"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no basta con diferenciar fases temporales dentro del mismo órgano: la ley exige que la fase instructora y la sancionadora se encomienden a órganos distintos.",
+        "parte": 2,
+        "id": "tema-37-q106"
+      },
+      {
+        "enunciado": "¿Cuáles de los siguientes trámites son propios de la fase instructora del procedimiento disciplinario?",
+        "opciones": [
+          "Pliego de cargos, escrito de descargos, práctica de prueba y alegaciones finales",
+          "Recurso de alzada y recurso contencioso-administrativo",
+          "La suspensión definitiva del funcionario y su separación del servicio",
+          "Publicación en el Boletín Oficial del Estado y toma de posesión"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, los recursos y la publicación son trámites de otras fases o procedimientos: en la fase instructora, con audiencia imprescindible del interesado, se dan el pliego de cargos, el escrito de descargos, la práctica de prueba y las alegaciones finales.",
+        "parte": 2,
+        "id": "tema-37-q107"
+      },
+      {
+        "enunciado": "La resolución de la fase sancionadora del procedimiento disciplinario es recurrible en:",
+        "opciones": [
+          "Vía administrativa y vía contencioso-administrativa",
+          "Exclusivamente vía penal ante el Juzgado de Instrucción",
+          "Exclusivamente vía laboral ante el Juzgado de lo Social",
+          "Ninguna vía, pues es directamente ejecutiva y firme"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es irrecurrible ni se limita a la vía penal o laboral: la resolución de la fase sancionadora puede recurrirse tanto en vía administrativa como en vía contencioso-administrativa.",
+        "parte": 2,
+        "id": "tema-37-q108"
+      },
+      {
+        "enunciado": "¿Cuál es la duración máxima de la suspensión provisional como medida cautelar en un expediente disciplinario, salvo paralización imputable al interesado?",
+        "opciones": [
+          "6 meses",
+          "1 año",
+          "6 años",
+          "3 meses"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con confundirla con la duración máxima de la sanción de suspensión de funciones (6 años): la suspensión provisional como medida cautelar no puede exceder, en general, de 6 meses, salvo paralización del procedimiento imputable al interesado.",
+        "parte": 2,
+        "id": "tema-37-q109"
+      },
+      {
+        "enunciado": "Si durante la tramitación de un procedimiento judicial la suspensión provisional del funcionario excede de 6 meses, ¿qué consecuencia tiene?",
+        "opciones": [
+          "No supone la pérdida del puesto de trabajo",
+          "Supone automáticamente la separación del servicio",
+          "Supone el despido disciplinario inmediato",
+          "Obliga a reincorporar al funcionario de forma inmediata"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no acarrea separación ni despido automático: si la suspensión provisional durante un procedimiento judicial excede de 6 meses, el texto aclara que ello no supone pérdida del puesto de trabajo.",
+        "parte": 2,
+        "id": "tema-37-q110"
+      },
+      {
+        "enunciado": "El Régimen Especial de la Seguridad Social de los funcionarios civiles del Estado está integrado por:",
+        "opciones": [
+          "El Régimen de Clases Pasivas del Estado y el Mutualismo Administrativo",
+          "Únicamente el Régimen General de la Seguridad Social",
+          "Únicamente la Mutualidad General Judicial (MUGEJU)",
+          "El Régimen de Clases Pasivas y el Régimen General de la Seguridad Social"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se reduce al Régimen General ni solo a la MUGEJU: el Régimen Especial de los funcionarios civiles del Estado se integra por el Régimen de Clases Pasivas del Estado y el Mutualismo Administrativo.",
+        "parte": 2,
+        "id": "tema-37-q111"
+      },
+      {
+        "enunciado": "¿Desde qué fecha se produjo la integración en el Régimen General de la Seguridad Social de los funcionarios de nuevo ingreso de la Administración Civil del Estado?",
+        "opciones": [
+          "Desde el 1 de enero de 2011",
+          "Desde el 1 de enero de 2007",
+          "Desde el 1 de enero de 2015",
+          "Desde el 1 de enero de 1986"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con confundirla con la fecha de la Ley 7/2007 o del RD 33/1986: la integración en el Régimen General de los funcionarios de nuevo ingreso de la Administración Civil del Estado se produjo el 1 de enero de 2011.",
+        "parte": 2,
+        "id": "tema-37-q112"
+      },
+      {
+        "enunciado": "Las prestaciones que gestiona el Régimen de Clases Pasivas del Estado son:",
+        "opciones": [
+          "Las pensiones de jubilación o retiro y las prestaciones de muerte y supervivencia",
+          "Únicamente la asistencia sanitaria de los funcionarios y sus beneficiarios",
+          "Únicamente las prestaciones por incapacidad temporal",
+          "Las ayudas por estudios universitarios de los hijos de los mutualistas"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, la asistencia sanitaria, la incapacidad temporal y las ayudas por estudios son prestaciones del Mutualismo Administrativo: el Régimen de Clases Pasivas gestiona las pensiones de jubilación o retiro y las de muerte y supervivencia.",
+        "parte": 2,
+        "id": "tema-37-q113"
+      },
+      {
+        "enunciado": "El Mutualismo Administrativo de los funcionarios civiles del Estado está gestionado por las siguientes entidades:",
+        "opciones": [
+          "MUFACE, MUGEJU e ISFAS",
+          "El INSS, la TGSS y el SEPE",
+          "La Dirección General de Costes de Personal y la de Personal de Defensa",
+          "El Ministerio de Hacienda y Función Pública exclusivamente"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con las entidades del Régimen General (INSS, TGSS, SEPE) o con los órganos gestores de Clases Pasivas: el Mutualismo Administrativo se gestiona a través de MUFACE, la Mutualidad General Judicial (MUGEJU) y el ISFAS.",
+        "parte": 2,
+        "id": "tema-37-q114"
+      },
+      {
+        "enunciado": "¿Qué significan las siglas ISFAS, una de las entidades gestoras del Mutualismo Administrativo?",
+        "opciones": [
+          "Instituto Social de las Fuerzas Armadas",
+          "Instituto de Seguridad y Fomento de la Administración del Estado",
+          "Instituto de Salud y Formación de la Administración del Estado",
+          "Instituto Social de Funcionarios de la Administración del Estado"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con las denominaciones parecidas pero inventadas: ISFAS corresponde a Instituto Social de las Fuerzas Armadas, entidad gestora del mutualismo del personal militar.",
+        "parte": 2,
+        "id": "tema-37-q115"
+      },
+      {
+        "enunciado": "Según el texto, ¿cómo se presta la asistencia sanitaria en el Mutualismo Administrativo?",
+        "opciones": [
+          "Mediante un sistema de gestión indirecta, a través de conciertos con entidades públicas y privadas",
+          "Mediante gestión directa exclusiva de los hospitales públicos del Sistema Nacional de Salud",
+          "Mediante reembolso íntegro de cualquier gasto sanitario privado sin concierto previo",
+          "Mediante gestión directa exclusiva de clínicas privadas de MUFACE"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es gestión directa exclusiva de la sanidad pública ni reembolso libre sin concierto: la asistencia sanitaria del Mutualismo Administrativo se presta por un sistema de gestión indirecta, mediante conciertos con entidades públicas y privadas.",
+        "parte": 2,
+        "id": "tema-37-q116"
+      },
+      {
+        "enunciado": "En la dispensación de medicamentos en oficinas de farmacia, ¿cuál es la regla general de participación económica del mutualista?",
+        "opciones": [
+          "El 30% del precio de venta al público (PVP)",
+          "El 10% del precio de venta al público (PVP)",
+          "El 50% del precio de venta al público (PVP)",
+          "La gratuidad total, sin ninguna participación"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es gratuita ni se reduce al 10% o al 50%: la regla general en la dispensación de medicamentos en oficina de farmacia es la participación del mutualista con un 30% del PVP.",
+        "parte": 2,
+        "id": "tema-37-q117"
+      },
+      {
+        "enunciado": "La prestación de gran invalidez del Mutualismo Administrativo consiste en una cantidad mensual igual a:",
+        "opciones": [
+          "El 50% de la pensión que le corresponda según la legislación de Clases Pasivas",
+          "El 100% de la pensión que le corresponda según la legislación de Clases Pasivas",
+          "El 30% de la pensión que le corresponda según la legislación de Clases Pasivas",
+          "El 75% del último sueldo íntegro percibido en situación de activo"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con confundirla con el porcentaje de participación en farmacia (30%) o con el sueldo en activo: la gran invalidez consiste en una cantidad mensual igual al 50% de la pensión correspondiente según la legislación de Clases Pasivas.",
+        "parte": 2,
+        "id": "tema-37-q118"
+      },
+      {
+        "enunciado": "La prestación por hijo o menor acogido a cargo minusválido del Mutualismo Administrativo exige, para los mayores de 18 años, un grado de minusvalía:",
+        "opciones": [
+          "Igual o superior al 65%",
+          "Igual o superior al 33%",
+          "Igual o superior al 50%",
+          "Igual o superior al 75%"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con los porcentajes habituales de otras prestaciones por discapacidad (33% o 50%): para esta prestación concreta del Mutualismo Administrativo el grado exigido en mayores de 18 años es igual o superior al 65%.",
+        "parte": 2,
+        "id": "tema-37-q119"
+      },
+      {
+        "enunciado": "La ayuda de sepelio del Mutualismo Administrativo tiene por objeto:",
+        "opciones": [
+          "Sufragar los gastos de sepelio de un beneficiario",
+          "Financiar los estudios universitarios de los hijos del mutualista fallecido",
+          "Compensar económicamente al funcionario por una gran invalidez",
+          "Costear el tratamiento farmacéutico de enfermedades crónicas"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se destina a estudios, a la gran invalidez ni al tratamiento farmacéutico (que tienen sus propias prestaciones): la ayuda de sepelio sirve específicamente para sufragar los gastos de sepelio de un beneficiario.",
+        "parte": 2,
+        "id": "tema-37-q120"
+      },
+      {
+        "enunciado": "El art. 4.1 de la Ley 53/1984 permite compatibilizar actividades públicas solo en tres supuestos tasados. ¿Cuál de las siguientes combinaciones NO figura entre ellos?",
+        "opciones": [
+          "Profesor universitario asociado a tiempo parcial y con duración determinada, conforme al art. 4.1 de la Ley 53/1984.",
+          "Personal docente e investigador universitario con un segundo puesto de libre designación en un departamento ministerial, a tiempo parcial reglamentario.",
+          "Personal docente e investigador universitario con segundo puesto en el sector público sanitario o investigador puro, ambos a tiempo parcial reglamentario.",
+          "Profesores titulares de escuelas universitarias de enfermería con segundo puesto en el sector público sanitario, en las mismas condiciones."
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: un puesto de libre designación en un departamento ministerial no aparece en el listado cerrado del art. 4.1. Los tres únicos supuestos son el profesor asociado, el docente/investigador universitario con plaza sanitaria o investigadora pura, y el profesor de enfermería con plaza sanitaria, todos a tiempo parcial reglamentario (máximo 30 horas semanales).",
+        "nivel": "avanzado",
+        "id": "tema-37-q121"
+      },
+      {
+        "enunciado": "Un funcionario es elegido miembro de una Asamblea Legislativa autonómica. Según el art. 5 de la Ley 53/1984, podrá compatibilizar ambos cargos salvo que:",
+        "opciones": [
+          "Perciba retribución periódica por el cargo electivo, o la propia asamblea establezca la incompatibilidad.",
+          "Pertenezca a un cuerpo de la Administración General del Estado y no al de la Comunidad Autónoma.",
+          "La legislatura autonómica se prolongue más de cuatro años, superando la duración ordinaria del mandato.",
+          "El puesto de origen sea de libre designación, lo que impediría cualquier compatibilidad con cargos electivos."
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con confundir el límite legal: la incompatibilidad surge por percibir retribución periódica o por decisión expresa de la propia asamblea, no por el cuerpo de pertenencia, la duración de la legislatura ni la forma de provisión del puesto, factores que el texto no contempla como causa.",
+        "nivel": "avanzado",
+        "id": "tema-37-q122"
+      },
+      {
+        "enunciado": "Comparando los dos cargos electivos del art. 5, el límite que determina la incompatibilidad es, respectivamente, para el diputado autonómico y para el concejal/alcalde:",
+        "opciones": [
+          "Dedicación exclusiva retribuida en ambos casos, sin que exista la figura de la retribución periódica.",
+          "Retribución periódica (o incompatibilidad fijada por la propia asamblea) y dedicación exclusiva retribuida.",
+          "Prohibición absoluta en ambos casos, ya que ningún cargo electivo es compatible con la función pública.",
+          "Retribución periódica en los dos supuestos, sin que la dedicación exclusiva tenga relevancia alguna."
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés: no es el mismo límite para ambos cargos. Para el diputado autonómico el límite es la retribución periódica (o que la asamblea fije la incompatibilidad); para el concejal o alcalde, la dedicación exclusiva retribuida. Son causas distintas aunque produzcan el mismo efecto.",
+        "nivel": "avanzado",
+        "id": "tema-37-q123"
+      },
+      {
+        "enunciado": "Cuando un funcionario compatibiliza correctamente su puesto con un cargo electivo conforme al art. 5, ¿qué retribución percibe?",
+        "opciones": [
+          "Las retribuciones íntegras de ambas actividades, de forma simultánea y acumulativa.",
+          "Solo la del puesto de origen, perdiendo cualquier derecho económico derivado del cargo electivo.",
+          "La correspondiente a una sola de las dos actividades, sin perjuicio de dietas, indemnizaciones o asistencias por la otra.",
+          "Ninguna, ya que la compatibilidad legal implica la gratuidad de ambos cargos."
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa habitual: no se acumulan ambas retribuciones. La ley permite cobrar solo una de las dos, aunque por la actividad no retribuida pueden percibirse dietas, indemnizaciones o asistencias, que no tienen carácter de sueldo periódico.",
+        "nivel": "avanzado",
+        "id": "tema-37-q124"
+      },
+      {
+        "enunciado": "Si el funcionario no cumple las condiciones para compatibilizar su puesto con el cargo electivo, ¿qué ocurre según su vínculo sea funcionarial o laboral?",
+        "opciones": [
+          "En ambos casos pasa a excedencia voluntaria por interés particular, sin reserva de puesto de trabajo.",
+          "El funcionario pasa a servicios especiales; el personal laboral se rige por su convenio, pero en todo caso le corresponde la excedencia forzosa (art. 46.1 ET).",
+          "Se le incoa expediente disciplinario por la comisión de una falta grave, con total independencia de cuál sea su vínculo jurídico con la Administración.",
+          "El funcionario pasa a servicios especiales y el personal laboral queda automáticamente despedido."
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo con igualar ambos regímenes: el funcionario de carrera pasa a servicios especiales, mientras que el personal laboral se rige primero por lo que diga su convenio y, en todo caso, por la excedencia forzosa del art. 46.1 ET, no por el despido ni por la excedencia voluntaria.",
+        "nivel": "avanzado",
+        "id": "tema-37-q125"
+      },
+      {
+        "enunciado": "Cuando la compatibilidad se declara por razón de interés público mediante Real Decreto del Consejo de Ministros u órgano autonómico equivalente (art. 3.1), la segunda actividad debe prestarse:",
+        "opciones": [
+          "En régimen funcionarial, a tiempo completo y con carácter indefinido.",
+          "En régimen estatutario, a tiempo parcial, sin límite de duración.",
+          "En régimen laboral, a tiempo completo y sin límite temporal.",
+          "En régimen laboral, a tiempo parcial y con duración determinada."
+        ],
+        "correcta": 3,
+        "explicacion": "Al revés: la compatibilidad por interés público no habilita un segundo puesto funcionarial ni a tiempo completo; la ley exige expresamente régimen laboral, jornada parcial y duración determinada, precisamente para limitar su alcance.",
+        "nivel": "avanzado",
+        "id": "tema-37-q126"
+      },
+      {
+        "enunciado": "Según el art. 3 de la Ley 53/1984, la exigencia de previa y expresa autorización de compatibilidad:",
+        "opciones": [
+          "No se aplica nunca si ambas actividades son públicas, solo cuando una de ellas es privada.",
+          "Solo rige si el puesto principal pertenece a una Comunidad Autónoma, no si pertenece al Estado.",
+          "Opera siempre, salvo en los tres supuestos del art. 5 in fine, en que la compatibilidad o incompatibilidad surge directamente de la ley.",
+          "No existe como tal: basta con cumplir los requisitos materiales de compatibilidad para que esta sea efectiva."
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa: cumplir los requisitos materiales no basta; la regla general es la autorización previa y expresa. Solo se exceptúa en los tres supuestos tasados del art. 5 in fine, donde el efecto (compatible o incompatible) opera automáticamente por ley.",
+        "nivel": "avanzado",
+        "id": "tema-37-q127"
+      },
+      {
+        "enunciado": "Aunque ciertos supuestos operen directamente por ley sin necesidad de autorización, según la infografía, en la práctica:",
+        "opciones": [
+          "No es necesario tramitar nada, ya que la ley produce sus efectos automáticamente sin intervención administrativa.",
+          "Siempre hay que solicitar la autorización de compatibilidad, y si el resultado es incompatible, debe solicitarse el reingreso al cesar en el cargo electo.",
+          "Solo debe solicitarse autorización cuando el resultado previsible vaya a ser de incompatibilidad.",
+          "Debe solicitarse el reingreso antes de tomar posesión del cargo electo, nunca al cesar en él."
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo con la lectura literal de la ley: aunque el art. 5 in fine prescinda de autorización en esos tres casos, la infografía precisa que en la práctica siempre se solicita igualmente, y que si resulta incompatible, el reingreso se pide al cesar en el cargo electo, no antes.",
+        "nivel": "avanzado",
+        "id": "tema-37-q128"
+      },
+      {
+        "enunciado": "¿Cuál de las siguientes situaciones NO es uno de los tres supuestos del art. 5 in fine en que la compatibilidad o incompatibilidad opera directamente por ley, sin autorización?",
+        "opciones": [
+          "Que por cualquier circunstancia no sea posible simultanear ambas actividades sin menoscabo de una de ellas.",
+          "La retribución periódica como diputado autonómico cuando la propia asamblea establece la incompatibilidad.",
+          "El desempeño de un segundo puesto en el sector público sanitario por personal docente universitario a tiempo parcial reglamentario.",
+          "El cargo retribuido con dedicación exclusiva desempeñado en una corporación local, conforme al art. 5 de la ley."
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa: ese supuesto pertenece al art. 4.1 (compatibilidad entre actividades públicas) y SÍ exige autorización previa. Los tres supuestos del art. 5 in fine sin autorización son: diputado con retribución periódica e incompatibilidad fijada por la asamblea, cargo local con dedicación exclusiva retribuida, e imposibilidad material de simultanear ambas actividades.",
+        "nivel": "avanzado",
+        "id": "tema-37-q129"
+      },
+      {
+        "enunciado": "Cuando el puesto principal pertenece a la Administración del Estado, el órgano competente para autorizar la compatibilidad es:",
+        "opciones": [
+          "La Oficina de Conflictos de Intereses.",
+          "La Dirección General de la Función Pública.",
+          "El Consejo de Ministros, mediante Real Decreto en todo caso.",
+          "La Secretaría de Estado de Presupuestos y Gastos."
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: el Consejo de Ministros solo interviene en la compatibilidad por razón de interés público (art. 3.1), no en la autorización ordinaria, que corresponde a la Oficina de Conflictos de Intereses cuando el puesto principal es de la Administración del Estado.",
+        "nivel": "avanzado",
+        "id": "tema-37-q130"
+      },
+      {
+        "enunciado": "El RD 1777/1994 fija distintos plazos de silencio positivo para las solicitudes de compatibilidad. ¿Cuáles son?",
+        "opciones": [
+          "3 meses para actividades públicas y 4 meses para actividades privadas.",
+          "6 meses para ambos tipos de actividad, sin distinción alguna.",
+          "2 meses para actividades públicas y 6 meses para actividades privadas.",
+          "4 meses para actividades públicas y 3 meses para actividades privadas."
+        ],
+        "correcta": 3,
+        "explicacion": "Al revés: los plazos no son iguales ni están invertidos. El RD 1777/1994 establece 4 meses para la compatibilidad de actividades públicas y 3 meses para las privadas.",
+        "nivel": "avanzado",
+        "id": "tema-37-q131"
+      },
+      {
+        "enunciado": "Las actividades privadas relacionadas directamente con las que desarrolla el departamento u organismo del funcionario están prohibidas con carácter general, salvo:",
+        "opciones": [
+          "Que se desarrollen fuera del horario laboral habitual del funcionario.",
+          "La gestión del propio patrimonio o de una herencia.",
+          "Que cuenten con el visto bueno informal del superior jerárquico directo.",
+          "Que estén remuneradas por debajo del salario mínimo interprofesional."
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: el horario, la cuantía de la retribución o un visto bueno informal no son excepciones recogidas por la norma. La única excepción expresa es la gestión del propio patrimonio o de una herencia.",
+        "nivel": "avanzado",
+        "id": "tema-37-q132"
+      },
+      {
+        "enunciado": "Un funcionario tiene ya autorizada una segunda actividad pública a tiempo parcial y solicita además compatibilizar con una actividad privada. Dicha compatibilidad:",
+        "opciones": [
+          "Se reconoce siempre, porque las actividades privadas nunca computan a efectos de jornada máxima.",
+          "Solo puede denegarse si la actividad pública ya autorizada es de naturaleza docente universitaria.",
+          "No puede reconocerse si la suma de las jornadas de ambos puestos iguala o supera la jornada máxima en las Administraciones Públicas.",
+          "Se reconoce siempre que la actividad privada solicitada se realice únicamente en fin de semana, al margen del horario administrativo."
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo: el texto es claro en que no cabe reconocer la compatibilidad privada cuando la suma de jornadas (la ya autorizada más la nueva) alcanza o supera la jornada máxima en las AAPP, con independencia del día de la semana o del tipo de actividad pública.",
+        "nivel": "avanzado",
+        "id": "tema-37-q133"
+      },
+      {
+        "enunciado": "Según el árbol de decisión de la infografía sobre cargos electivos, señale la afirmación correcta:",
+        "opciones": [
+          "Un diputado autonómico con sueldo periódico es incompatible y pasa a servicios especiales, y un concejal con dedicación exclusiva también; en cambio, el concejal con dedicación parcial es compatible y permanece en servicio activo con sueldo parcial.",
+          "Tanto el diputado autonómico como el concejal son siempre compatibles con su puesto de origen, cualquiera que sea el tipo o la cuantía de su retribución.",
+          "El concejal con dedicación parcial es incompatible y pasa a la situación de servicios especiales, exactamente igual que el que tiene dedicación exclusiva retribuida.",
+          "El diputado autonómico que solo percibe dietas, sin sueldo periódico, es incompatible y pasa a servicios especiales, igual que si percibiera sueldo periódico."
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: percibir solo dietas (sin sueldo periódico) sí es compatible, y la dedicación parcial del concejal también lo es, con sueldo parcial en servicio activo; solo el sueldo periódico del diputado y la dedicación exclusiva del concejal llevan a servicios especiales.",
+        "nivel": "avanzado",
+        "id": "tema-37-q134"
+      },
+      {
+        "enunciado": "El régimen disciplinario del personal al servicio de las Administraciones Públicas se regula actualmente en:",
+        "opciones": [
+          "El Real Decreto 598/1985, de desarrollo de la Ley de Incompatibilidades.",
+          "La propia Ley 53/1984, de Incompatibilidades, en su título dedicado a infracciones.",
+          "El Real Decreto 33/1986, con rango reglamentario para toda España.",
+          "El Título VII (arts. 93 a 98) del Real Decreto Legislativo 5/2015 (TREBEP)."
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo con confundir normas: ni la Ley 53/1984 ni su desarrollo reglamentario (RD 598/1985) regulan la disciplina; esta se encuentra en el Título VII del TREBEP, mientras que el RD 33/1986 es solo un reglamento supletorio para las faltas graves en defecto de norma autonómica.",
+        "nivel": "avanzado",
+        "id": "tema-37-q135"
+      },
+      {
+        "enunciado": "Entre los principios que rigen el régimen disciplinario, respecto a la retroactividad de las normas:",
+        "opciones": [
+          "Rige la irretroactividad de lo desfavorable y, a la vez, la retroactividad de lo favorable.",
+          "Rige únicamente la retroactividad de lo desfavorable, para proteger el interés general.",
+          "No existe ningún principio de retroactividad, solo el de legalidad y tipicidad.",
+          "Rige la irretroactividad absoluta, tanto de lo favorable como de lo desfavorable."
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: no es una irretroactividad absoluta. Como en todo derecho sancionador, lo desfavorable no se aplica retroactivamente, pero lo favorable al interesado sí se aplica con retroactividad, junto con los principios de legalidad, tipicidad, proporcionalidad, culpabilidad y presunción de inocencia.",
+        "nivel": "avanzado",
+        "id": "tema-37-q136"
+      },
+      {
+        "enunciado": "Comparando la tipificación de las faltas disciplinarias según su gravedad, es correcto afirmar que:",
+        "opciones": [
+          "Las faltas leves se tipifican siempre directamente en el art. 95.2 del TREBEP, exactamente igual que ocurre con las faltas muy graves, sin ninguna otra fuente normativa posible.",
+          "No existe ninguna distinción legal entre faltas muy graves, graves y leves, puesto que todas ellas siguen idéntico procedimiento sumario y se regulan por la misma norma.",
+          "Las muy graves se fijan en el propio art. 95.2 TREBEP (además de las que añadan leyes de Cortes Generales, asambleas autonómicas o convenios); las graves las establece la ley estatal/autonómica o el convenio colectivo; las leves, las leyes de función pública.",
+          "Tanto las faltas graves como las leves se regulan exclusivamente mediante convenio colectivo, sin que pueda intervenir ninguna ley estatal, autonómica o reglamento supletorio."
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa: cada grado tiene su propia fuente. Las muy graves están tasadas en el art. 95.2 TREBEP (con posible ampliación por leyes de Cortes Generales, asambleas autonómicas o convenios); las graves dependen de la ley estatal/autonómica o el convenio; las leves, de las leyes de función pública.",
+        "nivel": "avanzado",
+        "id": "tema-37-q137"
+      },
+      {
+        "enunciado": "El Real Decreto 33/1986, criticado por la doctrina por carecer de rango de ley, resulta aplicable:",
+        "opciones": [
+          "Como desarrollo reglamentario directo de la Ley 53/1984 de Incompatibilidades.",
+          "Únicamente al personal laboral, nunca al funcionarial, en materia de faltas leves.",
+          "Como norma exclusiva y excluyente para tipificar las faltas muy graves en todo el territorio.",
+          "En defecto de norma autonómica, como reglamento supletorio estatal para la tipificación de las faltas graves."
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo: el RD 33/1986 no toca las incompatibilidades ni las faltas muy graves (fijadas en el TREBEP) ni se limita al personal laboral; opera como reglamento supletorio estatal para las faltas graves, aplicable solo cuando no hay norma autonómica propia.",
+        "nivel": "avanzado",
+        "id": "tema-37-q138"
+      },
+      {
+        "enunciado": "Respecto a la sanción más grave, comparando el régimen funcionarial y el laboral:",
+        "opciones": [
+          "La separación del servicio y el despido disciplinario pueden imponerse tanto por la comisión de faltas graves como por faltas muy graves, sin distinción.",
+          "En el funcionarial es la separación del servicio, solo por faltas muy graves y con prohibición de reingreso; su equivalente laboral es el despido disciplinario, también solo por muy graves, con inhabilitación para un nuevo contrato de funciones similares.",
+          "En ambos regímenes, tanto el funcionarial como el laboral, la sanción máxima prevista es la suspensión de funciones o de empleo y sueldo, con un tope máximo de hasta seis años de duración.",
+          "En el régimen funcionarial la sanción máxima es el traslado forzoso con cambio de residencia, y el despido disciplinario laboral sí cabe por faltas graves."
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: ni la separación del servicio ni el despido disciplinario caben por faltas graves, solo por muy graves, y ambas sanciones llevan aparejada una consecuencia inhabilitante (prohibición de reingreso o inhabilitación para contrato de funciones similares, respectivamente).",
+        "nivel": "avanzado",
+        "id": "tema-37-q139"
+      },
+      {
+        "enunciado": "Respecto a la suspensión en el ámbito disciplinario, señale la afirmación correcta que distingue sus dos modalidades:",
+        "opciones": [
+          "Ambas modalidades de suspensión, tanto la impuesta como sanción firme como la acordada con carácter cautelar, comparten exactamente el mismo límite máximo de seis meses de duración.",
+          "La suspensión como sanción tiene un máximo de 6 años; la cautelar, 6 meses salvo paralización imputable al interesado, y si deriva de un procedimiento judicial dura lo que dure la prisión provisional, sin pérdida del puesto por exceder ese plazo.",
+          "Superar los seis meses en la suspensión provisional cautelar implica, en todo caso y de forma automática, la pérdida definitiva del puesto de trabajo del funcionario expedientado.",
+          "La suspensión provisional cautelar nunca puede superar los seis meses de duración, ni siquiera cuando se acuerda dentro de un procedimiento judicial con prisión provisional."
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés: superar los 6 meses de suspensión cautelar no conlleva, por sí solo, la pérdida del puesto; además, cuando la suspensión se vincula a un procedimiento judicial, su duración se ajusta a la de la prisión provisional u otra medida equivalente, pudiendo así exceder ese plazo.",
+        "nivel": "avanzado",
+        "id": "tema-37-q140"
+      },
+      {
+        "enunciado": "Comparando los plazos de prescripción, ¿cuál de las siguientes combinaciones es correcta?",
+        "opciones": [
+          "Infracciones: muy graves 4 años, graves 2 años, leves 6 meses; sanciones: muy graves 3 años, graves 1 año, leves 6 meses.",
+          "Infracciones y sanciones coinciden exactamente en todos los grados, incluidas las leves, en 6 meses.",
+          "Infracciones: muy graves 3 años, graves 2 años, leves 6 meses; sanciones: muy graves 3 años, graves 2 años, leves 1 año.",
+          "Infracciones: muy graves 3 años, graves 1 año, leves 3 meses; sanciones: muy graves 3 años, graves 2 años, leves 1 año."
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo con el matiz de las leves: a diferencia de las muy graves y las graves, cuyo plazo coincide para infracción y sanción (3 y 2 años respectivamente), en las leves la infracción prescribe a los 6 meses pero la sanción correspondiente prescribe al año.",
+        "nivel": "avanzado",
+        "id": "tema-37-q141"
+      },
+      {
+        "enunciado": "Sobre el Régimen de Clases Pasivas del Estado desde el 1 de enero de 2011, es correcto afirmar que:",
+        "opciones": [
+          "Todos los funcionarios, con independencia de su fecha de ingreso, quedaron integrados en Clases Pasivas.",
+          "Siguen en Clases Pasivas únicamente los funcionarios de carrera ingresados antes de esa fecha y que no hayan sido encuadrados después en el Régimen General.",
+          "Desde esa fecha, Clases Pasivas desapareció por completo, integrándose todo el personal en el Régimen General.",
+          "Solo el personal interino ingresado antes de 2011 permanece en Clases Pasivas; los funcionarios de carrera pasaron todos al Régimen General."
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: la fecha por sí sola no basta. Permanecen en Clases Pasivas los funcionarios de carrera ingresados antes del 1-1-2011 y que, además, no hayan sido encuadrados posteriormente en el Régimen General; los de nuevo ingreso desde esa fecha se integran directamente en el Régimen General.",
+        "nivel": "avanzado",
+        "id": "tema-37-q142"
+      },
+      {
+        "enunciado": "El mutualismo administrativo, con fundamento en el art. 41 CE, se articula mediante tres entidades según el colectivo protegido. ¿Cuál es la correspondencia correcta?",
+        "opciones": [
+          "MUFACE para funcionarios civiles del Estado, MUGEJU para la Mutualidad General Judicial e ISFAS para las Fuerzas Armadas.",
+          "MUFACE para las Fuerzas Armadas, MUGEJU para funcionarios civiles del Estado e ISFAS para el personal judicial.",
+          "Una única entidad, MUFACE, cubre a todo el personal funcionarial, judicial y militar del Estado.",
+          "MUGEJU para funcionarios civiles del Estado, ISFAS para el personal judicial y MUFACE para las Fuerzas Armadas."
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con intercambiar las siglas: MUFACE corresponde a los funcionarios civiles del Estado, MUGEJU a la Mutualidad General Judicial e ISFAS al Instituto Social de las Fuerzas Armadas; no existe una entidad única para todo el personal.",
+        "nivel": "avanzado",
+        "id": "tema-37-q143"
+      },
+      {
+        "enunciado": "En cuanto a la prestación farmacéutica de MUFACE, comparando sus distintos supuestos:",
+        "opciones": [
+          "Es siempre gratuita al cien por cien para el mutualista, con independencia del origen de la dolencia o del lugar donde se dispense el tratamiento farmacéutico.",
+          "La participación del 30% del PVP en oficina de farmacia es la regla general, es gratuita en tratamientos dispensados en establecimientos sanitarios, y se reintegra un 30% si deriva de accidente de servicio o enfermedad profesional.",
+          "Corre siempre íntegramente a cargo del mutualista, sin que MUFACE asuma participación alguna en su coste, cualquiera que sea el tratamiento prescrito.",
+          "El reintegro en los casos de accidente de servicio o enfermedad profesional asciende siempre al cien por cien del gasto farmacéutico, no al treinta por ciento habitual."
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: ni es gratuita en todo caso ni el reintegro por accidente de servicio o enfermedad profesional es del 100%; ese reintegro es del 30%, coincidiendo con el porcentaje de participación que se abona como regla general en oficina de farmacia, salvo la gratuidad en establecimientos sanitarios.",
+        "nivel": "avanzado",
+        "id": "tema-37-q144"
+      },
+      {
+        "enunciado": "Comparando dos prestaciones de MUFACE relacionadas con la discapacidad, es correcto afirmar que:",
+        "opciones": [
+          "La gran invalidez equivale al 50% de la pensión de Clases Pasivas, mientras que la prestación por hijo o menor acogido a cargo exige un grado de minusvalía igual o superior al 65% y ser menor de 18 años o mayor con esa condición.",
+          "Tanto la gran invalidez como la prestación por hijo o menor acogido a cargo equivalen, en ambos casos, al 50% de la pensión de Clases Pasivas.",
+          "La prestación por hijo o menor a cargo exige un grado de minusvalía igual o superior al 33%, igual que en el resto del sistema de Seguridad Social.",
+          "La gran invalidez no guarda ninguna relación con la pensión de Clases Pasivas, al tratarse de una prestación completamente independiente de esta."
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: son prestaciones distintas con requisitos propios. La gran invalidez se fija en el 50% de la pensión de Clases Pasivas, mientras que la prestación por hijo o menor acogido a cargo exige un grado de minusvalía igual o superior al 65% (no al 33% general) y ser menor de 18 años, o mayor con esa misma condición.",
+        "nivel": "avanzado",
+        "id": "tema-37-q145"
+      },
+      {
+        "enunciado": "¿Qué norma regula actualmente, con carácter básico, el sistema de incompatibilidades del personal al servicio de las Administraciones Públicas?",
+        "opciones": [
+          "La Ley 53/1984, de 26 de diciembre, de Incompatibilidades del Personal al Servicio de las Administraciones Públicas",
+          "La Ley 30/1984, de 2 de agosto, de Medidas para la Reforma de la Función Pública",
+          "El Real Decreto 598/1985, de 30 de abril, de desarrollo de la ley de incompatibilidades",
+          "La Ley 7/2007, de 12 de abril, del Estatuto Básico del Empleado Público"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no hay que confundirla con la Ley 30/1984 (reforma de la función pública) ni con el RD 598/1985, que es solo el reglamento de desarrollo para el Estado; la norma marco, calificada de severa y rígida, es la Ley 53/1984, de 26 de diciembre.",
+        "nivel": "repaso",
+        "id": "tema-37-q146"
+      },
+      {
+        "enunciado": "¿Qué Real Decreto desarrolla la Ley 53/1984 para el personal de la Administración del Estado, la Seguridad Social y sus entes, organismos y empresas dependientes?",
+        "opciones": [
+          "Real Decreto 598/1985, de 30 de abril",
+          "Real Decreto 1777/1994, de 5 de agosto",
+          "Real Decreto 33/1986, de 10 de enero",
+          "Real Decreto Legislativo 5/2015, de 30 de octubre"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: el RD 1777/1994 regula los plazos de silencio y el RD 33/1986 es el reglamento disciplinario supletorio; el que desarrolla la Ley 53/1984 para el personal estatal es el RD 598/1985, de 30 de abril.",
+        "nivel": "repaso",
+        "id": "tema-37-q147"
+      },
+      {
+        "enunciado": "La Ley 53/1984 vino a cumplimentar el mandato contenido en los artículos de la Constitución que son...",
+        "opciones": [
+          "los artículos 103.3 y 149.1.18 de la Constitución",
+          "los artículos 23.2 y 103.1 de la Constitución",
+          "los artículos 14 y 35 de la Constitución",
+          "los artículos 9.3 y 106.1 de la Constitución"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de lo que podría pensarse, no son los preceptos de igualdad (art. 14) ni de mérito y capacidad (art. 23.2): el fundamento está en el art. 103.3 (estatuto de los funcionarios) y en el art. 149.1.18 (competencia estatal sobre el régimen estatutario).",
+        "nivel": "repaso",
+        "id": "tema-37-q148"
+      },
+      {
+        "enunciado": "Respecto a la percepción de remuneraciones con cargo a presupuestos públicos, el personal...",
+        "opciones": [
+          "no podrá percibir más de una remuneración salvo excepción legalmente establecida",
+          "podrá percibir dos remuneraciones siempre que lo autorice su superior jerárquico",
+          "podrá percibir cuantas remuneraciones acumule mediante convenio colectivo",
+          "solo podrá percibir una remuneración si así lo decide unilateralmente"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es una cuestión de autorización del superior ni de negociación colectiva: la regla general, solo exceptuable por ley, es que no cabe percibir más de una remuneración con cargo a presupuestos públicos.",
+        "nivel": "repaso",
+        "id": "tema-37-q149"
+      },
+      {
+        "enunciado": "En el régimen de actividades públicas compatibles a tiempo parcial, ¿cuál es el límite máximo de horas semanales que define el tiempo parcial?",
+        "opciones": [
+          "30 horas semanales",
+          "20 horas semanales",
+          "35 horas semanales",
+          "40 horas semanales"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa habitual confundirlo con la jornada completa (en torno a 37,5 horas) o con el medio tiempo clásico de 20 horas: el texto fija el tiempo parcial compatible en un máximo de 30 horas semanales.",
+        "nivel": "repaso",
+        "id": "tema-37-q150"
+      },
+      {
+        "enunciado": "Entre las actividades públicas compatibles, el art. 4.1 permite expresamente al personal desempeñar la actividad de...",
+        "opciones": [
+          "profesor universitario asociado a tiempo parcial",
+          "catedrático de universidad a tiempo completo",
+          "director general de un organismo autónomo",
+          "secretario de un ayuntamiento de gran población"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, la compatibilidad del art. 4.1 exige dedicación parcial; un catedrático a tiempo completo o un puesto directivo como director general no entran en este supuesto, que se refiere al profesor universitario asociado a tiempo parcial.",
+        "nivel": "repaso",
+        "id": "tema-37-q151"
+      },
+      {
+        "enunciado": "El personal docente e investigador universitario puede compatibilizar su puesto con un segundo puesto en el sector público sanitario o de investigación pura (y recíprocamente) siempre que...",
+        "opciones": [
+          "ambos puestos se desempeñen a tiempo parcial",
+          "el segundo puesto se remunere exclusivamente con fondos privados",
+          "exista una vacante previa publicada en el segundo puesto",
+          "el segundo puesto no supere un año de duración"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de pensar que basta con que uno de los dos sea parcial: el texto exige que ambos puestos, el docente/investigador y el sanitario o investigador, se desempeñen a tiempo parcial, y la regla opera recíprocamente.",
+        "nivel": "repaso",
+        "id": "tema-37-q152"
+      },
+      {
+        "enunciado": "El art. 5 de la Ley 53/1984 declara compatibles con el desempeño de un puesto en la función pública, salvo las excepciones previstas, el ejercicio de cargos como...",
+        "opciones": [
+          "miembro de una Asamblea Legislativa de Comunidad Autónoma y miembro de una corporación local",
+          "diputado o senador integrante de las Cortes Generales del Estado",
+          "miembro del Parlamento Europeo elegido en representación de España",
+          "alcalde y diputado provincial únicamente, con exclusión de los concejales"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, ni los parlamentarios nacionales ni los eurodiputados aparecen entre estos supuestos: el art. 5 se refiere a los miembros de las Asambleas Legislativas autonómicas y a los miembros de las corporaciones locales.",
+        "nivel": "repaso",
+        "id": "tema-37-q153"
+      },
+      {
+        "enunciado": "Un miembro de una Asamblea Legislativa de una Comunidad Autónoma resulta incompatible con su puesto en la función pública cuando...",
+        "opciones": [
+          "percibe una retribución periódica por el ejercicio de su cargo",
+          "percibe únicamente dietas por asistencia a los plenos",
+          "su mandato tiene una duración inferior a cuatro años",
+          "forma parte de un grupo parlamentario minoritario"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: cobrar solo dietas no genera incompatibilidad (se mantiene en servicio activo); lo que hace incompatible el cargo es percibir una retribución periódica, salvo que la propia asamblea establezca otra cosa.",
+        "nivel": "repaso",
+        "id": "tema-37-q154"
+      },
+      {
+        "enunciado": "Un miembro de una corporación local resulta incompatible con su puesto en la función pública cuando desempeña el cargo...",
+        "opciones": [
+          "con dedicación exclusiva retribuida",
+          "sin ningún tipo de dedicación especial",
+          "con dedicación parcial retribuida",
+          "como concejal perteneciente al grupo de la oposición"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, la dedicación parcial o la ausencia de dedicación mantienen al empleado en servicio activo (con sueldo parcial en su caso); lo que determina la incompatibilidad es la dedicación exclusiva retribuida.",
+        "nivel": "repaso",
+        "id": "tema-37-q155"
+      },
+      {
+        "enunciado": "Si el empleado que pasa a un cargo electivo incompatible es personal laboral, su situación conforme al art. 46.1 del Estatuto de los Trabajadores es la de...",
+        "opciones": [
+          "excedencia forzosa",
+          "servicios especiales",
+          "excedencia voluntaria incentivada",
+          "suspensión de empleo con reserva de puesto"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de lo que ocurre con los funcionarios, que pasan a servicios especiales: el personal laboral que resulta incompatible por un cargo electivo pasa a la situación de excedencia forzosa, conforme al art. 46.1 ET.",
+        "nivel": "repaso",
+        "id": "tema-37-q156"
+      },
+      {
+        "enunciado": "La compatibilidad por razón de interés público, autorizada mediante Real Decreto del Consejo de Ministros u órgano autonómico equivalente, solo puede reconocerse cuando...",
+        "opciones": [
+          "el segundo puesto se desempeña en régimen laboral, a tiempo parcial y por duración determinada",
+          "el empleado acredita más de quince años de antigüedad en el cuerpo",
+          "existe vacante presupuestaria suficiente en ambos puestos simultáneamente",
+          "lo solicita expresamente el sindicato mayoritario del organismo"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no basta la antigüedad ni la existencia de vacante: la compatibilidad por interés público exige que el segundo puesto se desempeñe en régimen laboral, a tiempo parcial y con duración determinada.",
+        "nivel": "repaso",
+        "id": "tema-37-q157"
+      },
+      {
+        "enunciado": "Cuando el puesto principal pertenece a la Administración del Estado, la autorización previa y expresa de compatibilidad es competencia de...",
+        "opciones": [
+          "la Oficina de Conflictos de Intereses",
+          "el Consejo de Ministros reunido en pleno",
+          "el Defensor del Pueblo y sus adjuntos",
+          "la Intervención General de la Administración del Estado"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: salvo los tres supuestos del art. 5 in fine en que la compatibilidad opera directamente por ley, la autorización previa y expresa corresponde a la Oficina de Conflictos de Intereses cuando el puesto principal es estatal.",
+        "nivel": "repaso",
+        "id": "tema-37-q158"
+      },
+      {
+        "enunciado": "Según el RD 1777/1994, los plazos de silencio positivo para resolver las solicitudes de compatibilidad son...",
+        "opciones": [
+          "4 meses para actividades públicas y 3 meses para actividades privadas",
+          "3 meses para actividades públicas y 4 meses para actividades privadas",
+          "6 meses para actividades públicas y 3 meses para actividades privadas",
+          "2 meses tanto para actividades públicas como para privadas"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de lo que suele recordarse: no es 3 y 4, sino 4 meses para las solicitudes de compatibilidad de actividades públicas y 3 meses para las de actividades privadas, ambos regulados en el RD 1777/1994.",
+        "nivel": "repaso",
+        "id": "tema-37-q159"
+      },
+      {
+        "enunciado": "El ejercicio de actividades privadas está prohibido cuando se relacionan directamente con el departamento u organismo del funcionario, salvo en el caso de...",
+        "opciones": [
+          "la administración del propio patrimonio o de una herencia",
+          "la docencia universitaria a tiempo completo",
+          "la representación sindical remunerada",
+          "la actividad mercantil desarrollada en el extranjero"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, ni la docencia a tiempo completo ni la representación sindical son la excepción prevista: la única excepción que permite esa actividad privada relacionada con el propio departamento es la administración del propio patrimonio o herencia.",
+        "nivel": "repaso",
+        "id": "tema-37-q160"
+      },
+      {
+        "enunciado": "El régimen disciplinario de los empleados públicos se regula en el Título VII del Real Decreto Legislativo 5/2015, en concreto en los artículos...",
+        "opciones": [
+          "93 a 98",
+          "1 a 10",
+          "50 a 60",
+          "100 a 110"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no hay que confundir la numeración con la de otros títulos del Estatuto: el régimen disciplinario se contiene en el Título VII, arts. 93 a 98, del RD-Legislativo 5/2015.",
+        "nivel": "repaso",
+        "id": "tema-37-q161"
+      },
+      {
+        "enunciado": "Entre los principios que informan el régimen disciplinario de los empleados públicos se encuentran...",
+        "opciones": [
+          "legalidad y tipicidad, irretroactividad/retroactividad, proporcionalidad, culpabilidad y presunción de inocencia",
+          "oportunidad, discrecionalidad absoluta de la Administración y reserva de ley orgánica",
+          "autonomía de la voluntad y buena fe contractual entre las partes implicadas",
+          "jerarquía normativa y competencia exclusiva estatal en toda la materia"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: el régimen disciplinario no se rige por la autonomía de la voluntad propia del derecho privado; sus principios son legalidad y tipicidad, irretroactividad/retroactividad, proporcionalidad, culpabilidad y presunción de inocencia.",
+        "nivel": "repaso",
+        "id": "tema-37-q162"
+      },
+      {
+        "enunciado": "¿Cuál de las siguientes conductas está tipificada como falta MUY GRAVE en el art. 95.2 del TREBEP?",
+        "opciones": [
+          "el acoso laboral",
+          "la impuntualidad ocasional sin causa justificada",
+          "la incorrección puntual con el público",
+          "el descuido leve en la conservación del material de oficina"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, las conductas ocasionales o de escasa entidad se sitúan en faltas leves o graves; el acoso laboral, junto a la discriminación, el abandono del servicio o la violación de la imparcialidad, sí está tipificado como falta muy grave.",
+        "nivel": "repaso",
+        "id": "tema-37-q163"
+      },
+      {
+        "enunciado": "La sanción de suspensión de funciones o de empleo y sueldo prevista en el art. 96 TREBEP tiene una duración máxima de...",
+        "opciones": [
+          "6 años",
+          "6 meses",
+          "2 años",
+          "3 años"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no hay que confundir la duración de la sanción con los plazos de prescripción; la suspensión de funciones o de empleo y sueldo puede llegar, como máximo, a los 6 años.",
+        "nivel": "repaso",
+        "id": "tema-37-q164"
+      },
+      {
+        "enunciado": "La sanción de separación del servicio solo puede imponerse por faltas muy graves, conlleva prohibición de reingreso y su equivalente en el régimen laboral es...",
+        "opciones": [
+          "el despido disciplinario",
+          "la excedencia forzosa",
+          "el traslado forzoso con cambio de residencia",
+          "la suspensión cautelar de empleo"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de identificarlo con la excedencia forzosa (que es la situación del laboral incompatible por cargo electivo): el equivalente laboral de la separación del servicio, sanción solo aplicable a faltas muy graves, es el despido disciplinario.",
+        "nivel": "repaso",
+        "id": "tema-37-q165"
+      },
+      {
+        "enunciado": "Los plazos de prescripción de las INFRACCIONES disciplinarias son...",
+        "opciones": [
+          "3 años las muy graves, 2 años las graves y 6 meses las leves",
+          "2 años las muy graves, 1 año las graves y 3 meses las leves",
+          "5 años las muy graves, 3 años las graves y 1 año las leves",
+          "3 años las muy graves, 2 años las graves y 1 año las leves"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no hay que confundirlo con la prescripción de las sanciones ya impuestas (donde las leves prescriben al año): las infracciones prescriben a los 3 años (muy graves), 2 años (graves) y 6 meses (leves).",
+        "nivel": "repaso",
+        "id": "tema-37-q166"
+      },
+      {
+        "enunciado": "Los plazos de prescripción de las SANCIONES disciplinarias ya impuestas son...",
+        "opciones": [
+          "3 años las muy graves, 2 años las graves y 1 año las leves",
+          "3 años las muy graves, 2 años las graves y 6 meses las leves",
+          "5 años las muy graves, 2 años las graves y 1 año las leves",
+          "2 años las muy graves, 1 año las graves y 6 meses las leves"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: el plazo de 6 meses corresponde a la prescripción de las infracciones leves, no de las sanciones; las sanciones prescriben a los 3 años (muy graves), 2 años (graves) y 1 año (leves).",
+        "nivel": "repaso",
+        "id": "tema-37-q167"
+      },
+      {
+        "enunciado": "Respecto a la suspensión provisional de carácter cautelar en el procedimiento disciplinario, el texto señala que...",
+        "opciones": [
+          "su duración máxima es de 6 meses, salvo paralización imputable al interesado, y si deriva de un procedimiento judicial dura lo que la prisión provisional u otra medida judicial",
+          "su duración máxima es siempre de 3 meses, sin ninguna excepción posible y sin relación con eventuales causas judiciales",
+          "su duración máxima es de 1 año en todo caso, y conlleva automáticamente la pérdida definitiva del puesto de trabajo",
+          "no tiene límite temporal alguno mientras continúe abierto y sin resolver el expediente disciplinario correspondiente"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es una medida sin límite ni que conlleve automáticamente perder el puesto: la suspensión provisional dura como máximo 6 meses (salvo paralización imputable al interesado) y, si excede ese plazo, no supone pérdida del puesto.",
+        "nivel": "repaso",
+        "id": "tema-37-q168"
+      },
+      {
+        "enunciado": "El Régimen Especial de Seguridad Social de los funcionarios civiles del Estado se compone de dos grandes elementos:",
+        "opciones": [
+          "el Régimen de Clases Pasivas del Estado y el Mutualismo Administrativo",
+          "el Régimen General y el Régimen Especial Agrario",
+          "la asistencia sanitaria pública y la asistencia sanitaria privada concertada",
+          "el fondo de pensiones público y un seguro colectivo privado"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no se trata del Régimen General ni de regímenes especiales de trabajadores por cuenta ajena; el Régimen Especial de los funcionarios civiles del Estado se articula en Clases Pasivas y Mutualismo Administrativo.",
+        "nivel": "repaso",
+        "id": "tema-37-q169"
+      },
+      {
+        "enunciado": "Desde el 1 de enero de 2011, los funcionarios de nuevo ingreso quedan encuadrados, a efectos de pensiones, en...",
+        "opciones": [
+          "el Régimen General de la Seguridad Social",
+          "el Régimen de Clases Pasivas del Estado",
+          "el Régimen Especial de Trabajadores Autónomos",
+          "un régimen mixto entre Clases Pasivas y Régimen General"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, es justo al revés de lo que ocurría antes: desde esa fecha los funcionarios de nuevo ingreso pasan al Régimen General, y solo permanecen en Clases Pasivas quienes ya eran funcionarios de carrera antes de esa fecha.",
+        "nivel": "repaso",
+        "id": "tema-37-q170"
+      },
+      {
+        "enunciado": "El Régimen de Clases Pasivas del Estado gestiona, entre otras, las pensiones de...",
+        "opciones": [
+          "jubilación o retiro, y de muerte y supervivencia",
+          "incapacidad temporal y desempleo",
+          "viudedad exclusivamente, sin orfandad ni favor de familiares",
+          "accidente de trabajo y enfermedad profesional"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no hay que confundirlo con prestaciones de MUFACE como la incapacidad temporal: Clases Pasivas gestiona específicamente las pensiones de jubilación o retiro y las de muerte y supervivencia.",
+        "nivel": "repaso",
+        "id": "tema-37-q171"
+      },
+      {
+        "enunciado": "Las mutualidades del mutualismo administrativo y el colectivo al que corresponde cada una son:",
+        "opciones": [
+          "MUFACE (funcionarios civiles del Estado), MUGEJU (personal judicial) e ISFAS (Fuerzas Armadas)",
+          "MUFACE (Fuerzas Armadas), MUGEJU (funcionarios civiles del Estado) e ISFAS (personal judicial)",
+          "MUGEJU (funcionarios civiles del Estado), ISFAS (personal judicial) y MUFACE (Fuerzas Armadas)",
+          "ISFAS (funcionarios civiles del Estado), MUFACE (personal judicial) y MUGEJU (Fuerzas Armadas)"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa de emparejamiento cruzado: la correspondencia correcta es MUFACE con los funcionarios civiles del Estado, MUGEJU con el personal judicial e ISFAS con las Fuerzas Armadas; cualquier otra combinación intercambia los colectivos.",
+        "nivel": "repaso",
+        "id": "tema-37-q172"
+      },
+      {
+        "enunciado": "El fundamento constitucional del mutualismo administrativo (MUFACE, MUGEJU, ISFAS) se encuentra en el artículo...",
+        "opciones": [
+          "41 de la Constitución",
+          "103 de la Constitución",
+          "149.1.18 de la Constitución",
+          "23.2 de la Constitución"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, esos otros artículos fundamentan el estatuto de los funcionarios o el acceso a la función pública; el mutualismo administrativo tiene su fundamento en el art. 41 CE, relativo a la Seguridad Social.",
+        "nivel": "repaso",
+        "id": "tema-37-q173"
+      },
+      {
+        "enunciado": "En la prestación farmacéutica gestionada por MUFACE, la regla general de aportación del beneficiario sobre el PVP es del...",
+        "opciones": [
+          "30 por 100",
+          "10 por 100",
+          "50 por 100",
+          "0 por 100, siempre gratuita"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, la gratuidad total solo se da en establecimientos sanitarios (y el reintegro del 30% opera en accidente de servicio o enfermedad profesional): la regla general de aportación del beneficiario es del 30% del PVP.",
+        "nivel": "repaso",
+        "id": "tema-37-q174"
+      },
+      {
+        "enunciado": "La prestación de gran invalidez reconocida dentro del mutualismo administrativo equivale a...",
+        "opciones": [
+          "el 50 por 100 de la pensión de Clases Pasivas",
+          "el 100 por 100 de la pensión de Clases Pasivas",
+          "el 30 por 100 del PVP de los medicamentos",
+          "una mensualidad única del sueldo base del funcionario"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no hay que confundirla con el porcentaje de aportación farmacéutica (30% del PVP); la gran invalidez se reconoce como el 50% de la pensión de Clases Pasivas.",
+        "nivel": "repaso",
+        "id": "tema-37-q175"
+      }
+    ]
+  },
+  {
+    "id": "tema-38",
+    "bloque": "Bloque II. Derecho Administrativo",
+    "titulo": "Tema 38. El personal laboral al servicio de las Administraciones Públicas.",
+    "preguntas": [
+      {
+        "enunciado": "¿A qué doble normativa está sujeto el personal laboral al servicio de las Administraciones Públicas?",
+        "opciones": [
+          "Al TREBEP (RD-L 5/2015) y al Estatuto de los Trabajadores",
+          "Únicamente al Estatuto de los Trabajadores, sin normativa específica de empleo público",
+          "Al TREBEP y al Código Civil, por tratarse de un contrato privado",
+          "Al Estatuto de los Trabajadores y a la Ley de Contratos del Sector Público"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se rige solo por normativa laboral común → el personal laboral se sujeta a doble normativa: el TREBEP, en cuanto empleado público, y el Estatuto de los Trabajadores, en sentido estricto → son las dos normas que estructuran todo el tema.",
+        "parte": 1,
+        "id": "tema-38-q1"
+      },
+      {
+        "enunciado": "Según el artículo 11 del RD-L 5/2015 (TREBEP), el personal laboral es quien presta servicios retribuidos para las Administraciones Públicas en virtud de contrato de trabajo formalizado...",
+        "opciones": [
+          "Por escrito, en cualquiera de las modalidades de contratación previstas en la legislación laboral",
+          "De palabra, salvo que una ley exija expresamente la forma escrita",
+          "Verbalmente, con posterior ratificación ante la oficina de empleo",
+          "Por escrito, únicamente en la modalidad de contrato indefinido"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: el ET permite en general el contrato verbal, pero el art. 11 TREBEP exige forma escrita siempre → el personal laboral se formaliza por escrito, en cualquier modalidad de contratación laboral → esto es un rasgo propio del empleo público laboral.",
+        "parte": 1,
+        "id": "tema-38-q2"
+      },
+      {
+        "enunciado": "Según el artículo 11 TREBEP, en función de su duración, el contrato de personal laboral podrá ser:",
+        "opciones": [
+          "Fijo, por tiempo indefinido o temporal",
+          "Fijo o eventual, sin más posibilidades legales",
+          "Indefinido o de interinidad, exclusivamente",
+          "Temporal o de duración determinada, sin opción de fijeza"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no se limita a dos opciones → el art. 11 TREBEP distingue tres duraciones posibles: fijo, por tiempo indefinido o temporal → clasificación básica de la contratación laboral pública.",
+        "parte": 1,
+        "id": "tema-38-q3"
+      },
+      {
+        "enunciado": "¿Cuál es la diferencia primordial entre el personal laboral y los funcionarios de carrera según el tema?",
+        "opciones": [
+          "El personal laboral no puede ejercer funciones que impliquen participación en potestades públicas ni en la salvaguardia de intereses generales",
+          "El personal laboral no puede percibir retribuciones con cargo a los presupuestos públicos",
+          "El personal laboral no puede prestar servicios de forma indefinida para la Administración",
+          "El personal laboral no está sujeto a ningún código de conducta ni régimen de incompatibilidades"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se trata de retribución ni de duración del vínculo → la diferencia primordial es que el personal laboral no puede ejercer funciones que impliquen participación directa o indirecta en potestades públicas o en la salvaguardia de intereses generales → reservado a los funcionarios de carrera.",
+        "parte": 1,
+        "id": "tema-38-q4"
+      },
+      {
+        "enunciado": "¿En qué artículo del RD-L 5/2015 (TREBEP) se fundamenta la aplicación del Estatuto de los Trabajadores al personal laboral?",
+        "opciones": [
+          "Artículo 7",
+          "Artículo 11",
+          "Artículo 14",
+          "Artículo 3"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, el art. 11 define al personal laboral pero no es el fundamento de aplicación del ET → es el artículo 7 del TREBEP el que remite a la legislación laboral y a los preceptos del Estatuto → base de la doble normativa.",
+        "parte": 1,
+        "id": "tema-38-q5"
+      },
+      {
+        "enunciado": "El artículo 7 del TREBEP establece que el personal laboral se rige, además de por la legislación laboral y las normas convencionalmente aplicables, por...",
+        "opciones": [
+          "Los preceptos del propio Estatuto del Empleado Público que así lo dispongan",
+          "Los preceptos del Código Civil en materia de obligaciones y contratos",
+          "Las normas estatutarias de los funcionarios de carrera en su totalidad",
+          "Los reglamentos internos de cada Administración, sin más limitación"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no remite al Código Civil ni a la normativa funcionarial completa → el art. 7 TREBEP remite a los preceptos del propio Estatuto del Empleado Público que así lo dispongan expresamente → de ahí la doble sujeción normativa.",
+        "parte": 1,
+        "id": "tema-38-q6"
+      },
+      {
+        "enunciado": "¿Qué norma aprueba el texto refundido vigente del Estatuto de los Trabajadores citado en el tema?",
+        "opciones": [
+          "El Real Decreto Legislativo 2/2015, de 23 de octubre",
+          "El Real Decreto Legislativo 5/2015, de 30 de octubre",
+          "La Ley Orgánica 7/2007, de 12 de abril, del empleo",
+          "El Real Decreto 2720/1998, de 18 de diciembre"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no confundir con el TREBEP (RD-L 5/2015) → el Estatuto de los Trabajadores se aprueba por el Real Decreto Legislativo 2/2015, de 23 de octubre → norma laboral común de referencia.",
+        "parte": 1,
+        "id": "tema-38-q7"
+      },
+      {
+        "enunciado": "Según el tema, la aplicación práctica del artículo 7 del TREBEP al personal laboral se concreta sobre todo en...",
+        "opciones": [
+          "Las incompatibilidades y la sujeción al código de conducta por estar integrados en una Administración Pública",
+          "La fijación de las retribuciones básicas comunes a todo el personal funcionario",
+          "El reconocimiento automático de la condición de funcionario de carrera",
+          "La aplicación plena del régimen disciplinario de los funcionarios interinos"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, no equipara al personal laboral con funcionarios de carrera ni interinos → el tema señala que esta remisión tiene muy poca aplicación práctica, limitada a incompatibilidades y sujeción al código de conducta → por estar integrados en una Administración Pública.",
+        "parte": 1,
+        "id": "tema-38-q8"
+      },
+      {
+        "enunciado": "El personal laboral, considerado «en sentido estricto» (strictu sensu), se rige fundamentalmente por:",
+        "opciones": [
+          "El Estatuto de los Trabajadores",
+          "El Estatuto Básico del Empleado Público en su totalidad",
+          "La Ley de Procedimiento Administrativo Común",
+          "El Estatuto de Autonomía de la Comunidad correspondiente"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el enfoque como empleado público corresponde al TREBEP → como personal laboral en sentido estricto se rige por el Estatuto de los Trabajadores → es la segunda de las dos normativas aplicables.",
+        "parte": 1,
+        "id": "tema-38-q9"
+      },
+      {
+        "enunciado": "¿Cómo se define el contrato de trabajo según el tema?",
+        "opciones": [
+          "Un acuerdo voluntario entre partes por el que el trabajador presta servicios retribuidos por cuenta ajena, dentro del ámbito de organización y dirección del empleador",
+          "Un acto administrativo unilateral por el que la Administración asigna un puesto de trabajo al interesado, sin necesidad de aceptación",
+          "Un convenio colectivo específico que regula las condiciones particulares de un único trabajador determinado",
+          "Una resolución judicial que reconoce la existencia de una relación laboral de hecho entre las partes implicadas"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no es un acto unilateral ni una resolución judicial → el contrato de trabajo es un acuerdo voluntario entre partes por el que el trabajador presta servicios retribuidos por cuenta ajena y dentro del ámbito de organización y dirección del empleador → de aquí derivan sus caracteres.",
+        "parte": 1,
+        "id": "tema-38-q10"
+      },
+      {
+        "enunciado": "¿Cuál de los siguientes es uno de los caracteres del contrato de trabajo señalados en el tema?",
+        "opciones": [
+          "Acuerdo voluntario inter partes",
+          "Imposición unilateral por parte del empleador",
+          "Gratuidad en la prestación de servicios",
+          "Ausencia de organización o dirección empresarial"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, el contrato no es una imposición unilateral ni gratuito → uno de sus caracteres es precisamente ser un acuerdo voluntario inter partes → junto con ser retribuido, ajeno y dependiente.",
+        "parte": 1,
+        "id": "tema-38-q11"
+      },
+      {
+        "enunciado": "Según el tema, si no existe retribución en la relación entre las partes...",
+        "opciones": [
+          "No hay contrato de trabajo",
+          "El contrato sigue siendo válido, pero se considera temporal",
+          "El contrato se transforma automáticamente en uno de voluntariado",
+          "El contrato queda en suspenso hasta que se pacte un salario"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se trata de suspensión ni de transformación en voluntariado → el tema es tajante: si no existe retribución no hay contrato de trabajo → la retribución es carácter esencial del contrato.",
+        "parte": 1,
+        "id": "tema-38-q12"
+      },
+      {
+        "enunciado": "El carácter de «ajenidad» del contrato de trabajo implica que:",
+        "opciones": [
+          "El empresario adquiere la titularidad de los objetos, frutos o resultados del trabajo prestado",
+          "El trabajador conserva la propiedad de los resultados de su trabajo",
+          "El trabajador presta servicios para varios empleadores simultáneamente",
+          "La relación laboral carece de cualquier ámbito de dirección empresarial"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, la ajenidad no supone que el trabajador conserve los resultados → significa que los servicios se prestan por el trabajador para el empresario, quien adquiere la titularidad de los objetos, frutos o resultados del trabajo → carácter esencial del contrato.",
+        "parte": 1,
+        "id": "tema-38-q13"
+      },
+      {
+        "enunciado": "El carácter de dependencia o subordinación del contrato de trabajo supone que:",
+        "opciones": [
+          "Los servicios del trabajador se prestan dentro del ámbito de organización y dirección del empleador",
+          "El trabajador organiza libremente su actividad sin sujeción alguna al empleador",
+          "El empleador carece de facultades de dirección sobre el trabajador",
+          "La relación laboral se desarrolla exclusivamente fuera del centro de trabajo"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no implica autonomía plena del trabajador → la dependencia significa que los servicios se prestan dentro del ámbito de organización y dirección del empleador → por eso se le llama también carácter subordinado.",
+        "parte": 1,
+        "id": "tema-38-q14"
+      },
+      {
+        "enunciado": "La función «constitutiva» del contrato de trabajo consiste en:",
+        "opciones": [
+          "Dar origen a la relación jurídica laboral y a todas las consecuencias que forman esa relación concreta",
+          "Fijar exclusivamente las condiciones económicas pactadas entre las partes",
+          "Declarar la nulidad de las cláusulas contrarias a convenio colectivo",
+          "Sustituir a la negociación colectiva en la fijación de condiciones de trabajo"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, no se refiere a fijar condiciones ni a declarar nulidades → la función constitutiva es la que origina la relación jurídica laboral y de ella derivan todas las consecuencias que forman esa relación concreta → distinta de la función reguladora.",
+        "parte": 1,
+        "id": "tema-38-q15"
+      },
+      {
+        "enunciado": "La función «reguladora» del contrato de trabajo consiste en:",
+        "opciones": [
+          "Fijar las condiciones pactadas por las partes que van a presidir toda la relación laboral",
+          "Crear la relación jurídica laboral entre trabajador y empresario",
+          "Sustituir íntegramente a la ley y al convenio colectivo aplicable",
+          "Determinar únicamente la duración máxima del periodo de prueba"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, crear la relación es la función constitutiva, no la reguladora → la función reguladora fija las condiciones pactadas por las partes, que presidirán toda la relación laboral, pudiendo incluso mejorar lo dispuesto en la ley.",
+        "parte": 1,
+        "id": "tema-38-q16"
+      },
+      {
+        "enunciado": "¿Puede el contrato de trabajo mejorar las condiciones dispuestas en la ley?",
+        "opciones": [
+          "Sí, la función reguladora del contrato admite mejorar las condiciones legales",
+          "No, el contrato nunca puede apartarse de lo dispuesto en la ley",
+          "Solo si lo autoriza expresamente la Inspección de Trabajo",
+          "Solo en el caso del personal laboral fijo, nunca en el temporal"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no existe esa prohibición general ni esa autorización administrativa → el tema indica expresamente que el contrato, en su función reguladora, puede mejorar las condiciones dispuestas en la ley.",
+        "parte": 1,
+        "id": "tema-38-q17"
+      },
+      {
+        "enunciado": "¿Puede el contrato de trabajo establecer condiciones peores que las dispuestas en la ley o el convenio colectivo?",
+        "opciones": [
+          "No, en ningún caso, bajo pena administrativa grave",
+          "Sí, siempre que exista acuerdo expreso de ambas partes",
+          "Sí, si el trabajador lo solicita voluntariamente por escrito",
+          "Sí, durante el primer año de vigencia del contrato"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, el acuerdo de las partes no legitima empeorar condiciones → el tema señala que en ningún caso se admite, bajo pena administrativa grave, que las condiciones sean peores que las de ley o convenio colectivo → principio de indisponibilidad de derechos.",
+        "parte": 1,
+        "id": "tema-38-q18"
+      },
+      {
+        "enunciado": "El principio que impide pactar condiciones peores que las de la ley o el convenio colectivo se denomina:",
+        "opciones": [
+          "Principio de indisponibilidad de derechos (artículo 3.5 ET)",
+          "Principio de jerarquía normativa (artículo 9.3 CE)",
+          "Principio de autonomía de la voluntad (artículo 1255 CC)",
+          "Principio de buena fe contractual (artículo 7 CC)"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se trata de la jerarquía normativa constitucional ni de la autonomía de la voluntad civil → es el principio de indisponibilidad de derechos recogido en el artículo 3.5 del Estatuto de los Trabajadores → protege al trabajador frente a renuncias perjudiciales.",
+        "parte": 1,
+        "id": "tema-38-q19"
+      },
+      {
+        "enunciado": "Según el artículo 8 del Estatuto de los Trabajadores, el contrato de trabajo se podrá celebrar:",
+        "opciones": [
+          "Por escrito o de palabra",
+          "Únicamente por escrito, sin excepción alguna",
+          "Únicamente de palabra, salvo autorización judicial",
+          "Por medios electrónicos exclusivamente"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, el ET no impone siempre la forma escrita → el artículo 8 ET permite celebrar el contrato por escrito o de palabra, aunque existen excepciones legales a esta regla general.",
+        "parte": 1,
+        "id": "tema-38-q20"
+      },
+      {
+        "enunciado": "¿Qué exige el artículo 11 del TREBEP respecto a la forma del contrato del personal laboral de las Administraciones Públicas?",
+        "opciones": [
+          "Que se formalice siempre por escrito",
+          "Que se formalice preferentemente de palabra, salvo pacto en contrario",
+          "Que se formalice ante notario en todo caso",
+          "Que se formalice solo por escrito si la duración supera un año"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se deja a elección ni se exige intervención notarial → el art. 11 TREBEP establece que el contrato que afecte al personal laboral de las AP se formalizará siempre por escrito, en coherencia con el art. 8.2 ET.",
+        "parte": 1,
+        "id": "tema-38-q21"
+      },
+      {
+        "enunciado": "Según el artículo 8.2 del ET, deberán constar por escrito los contratos de trabajo cuando:",
+        "opciones": [
+          "Así lo exija una disposición legal",
+          "El trabajador tenga más de cinco años de antigüedad",
+          "El empresario sea una persona jurídica de carácter público",
+          "El salario pactado supere el salario mínimo interprofesional"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, no depende de la antigüedad ni del importe salarial → el art. 8.2 ET exige la forma escrita cuando así lo exija una disposición legal → el art. 11 TREBEP es precisamente una de esas disposiciones.",
+        "parte": 1,
+        "id": "tema-38-q22"
+      },
+      {
+        "enunciado": "¿En qué plazo debe entregar el empresario a la representación legal de los trabajadores la copia básica de los contratos que deban celebrarse por escrito?",
+        "opciones": [
+          "En un plazo no superior a diez días desde la formalización del contrato",
+          "En un plazo no superior a treinta días desde la formalización del contrato",
+          "En un plazo no superior a cinco días desde el inicio de la prestación de servicios",
+          "En un plazo no superior a quince días desde la firma del contrato"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no son treinta ni cinco días → la copia básica debe entregarse a la representación legal de los trabajadores en un plazo no superior a diez días desde la formalización del contrato.",
+        "parte": 1,
+        "id": "tema-38-q23"
+      },
+      {
+        "enunciado": "¿Cuál es la finalidad de la copia básica del contrato de trabajo entregada a la representación legal de los trabajadores?",
+        "opciones": [
+          "Comprobar la adecuación del contenido del contrato a la legalidad vigente",
+          "Fijar el salario definitivo que percibirá el trabajador",
+          "Determinar la antigüedad reconocida al trabajador en la empresa",
+          "Autorizar la contratación antes de su formalización"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no se trata de fijar salario ni de autorizar previamente la contratación → la copia básica tiene por finalidad comprobar la adecuación del contenido del contrato a la legalidad vigente.",
+        "parte": 1,
+        "id": "tema-38-q24"
+      },
+      {
+        "enunciado": "Una vez entregada a la representación legal de los trabajadores, ¿a dónde se envía posteriormente la copia básica del contrato?",
+        "opciones": [
+          "A la oficina de empleo",
+          "Al Registro Civil correspondiente",
+          "A la Inspección de Trabajo y Seguridad Social, exclusivamente",
+          "Al Boletín Oficial del Estado para su publicación"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se trata del Registro Civil ni del BOE → la copia básica se envía posteriormente a la oficina de empleo, tras su entrega a la representación legal de los trabajadores.",
+        "parte": 1,
+        "id": "tema-38-q25"
+      },
+      {
+        "enunciado": "Cuando no exista representación legal de los trabajadores en la empresa, la obligación de copia básica del contrato...",
+        "opciones": [
+          "También deberá formalizarse y remitirse a la oficina de empleo",
+          "Queda sin efecto, al no haber destinatario legal de la copia",
+          "Se sustituye por la comunicación directa al trabajador afectado únicamente",
+          "Se traslada a la Inspección de Trabajo, nunca a la oficina de empleo"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, la ausencia de representación legal no exime de la obligación → aun sin representación legal de los trabajadores también deberá formalizarse copia básica y remitirse a la oficina de empleo.",
+        "parte": 1,
+        "id": "tema-38-q26"
+      },
+      {
+        "enunciado": "¿Cuáles son los requisitos esenciales para la validez del contrato de trabajo según el tema?",
+        "opciones": [
+          "Consentimiento, objeto cierto y causa lícita",
+          "Forma escrita, registro público y causa lícita",
+          "Consentimiento, forma escrita y antigüedad mínima",
+          "Objeto cierto, plazo determinado y registro en la oficina de empleo"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, la forma escrita y el registro no son requisitos de validez en este punto → al igual que en el orden civil, los requisitos esenciales son consentimiento, objeto cierto y causa lícita.",
+        "parte": 1,
+        "id": "tema-38-q27"
+      },
+      {
+        "enunciado": "Según el artículo 6 del ET, se prohíbe la admisión al trabajo de los menores de:",
+        "opciones": [
+          "Dieciséis años",
+          "Catorce años",
+          "Dieciocho años",
+          "Diecisiete años"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, el límite absoluto de admisión al trabajo no son los dieciocho años (ese es otro umbral distinto) → el art. 6 ET prohíbe la admisión al trabajo a los menores de dieciséis años.",
+        "parte": 1,
+        "id": "tema-38-q28"
+      },
+      {
+        "enunciado": "Los trabajadores menores de dieciocho años, según el artículo 6 ET, no podrán realizar:",
+        "opciones": [
+          "Trabajos nocturnos ni actividades que el Gobierno declare insalubres, penosas, nocivas o peligrosas",
+          "Ningún tipo de trabajo, salvo que medie autorización judicial expresa y motivada",
+          "Trabajos a tiempo parcial, que quedan reservados exclusivamente a los mayores de edad",
+          "Trabajos con contrato temporal, que solo se permiten bajo la modalidad de contrato fijo"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se trata de una prohibición total de trabajar → los menores de dieciocho años no podrán realizar trabajos nocturnos ni actividades o puestos que el Gobierno declare insalubres, penosos, nocivos o peligrosos para su salud o formación.",
+        "parte": 1,
+        "id": "tema-38-q29"
+      },
+      {
+        "enunciado": "¿Qué prohibición adicional establece el tema respecto a los menores de dieciocho años?",
+        "opciones": [
+          "La prohibición de realizar horas extraordinarias",
+          "La prohibición de percibir el salario mínimo interprofesional",
+          "La prohibición de disfrutar de vacaciones retribuidas",
+          "La prohibición de acceder a la condición de personal laboral fijo"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, no afecta ni al salario mínimo ni a las vacaciones → además de las limitaciones de trabajos nocturnos e insalubres, se prohíbe realizar horas extraordinarias a los menores de dieciocho años.",
+        "parte": 1,
+        "id": "tema-38-q30"
+      },
+      {
+        "enunciado": "Respecto a la producción de efectos jurídicos del contrato de trabajo, el tema señala que estos pueden ser:",
+        "opciones": [
+          "Simultáneos a su formalización o comenzar en fecha posterior",
+          "Únicamente simultáneos a la firma, sin posibilidad de diferirlos",
+          "Siempre retroactivos al inicio de la relación laboral de hecho",
+          "Condicionados en todo caso a la inscripción en la oficina de empleo"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no siempre coinciden con la firma del contrato → los efectos jurídicos pretendidos pueden ser simultáneos a la formalización del contrato o, por el contrario, comenzar a producirse en fecha posterior.",
+        "parte": 1,
+        "id": "tema-38-q31"
+      },
+      {
+        "enunciado": "¿Cuándo se produce la nulidad del contrato de trabajo, según el tema?",
+        "opciones": [
+          "Cuando contravenga normas imperativas o exista ilicitud, imposibilidad o indeterminación del objeto",
+          "Cuando el trabajador acumule más de un contrato temporal sucesivo",
+          "Cuando el periodo de prueba supere el plazo pactado en convenio colectivo",
+          "Cuando la copia básica no se remita a la oficina de empleo en plazo"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, un retraso en la copia básica o un exceso en el periodo de prueba no equivalen a nulidad del contrato → esta se produce cuando contravenga normas imperativas o exista ilicitud, imposibilidad o indeterminación del objeto.",
+        "parte": 1,
+        "id": "tema-38-q32"
+      },
+      {
+        "enunciado": "El contrato de trabajo será anulable cuando existan los llamados vicios del consentimiento, que son:",
+        "opciones": [
+          "Error, dolo, violencia o intimidación",
+          "Error, simulación y falta de causa",
+          "Dolo, incapacidad y falta de forma escrita",
+          "Violencia, indeterminación del objeto y falta de registro"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se mezclan con la falta de forma o de registro → los vicios del consentimiento que determinan la anulabilidad son error, dolo, violencia o intimidación.",
+        "parte": 1,
+        "id": "tema-38-q33"
+      },
+      {
+        "enunciado": "¿Qué dos tipos de nulidad distingue el Estatuto de los Trabajadores respecto al contrato de trabajo?",
+        "opciones": [
+          "Nulidad total y nulidad parcial",
+          "Nulidad absoluta y nulidad relativa",
+          "Nulidad originaria y nulidad sobrevenida",
+          "Nulidad expresa y nulidad tácita"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, no es la clasificación civil de nulidad absoluta/relativa → el ET distingue entre nulidad total y nulidad parcial del contrato de trabajo.",
+        "parte": 1,
+        "id": "tema-38-q34"
+      },
+      {
+        "enunciado": "En caso de nulidad total del contrato de trabajo, el trabajador podrá exigir:",
+        "opciones": [
+          "La remuneración consiguiente a un contrato válido por el trabajo ya prestado",
+          "La readmisión obligatoria en el mismo puesto de trabajo",
+          "Una indemnización equivalente a la de despido improcedente",
+          "La conversión automática del contrato en indefinido"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se habla de readmisión ni de indemnización por despido → en la nulidad total, el trabajador podrá exigir, por el trabajo ya prestado, la remuneración consiguiente a un contrato válido.",
+        "parte": 1,
+        "id": "tema-38-q35"
+      },
+      {
+        "enunciado": "En caso de nulidad parcial del contrato de trabajo, por el principio de conservación del negocio:",
+        "opciones": [
+          "El contrato permanecerá válido en lo restante y se completará con los preceptos jurídicos adecuados",
+          "El contrato queda íntegramente sin efecto desde su origen, como si nunca se hubiera celebrado",
+          "Solo subsisten las cláusulas relativas a la retribución económica pactada entre las partes",
+          "Se exige la formalización inmediata de un nuevo contrato de trabajo por escrito"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, la nulidad parcial no deja sin efecto todo el contrato → este permanece válido en lo restante, completándose con los preceptos jurídicos adecuados, en virtud del principio de conservación del negocio.",
+        "parte": 1,
+        "id": "tema-38-q36"
+      },
+      {
+        "enunciado": "Si el trabajador tuviera condiciones o retribuciones especiales derivadas de la parte no válida del contrato declarado nulo parcialmente, ¿quién se pronuncia sobre su subsistencia o supresión?",
+        "opciones": [
+          "La jurisdicción competente, a instancia de parte",
+          "La Inspección de Trabajo y Seguridad Social de oficio",
+          "El propio empresario, de forma unilateral",
+          "La representación legal de los trabajadores en la empresa"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no decide el empresario unilateralmente ni la Inspección de oficio → es la jurisdicción competente la que, a instancia de parte, se pronuncia sobre la subsistencia o supresión de dichas condiciones o retribuciones.",
+        "parte": 1,
+        "id": "tema-38-q37"
+      },
+      {
+        "enunciado": "¿En qué artículo del Estatuto de los Trabajadores viene regulado el periodo de prueba?",
+        "opciones": [
+          "Artículo 14",
+          "Artículo 8",
+          "Artículo 6",
+          "Artículo 15"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, el art. 8 regula la forma del contrato y el art. 6 el trabajo de menores → el periodo de prueba viene regulado en el artículo 14 del Estatuto de los Trabajadores.",
+        "parte": 1,
+        "id": "tema-38-q38"
+      },
+      {
+        "enunciado": "¿Cómo define el tema el periodo de prueba?",
+        "opciones": [
+          "La fase inicial de la relación laboral en la que se predisponen los mecanismos para conocer características y aptitudes y decidir sobre la continuidad de la relación",
+          "El plazo final de la relación laboral en el que se liquidan las obligaciones pendientes entre las partes implicadas",
+          "El momento en que se negocia formalmente el convenio colectivo aplicable al conjunto de los trabajadores",
+          "El periodo posterior a la extinción del contrato en el que persisten ciertas obligaciones residuales entre las partes"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no se sitúa al final de la relación laboral → el periodo de prueba es la fase inicial de la relación laboral en la que se predisponen los mecanismos para que las partes conozcan sus características y aptitudes y decidan sobre la continuidad o no de la relación.",
+        "parte": 1,
+        "id": "tema-38-q39"
+      },
+      {
+        "enunciado": "Según la doctrina científica citada en el tema, el periodo de prueba constituye:",
+        "opciones": [
+          "La experimentación «sobre el terreno» de la relación de trabajo mediante la ejecución de las prestaciones respectivas de las partes",
+          "Una fase meramente formal, sin ninguna incidencia práctica real en la relación laboral concreta",
+          "Un trámite administrativo previo e independiente a la firma del contrato de trabajo correspondiente",
+          "Una garantía establecida exclusivamente a favor del trabajador frente al empresario contratante"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es un trámite formal ni una garantía unilateral → la doctrina lo define como la experimentación «sobre el terreno» de la relación de trabajo, mediante la ejecución de las prestaciones respectivas de ambas partes.",
+        "parte": 1,
+        "id": "tema-38-q40"
+      },
+      {
+        "enunciado": "¿Cuáles son las funciones manifiestas del periodo de prueba según el tema?",
+        "opciones": [
+          "La comprobación de la aptitud profesional y la adaptación al puesto de trabajo del trabajador contratado",
+          "La fijación definitiva del salario inicial y de la jornada laboral del trabajador",
+          "La determinación de la antigüedad reconocida al trabajador en la empresa contratante",
+          "La negociación directa de las condiciones del convenio colectivo aplicable al sector"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, no se trata de fijar salario ni antigüedad → las funciones manifiestas del periodo de prueba son la comprobación de la aptitud profesional y la adaptación al puesto de trabajo del trabajador contratado.",
+        "parte": 1,
+        "id": "tema-38-q41"
+      },
+      {
+        "enunciado": "¿En qué tipo de trabajos tienen mayor significación las funciones del periodo de prueba, según el tema?",
+        "opciones": [
+          "En los trabajos cualificados y de dirección o supervisión",
+          "En los trabajos menos cualificados y de carácter auxiliar",
+          "En los contratos a tiempo parcial, exclusivamente",
+          "En los contratos de duración indefinida, exclusivamente"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no son los trabajos menos cualificados los de mayor significación → el tema señala que estas funciones tienen mayor significación en los trabajos cualificados y de dirección o supervisión, frente a los menos cualificados.",
+        "parte": 1,
+        "id": "tema-38-q42"
+      },
+      {
+        "enunciado": "¿Qué carácter tiene consustancialmente el periodo de prueba según el tema?",
+        "opciones": [
+          "Un carácter de temporalidad y provisionalidad",
+          "Un carácter de permanencia y estabilidad",
+          "Un carácter sancionador frente al trabajador",
+          "Un carácter retroactivo respecto al inicio de la relación laboral"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es un instituto estable ni sancionador → el periodo de prueba tiene consustancialmente un carácter de temporalidad y provisionalidad, de ahí que sea razonable que su duración sea, por lo general, breve.",
+        "parte": 1,
+        "id": "tema-38-q43"
+      },
+      {
+        "enunciado": "El periodo de prueba, según el artículo 14 ET, tiene carácter:",
+        "opciones": [
+          "Facultativo",
+          "Obligatorio en todo contrato de trabajo",
+          "Imperativo únicamente para el personal laboral fijo",
+          "Automático, sin necesidad de pacto expreso"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, no es obligatorio ni automático en todo contrato → el periodo de prueba es de carácter facultativo, por lo que debe pactarse expresamente para que exista.",
+        "parte": 1,
+        "id": "tema-38-q44"
+      },
+      {
+        "enunciado": "¿Qué forma debe revestir, en su caso, el pacto de periodo de prueba?",
+        "opciones": [
+          "Forma escrita, concretándose de forma expresa su duración",
+          "Forma verbal, con testigos presentes en el acto",
+          "Forma de escritura pública ante notario",
+          "Cualquier forma, sin exigencia de concretar su duración"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no basta con un pacto verbal ni se exige notario → el periodo de prueba deberá formalizarse, en su caso, por escrito, concretándose de forma expresa su duración.",
+        "parte": 1,
+        "id": "tema-38-q45"
+      },
+      {
+        "enunciado": "¿A qué límites de duración está sujeto en primer lugar el periodo de prueba?",
+        "opciones": [
+          "A los que, en su caso, se establezcan en los convenios colectivos",
+          "A los que fije libremente el empresario en cada contrato",
+          "A los que determine la Inspección de Trabajo en cada caso",
+          "A los que establezca el trabajador en su solicitud de empleo"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no depende de la voluntad unilateral del empresario ni de la Inspección → la duración del periodo de prueba se sujeta, en primer lugar, a los límites que, en su caso, se establezcan en los convenios colectivos.",
+        "parte": 1,
+        "id": "tema-38-q46"
+      },
+      {
+        "enunciado": "En defecto de pacto en convenio colectivo, ¿cuál es la duración máxima del periodo de prueba para los técnicos titulados?",
+        "opciones": [
+          "Seis meses",
+          "Dos meses",
+          "Tres meses",
+          "Un mes"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, dos meses es el límite para los demás trabajadores, no para los técnicos titulados → en defecto de pacto en convenio, la duración del periodo de prueba no podrá exceder de seis meses para los técnicos titulados.",
+        "parte": 1,
+        "id": "tema-38-q47"
+      },
+      {
+        "enunciado": "En defecto de pacto en convenio colectivo, ¿cuál es la duración máxima del periodo de prueba para los demás trabajadores, incluido el personal laboral?",
+        "opciones": [
+          "Dos meses",
+          "Seis meses",
+          "Un mes",
+          "Tres meses"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, seis meses corresponde a los técnicos titulados → para los demás trabajadores, incluido aquí el personal laboral, la duración del periodo de prueba no podrá exceder de dos meses.",
+        "parte": 1,
+        "id": "tema-38-q48"
+      },
+      {
+        "enunciado": "En las empresas de menos de veinticinco trabajadores, ¿cuál es la duración máxima del periodo de prueba para quienes no sean técnicos titulados?",
+        "opciones": [
+          "Tres meses",
+          "Dos meses",
+          "Seis meses",
+          "Cuatro meses"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, el límite general de dos meses se amplía, no se reduce, en estas empresas → en las empresas de menos de veinticinco trabajadores, el periodo de prueba no podrá exceder de tres meses para los que no sean técnicos titulados.",
+        "parte": 1,
+        "id": "tema-38-q49"
+      },
+      {
+        "enunciado": "En los contratos temporales de duración determinada del artículo 15 ET concertados por tiempo no superior a seis meses, el periodo de prueba no podrá exceder de:",
+        "opciones": [
+          "Un mes, salvo que se disponga otra cosa en convenio colectivo",
+          "Dos meses, en todo caso, sin excepción posible",
+          "Tres meses, salvo pacto individual en contrario",
+          "Quince días, sin posibilidad de ampliación por convenio"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el límite general de dos meses no se aplica aquí → en estos contratos temporales cortos el periodo de prueba no podrá exceder de un mes, salvo que se disponga otra cosa en convenio colectivo.",
+        "parte": 1,
+        "id": "tema-38-q50"
+      },
+      {
+        "enunciado": "El límite de un mes de periodo de prueba en los contratos temporales de duración no superior a seis meses también se aplica a:",
+        "opciones": [
+          "Los nuevos contratos formativos para la obtención de la práctica profesional del artículo 11.3 ET",
+          "Los contratos indefinidos suscritos con técnicos titulados de grado superior",
+          "Los contratos fijos discontinuos de larga duración en la Administración",
+          "Los contratos de interinidad por sustitución con reserva del puesto de trabajo"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, no se extiende a contratos indefinidos ni de interinidad → el límite de un mes se aplica también, al igual que en los contratos temporales cortos, a los nuevos contratos formativos para la obtención de la práctica profesional del art. 11.3 ET.",
+        "parte": 1,
+        "id": "tema-38-q51"
+      },
+      {
+        "enunciado": "Según la lógica de plazos del periodo de prueba expuesta en el tema, ¿cuál es el primer criterio que determina su duración?",
+        "opciones": [
+          "El marcado por el contrato de forma expresa y por escrito",
+          "El establecido con carácter general por el convenio colectivo",
+          "El fijado supletoriamente por el Estatuto de los Trabajadores",
+          "El determinado unilateralmente por la Administración contratante"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, el convenio y el ET actúan como límites máximos, no como primer criterio → el primer criterio es el plazo marcado por el propio contrato de forma expresa y por escrito.",
+        "parte": 1,
+        "id": "tema-38-q52"
+      },
+      {
+        "enunciado": "Tras lo pactado en el contrato, ¿qué límite acota en segundo lugar el plazo máximo del periodo de prueba?",
+        "opciones": [
+          "El establecido, en su caso, por los convenios colectivos",
+          "El establecido por el Estatuto de los Trabajadores, con carácter preferente",
+          "El fijado por la Inspección de Trabajo en cada sector de actividad",
+          "El determinado por la antigüedad del trabajador en el sector"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el ET actúa en defecto de convenio, no antes que él → en segundo lugar, el plazo máximo del periodo de prueba queda limitado por lo que establezcan, en su caso, los convenios colectivos.",
+        "parte": 1,
+        "id": "tema-38-q53"
+      },
+      {
+        "enunciado": "A falta de previsión en convenio colectivo, el límite de duración del periodo de prueba viene dado por:",
+        "opciones": [
+          "El Estatuto de los Trabajadores",
+          "El propio contrato de trabajo, sin límite legal alguno",
+          "La normativa de función pública, nunca por el ET",
+          "El reglamento interno de cada Administración Pública"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, no queda sin límite legal ni se remite a normativa funcionarial → a falta de convenio colectivo, el límite de la duración del periodo de prueba viene dado por el Estatuto de los Trabajadores.",
+        "parte": 1,
+        "id": "tema-38-q54"
+      },
+      {
+        "enunciado": "¿Qué tipo de relación existe entre el convenio colectivo y el Estatuto de los Trabajadores en materia de duración del periodo de prueba?",
+        "opciones": [
+          "Una relación de supletoriedad, aplicándose el ET solo cuando el convenio no prevea nada sobre la materia",
+          "Una relación de jerarquía, en la que el ET prevalece siempre sobre el convenio colectivo",
+          "Una relación de exclusión, de modo que solo uno de ellos puede regular la materia",
+          "Una relación de igualdad absoluta, aplicándose siempre la norma más favorable al empresario"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, el ET no prevalece sobre el convenio en este punto → la relación es de supletoriedad, de modo que el Estatuto de los Trabajadores únicamente se aplica cuando el convenio colectivo no contenga previsión alguna sobre la materia.",
+        "parte": 1,
+        "id": "tema-38-q55"
+      },
+      {
+        "enunciado": "¿Qué riesgo señala el tema respecto a una regulación convencional que fije una duración excesivamente dilatada del periodo de prueba?",
+        "opciones": [
+          "Que pueda encubrir, en la práctica, situaciones de fraude de ley asemejándose a la funcionalidad de los contratos temporales",
+          "Que resulte automáticamente nula de pleno derecho por exceder los límites legales vigentes",
+          "Que obligue a tramitar de inmediato un nuevo convenio colectivo en el plazo de un año",
+          "Que genere responsabilidad penal directa para los negociadores del convenio colectivo"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el tema no habla de nulidad automática ni de responsabilidad penal → señala que una duración excesivamente dilatada puede sugerir que se encubren, en la práctica, situaciones de fraude de ley, asemejándose a la funcionalidad real de los contratos temporales.",
+        "parte": 1,
+        "id": "tema-38-q56"
+      },
+      {
+        "enunciado": "Durante el periodo de prueba, el trabajador tendrá los derechos y obligaciones correspondientes al puesto de trabajo que desempeñe como si fuera de plantilla, excepto:",
+        "opciones": [
+          "Los derivados de la resolución de la relación laboral, que podrá producirse a instancia de cualquiera de las partes",
+          "Los derivados del derecho a la retribución económica pactada en el contrato de trabajo",
+          "Los derivados de la normativa de prevención de riesgos laborales aplicable al puesto",
+          "Los derivados del derecho a la formación profesional dentro de la empresa contratante"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, la retribución, la prevención de riesgos y la formación sí se aplican con normalidad → la única excepción son los derechos derivados de la resolución de la relación laboral, que durante el periodo de prueba puede producirse a instancia de cualquiera de las partes.",
+        "parte": 1,
+        "id": "tema-38-q57"
+      },
+      {
+        "enunciado": "¿Cuándo puede producirse la resolución de la relación laboral durante el periodo de prueba?",
+        "opciones": [
+          "Durante su transcurso, a instancia de cualquiera de las partes",
+          "Únicamente al finalizar el periodo de prueba, nunca durante su transcurso",
+          "Solo a instancia del empresario, nunca del trabajador",
+          "Solo a instancia del trabajador, nunca del empresario"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no está reservada a una sola de las partes ni limitada al final del periodo → la resolución de la relación laboral podrá producirse, durante el transcurso del periodo de prueba, a instancia de cualquiera de las partes.",
+        "parte": 1,
+        "id": "tema-38-q58"
+      },
+      {
+        "enunciado": "¿Qué ocurre una vez transcurrido el periodo de prueba sin que se haya producido el desistimiento?",
+        "opciones": [
+          "El contrato producirá plenos efectos, computándose el tiempo de servicios prestados en la antigüedad del trabajador",
+          "El contrato se extingue automáticamente y debe formalizarse uno completamente nuevo",
+          "El trabajador pasa a adquirir automáticamente la condición de funcionario de carrera",
+          "El periodo de prueba queda prorrogado automáticamente por un plazo igual al inicial"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se extingue el contrato ni se adquiere la condición de funcionario → transcurrido el periodo de prueba sin desistimiento, el contrato produce plenos efectos, computándose el tiempo de servicios prestados en la antigüedad del trabajador en la empresa.",
+        "parte": 1,
+        "id": "tema-38-q59"
+      },
+      {
+        "enunciado": "¿En qué dos supuestos señala el tema que es nulo el pacto de periodo de prueba?",
+        "opciones": [
+          "Cuando se pacte en convenio colectivo para todo trabajador del ámbito de aplicación de aquel, o cuando afecte a un trabajador que ya hubiera realizado las mismas funciones en la Administración",
+          "Cuando el periodo de prueba se formalice por escrito o cuando su duración supere el plazo máximo de un mes fijado legalmente",
+          "Cuando el trabajador contratado sea técnico titulado o cuando la empresa cuente con más de veinticinco trabajadores en plantilla",
+          "Cuando el contrato suscrito sea de carácter indefinido o cuando se trate de personal laboral fijo integrado en plantilla"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, la forma escrita y la duración por sí solas no determinan la nulidad del pacto → son nulos el pacto de periodo de prueba establecido en convenio para todo trabajador del ámbito de aplicación, y el que afecte a un trabajador que ya hubiera realizado las mismas funciones con anterioridad en la Administración Pública.",
+        "parte": 1,
+        "id": "tema-38-q60"
+      },
+      {
+        "enunciado": "¿Cuál de los siguientes NO es un derecho básico reconocido a los trabajadores en el art. 4 ET?",
+        "opciones": [
+          "Trabajo y libre elección de profesión u oficio",
+          "El derecho de huelga de los trabajadores",
+          "Promoción económica automática por antigüedad",
+          "La libre sindicación de los trabajadores"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, la promoción económica automática por antigüedad no figura entre los derechos básicos del art. 4 ET → los derechos básicos son trabajo y libre elección de profesión, libre sindicación, negociación colectiva, conflicto colectivo, huelga, reunión e información/consulta/participación → es un listado cerrado de siete derechos.",
+        "parte": 2,
+        "id": "tema-38-q61"
+      },
+      {
+        "enunciado": "Junto con la huelga, el art. 4 ET reconoce entre los derechos básicos de los trabajadores el derecho de:",
+        "opciones": [
+          "Jubilación anticipada voluntaria",
+          "Reunión",
+          "Indemnización por despido improcedente",
+          "Vacaciones retribuidas anuales"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés, vacaciones, jubilación e indemnización no son derechos básicos del art. 4 ET → el derecho de reunión sí figura expresamente en la letra f) del precepto → junto a trabajo, sindicación, negociación colectiva, conflicto colectivo, huelga e información/consulta/participación.",
+        "parte": 2,
+        "id": "tema-38-q62"
+      },
+      {
+        "enunciado": "Según el art. 4 ET, entre los derechos básicos de los trabajadores se incluye la adopción de medidas de:",
+        "opciones": [
+          "Conflicto colectivo",
+          "Conflicto individual exclusivamente",
+          "Conflicto jurisdiccional ordinario",
+          "Conflicto disciplinario interno"
+        ],
+        "correcta": 0,
+        "explicacion": "Cuidado, el ET habla de conflicto colectivo, no de conflicto individual, jurisdiccional ni disciplinario → la letra d) del art. 4 ET recoge la adopción de medidas de conflicto colectivo como derecho básico → junto con la negociación colectiva y la huelga.",
+        "parte": 2,
+        "id": "tema-38-q63"
+      },
+      {
+        "enunciado": "En la relación de trabajo, el art. 4 ET reconoce a los trabajadores el derecho a la ocupación:",
+        "opciones": [
+          "Preferente sobre otros puestos",
+          "Efectiva",
+          "Discrecional según conveniencia",
+          "Temporal garantizada"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no se habla de ocupación preferente, temporal ni discrecional → el art. 4.2 ET reconoce el derecho a la ocupación efectiva → como primer derecho del trabajador en la relación de trabajo.",
+        "parte": 2,
+        "id": "tema-38-q64"
+      },
+      {
+        "enunciado": "El derecho a la promoción y formación profesional del art. 4 ET incluye el disfrute de los permisos necesarios para:",
+        "opciones": [
+          "Atender asuntos familiares no urgentes",
+          "Proceder a un cambio de domicilio",
+          "Concurrir a exámenes",
+          "Realizar actividades de ocio personal"
+        ],
+        "correcta": 2,
+        "explicacion": "Al revés, el ocio, los asuntos no urgentes o el cambio de domicilio no dan derecho a permiso por este concepto → el art. 4 ET reconoce el permiso para concurrir a exámenes cuando se cursan estudios con regularidad → además de la preferencia para elegir turno de trabajo.",
+        "parte": 2,
+        "id": "tema-38-q65"
+      },
+      {
+        "enunciado": "Cuando un trabajador cursa con regularidad estudios para obtener un título académico o profesional, el art. 4 ET le reconoce una preferencia a:",
+        "opciones": [
+          "Elegir turno de trabajo, si ese es el régimen de la empresa",
+          "Trabajar únicamente en el turno de noche fijo",
+          "Reducir su jornada a la mitad sin más requisitos",
+          "Elegir las vacaciones en cualquier mes del año"
+        ],
+        "correcta": 0,
+        "explicacion": "Cuidado, no se trata de elegir vacaciones libremente ni de reducir la jornada a la mitad → el texto reconoce la preferencia a elegir turno de trabajo, si ese es el régimen instaurado en la empresa → vinculada a cursar estudios con regularidad.",
+        "parte": 2,
+        "id": "tema-38-q66"
+      },
+      {
+        "enunciado": "El art. 4 ET reconoce el derecho a la adaptación de la jornada ordinaria de trabajo para:",
+        "opciones": [
+          "La asistencia a cursos de formación profesional",
+          "La realización de gestiones bancarias",
+          "La práctica de actividades deportivas",
+          "Los viajes de carácter personal"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, actividades deportivas, gestiones bancarias o viajes personales no justifican esta adaptación → el art. 4 ET prevé la adaptación de jornada para asistir a cursos de formación profesional → dentro del derecho a la promoción y formación profesional.",
+        "parte": 2,
+        "id": "tema-38-q67"
+      },
+      {
+        "enunciado": "Según el art. 4 ET, los permisos oportunos de formación o perfeccionamiento profesional se concederán:",
+        "opciones": [
+          "Sin reserva del puesto de trabajo",
+          "Solo si lo autoriza el comité de empresa",
+          "Con reserva del puesto de trabajo",
+          "Únicamente una vez en toda la vida laboral"
+        ],
+        "correcta": 2,
+        "explicacion": "Al revés, el precepto no exige autorización del comité ni limita el permiso a una sola vez, ni lo deja sin reserva de puesto → el art. 4 ET concede estos permisos con reserva del puesto de trabajo → como garantía para el trabajador que se forma.",
+        "parte": 2,
+        "id": "tema-38-q68"
+      },
+      {
+        "enunciado": "El art. 4 ET prohíbe la discriminación de los trabajadores, entre otras causas, por razón de:",
+        "opciones": [
+          "Lugar de residencia habitual",
+          "Experiencia profesional acumulada",
+          "Orientación sexual",
+          "Nivel de estudios alcanzado"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, la experiencia, el nivel de estudios o la residencia no están entre las causas citadas → el art. 4 ET prohíbe expresamente la discriminación por orientación sexual → junto con sexo, edad, origen racial o étnico, religión, ideas políticas o afiliación sindical, entre otras.",
+        "parte": 2,
+        "id": "tema-38-q69"
+      },
+      {
+        "enunciado": "El art. 4 ET reconoce el derecho de los trabajadores a la integridad física y a una adecuada política de:",
+        "opciones": [
+          "Promoción interna en la empresa",
+          "Seguridad e higiene",
+          "Conciliación de horarios laborales",
+          "Retribución variable por objetivos"
+        ],
+        "correcta": 1,
+        "explicacion": "Cuidado, la promoción, la retribución variable o la conciliación horaria no son el objeto de este derecho → el art. 4 ET vincula la integridad física a una adecuada política de seguridad e higiene → como derecho propio de la relación de trabajo.",
+        "parte": 2,
+        "id": "tema-38-q70"
+      },
+      {
+        "enunciado": "Según el art. 4 ET, los trabajadores tienen derecho a la percepción... de la remuneración pactada o legalmente establecida:",
+        "opciones": [
+          "Condicionada a resultados",
+          "Diferida al final del contrato",
+          "Puntual",
+          "Proporcional al rendimiento"
+        ],
+        "correcta": 2,
+        "explicacion": "Al revés, el precepto no habla de remuneración diferida, condicionada ni meramente proporcional → el art. 4 ET reconoce el derecho a la percepción puntual de la remuneración → pactada o legalmente establecida.",
+        "parte": 2,
+        "id": "tema-38-q71"
+      },
+      {
+        "enunciado": "Los deberes laborales básicos del trabajador están recogidos en:",
+        "opciones": [
+          "El art. 4 ET",
+          "El art. 5 ET",
+          "La LO 11/1985",
+          "El art. 28 CE"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, el art. 4 ET recoge los derechos, no los deberes → los deberes laborales básicos están en el art. 5 ET → como contrapartida a los derechos del art. 4.",
+        "parte": 2,
+        "id": "tema-38-q72"
+      },
+      {
+        "enunciado": "Según el art. 5 ET, el trabajador debe cumplir las obligaciones concretas de su puesto de trabajo conforme a las reglas de:",
+        "opciones": [
+          "La antigüedad y jerarquía",
+          "La buena fe y diligencia",
+          "La costumbre del lugar de trabajo",
+          "La disciplina de carácter militar"
+        ],
+        "correcta": 1,
+        "explicacion": "Cuidado, no se trata de jerarquía, disciplina militar ni costumbre local → el art. 5 ET exige cumplir las obligaciones del puesto conforme a la buena fe y la diligencia → como primer deber laboral básico.",
+        "parte": 2,
+        "id": "tema-38-q73"
+      },
+      {
+        "enunciado": "Entre los deberes laborales básicos del art. 5 ET se encuentra observar las medidas de:",
+        "opciones": [
+          "Confidencialidad salarial estricta",
+          "Uniformidad en el vestir",
+          "Puntualidad de forma exclusiva",
+          "Seguridad e higiene que se adopten"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, la puntualidad, el vestuario o la confidencialidad salarial no son el contenido de este deber → el art. 5 ET obliga a observar las medidas de seguridad e higiene que se adopten → como deber correlativo al derecho reconocido en el art. 4 ET.",
+        "parte": 2,
+        "id": "tema-38-q74"
+      },
+      {
+        "enunciado": "El art. 5 ET obliga al trabajador a cumplir las órdenes e instrucciones del empresario dadas en el ejercicio regular de:",
+        "opciones": [
+          "Sus facultades directivas",
+          "Sus facultades disciplinarias ilimitadas",
+          "Sus facultades de carácter judicial",
+          "Sus facultades sancionadoras extraordinarias"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no se trata de facultades sancionadoras ilimitadas ni judiciales → el art. 5 ET limita el deber de obediencia al ejercicio regular de las facultades directivas del empresario → excluyendo las órdenes abusivas o irregulares.",
+        "parte": 2,
+        "id": "tema-38-q75"
+      },
+      {
+        "enunciado": "Según el art. 5 ET, el trabajador tiene el deber de no concurrir con la actividad de:",
+        "opciones": [
+          "El comité de empresa correspondiente",
+          "Sus propios compañeros de trabajo",
+          "El sindicato al que pertenezca",
+          "La empresa, en los términos fijados en la ley"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, el deber de no concurrencia se refiere a la empresa, no a los compañeros, al comité o al sindicato → el art. 5 ET prohíbe concurrir con la actividad de la empresa en los términos que fija la ley → como deber básico del trabajador.",
+        "parte": 2,
+        "id": "tema-38-q76"
+      },
+      {
+        "enunciado": "Entre los deberes básicos del art. 5 ET figura contribuir a la mejora de:",
+        "opciones": [
+          "La jornada laboral pactada",
+          "Los beneficios fiscales",
+          "La productividad",
+          "La plantilla de la empresa"
+        ],
+        "correcta": 2,
+        "explicacion": "Cuidado, no se habla de plantilla, beneficios fiscales ni jornada → el art. 5 ET incluye expresamente contribuir a la mejora de la productividad → como uno de los deberes laborales básicos del trabajador.",
+        "parte": 2,
+        "id": "tema-38-q77"
+      },
+      {
+        "enunciado": "En virtud del RD-Legislativo 5/2015 (TREBEP), el personal laboral queda sujeto, en su condición de empleado público, a:",
+        "opciones": [
+          "Un código deontológico exclusivo del personal laboral",
+          "Los deberes éticos y de conducta exigibles a los funcionarios",
+          "El Estatuto de los Trabajadores de forma exclusiva",
+          "Las normas disciplinarias de carácter militar"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no se trata de un código propio y distinto, sino de los mismos deberes → el RD-L 5/2015 sujeta al personal laboral a los deberes éticos y de conducta exigibles a los funcionarios → por su condición de empleado público.",
+        "parte": 2,
+        "id": "tema-38-q78"
+      },
+      {
+        "enunciado": "El RD-L 5/2015 establece que el personal laboral está sujeto a las mismas... que afectan a los funcionarios de carrera:",
+        "opciones": [
+          "Jornadas de trabajo",
+          "Vacaciones anuales",
+          "Incompatibilidades",
+          "Retribuciones económicas"
+        ],
+        "correcta": 2,
+        "explicacion": "Al revés, el texto no equipara retribuciones, jornadas ni vacaciones, sino incompatibilidades → el RD-L 5/2015 sujeta al personal laboral a las mismas incompatibilidades que a los funcionarios de carrera → por su condición común de empleado público.",
+        "parte": 2,
+        "id": "tema-38-q79"
+      },
+      {
+        "enunciado": "La libertad sindical está reconocida como derecho fundamental en:",
+        "opciones": [
+          "El art. 28.1 CE",
+          "El art. 127 CE",
+          "El art. 35 CE",
+          "El art. 28.2 CE"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el art. 28.2 CE reconoce la huelga, no la libertad sindical → la libertad sindical se reconoce en el art. 28.1 CE → junto con el derecho de huelga en el mismo artículo constitucional.",
+        "parte": 2,
+        "id": "tema-38-q80"
+      },
+      {
+        "enunciado": "La libertad sindical ha sido desarrollada por:",
+        "opciones": [
+          "El RDL 17/1977",
+          "La Ley 13/1986",
+          "La LO 11/1985",
+          "El RD-L 5/2015"
+        ],
+        "correcta": 2,
+        "explicacion": "Cuidado, esas otras normas regulan la huelga o el empleo público, no la libertad sindical → la libertad sindical se desarrolla por la LO 11/1985 → con la finalidad de que los trabajadores se sindiquen libremente.",
+        "parte": 2,
+        "id": "tema-38-q81"
+      },
+      {
+        "enunciado": "¿Qué colectivo queda exceptuado del ejercicio de la libertad sindical según el texto?",
+        "opciones": [
+          "El personal laboral de las Administraciones Públicas",
+          "Los miembros de las Fuerzas Armadas y de la Guardia Civil",
+          "Los funcionarios de carrera en general",
+          "El personal eventual de las Administraciones Públicas"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, el personal laboral, los funcionarios en general o el personal eventual no están excluidos de este derecho → quedan exceptuados los miembros de las Fuerzas Armadas y los institutos armados de carácter militar, como la Guardia Civil → junto con jueces, magistrados y fiscales.",
+        "parte": 2,
+        "id": "tema-38-q82"
+      },
+      {
+        "enunciado": "Además de las Fuerzas Armadas y la Guardia Civil, ¿qué otro colectivo queda excluido de la libertad sindical conforme al art. 127.1 CE?",
+        "opciones": [
+          "Jueces, magistrados y fiscales",
+          "Inspectores de trabajo y Seguridad Social",
+          "Notarios y registradores de la propiedad",
+          "Policías locales municipales"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, policías locales, inspectores o notarios no aparecen citados en el texto → el art. 127.1 CE excluye de la libertad sindical a jueces, magistrados y fiscales → como segunda excepción junto a los cuerpos de carácter militar.",
+        "parte": 2,
+        "id": "tema-38-q83"
+      },
+      {
+        "enunciado": "El ejercicio de la libertad sindical por miembros de las Fuerzas y Cuerpos de Seguridad del Estado que no tengan carácter militar:",
+        "opciones": [
+          "Está totalmente prohibido en todo caso",
+          "Solo se permite tras cinco años de servicio",
+          "Requiere autorización previa del Ministerio del Interior",
+          "Se permite, rigiéndose por su normativa específica"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, no está prohibido ni sujeto a autorización previa ni a una antigüedad mínima → se permite el ejercicio de la libertad sindical por estos cuerpos, rigiéndose por su normativa específica → a diferencia de los cuerpos de carácter militar.",
+        "parte": 2,
+        "id": "tema-38-q84"
+      },
+      {
+        "enunciado": "El derecho a fundar sindicatos, dentro del contenido de la libertad sindical, se ejerce:",
+        "opciones": [
+          "Sin autorización previa",
+          "Tras informe favorable del comité de empresa",
+          "Con autorización previa de la Administración",
+          "Solo mediante ley orgánica específica para cada sindicato"
+        ],
+        "correcta": 0,
+        "explicacion": "Cuidado, no se exige autorización administrativa ni informe del comité de empresa → el contenido de la libertad sindical incluye fundar sindicatos sin autorización previa → como primera manifestación de este derecho fundamental.",
+        "parte": 2,
+        "id": "tema-38-q85"
+      },
+      {
+        "enunciado": "El trabajador tiene derecho a afiliarse a un sindicato con la sola condición de:",
+        "opciones": [
+          "Pagar una cuota anual fijada por ley",
+          "Observar los estatutos del mismo",
+          "Contar con la autorización del empresario",
+          "Tener una antigüedad mínima de cinco años"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés, no se exige autorización del empresario ni una antigüedad mínima para afiliarse → el único requisito es observar los estatutos del sindicato → conforme al contenido de la libertad sindical.",
+        "parte": 2,
+        "id": "tema-38-q86"
+      },
+      {
+        "enunciado": "El ejercicio de la actividad sindical comporta, según la LO 11/1985, el derecho a:",
+        "opciones": [
+          "La jubilación anticipada forzosa",
+          "La negociación colectiva",
+          "La doble escala salarial",
+          "La promoción económica automática"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, la promoción automática, la doble escala o la jubilación forzosa no son contenido de la actividad sindical → la actividad sindical comporta el derecho a la negociación colectiva → junto con la huelga y el planteamiento de conflictos.",
+        "parte": 2,
+        "id": "tema-38-q87"
+      },
+      {
+        "enunciado": "Entre los derechos que comporta la actividad sindical se encuentra el planteamiento de:",
+        "opciones": [
+          "Expedientes disciplinarios internos",
+          "Conflictos individuales o colectivos",
+          "Recursos contencioso-administrativos",
+          "Mociones de censura institucionales"
+        ],
+        "correcta": 1,
+        "explicacion": "Cuidado, los expedientes disciplinarios, los recursos contenciosos o las mociones de censura no figuran en el texto → la actividad sindical comprende el planteamiento de conflictos individuales o colectivos → como una de sus manifestaciones.",
+        "parte": 2,
+        "id": "tema-38-q88"
+      },
+      {
+        "enunciado": "La actividad sindical comporta también el derecho a la presentación de candidaturas para la elección de:",
+        "opciones": [
+          "Órganos de gobierno del Estado",
+          "Comités de empresa y delegados de personal",
+          "Tribunales calificadores de oposiciones",
+          "Consejos de administración de empresas privadas"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés, no se trata de órganos del Estado, tribunales de oposiciones ni consejos de administración → la actividad sindical incluye presentar candidaturas a comités de empresa y delegados de personal → y a los órganos equivalentes de las Administraciones Públicas.",
+        "parte": 2,
+        "id": "tema-38-q89"
+      },
+      {
+        "enunciado": "La negociación colectiva, representación y participación de los empleados públicos con contrato laboral se rige por:",
+        "opciones": [
+          "La normativa de carácter militar",
+          "El Derecho Administrativo de forma exclusiva",
+          "El Código Civil",
+          "La legislación laboral"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, no se remite al Derecho Administrativo ni al Código Civil, sino a la legislación laboral → así lo dispone el art. 32 del RD-L 5/2015 para el personal laboral → sin perjuicio de los preceptos del TREBEP que le resulten aplicables.",
+        "parte": 2,
+        "id": "tema-38-q90"
+      },
+      {
+        "enunciado": "La remisión a la legislación laboral para la representación del personal laboral está prevista en:",
+        "opciones": [
+          "El art. 32 del RD-L 5/2015",
+          "El art. 28.1 de la Constitución",
+          "El art. 62 del Estatuto de los Trabajadores",
+          "La Ley 13/1986 de huelga militar"
+        ],
+        "correcta": 0,
+        "explicacion": "Cuidado, el art. 62 ET regula los delegados de personal y el 28.1 CE la libertad sindical, no esta remisión → es el art. 32 del RD-L 5/2015 (TREBEP) el que remite a la legislación laboral → para el personal laboral de las Administraciones Públicas.",
+        "parte": 2,
+        "id": "tema-38-q91"
+      },
+      {
+        "enunciado": "La representación de los trabajadores en la empresa o centro de trabajo que tenga menos de 50 y más de 10 trabajadores corresponde a:",
+        "opciones": [
+          "El comité de huelga",
+          "El delegado sindical",
+          "El comité de empresa",
+          "Los delegados de personal"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, el comité de empresa se constituye a partir de 50 trabajadores, no por debajo → entre 10 y 50 trabajadores la representación corresponde a los delegados de personal → regulados en el art. 62 ET.",
+        "parte": 2,
+        "id": "tema-38-q92"
+      },
+      {
+        "enunciado": "En una empresa de 45 trabajadores, el número de delegados de personal a elegir es de:",
+        "opciones": [
+          "Siete delegados",
+          "Cinco delegados",
+          "Tres",
+          "Uno solo"
+        ],
+        "correcta": 2,
+        "explicacion": "Al revés, un solo delegado corresponde hasta 30 trabajadores, no a 45 → de 31 a 49 trabajadores corresponden tres delegados de personal → según la escala fijada en el art. 62 ET.",
+        "parte": 2,
+        "id": "tema-38-q93"
+      },
+      {
+        "enunciado": "El comité de empresa se constituye en cada centro de trabajo cuyo censo sea de:",
+        "opciones": [
+          "50 o más trabajadores",
+          "6 o más trabajadores",
+          "100 o más trabajadores",
+          "10 o más trabajadores"
+        ],
+        "correcta": 0,
+        "explicacion": "Cuidado, por debajo de 50 trabajadores corresponde a los delegados de personal, no al comité de empresa → el comité de empresa se constituye desde 50 trabajadores → como órgano representativo y colegiado del conjunto de la plantilla.",
+        "parte": 2,
+        "id": "tema-38-q94"
+      },
+      {
+        "enunciado": "Respecto de sus competencias, delegados de personal y comité de empresa, en sus respectivos centros de trabajo:",
+        "opciones": [
+          "Tienen competencias distintas y excluyentes entre sí",
+          "Solo el comité de empresa tiene competencias reconocidas",
+          "El comité de empresa carece de competencias propias",
+          "Tienen las mismas competencias"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, no son competencias distintas ni exclusivas de uno de los dos órganos → el texto señala que ambos órganos tendrán las mismas competencias → en el ámbito de sus respectivos centros de trabajo.",
+        "parte": 2,
+        "id": "tema-38-q95"
+      },
+      {
+        "enunciado": "¿Sobre cuál de las siguientes cuestiones NO establece el texto que deba emitirse informe previo por los órganos de representación?",
+        "opciones": [
+          "Los incrementos salariales anuales del personal",
+          "El traslado total o parcial de las instalaciones",
+          "Las reducciones de la jornada laboral",
+          "Las reestructuraciones de plantilla y los ceses totales o parciales"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, el texto sí exige informe previo sobre reestructuraciones, reducciones de jornada y traslado de instalaciones → los incrementos salariales anuales no figuran entre esos supuestos → siendo estos tres los expresamente recogidos en el texto.",
+        "parte": 2,
+        "id": "tema-38-q96"
+      },
+      {
+        "enunciado": "Entre las facultades de los órganos de representación se encuentra la vigilancia del cumplimiento de las normas vigentes en materia laboral, de Seguridad Social y de:",
+        "opciones": [
+          "Urbanismo y ordenación del territorio",
+          "La fiscalidad y los tributos locales",
+          "Empleo, higiene e igualdad de trato y oportunidades",
+          "Protección de datos de forma exclusiva"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, la fiscalidad, el urbanismo o la protección de datos no son el objeto de esta vigilancia → la facultad de vigilancia alcanza también al empleo, la higiene y la igualdad de trato y oportunidades → además de lo laboral y de Seguridad Social.",
+        "parte": 2,
+        "id": "tema-38-q97"
+      },
+      {
+        "enunciado": "El derecho de huelga de los trabajadores para la defensa de sus intereses está reconocido en:",
+        "opciones": [
+          "El art. 28.1 CE",
+          "El art. 127 CE",
+          "El art. 35 CE",
+          "El art. 28.2 CE"
+        ],
+        "correcta": 3,
+        "explicacion": "Cuidado, el art. 28.1 CE reconoce la libertad sindical, no la huelga → el derecho de huelga se reconoce en el art. 28.2 CE → que remite a la ley el establecimiento de garantías para los servicios esenciales.",
+        "parte": 2,
+        "id": "tema-38-q98"
+      },
+      {
+        "enunciado": "La norma que regula provisionalmente el ejercicio del derecho de huelga, al no existir aún ley de desarrollo del art. 28.2 CE, es:",
+        "opciones": [
+          "La Ley Orgánica 11/1985 de libertad sindical",
+          "El RD-Legislativo 5/2015 del empleado público",
+          "El propio texto de la Constitución de 1978",
+          "El RDL sobre Relaciones de Trabajo de 4 de marzo de 1977"
+        ],
+        "correcta": 3,
+        "explicacion": "Al revés, la LO 11/1985 regula la libertad sindical y el RD-L 5/2015 el empleo público, no la huelga → la huelga sigue regulada provisionalmente por el RDL de Relaciones de Trabajo de 4 de marzo de 1977 → al no haberse aprobado todavía la ley orgánica prevista en la Constitución.",
+        "parte": 2,
+        "id": "tema-38-q99"
+      },
+      {
+        "enunciado": "Para el personal dependiente de la Administración Militar, el ejercicio del derecho de huelga se rige por:",
+        "opciones": [
+          "El art. 4 del Estatuto de los Trabajadores",
+          "La LO 11/1985 de sindicación",
+          "El RDL 17/1977 general",
+          "La Ley 13/1986"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, el RDL de 1977 es la norma general, pero para el personal de la Administración Militar se aplica una ley específica → esa norma específica es la Ley 13/1986 → distinta del régimen general de huelga.",
+        "parte": 2,
+        "id": "tema-38-q100"
+      },
+      {
+        "enunciado": "Cuando son los representantes de los trabajadores quienes acuerdan la declaración de huelga, el acuerdo se adopta por:",
+        "opciones": [
+          "Sorteo entre los representantes presentes",
+          "Decisión exclusiva del presidente del comité",
+          "Decisión mayoritaria en reunión conjunta de dichos representantes",
+          "La unanimidad de todos los representantes asistentes"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, no se exige unanimidad ni decide un único presidente → el acuerdo se adopta por decisión mayoritaria en reunión conjunta de los representantes → levantándose acta que deben firmar los asistentes.",
+        "parte": 2,
+        "id": "tema-38-q101"
+      },
+      {
+        "enunciado": "A la reunión conjunta de representantes para acordar la huelga habrán de asistir, al menos:",
+        "opciones": [
+          "El 25 por 100 de los representantes",
+          "El 75 por 100 de los representantes",
+          "La totalidad de los representantes",
+          "El 50 por 100 de los representantes"
+        ],
+        "correcta": 1,
+        "explicacion": "Cuidado, el 25 por 100 es el porcentaje de plantilla que puede pedir la votación directa, no el quórum de esta reunión → a la reunión de representantes debe asistir al menos el 75 por 100 de ellos → levantándose acta del acuerdo adoptado.",
+        "parte": 2,
+        "id": "tema-38-q102"
+      },
+      {
+        "enunciado": "Los trabajadores de un centro de trabajo pueden acordar directamente la huelga cuando el 25 por 100 de la plantilla pide que se someta a votación dicho acuerdo; la votación habrá de ser:",
+        "opciones": [
+          "Secreta y decidida por mayoría simple",
+          "A mano alzada y decidida por mayoría simple",
+          "Pública y decidida por mayoría absoluta",
+          "Secreta y decidida por unanimidad"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no es una votación pública ni exige unanimidad → la votación directa de los trabajadores debe ser secreta y decidirse por mayoría simple → haciéndose constar el resultado en acta.",
+        "parte": 2,
+        "id": "tema-38-q103"
+      },
+      {
+        "enunciado": "La comunicación de huelga deberá hacerse por escrito y notificarse con una antelación mínima de:",
+        "opciones": [
+          "Un mes natural completo",
+          "Dos días hábiles",
+          "Quince días naturales",
+          "Cinco días naturales"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, no son quince días, dos días hábiles ni un mes → la comunicación de huelga debe notificarse con al menos cinco días naturales de antelación a su inicio → y siempre por escrito.",
+        "parte": 2,
+        "id": "tema-38-q104"
+      },
+      {
+        "enunciado": "La comunicación de huelga habrá de contener, entre otros extremos, los objetivos de ésta, las gestiones realizadas para resolver las diferencias y:",
+        "opciones": [
+          "El nombre y apellidos de todos los huelguistas",
+          "La fecha de su inicio y la composición del comité de huelga",
+          "El presupuesto económico destinado a la huelga",
+          "El historial de huelgas anteriores de la empresa"
+        ],
+        "correcta": 1,
+        "explicacion": "Cuidado, no se exige identificar a cada huelguista ni detallar presupuestos o huelgas pasadas → la comunicación debe incluir la fecha de inicio y la composición del comité de huelga → además de los objetivos y gestiones realizadas.",
+        "parte": 2,
+        "id": "tema-38-q105"
+      },
+      {
+        "enunciado": "El comité de huelga no podrá exceder de:",
+        "opciones": [
+          "75 personas",
+          "20 personas",
+          "12 personas",
+          "6 personas"
+        ],
+        "correcta": 2,
+        "explicacion": "Al revés, ni seis, ni veinte ni setenta y cinco son el límite fijado → el comité de huelga no puede exceder de 12 personas → según la composición que debe figurar en la comunicación de huelga.",
+        "parte": 2,
+        "id": "tema-38-q106"
+      },
+      {
+        "enunciado": "Corresponde al comité de huelga participar en cuantas actuaciones se realicen para la solución del conflicto, ya sean:",
+        "opciones": [
+          "Exclusivamente actuaciones judiciales",
+          "Actuaciones diplomáticas internacionales",
+          "Exclusivamente actuaciones sindicales",
+          "Sindicales, administrativas o judiciales"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, su intervención no se limita a lo judicial ni a lo sindical en exclusiva, ni incluye asuntos diplomáticos → el comité de huelga participa en actuaciones sindicales, administrativas o judiciales → dirigidas a solucionar el conflicto.",
+        "parte": 2,
+        "id": "tema-38-q107"
+      },
+      {
+        "enunciado": "El ejercicio del derecho de huelga, conforme al texto:",
+        "opciones": [
+          "No extingue la relación de trabajo",
+          "Extingue el contrato salvo pacto en contrario",
+          "Extingue automáticamente la relación de trabajo",
+          "Suspende la relación de trabajo de forma definitiva"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, la huelga no extingue el contrato, solo lo suspende temporalmente → el ejercicio del derecho de huelga no extingue la relación de trabajo → ni puede dar lugar a sanción, salvo falta laboral del trabajador durante la misma.",
+        "parte": 2,
+        "id": "tema-38-q108"
+      },
+      {
+        "enunciado": "El ejercicio del derecho de huelga no puede dar lugar a sanción alguna, salvo que:",
+        "opciones": [
+          "El trabajador incurra en falta laboral durante la misma",
+          "La huelga afecte a servicios esenciales",
+          "El trabajador no se haya afiliado a ningún sindicato",
+          "El trabajador participe durante más de cinco días"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, la duración de la huelga, los servicios esenciales o la falta de afiliación no son causa de sanción por sí mismas → solo cabe sanción si el trabajador incurre en falta laboral durante la huelga → siendo la regla general la ausencia de sanción.",
+        "parte": 2,
+        "id": "tema-38-q109"
+      },
+      {
+        "enunciado": "Durante la huelga, el contrato de trabajo se entiende:",
+        "opciones": [
+          "Suspendido, pero con derecho al salario íntegro",
+          "Extinguido, con derecho a indemnización",
+          "Vigente en todos sus efectos, incluido el salario",
+          "Suspendido, y el trabajador no tiene derecho al salario"
+        ],
+        "correcta": 3,
+        "explicacion": "Cuidado, el contrato no se extingue ni sigue generando derecho al salario → durante la huelga el contrato queda suspendido y el trabajador no tiene derecho al salario → sin perjuicio de mantener el alta especial en la Seguridad Social.",
+        "parte": 2,
+        "id": "tema-38-q110"
+      },
+      {
+        "enunciado": "El trabajador en huelga permanece en situación de alta especial en la Seguridad Social, con:",
+        "opciones": [
+          "Suspensión de la obligación de cotizar por empresario y trabajador",
+          "Obligación de cotización doble a cargo del empresario",
+          "Obligación de cotizar únicamente el trabajador",
+          "Obligación de cotizar únicamente el empresario"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, la obligación de cotizar no recae solo en una de las partes, sino que se suspende para ambas → durante la huelga se suspende la obligación de cotización tanto del empresario como del trabajador → manteniéndose el alta especial en la Seguridad Social.",
+        "parte": 2,
+        "id": "tema-38-q111"
+      },
+      {
+        "enunciado": "El trabajador en huelga, según el texto:",
+        "opciones": [
+          "No tiene derecho a la prestación por desempleo ni a la de incapacidad laboral transitoria",
+          "Tiene derecho a ambas prestaciones si la huelga dura más de un mes",
+          "Tiene derecho a la prestación por incapacidad laboral transitoria durante la huelga",
+          "Tiene derecho pleno a la prestación por desempleo desde el primer día"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no conserva el derecho a desempleo ni a incapacidad laboral transitoria durante la huelga, sea cual sea su duración → el trabajador en huelga no tiene derecho a la prestación por desempleo ni a la de incapacidad laboral transitoria → como efecto específico sobre la Seguridad Social.",
+        "parte": 2,
+        "id": "tema-38-q112"
+      },
+      {
+        "enunciado": "La huelga es ilegal, entre otros supuestos, cuando se inicie o sostenga:",
+        "opciones": [
+          "Por motivos estrictamente salariales debidamente comunicados",
+          "Por motivos de defensa del empleo dentro de la propia empresa",
+          "Por motivos políticos o ajenos al interés profesional de los trabajadores",
+          "Por motivos de seguridad e higiene en el puesto de trabajo"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, los motivos salariales, de seguridad e higiene o de defensa del empleo son causas lícitas de huelga → es ilegal la huelga iniciada o sostenida por motivos políticos o ajenos al interés profesional de los trabajadores → conforme al RDL 17/1977.",
+        "parte": 2,
+        "id": "tema-38-q113"
+      },
+      {
+        "enunciado": "La huelga de solidaridad o apoyo es ilegal, salvo que:",
+        "opciones": [
+          "Se haya comunicado con una antelación mínima de quince días naturales",
+          "Cuente con el respaldo expreso de todos los sindicatos más representativos",
+          "Se celebre íntegramente fuera de la jornada laboral ordinaria",
+          "Afecte directamente al interés profesional de quienes la promuevan o sostengan"
+        ],
+        "correcta": 3,
+        "explicacion": "Cuidado, ni el plazo de comunicación, ni el respaldo sindical general, ni el horario la legitiman por sí solos → la huelga de solidaridad solo es lícita si afecta directamente al interés profesional de quienes la promueven → de lo contrario se considera ilegal.",
+        "parte": 2,
+        "id": "tema-38-q114"
+      },
+      {
+        "enunciado": "También es ilegal la huelga cuando tenga por objeto:",
+        "opciones": [
+          "Solicitar la revisión salarial prevista en el propio convenio",
+          "Negociar un nuevo convenio colectivo una vez vencido el anterior",
+          "Alterar, dentro de su período de vigencia, lo pactado en un convenio o lo establecido por laudo",
+          "Exigir el cumplimiento de un convenio colectivo ya vigente y en aplicación"
+        ],
+        "correcta": 2,
+        "explicacion": "Al revés, negociar un nuevo convenio, exigir su cumplimiento o pedir una revisión pactada son actuaciones lícitas → es ilegal la huelga que pretenda alterar, durante su vigencia, lo pactado en convenio o laudo → por atentar contra lo ya acordado.",
+        "parte": 2,
+        "id": "tema-38-q115"
+      },
+      {
+        "enunciado": "La huelga es también ilegal cuando se produzca:",
+        "opciones": [
+          "Con el comité de huelga ya debidamente constituido y en funciones",
+          "Tras agotar correctamente los plazos de preaviso legalmente exigidos",
+          "Con la comunicación previa correctamente notificada por escrito",
+          "Contraviniendo el RDL 17/1977 o lo pactado en convenio para resolver conflictos"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, cumplir los plazos de preaviso, notificar correctamente o constituir el comité de huelga son requisitos de legalidad, no de ilegalidad → la huelga es ilegal cuando contraviene el RDL 17/1977 o lo pactado en convenio para resolver conflictos → a diferencia de una huelga tramitada conforme a derecho.",
+        "parte": 2,
+        "id": "tema-38-q116"
+      },
+      {
+        "enunciado": "Entre los principios fundamentales que presiden la huelga, el texto señala que se respetará:",
+        "opciones": [
+          "El derecho del empresario a cerrar el centro sin condiciones",
+          "La obligación de todos los trabajadores de secundar la huelga",
+          "La prohibición total de trabajar durante la huelga",
+          "La libertad de trabajo de los trabajadores que no quieran sumarse a la huelga"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, no existe obligación de secundar la huelga ni una prohibición absoluta de trabajar → debe respetarse la libertad de trabajo de quienes no deseen sumarse a la huelga → como uno de los principios fundamentales que la presiden.",
+        "parte": 2,
+        "id": "tema-38-q117"
+      },
+      {
+        "enunciado": "Mientras dure la huelga, el empresario, como regla general, no podrá sustituir a los huelguistas por:",
+        "opciones": [
+          "Trabajadores de otro centro de trabajo de la misma empresa",
+          "Trabajadores jubilados que se reincorporen voluntariamente",
+          "Trabajadores de la misma empresa en situación de excedencia voluntaria",
+          "Trabajadores que no estuviesen vinculados a la empresa al tiempo de comunicarse la huelga"
+        ],
+        "correcta": 3,
+        "explicacion": "Cuidado, la prohibición se centra en contratar a trabajadores ajenos a la empresa, no en reubicar personal ya vinculado a ella → no cabe sustituir a los huelguistas por trabajadores no vinculados a la empresa al comunicarse la huelga → salvo incumplimiento de las obligaciones de servicios mínimos.",
+        "parte": 2,
+        "id": "tema-38-q118"
+      },
+      {
+        "enunciado": "Los trabajadores en huelga podrán efectuar publicidad de la misma y llevar a efecto la recogida de fondos:",
+        "opciones": [
+          "Exclusivamente a través de los sindicatos mayoritarios",
+          "Únicamente dentro de las instalaciones de la empresa",
+          "Solo con autorización previa del empresario",
+          "En forma pacífica y sin coacción alguna"
+        ],
+        "correcta": 3,
+        "explicacion": "Al revés, no se exige autorización del empresario ni se limita a las instalaciones de la empresa ni a los sindicatos mayoritarios → los huelguistas pueden hacer publicidad pacífica de la huelga y recoger fondos sin coacción → como principio fundamental que preside la huelga.",
+        "parte": 2,
+        "id": "tema-38-q119"
+      },
+      {
+        "enunciado": "El comité de huelga habrá de garantizar durante la misma:",
+        "opciones": [
+          "La continuidad normal de todos los servicios habituales de la empresa",
+          "El pago íntegro de los salarios correspondientes a todos los huelguistas",
+          "El mantenimiento de la producción habitual de la empresa durante la huelga",
+          "La prestación de los servicios necesarios para la seguridad de personas y cosas"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, no se trata de mantener la producción habitual, el pago de salarios ni todos los servicios → el comité de huelga debe garantizar la prestación de los servicios necesarios para la seguridad de personas y cosas → como último de los principios fundamentales señalados.",
+        "parte": 2,
+        "id": "tema-38-q120"
+      },
+      {
+        "enunciado": "Respecto a las funciones del contrato de trabajo, señale la afirmación correcta:",
+        "opciones": [
+          "La función reguladora fija las condiciones pactadas y puede mejorar la ley, pero nunca empeorarla respecto de normas imperativas, en aplicación del principio de indisponibilidad de derechos del art. 3.5 ET.",
+          "La función constitutiva permite modificar a la baja las condiciones previstas en convenio colectivo, siempre que medie acuerdo expreso de las partes.",
+          "Ambas funciones, constitutiva y reguladora, se identifican entre sí, pues ambas se refieren exclusivamente al nacimiento de la relación jurídica laboral.",
+          "La función reguladora solo resulta de aplicación en defecto de convenio colectivo, careciendo de cualquier eficacia práctica cuando existe un convenio aplicable al contrato."
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es la función constitutiva la que regula condiciones ni pueden identificarse ambas funciones: la función constitutiva da lugar a la relación jurídica laboral, mientras que la reguladora fija las condiciones pactadas, pudiendo mejorar pero nunca empeorar la ley o el convenio, conforme al principio de indisponibilidad de derechos del art. 3.5 ET, y opera exista o no convenio colectivo.",
+        "nivel": "avanzado",
+        "id": "tema-38-q121"
+      },
+      {
+        "enunciado": "Respecto a la forma del contrato de trabajo, señale la afirmación correcta en relación con el personal laboral de las Administraciones Públicas:",
+        "opciones": [
+          "El art. 8 ET exige siempre forma escrita para cualquier trabajador, y el art. 11 TREBEP se limita a reiterar esa exigencia general.",
+          "El art. 8 ET admite la forma verbal con carácter general, pero el art. 11 TREBEP exige que el contrato del personal laboral de las AP se formalice siempre por escrito.",
+          "El contrato del personal laboral de las AP puede formalizarse verbalmente si su duración no supera las cuatro semanas.",
+          "La forma escrita solo es exigible cuando el contrato sea de duración indefinida, siendo libre la forma en los contratos temporales."
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés: el art. 8 ET permite el contrato por escrito o de palabra con carácter general; es el art. 11 TREBEP el que, de forma específica y coherente con el art. 8.2 ET (forma escrita cuando lo exija una disposición legal), impone siempre la forma escrita para el personal laboral de las AP, sin excepción por duración del contrato.",
+        "nivel": "avanzado",
+        "id": "tema-38-q122"
+      },
+      {
+        "enunciado": "En relación con la copia básica del contrato de trabajo, ¿qué ocurre cuando en la empresa no existe representación legal de los trabajadores?",
+        "opciones": [
+          "El empresario queda exento de formalizar y remitir la copia básica, al no existir destinatario legal de la misma.",
+          "La copia básica debe formalizarse igualmente y remitirse a la oficina de empleo, aunque no exista representación legal a quien entregarla.",
+          "La copia básica debe depositarse en el registro mercantil en sustitución de la representación legal inexistente.",
+          "El plazo de 10 días para su entrega se amplía a 20 días cuando no hay representación legal de los trabajadores."
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, la falta de representación legal no exime de la obligación; el texto precisa que, si no hay representación legal, la copia básica también debe formalizarse y remitirse igualmente a la oficina de empleo, sin que el plazo general de 10 días desde la formalización se modifique.",
+        "nivel": "avanzado",
+        "id": "tema-38-q123"
+      },
+      {
+        "enunciado": "Sobre la eficacia del contrato de trabajo en relación con los trabajadores menores de edad, es correcto afirmar que:",
+        "opciones": [
+          "Se prohíbe la admisión al trabajo de los menores de 16 años, y los menores de 18 años no pueden realizar trabajos nocturnos, los declarados insalubres, penosos, nocivos o peligrosos, ni horas extraordinarias.",
+          "Se prohíbe la admisión al trabajo de los menores de 18 años, pudiendo los menores de 16 años realizar horas extraordinarias con autorización de sus representantes legales.",
+          "Los menores de 16 años pueden trabajar si cuentan con autorización paterna expresa, quedando solo vetados los trabajos nocturnos.",
+          "La prohibición de trabajos nocturnos e insalubres alcanza a todos los trabajadores menores de 21 años, no solo a los menores de 18."
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con las edades: el límite de admisión al trabajo es 16 años, mientras que las restricciones sobre trabajo nocturno, insalubre/penoso/nocivo/peligroso y horas extraordinarias afectan a los menores de 18 años; no existe la autorización paterna como excepción ni el umbral de 21 años que plantean las demás opciones.",
+        "nivel": "avanzado",
+        "id": "tema-38-q124"
+      },
+      {
+        "enunciado": "Un contrato de trabajo resulta nulo en su totalidad por indeterminación de su objeto. Conforme al texto, ¿qué consecuencia se deriva de esta nulidad respecto del trabajo ya prestado?",
+        "opciones": [
+          "El trabajador no tiene derecho a remuneración alguna, al ser el contrato nulo desde su origen.",
+          "El trabajador puede exigir la remuneración correspondiente a un contrato válido por el trabajo que ya hubiera prestado.",
+          "El trabajador solo puede reclamar una indemnización por daños y perjuicios, nunca el salario correspondiente.",
+          "La remuneración queda condicionada a que el empresario reconozca voluntariamente la prestación de servicios."
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés: la nulidad del contrato no deja sin efecto el trabajo ya realizado; el texto establece expresamente que, en caso de nulidad total, el trabajador puede exigir la remuneración correspondiente a un contrato válido por el trabajo ya prestado, sin necesidad de reconocimiento voluntario del empresario ni limitarse a una indemnización.",
+        "nivel": "avanzado",
+        "id": "tema-38-q125"
+      },
+      {
+        "enunciado": "En un supuesto de nulidad parcial del contrato de trabajo en el que existían condiciones especiales ligadas específicamente a la parte declarada nula, ¿qué sucede conforme al principio de conservación del negocio?",
+        "opciones": [
+          "El contrato se anula en su totalidad, porque las condiciones especiales ligadas a la parte nula impiden que el resto del negocio jurídico pueda subsistir de forma autónoma.",
+          "El contrato sigue siendo válido en lo demás, completándose con los preceptos jurídicos adecuados, y es la jurisdicción competente la que decide sobre la subsistencia o supresión de esas condiciones.",
+          "Las condiciones especiales se mantienen automáticamente en sus propios términos, sin que quepa someterlas a ninguna revisión por parte de la jurisdicción competente.",
+          "El empresario decide unilateralmente si esas condiciones especiales subsisten o se suprimen, sin que sea necesaria intervención judicial alguna al respecto."
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, ni se anula todo el contrato ni la decisión es automática o unilateral del empresario: por el principio de conservación del negocio el contrato sigue válido en lo demás, y cuando había condiciones especiales ligadas a la parte no válida, es la jurisdicción competente quien se pronuncia sobre su subsistencia o supresión.",
+        "nivel": "avanzado",
+        "id": "tema-38-q126"
+      },
+      {
+        "enunciado": "Una empresa de 20 trabajadores contrata, en defecto de previsión en convenio colectivo, a un trabajador no técnico titulado mediante un contrato temporal del art. 15 ET de 4 meses de duración. ¿Cuál es el período de prueba máximo aplicable?",
+        "opciones": [
+          "3 meses, por tratarse de una empresa de menos de 25 trabajadores y no ser técnico titulado.",
+          "1 mes, por tratarse de un contrato temporal de duración no superior a 6 meses, regla que prevalece sobre la del tamaño de la empresa.",
+          "2 meses, al ser la regla general para los trabajadores que no son técnicos titulados.",
+          "6 meses, al equipararse a la duración máxima prevista para los técnicos titulados."
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa con las reglas que compiten: aunque la empresa tenga menos de 25 trabajadores (regla de 3 meses) y la regla general para no titulados sea de 2 meses, el texto fija para los contratos temporales del art. 15 de duración no superior a 6 meses un máximo específico de 1 mes, que es la regla aplicable a este supuesto concreto.",
+        "nivel": "avanzado",
+        "id": "tema-38-q127"
+      },
+      {
+        "enunciado": "Un convenio colectivo fija un período de prueba máximo de 4 meses para los técnicos titulados, pero el contrato de trabajo, formalizado por escrito, pacta expresamente un período de prueba de 2 meses. En defecto de impugnación, ¿qué duración resulta aplicable?",
+        "opciones": [
+          "2 meses, pues lo pactado expresamente por escrito en el contrato prevalece sobre el límite máximo del convenio colectivo.",
+          "4 meses, porque el convenio colectivo siempre prevalece sobre lo pactado individualmente en el contrato.",
+          "6 meses, al aplicarse supletoriamente el límite del ET para técnicos titulados.",
+          "El pacto es nulo de pleno derecho por ser inferior al límite fijado en convenio colectivo."
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el límite del ET (6 meses) solo se aplica en defecto de convenio, y el convenio no impone un suelo obligatorio: la jerarquía es, primero, lo pactado expresamente por escrito en el contrato; después, el límite máximo de convenio; y solo en defecto de convenio, el límite del ET, por lo que el pacto de 2 meses es plenamente válido.",
+        "nivel": "avanzado",
+        "id": "tema-38-q128"
+      },
+      {
+        "enunciado": "Un convenio colectivo fija un período de prueba de duración manifiestamente excesiva, de forma que en la práctica equivale a encubrir la funcionalidad de un contrato temporal. ¿Cómo califica el texto esta previsión convencional?",
+        "opciones": [
+          "Como plenamente válida, ya que la negociación colectiva tiene libertad absoluta para fijar la duración del período de prueba.",
+          "Como una situación de fraude de ley, pues la negociación colectiva no puede fijar una duración tan dilatada que encubra la funcionalidad de un contrato temporal.",
+          "Como una cláusula meramente recomendable para las partes negociadoras, sin que de su incumplimiento se deriven consecuencias jurídicas algunas.",
+          "Como una previsión que solo afecta a los técnicos titulados, siendo inaplicable a los demás trabajadores."
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés, la libertad de la negociación colectiva no es absoluta: el texto advierte expresamente que no puede fijarse una duración del período de prueba tan dilatada que, en la práctica, encubra la funcionalidad propia de un contrato temporal, lo que constituye fraude de ley.",
+        "nivel": "avanzado",
+        "id": "tema-38-q129"
+      },
+      {
+        "enunciado": "Durante el transcurso del período de prueba, ¿qué régimen de derechos y obligaciones corresponde al trabajador?",
+        "opciones": [
+          "Un régimen reducido de derechos, limitado únicamente a la percepción del salario, hasta que se confirme definitivamente su continuidad en el puesto.",
+          "Los mismos derechos y obligaciones que si fuera de plantilla, salvo los derivados de la resolución de la relación laboral, que puede producirse a instancia de cualquiera de las partes.",
+          "Ningún derecho derivado del contrato, al tratarse de una fase meramente provisional sin efectos jurídicos plenos.",
+          "Los mismos derechos que si fuera de plantilla, sin que ninguna de las partes pueda resolver la relación laboral antes de su finalización."
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no es un régimen reducido ni carece de efectos, pero tampoco es un régimen idéntico sin matices: el trabajador tiene los mismos derechos y obligaciones que si fuera de plantilla, con la salvedad de los derivados de la resolución de la relación laboral, que sí puede producirse a instancia de cualquiera de las partes durante el período de prueba.",
+        "nivel": "avanzado",
+        "id": "tema-38-q130"
+      },
+      {
+        "enunciado": "Señale cuál de los siguientes pactos relativos al período de prueba es declarado nulo conforme al texto:",
+        "opciones": [
+          "El pacto de período de prueba respecto de un trabajador que ya hubiera desempeñado las mismas funciones con anterioridad en la Administración Pública.",
+          "El pacto de período de prueba de 2 meses para un trabajador que no es técnico titulado, al coincidir con el límite general del ET.",
+          "El pacto de período de prueba formalizado por escrito en un contrato de duración indefinida.",
+          "El pacto de período de prueba que remite, para su duración, a lo establecido en el convenio colectivo aplicable."
+        ],
+        "correcta": 0,
+        "explicacion": "Las opciones B, C y D describen situaciones ordinarias y válidas conforme al texto; el que sí se declara nulo específicamente es el pacto de período de prueba respecto de un trabajador que ya hubiera desempeñado anteriormente las mismas funciones en la AP (junto al pacto en convenio que lo imponga a todo trabajador sin distinción).",
+        "nivel": "avanzado",
+        "id": "tema-38-q131"
+      },
+      {
+        "enunciado": "Un convenio colectivo establece que todo trabajador contratado por la empresa, sin distinción alguna, quedará sujeto a un período de prueba. ¿Cómo califica el texto esta cláusula convencional?",
+        "opciones": [
+          "Válida, pues entra dentro de la libertad de la negociación colectiva para regular el período de prueba.",
+          "Nula, porque es nulo pactar en convenio colectivo un período de prueba para todo trabajador contratado sin distinción.",
+          "Válida, siempre que la duración pactada no supere los límites máximos del ET.",
+          "Anulable, solo si el trabajador afectado impugna la cláusula en el plazo de un año."
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa de la libertad convencional: el texto señala expresamente que es nulo pactar en convenio colectivo un período de prueba para todo trabajador contratado sin distinción, con independencia de que la duración respete los límites máximos del ET y sin que se exija impugnación previa.",
+        "nivel": "avanzado",
+        "id": "tema-38-q132"
+      },
+      {
+        "enunciado": "Transcurrido el período de prueba sin que ninguna de las partes haya desistido de la relación laboral, ¿qué efecto se produce respecto del tiempo de servicios prestado durante dicho período?",
+        "opciones": [
+          "El contrato produce plenos efectos, pero el tiempo del período de prueba no se computa a ningún efecto de antigüedad.",
+          "El contrato produce plenos efectos y el tiempo de servicios se computa en la antigüedad del trabajador.",
+          "Debe formalizarse un nuevo contrato para que el período de prueba quede consolidado y compute en la antigüedad.",
+          "El cómputo en la antigüedad queda condicionado a que así se pacte expresamente en el contrato inicial."
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés: el tiempo de prueba no queda excluido ni condicionado a pacto expreso ni exige nuevo contrato; transcurrido el período de prueba sin desistimiento, el contrato produce plenos efectos y ese tiempo de servicios se computa directamente en la antigüedad del trabajador.",
+        "nivel": "avanzado",
+        "id": "tema-38-q133"
+      },
+      {
+        "enunciado": "Dentro de los derechos del trabajador en materia de promoción y formación profesional, ¿cuál de las siguientes afirmaciones es correcta?",
+        "opciones": [
+          "Incluye permisos para concurrir a exámenes, preferencia de turno si cursa estudios regulares, adaptación de la jornada para formación y permisos de perfeccionamiento con reserva del puesto.",
+          "Incluye únicamente la adaptación de la jornada laboral, sin que existan permisos para exámenes ni reserva del puesto de trabajo.",
+          "Se limita a la preferencia de turno para cursar estudios, excluyéndose cualquier permiso retribuido para exámenes.",
+          "Comprende permisos de perfeccionamiento profesional, pero sin que exista reserva del puesto de trabajo durante el tiempo de su disfrute."
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el derecho no se limita a uno solo de estos elementos: el texto agrupa varios contenidos bajo promoción y formación profesional —permisos para exámenes, preferencia de turno si se cursan estudios regulares, adaptación de jornada para formación y permisos de perfeccionamiento con reserva del puesto—, por lo que las opciones parciales resultan incompletas.",
+        "nivel": "avanzado",
+        "id": "tema-38-q134"
+      },
+      {
+        "enunciado": "Entre las causas de no discriminación reconocidas como derecho del trabajador en la relación de trabajo, el texto incluye expresamente todas las siguientes EXCEPTO:",
+        "opciones": [
+          "El origen racial o étnico y la condición social del trabajador.",
+          "La afiliación sindical del trabajador y el idioma o lengua que emplee.",
+          "La nacionalidad del trabajador y su lugar de residencia habitual.",
+          "La orientación sexual del trabajador y su posible discapacidad."
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa por inclusión indebida: el texto enumera sexo, estado civil, edad, origen racial/étnico, condición social, religión/convicciones, ideas políticas, orientación sexual, afiliación sindical, lengua y discapacidad, pero no menciona la nacionalidad ni el lugar de residencia habitual como causas específicas de no discriminación.",
+        "nivel": "avanzado",
+        "id": "tema-38-q135"
+      },
+      {
+        "enunciado": "Además de los deberes básicos recogidos en el art. 5 ET, ¿a qué queda sujeto específicamente el personal laboral por su condición de empleado público?",
+        "opciones": [
+          "A los deberes éticos y de conducta exigibles a los funcionarios, y a las mismas incompatibilidades que el personal funcionario de carrera.",
+          "Únicamente al régimen disciplinario de los funcionarios, quedando exento del régimen de incompatibilidades.",
+          "A las incompatibilidades generales, pero no a los deberes éticos y de conducta, que son exclusivos de los funcionarios.",
+          "A un código de conducta propio y distinto del aplicable a los funcionarios de carrera."
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se trata de un régimen exento ni de un código distinto: el texto precisa que el personal laboral, por ser empleado público, queda sujeto a los mismos deberes éticos y de conducta exigibles a los funcionarios, y a las mismas incompatibilidades que los funcionarios de carrera.",
+        "nivel": "avanzado",
+        "id": "tema-38-q136"
+      },
+      {
+        "enunciado": "En materia de libertad sindical, señale la afirmación correcta:",
+        "opciones": [
+          "Los miembros de las Fuerzas Armadas y de institutos armados de carácter militar, como la Guardia Civil, quedan excluidos de este derecho, mientras que las Fuerzas y Cuerpos de Seguridad del Estado no militares sí pueden ejercerlo.",
+          "Todos los cuerpos de seguridad del Estado, sean o no de naturaleza militar, quedan excluidos por completo del ejercicio del derecho a la libertad sindical.",
+          "Los jueces, magistrados y fiscales pueden ejercer plenamente la libertad sindical, si bien sujetos a limitaciones específicas de su normativa orgánica propia.",
+          "La Guardia Civil, al no integrarse formalmente en las Fuerzas Armadas sino en los institutos armados, sí puede ejercer plenamente la libertad sindical."
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con la naturaleza de la Guardia Civil: se trata de un instituto armado de carácter militar y por tanto queda excluida, igual que las Fuerzas Armadas y los jueces/magistrados/fiscales (art. 127.1 CE); en cambio, las Fuerzas y Cuerpos de Seguridad del Estado de carácter no militar sí pueden ejercer la libertad sindical, con normativa específica.",
+        "nivel": "avanzado",
+        "id": "tema-38-q137"
+      },
+      {
+        "enunciado": "Un centro de trabajo cuenta con un censo de 8 trabajadores. Conforme al régimen de órganos de representación del Título II del ET, ¿es posible la elección de un delegado de personal?",
+        "opciones": [
+          "No, porque el delegado de personal solo puede elegirse en centros de más de 10 trabajadores.",
+          "Sí, cabe un delegado de personal si hay entre 6 y 10 trabajadores y así lo deciden por mayoría.",
+          "No, porque con menos de 50 trabajadores solo cabe constituir un comité de empresa, nunca un delegado de personal.",
+          "Sí, pero únicamente si el centro forma parte de una empresa con más de un centro de trabajo."
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, la regla general de delegados de personal es para centros de más de 10 y menos de 50 trabajadores, pero el texto admite una excepción: también cabe un delegado si hay entre 6 y 10 trabajadores y deciden por mayoría, sin exigir pluralidad de centros ni reservar ese tramo exclusivamente al comité de empresa.",
+        "nivel": "avanzado",
+        "id": "tema-38-q138"
+      },
+      {
+        "enunciado": "Un centro de trabajo tiene un censo de 45 trabajadores. Conforme a las reglas de elección de los órganos de representación, ¿qué órgano corresponde y con qué número de representantes?",
+        "opciones": [
+          "Un comité de empresa, por tratarse de un censo superior a 30 trabajadores.",
+          "Delegados de personal, correspondiendo 3 delegados al estar el censo entre 31 y 49 trabajadores.",
+          "Delegados de personal, correspondiendo 1 único delegado, al no alcanzarse el umbral de 50 trabajadores.",
+          "Un comité de empresa, con un número de miembros proporcional al censo, sin exigirse un mínimo de 50 trabajadores."
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa con los umbrales: el comité de empresa exige un censo de 50 o más trabajadores, por lo que con 45 trabajadores corresponden delegados de personal; dentro de estos, de 31 a 49 trabajadores se eligen 3 delegados, y no 1, umbral que corresponde hasta 30 trabajadores.",
+        "nivel": "avanzado",
+        "id": "tema-38-q139"
+      },
+      {
+        "enunciado": "Entre las competencias de los delegados de personal y comités de empresa, el texto exige su informe previo a la ejecución de decisiones de la Administración sobre:",
+        "opciones": [
+          "Las reestructuraciones de plantilla y ceses totales o parciales, las reducciones de jornada y el traslado total o parcial de instalaciones.",
+          "Exclusivamente las sanciones disciplinarias impuestas a cualquier trabajador del centro.",
+          "La aprobación de las retribuciones complementarias del personal laboral del centro de trabajo.",
+          "Los ascensos del personal y la provisión de los puestos de trabajo mediante el correspondiente concurso de méritos."
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se trata de sanciones individuales, retribuciones ni provisión de puestos: el informe previo de estos órganos de representación se exige específicamente para las decisiones sobre reestructuraciones de plantilla y ceses totales o parciales, reducciones de jornada, y traslado total o parcial de instalaciones.",
+        "nivel": "avanzado",
+        "id": "tema-38-q140"
+      },
+      {
+        "enunciado": "Al no haberse aprobado la ley orgánica de desarrollo prevista en el art. 28.2 CE sobre el derecho de huelga, ¿qué normativa resulta aplicable con carácter general y para el personal de la Administración Militar respectivamente?",
+        "opciones": [
+          "Con carácter general, el RD-Ley 17/1977, de 4 de marzo; para el personal de la Administración Militar, la Ley 13/1986.",
+          "Con carácter general, la Ley 13/1986; para el personal de la Administración Militar, el RD-Ley 17/1977.",
+          "En ambos casos resulta aplicable exclusivamente el RD-Ley 17/1977, sin especialidad alguna para el personal militar.",
+          "La materia carece de regulación vigente al no haberse aprobado la ley de desarrollo del art. 28.2 CE."
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés en la opción B: la norma general que sigue vigente provisionalmente es el RD-Ley 17/1977, de 4 de marzo, sobre relaciones de trabajo, mientras que para el personal de la Administración Militar se aplica específicamente la Ley 13/1986; la materia sí tiene regulación vigente pese a la falta de ley orgánica.",
+        "nivel": "avanzado",
+        "id": "tema-38-q141"
+      },
+      {
+        "enunciado": "En un centro de trabajo, el 20% de la plantilla solicita que se someta a votación secreta la declaración de huelga. Conforme al texto, ¿es suficiente este porcentaje para activar dicha votación directamente por los trabajadores?",
+        "opciones": [
+          "Sí, cualquier porcentaje de la plantilla puede solicitar la votación secreta sobre la huelga.",
+          "No, se requiere que lo pida al menos el 25% de la plantilla, decidiéndose después por mayoría simple en votación secreta.",
+          "No, se requiere que lo pida al menos el 75% de la plantilla, igual que en el caso de los representantes de los trabajadores.",
+          "Sí, siempre que cuente con el visto bueno previo del comité de huelga ya constituido."
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa con los dos quórums distintos: cuando la huelga la deciden directamente los trabajadores, se exige que al menos el 25% de la plantilla pida someterlo a votación secreta, decidida por mayoría simple; el 75% es el quórum de asistencia exigido en la reunión conjunta de representantes, no en esta vía directa de los trabajadores.",
+        "nivel": "avanzado",
+        "id": "tema-38-q142"
+      },
+      {
+        "enunciado": "Sobre la comunicación de la huelga, señale la respuesta correcta:",
+        "opciones": [
+          "Debe realizarse por escrito con una antelación mínima de 5 días naturales, incluyendo objetivos, gestiones previas, fecha de inicio y composición del comité de huelga, de un máximo de 12 personas.",
+          "Puede realizarse de forma verbal, siempre que se confirme posteriormente por escrito dentro de las 48 horas siguientes a su inicio.",
+          "Debe realizarse con una antelación mínima de 10 días naturales, sin que sea necesario especificar la composición del comité de huelga.",
+          "El comité de huelga puede estar compuesto por un número ilimitado de personas, siempre que se especifique en la comunicación."
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el plazo no es de 10 días ni cabe forma verbal: la comunicación debe ser por escrito, con 5 días naturales de antelación mínima, y debe incluir objetivos, gestiones previas, fecha de inicio y la composición del comité de huelga, que tiene un máximo de 12 personas, no un número ilimitado.",
+        "nivel": "avanzado",
+        "id": "tema-38-q143"
+      },
+      {
+        "enunciado": "Durante el ejercicio del derecho de huelga, ¿qué situación se produce respecto de la Seguridad Social y las prestaciones del trabajador?",
+        "opciones": [
+          "El trabajador queda en alta especial en la Seguridad Social, con suspensión de la cotización de empresario y trabajador, sin derecho a prestación por desempleo ni a la económica por incapacidad laboral transitoria.",
+          "El trabajador causa baja en la Seguridad Social durante toda la duración de la huelga, recuperando el alta de forma automática a su finalización.",
+          "Se mantiene la obligación de cotizar tanto para el empresario como para el trabajador durante la huelga, aunque este último no perciba salario alguno.",
+          "El trabajador conserva el derecho a la prestación por incapacidad laboral transitoria, aunque pierde el derecho a la prestación por desempleo."
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés en las demás opciones: no hay baja en la Seguridad Social, sino alta especial, y tampoco se mantiene la cotización ni se conserva la prestación por incapacidad laboral transitoria; el régimen correcto es alta especial con suspensión de la cotización de ambas partes y sin derecho a desempleo ni a la prestación económica por incapacidad laboral transitoria.",
+        "nivel": "avanzado",
+        "id": "tema-38-q144"
+      },
+      {
+        "enunciado": "Durante una huelga legalmente convocada, la empresa sustituye a los trabajadores huelguistas por personal no vinculado a la empresa en el momento de comunicarse la huelga. Conforme a los principios que presiden el ejercicio del derecho de huelga, ¿es esto conforme a derecho?",
+        "opciones": [
+          "Sí, el empresario puede sustituir libremente a los huelguistas por personal externo mientras dure la huelga.",
+          "No, está prohibida esa sustitución, salvo en caso de incumplimiento de los servicios de mantenimiento necesarios para la seguridad de personas y cosas.",
+          "Sí, siempre que se garantice a los sustitutos la misma retribución que percibían los huelguistas.",
+          "No, en ningún caso y sin excepción alguna, pues se trata de una prohibición absoluta e incondicionada."
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, la prohibición no es absoluta ni libre en sentido contrario: se prohíbe sustituir a los huelguistas por trabajadores no vinculados a la empresa al tiempo de comunicarse la huelga, salvo que se incumplan los servicios de mantenimiento necesarios para garantizar la seguridad de personas y cosas, única excepción prevista en el texto.",
+        "nivel": "avanzado",
+        "id": "tema-38-q145"
+      },
+      {
+        "enunciado": "Según el artículo 11 del TREBEP, ¿cómo se define al personal laboral al servicio de las Administraciones Públicas?",
+        "opciones": [
+          "Quien presta servicios retribuidos en virtud de un contrato de trabajo formalizado por escrito, en cualquiera de las modalidades de contratación laboral",
+          "Quien presta servicios mediante nombramiento administrativo expreso, sin necesidad de suscribir contrato de trabajo alguno",
+          "Quien se vincula a través de una relación estatutaria especial, propia de los funcionarios interinos de las AAPP",
+          "Quien presta servicios mediante acuerdo verbal, validado después por la representación legal de los trabajadores"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se trata de nombramiento ni de relación estatutaria, eso es propio de los funcionarios → el art. 11 TREBEP exige contrato de trabajo formalizado por escrito, en cualquiera de las modalidades de contratación laboral prevista; además, el personal laboral se rige también por el Estatuto de los Trabajadores.",
+        "nivel": "repaso",
+        "id": "tema-38-q146"
+      },
+      {
+        "enunciado": "¿Qué tiene vedado el personal laboral de las AAPP, a diferencia de los funcionarios de carrera, según el TREBEP?",
+        "opciones": [
+          "Percibir retribuciones económicas superiores a las fijadas en el convenio colectivo que resulte de aplicación",
+          "Ejercer funciones que impliquen participación directa o indirecta en potestades públicas o en la salvaguardia de los intereses generales",
+          "Formalizar simultáneamente más de un contrato de trabajo vigente con la misma Administración Pública",
+          "Acceder a puestos de trabajo exclusivamente mediante los procesos selectivos de oferta de empleo público"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés, esto no tiene que ver con retribuciones, duplicidad de contratos ni con el acceso por oferta de empleo → el TREBEP reserva a los funcionarios de carrera el ejercicio de funciones con participación en potestades públicas o en la salvaguardia de intereses generales del Estado y las AP, vedadas al personal laboral.",
+        "nivel": "repaso",
+        "id": "tema-38-q147"
+      },
+      {
+        "enunciado": "¿En qué precepto del TREBEP se fundamenta la aplicación del Estatuto de los Trabajadores al personal laboral de las AAPP?",
+        "opciones": [
+          "En el artículo 11 del TREBEP",
+          "En el artículo 14 del TREBEP",
+          "En el artículo 7 del TREBEP",
+          "En el artículo 32 del TREBEP"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, no confundir con el art. 11 (que define al personal laboral) ni con el art. 32 (que remite a la legislación laboral en materia de representación) → es el art. 7 del TREBEP el que fundamenta la aplicación del Estatuto de los Trabajadores al personal laboral.",
+        "nivel": "repaso",
+        "id": "tema-38-q148"
+      },
+      {
+        "enunciado": "¿Cuáles son los caracteres propios del contrato de trabajo según el tema?",
+        "opciones": [
+          "Acuerdo voluntario, gratuito, con plena autonomía y sin subordinación",
+          "Acuerdo impuesto, retribuido, con ajenidad y subordinación compartida",
+          "Acuerdo voluntario, retribuido, con ajenidad y subordinación solo horaria",
+          "Acuerdo voluntario, retribuido, ajenidad y dependencia o subordinación"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, el contrato de trabajo nunca es gratuito ni impuesto, ni implica autonomía plena ni una subordinación limitada al horario → sus caracteres son acuerdo voluntario, retribución, ajenidad y dependencia o subordinación.",
+        "nivel": "repaso",
+        "id": "tema-38-q149"
+      },
+      {
+        "enunciado": "Según el art. 11 TREBEP, ¿cómo debe formalizarse el contrato del personal laboral de las Administraciones Públicas?",
+        "opciones": [
+          "Siempre por escrito, sin excepción alguna",
+          "Por escrito solo cuando la duración del contrato supere los seis meses",
+          "De forma verbal, salvo que el trabajador solicite constancia escrita",
+          "Por escrito únicamente en los contratos a tiempo parcial"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, a diferencia del régimen laboral común, donde algunos contratos pueden ser verbales, el art. 11 TREBEP exige que el contrato del personal laboral de las AP se formalice siempre por escrito, sin excepciones por duración o jornada.",
+        "nivel": "repaso",
+        "id": "tema-38-q150"
+      },
+      {
+        "enunciado": "Una vez formalizado el contrato, ¿en qué plazo debe el empresario entregar la copia básica a la representación legal de los trabajadores?",
+        "opciones": [
+          "En un plazo no superior a 30 días desde la formalización",
+          "En un plazo no superior a 10 días desde la formalización",
+          "En un plazo no superior a 5 días desde la formalización",
+          "Antes de la formalización del propio contrato"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no son 30 ni 5 días, ni debe entregarse antes de formalizarse el contrato → el empresario entrega la copia básica a la representación legal en un plazo no superior a 10 días desde la formalización, remitiéndose después a la oficina de empleo.",
+        "nivel": "repaso",
+        "id": "tema-38-q151"
+      },
+      {
+        "enunciado": "¿Qué elementos determinan la validez del contrato de trabajo según el tema?",
+        "opciones": [
+          "Consentimiento, forma escrita y registro administrativo previo",
+          "Objeto cierto, causa lícita y autorización del órgano de personal",
+          "Consentimiento, objeto cierto y causa lícita",
+          "Consentimiento, causa lícita y visado de la Intervención"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, ni el registro administrativo, ni la autorización previa, ni el visado de Intervención son requisitos de validez del contrato → esta exige consentimiento, objeto cierto y causa lícita, siguiendo el esquema general de los contratos.",
+        "nivel": "repaso",
+        "id": "tema-38-q152"
+      },
+      {
+        "enunciado": "En cuanto a la eficacia del contrato, ¿qué prohibición establece el tema respecto a los menores?",
+        "opciones": [
+          "Prohibición de admisión al trabajo de los menores de 14 años",
+          "Prohibición de contratación de cualquier menor de 18 años",
+          "Prohibición de admisión al trabajo de los menores de 21 años",
+          "Prohibición de admisión al trabajo de los menores de 16 años"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, el límite de admisión al trabajo no es 14, 18 ni 21 años → se prohíbe la admisión al trabajo de los menores de 16 años, mientras que los menores de 18 (y mayores de 16) sí pueden trabajar, aunque con restricciones específicas.",
+        "nivel": "repaso",
+        "id": "tema-38-q153"
+      },
+      {
+        "enunciado": "¿Qué restricciones se aplican a los trabajadores menores de 18 años según el tema?",
+        "opciones": [
+          "No pueden realizar trabajos nocturnos, insalubres, penosos o peligrosos, ni horas extraordinarias",
+          "No pueden realizar trabajos nocturnos, pero sí horas extraordinarias si lo autoriza el empresario",
+          "Solo tienen restringido el trabajo en horario nocturno, sin ninguna otra limitación",
+          "No pueden ser contratados salvo que cuenten con titulación técnica específica"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, la limitación no se reduce al horario nocturno ni admite horas extra autorizadas por el empresario → los menores de 18 años no pueden hacer trabajos nocturnos ni insalubres, penosos o peligrosos, ni tampoco horas extraordinarias.",
+        "nivel": "repaso",
+        "id": "tema-38-q154"
+      },
+      {
+        "enunciado": "¿Por qué causas puede ser nulo el contrato de trabajo según el tema?",
+        "opciones": [
+          "Únicamente por falta de forma escrita, cualquiera que sea la causa concreta",
+          "Por contravención de normas imperativas o por ilicitud, imposibilidad o indeterminación del objeto",
+          "Solo cuando lo declare expresamente el convenio colectivo de aplicación",
+          "Por contravención de normas imperativas o por falta de visado administrativo"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, la falta de forma escrita o de visado administrativo no son, por sí solas, causas de nulidad recogidas en el tema → el contrato es nulo por contravención de normas imperativas o por ilicitud, imposibilidad o indeterminación de su objeto.",
+        "nivel": "repaso",
+        "id": "tema-38-q155"
+      },
+      {
+        "enunciado": "¿Qué diferencia hay entre la nulidad total y la nulidad parcial del contrato de trabajo?",
+        "opciones": [
+          "En la total el trabajador pierde todo derecho a remuneración; en la parcial el contrato queda sin efecto",
+          "En la total el contrato sigue vigente en su integridad; en la parcial se extingue de forma automática",
+          "En la total se remunera el trabajo ya prestado; en la parcial el contrato sigue válido en lo demás, por el principio de conservación del negocio",
+          "En la total se remunera el trabajo prestado; en la parcial el contrato queda igualmente sin efecto"
+        ],
+        "correcta": 2,
+        "explicacion": "Al revés, en la nulidad total sí se remunera el trabajo ya prestado, no se pierde ese derecho → la nulidad total da lugar a remuneración del trabajo prestado, y la parcial mantiene la validez del resto del contrato por el principio de conservación del negocio jurídico.",
+        "nivel": "repaso",
+        "id": "tema-38-q156"
+      },
+      {
+        "enunciado": "¿Cómo define el tema el período de prueba regulado en el art. 14 ET?",
+        "opciones": [
+          "Una fase obligatoria en todo contrato, de duración indefinida hasta la consolidación del puesto",
+          "Una fase final del contrato, posterior a su ejecución, destinada a evaluar el rendimiento antes de su extinción definitiva",
+          "Una fase inicial de carácter temporal que no requiere formalización escrita en ningún caso",
+          "Una fase inicial, de carácter temporal y facultativo, formalizada por escrito, para comprobar la aptitud profesional y la adaptación al puesto"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, el período de prueba no es obligatorio en todo contrato, ni es una fase final, ni puede prescindir de la forma escrita → es una fase inicial, temporal y facultativa, formalizada por escrito, para comprobar la aptitud profesional y la adaptación al puesto.",
+        "nivel": "repaso",
+        "id": "tema-38-q157"
+      },
+      {
+        "enunciado": "En defecto de convenio colectivo, ¿cuáles son las duraciones máximas generales del período de prueba según el tipo de trabajador?",
+        "opciones": [
+          "Seis meses para los técnicos titulados y dos meses para los demás trabajadores",
+          "Dos meses para los técnicos titulados y seis meses para los demás trabajadores",
+          "Seis meses para los técnicos titulados y seis meses para los demás trabajadores",
+          "Tres meses para los técnicos titulados y un mes para los demás trabajadores"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no se invierten los plazos ni se igualan ni corresponden a empresas pequeñas o contratos breves → en defecto de convenio, el período de prueba es de máximo 6 meses para técnicos titulados y 2 meses para el resto de trabajadores.",
+        "nivel": "repaso",
+        "id": "tema-38-q158"
+      },
+      {
+        "enunciado": "¿Es válido el pacto de período de prueba respecto de un trabajador que ya hubiera desempeñado las mismas funciones con anterioridad en esa Administración Pública?",
+        "opciones": [
+          "No, ese pacto de período de prueba es nulo",
+          "Sí, siempre que se formalice expresamente por escrito en el nuevo contrato",
+          "Sí, siempre que el convenio colectivo lo autorice expresamente",
+          "Sí, pero su duración máxima se reduce automáticamente a un mes"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: ni la forma escrita ni la autorización del convenio lo salvan → es nulo el pacto de período de prueba cuando el trabajador ya hubiera realizado las mismas funciones con anterioridad en la Administración Pública, igual que es nulo pactarlo en convenio para todo trabajador sin distinción.",
+        "nivel": "repaso",
+        "id": "tema-38-q159"
+      },
+      {
+        "enunciado": "En los contratos temporales del art. 15 ET de duración no superior a seis meses, ¿cuál es la duración máxima del período de prueba?",
+        "opciones": [
+          "Dos meses",
+          "Tres meses",
+          "Un mes",
+          "Seis meses"
+        ],
+        "correcta": 2,
+        "explicacion": "Al revés, ni dos, ni tres, ni seis meses se aplican a estos contratos breves → en los contratos temporales del art. 15 ET de duración no superior a 6 meses, el período de prueba tiene un máximo de 1 mes.",
+        "nivel": "repaso",
+        "id": "tema-38-q160"
+      },
+      {
+        "enunciado": "Según el artículo 4 del Estatuto de los Trabajadores, ¿qué derecho se reconoce a los trabajadores?",
+        "opciones": [
+          "El derecho a la estabilidad absoluta en el empleo, sin posibilidad alguna de despido",
+          "El derecho a la promoción económica automática por antigüedad en el puesto",
+          "El derecho a una jornada laboral fija, sin posibilidad de modificación por convenio",
+          "El derecho a la huelga, a la reunión y a la libre sindicación, entre otros derechos básicos"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, el art. 4 ET no reconoce estabilidad absoluta, promoción automática ni jornada inmodificable → reconoce, entre otros, el trabajo y libre elección de profesión, la libre sindicación, la negociación colectiva, la huelga, la reunión y la información, consulta y participación.",
+        "nivel": "repaso",
+        "id": "tema-38-q161"
+      },
+      {
+        "enunciado": "Dentro de los derechos del trabajador en la relación de trabajo, ¿cuál se menciona expresamente en el tema?",
+        "opciones": [
+          "La percepción puntual de la remuneración pactada y el respeto a su intimidad y dignidad",
+          "La inamovilidad absoluta del puesto de trabajo asignado inicialmente",
+          "La elección libre del horario de trabajo con independencia de la organización empresarial",
+          "La fijación unilateral por el trabajador de su remuneración variable"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, ni la inamovilidad absoluta ni la libre elección de horario ni la fijación unilateral de la remuneración son derechos reconocidos → entre los derechos en la relación de trabajo están la ocupación efectiva, la promoción y formación profesional, la no discriminación, la seguridad e higiene, y el respeto a la intimidad, dignidad y remuneración puntual.",
+        "nivel": "repaso",
+        "id": "tema-38-q162"
+      },
+      {
+        "enunciado": "¿Qué deber laboral básico recoge el artículo 5 del Estatuto de los Trabajadores?",
+        "opciones": [
+          "Aceptar cualquier modificación salarial sin necesidad de negociación colectiva",
+          "Cumplir las obligaciones del puesto de trabajo con buena fe y diligencia",
+          "Renunciar a la promoción profesional en favor de trabajadores de mayor antigüedad",
+          "Participar obligatoriamente en la actividad sindical de la empresa"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, ni la aceptación de cualquier modificación salarial, ni la renuncia a la promoción, ni la participación sindical obligatoria son deberes del art. 5 ET → sus deberes básicos son cumplir con buena fe y diligencia, observar la seguridad e higiene, cumplir las órdenes del empresario, no concurrir con la empresa y contribuir a la productividad.",
+        "nivel": "repaso",
+        "id": "tema-38-q163"
+      },
+      {
+        "enunciado": "Además de los deberes del art. 5 ET, ¿a qué más está sujeto el personal laboral según el tema?",
+        "opciones": [
+          "A ningún deber adicional, al regirse únicamente por el Estatuto de los Trabajadores",
+          "A las incompatibilidades propias del personal eventual, distintas de las de los funcionarios",
+          "A deberes éticos y de código de conducta, y a las mismas incompatibilidades que los funcionarios de carrera",
+          "A deberes éticos, pero sin sujeción alguna al régimen de incompatibilidades"
+        ],
+        "correcta": 2,
+        "explicacion": "Al revés, el personal laboral sí tiene deberes adicionales y comparte régimen de incompatibilidades → además de los deberes del art. 5 ET, está sujeto a deberes éticos y de código de conducta, y a las mismas incompatibilidades que los funcionarios de carrera.",
+        "nivel": "repaso",
+        "id": "tema-38-q164"
+      },
+      {
+        "enunciado": "¿Dónde se reconoce la libertad sindical y qué norma la desarrolla, según el tema?",
+        "opciones": [
+          "Es un derecho ordinario del art. 35 CE, desarrollado por el RD-Ley 17/1977",
+          "Es un derecho fundamental del art. 28.2 CE, desarrollado por la Ley 13/1986",
+          "Es un derecho fundamental del art. 103 CE, desarrollado por el TREBEP",
+          "Es un derecho fundamental del art. 28.1 CE, desarrollado por la LO 11/1985"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, el art. 28.2 CE y el RD-Ley 17/1977 regulan el derecho de huelga, no la libertad sindical → esta es un derecho fundamental reconocido en el art. 28.1 CE y desarrollado por la LO 11/1985.",
+        "nivel": "repaso",
+        "id": "tema-38-q165"
+      },
+      {
+        "enunciado": "¿Qué colectivos están exceptuados del ejercicio de la libertad sindical según el tema?",
+        "opciones": [
+          "Las Fuerzas Armadas e institutos armados de carácter militar, y jueces, magistrados y fiscales",
+          "Las Fuerzas y Cuerpos de Seguridad no militares y el personal laboral de las AAPP",
+          "Únicamente el personal funcionario interino de las Administraciones Públicas",
+          "Las Fuerzas Armadas, pero no los jueces, magistrados ni fiscales"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, las Fuerzas y Cuerpos de Seguridad no militares sí pueden ejercer la libertad sindical, y la excepción también alcanza a jueces, magistrados y fiscales → quedan exceptuados las Fuerzas Armadas e institutos armados de carácter militar y, conforme al art. 127.1 CE, jueces, magistrados y fiscales.",
+        "nivel": "repaso",
+        "id": "tema-38-q166"
+      },
+      {
+        "enunciado": "¿Pueden las Fuerzas y Cuerpos de Seguridad no militares ejercer la libertad sindical, según el tema?",
+        "opciones": [
+          "No, están exceptuadas igual que las Fuerzas Armadas y la Guardia Civil",
+          "Sí, pueden ejercerla, si bien con normativa específica propia",
+          "Sí, pero únicamente mediante afiliación a sindicatos de funcionarios",
+          "No, salvo autorización expresa del Ministerio del Interior en cada caso"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés, no están exceptuadas como las Fuerzas Armadas o la Guardia Civil, ni necesitan autorización expresa ni limitarse a sindicatos de funcionarios → las Fuerzas y Cuerpos de Seguridad no militares sí pueden ejercer la libertad sindical, conforme a su normativa específica.",
+        "nivel": "repaso",
+        "id": "tema-38-q167"
+      },
+      {
+        "enunciado": "¿Qué comprende el contenido de la libertad sindical según el tema?",
+        "opciones": [
+          "Fundar sindicatos únicamente con autorización previa de la Administración competente",
+          "Afiliarse a un único sindicato designado por la empresa, sin posibilidad de cambio",
+          "Fundar sindicatos sin autorización previa, suspenderlos o extinguirlos democráticamente, afiliarse o separarse, y elegir representantes",
+          "Elegir representantes y afiliarse a un sindicato, pero sin posibilidad alguna de fundarlos ni extinguirlos"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, no se exige autorización previa para fundar sindicatos, ni se limita la afiliación a uno designado por la empresa, ni se excluye la facultad de fundarlos o extinguirlos → el contenido incluye fundar sindicatos sin autorización previa, suspenderlos o extinguirlos democráticamente, afiliarse, separarse, elegir representantes y la actividad sindical.",
+        "nivel": "repaso",
+        "id": "tema-38-q168"
+      },
+      {
+        "enunciado": "¿En qué empresas o centros de trabajo se eligen delegados de personal, según el tema?",
+        "opciones": [
+          "En los de 50 o más trabajadores, siempre que no exista comité de empresa constituido",
+          "En los de menos de 6 trabajadores, de forma obligatoria en todo caso",
+          "En los de más de 10 y menos de 30 trabajadores, de forma exclusiva y sin excepciones",
+          "En los de más de 10 y menos de 50 trabajadores, y también en los de 6 a 10 si así lo deciden por mayoría"
+        ],
+        "correcta": 3,
+        "explicacion": "Al revés, 50 o más trabajadores corresponde a los comités de empresa, no a los delegados de personal → estos se eligen en empresas o centros de más de 10 y menos de 50 trabajadores, y también de 6 a 10 si así lo deciden los trabajadores por mayoría.",
+        "nivel": "repaso",
+        "id": "tema-38-q169"
+      },
+      {
+        "enunciado": "¿Cuántos delegados de personal corresponden según el número de trabajadores, conforme al tema?",
+        "opciones": [
+          "Hasta 30 trabajadores, 1 delegado; de 31 a 49, 3 delegados",
+          "Hasta 30 trabajadores, 3 delegados; de 31 a 49, 1 delegado",
+          "Hasta 30 trabajadores, 1 delegado; de 31 a 49, 5 delegados",
+          "Hasta 30 trabajadores, 2 delegados; de 31 a 49, 3 delegados"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se invierten las cifras ni se eleva a 5 ni se parte de 2 delegados → hasta 30 trabajadores corresponde 1 delegado de personal, y de 31 a 49 trabajadores corresponden 3 delegados.",
+        "nivel": "repaso",
+        "id": "tema-38-q170"
+      },
+      {
+        "enunciado": "¿A partir de qué número de trabajadores se constituyen comités de empresa, según el tema?",
+        "opciones": [
+          "En los centros de trabajo con 10 o más trabajadores",
+          "En los centros de trabajo con 50 o más trabajadores",
+          "En los centros de trabajo con 30 o más trabajadores",
+          "En los centros de trabajo con 6 o más trabajadores"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés, esos umbrales menores corresponden a los delegados de personal, no a los comités de empresa → los comités de empresa se constituyen en los centros de trabajo con 50 o más trabajadores.",
+        "nivel": "repaso",
+        "id": "tema-38-q171"
+      },
+      {
+        "enunciado": "¿Qué norma constitucional reconoce el derecho de huelga y qué norma lo regula con carácter provisional, según el tema?",
+        "opciones": [
+          "El art. 28.1 CE, regulado provisionalmente por la LO 11/1985",
+          "El art. 103 CE, regulado provisionalmente por el TREBEP",
+          "El art. 28.2 CE, regulado provisionalmente por el RD-Ley 17/1977",
+          "El art. 28.2 CE, regulado provisionalmente por la Ley 13/1986"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, el art. 28.1 CE y la LO 11/1985 regulan la libertad sindical, no la huelga, y la Ley 13/1986 se refiere a la Administración Militar → el derecho de huelga se reconoce en el art. 28.2 CE y se regula provisionalmente por el RD-Ley 17/1977.",
+        "nivel": "repaso",
+        "id": "tema-38-q172"
+      },
+      {
+        "enunciado": "¿Quiénes pueden acordar la convocatoria de una huelga según el tema?",
+        "opciones": [
+          "Exclusivamente los representantes de los trabajadores, sin posibilidad de iniciativa directa de la plantilla",
+          "Cualquier trabajador de forma individual y sin necesidad de respaldo alguno de sus compañeros de plantilla",
+          "Los representantes de los trabajadores, reunidos con un mínimo del 50% de asistencia y mayoría simple de los presentes",
+          "Los representantes de los trabajadores en reunión conjunta, con 75% de asistencia y mayoría, o los propios trabajadores si el 25% de la plantilla pide votación secreta"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, no basta la iniciativa de un solo trabajador, ni la plantilla carece de iniciativa directa, ni el porcentaje exigido a los representantes es del 50% → pueden acordarla los representantes en reunión conjunta con 75% de asistencia y mayoría, o los trabajadores directamente si el 25% de la plantilla pide votación secreta por mayoría simple.",
+        "nivel": "repaso",
+        "id": "tema-38-q173"
+      },
+      {
+        "enunciado": "¿Con qué antelación mínima y de qué forma debe comunicarse la huelga, según el tema?",
+        "opciones": [
+          "Por escrito, con 5 días naturales de antelación mínima, designando un comité de huelga de máximo 12 personas",
+          "Verbalmente, con 15 días naturales de antelación mínima, sin necesidad de comité de huelga",
+          "Por escrito, con 10 días hábiles de antelación mínima, con un comité de huelga de máximo 6 personas",
+          "Por escrito, con 5 días naturales de antelación mínima, con un comité de huelga de máximo 20 personas"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, la comunicación no puede ser verbal, ni el plazo es de 15 días, ni el comité admite 6 o 20 miembros → debe comunicarse por escrito, con 5 días naturales de antelación mínima, indicando objetivos, gestiones previas, fecha de inicio y comité de huelga de máximo 12 personas.",
+        "nivel": "repaso",
+        "id": "tema-38-q174"
+      },
+      {
+        "enunciado": "¿Qué efecto produce la huelga sobre el contrato de trabajo, según el tema?",
+        "opciones": [
+          "El contrato de trabajo se extingue automáticamente mientras dure la huelga declarada legal",
+          "El contrato queda suspendido, sin derecho a salario, con alta especial en la Seguridad Social y sin derecho a prestación por desempleo",
+          "El contrato continúa con total normalidad, manteniéndose íntegro el derecho al salario",
+          "El contrato queda suspendido, pero el trabajador mantiene el derecho a la prestación por desempleo"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, la huelga no extingue el contrato, ni mantiene el salario, ni da derecho a desempleo → el contrato queda suspendido, sin derecho a salario, con alta especial en la Seguridad Social (y suspensión de cotización) y sin derecho a prestación por desempleo ni incapacidad laboral transitoria.",
+        "nivel": "repaso",
+        "id": "tema-38-q175"
+      }
+    ]
+  },
+  {
+    "id": "tema-39",
+    "bloque": "Bloque II. Derecho Administrativo",
+    "titulo": "Tema 39. Leyes y reglamentos laborales.",
+    "preguntas": [
+      {
+        "enunciado": "Según el art. 3.1 ET, ¿cuál es el primer grupo de fuentes del Derecho laboral enumerado?",
+        "opciones": [
+          "Las disposiciones legales y reglamentarias del Estado",
+          "Los convenios colectivos aplicables en el sector",
+          "La voluntad de las partes manifestada en el contrato",
+          "Los usos y costumbres locales y profesionales del lugar"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no confundir con los convenios colectivos, que ocupan el segundo lugar → el art. 3.1 ET sitúa en primer lugar las disposiciones legales y reglamentarias del Estado → es el apartado a) de la enumeración.",
+        "parte": 1,
+        "id": "tema-39-q1"
+      },
+      {
+        "enunciado": "¿Qué ocupa el segundo lugar en la enumeración del art. 3.1 ET?",
+        "opciones": [
+          "La voluntad de las partes manifestada en el contrato",
+          "Los convenios colectivos aplicables en el sector",
+          "Los usos y costumbres locales y profesionales del lugar",
+          "Las disposiciones legales y reglamentarias del Estado"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés, las disposiciones legales y reglamentarias del Estado son el primer apartado → el segundo lugar lo ocupan los convenios colectivos → es el apartado b) del art. 3.1 ET.",
+        "parte": 1,
+        "id": "tema-39-q2"
+      },
+      {
+        "enunciado": "Según el art. 3.1 ET, ¿cómo se manifiesta la voluntad de las partes como fuente del Derecho laboral?",
+        "opciones": [
+          "En el convenio colectivo, sin ningún límite legal aplicable",
+          "En los usos y costumbres propios de cada empresa concreta",
+          "En el contrato de trabajo, siempre que su objeto sea lícito",
+          "En el reglamento interno aprobado por el propio empresario"
+        ],
+        "correcta": 2,
+        "explicacion": "Cuidado, el convenio colectivo es una fuente distinta y autónoma → la voluntad de las partes se manifiesta en el contrato de trabajo, siendo su objeto lícito → art. 3.1 c) ET.",
+        "parte": 1,
+        "id": "tema-39-q3"
+      },
+      {
+        "enunciado": "¿Qué límite establece el art. 3.1 ET a la voluntad de las partes manifestada en el contrato de trabajo?",
+        "opciones": [
+          "No poder modificar en ningún caso el convenio colectivo de aplicación",
+          "No poder superar la duración máxima fijada por el convenio colectivo",
+          "No poder pactarse sin la autorización previa de la autoridad laboral",
+          "No establecer condiciones menos favorables o contrarias a la ley y los convenios colectivos"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, no se trata de un requisito de forma, duración ni autorización administrativa → el límite es no establecer, en perjuicio del trabajador, condiciones menos favorables o contrarias a las disposiciones legales y convenios colectivos → art. 3.1 c) ET.",
+        "parte": 1,
+        "id": "tema-39-q4"
+      },
+      {
+        "enunciado": "¿Qué requisito exige el art. 3.1 ET respecto del objeto del contrato de trabajo?",
+        "opciones": [
+          "Que su objeto sea lícito, conforme exige expresamente el precepto",
+          "Que su objeto sea oneroso, conforme a la práctica habitual",
+          "Que su duración sea indefinida, salvo pacto expreso en contrario",
+          "Que conste siempre por escrito ante la autoridad laboral"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, el ET no exige en este precepto que el contrato sea oneroso, indefinido ni escrito → exige que su objeto sea lícito → art. 3.1 c) ET.",
+        "parte": 1,
+        "id": "tema-39-q5"
+      },
+      {
+        "enunciado": "¿Cuál es el último grupo de fuentes enumerado en el art. 3.1 ET?",
+        "opciones": [
+          "Los convenios colectivos aplicables en el sector",
+          "Los usos y costumbres locales y profesionales del lugar",
+          "Las disposiciones legales y reglamentarias del Estado",
+          "La voluntad de las partes manifestada en el contrato"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés, la voluntad de las partes ocupa el tercer lugar → el último apartado, el d), corresponde a los usos y costumbres locales y profesionales → art. 3.1 ET.",
+        "parte": 1,
+        "id": "tema-39-q6"
+      },
+      {
+        "enunciado": "¿Qué calificativo reciben los usos y costumbres como fuente en el art. 3.1 d) ET?",
+        "opciones": [
+          "Nacionales y sectoriales, conforme a la práctica habitual",
+          "Generales y meramente supletorios respecto de la ley",
+          "Locales y profesionales, conforme señala expresamente el precepto",
+          "Autonómicos y estatales, según el ámbito territorial"
+        ],
+        "correcta": 2,
+        "explicacion": "Cuidado, el ET no habla de ámbito nacional ni autonómico para esta fuente → los usos y costumbres se califican como locales y profesionales → art. 3.1 d) ET.",
+        "parte": 1,
+        "id": "tema-39-q7"
+      },
+      {
+        "enunciado": "¿Por qué se considera incompleta la enumeración de fuentes del art. 3.1 ET?",
+        "opciones": [
+          "Porque no menciona expresamente los convenios colectivos",
+          "Porque no incluye la voluntad de las partes en el contrato",
+          "Porque omite los usos y costumbres locales y profesionales",
+          "Porque olvida la CE, las normas de la UE y los Tratados Internacionales"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, los convenios colectivos, la voluntad de las partes y los usos y costumbres sí aparecen expresamente en el art. 3.1 ET → la enumeración es incompleta porque olvida la CE, las normas de la UE y los Tratados Internacionales → tema 39.",
+        "parte": 1,
+        "id": "tema-39-q8"
+      },
+      {
+        "enunciado": "¿Por qué puede entenderse que la CE queda incluida en la enumeración del art. 3.1 ET pese a no citarse expresamente?",
+        "opciones": [
+          "Porque, al ser la fuente de fuentes, se incluye en el concepto global de leyes",
+          "Porque se equipara en rango a un convenio colectivo estatutario",
+          "Porque se considera un uso o costumbre de carácter general",
+          "Porque forma parte de la voluntad expresada por las partes"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, la CE no es un convenio colectivo ni una costumbre → al ser la fuente de fuentes, puede incluirse en el concepto global de leyes → tema 39.",
+        "parte": 1,
+        "id": "tema-39-q9"
+      },
+      {
+        "enunciado": "Dentro del derecho originario de la UE como fuente del Derecho laboral, ¿qué normas se citan?",
+        "opciones": [
+          "Los Reglamentos y las Directivas, como normas derivadas",
+          "El TFUE y el TUE, como tratados constitutivos de la Unión",
+          "Las Decisiones y Recomendaciones de la Comisión Europea",
+          "Los convenios y recomendaciones aprobados por la OIT"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés, los Reglamentos y Directivas son derecho derivado, no originario → el derecho originario de la UE se identifica con el TFUE y el TUE → tema 39.",
+        "parte": 1,
+        "id": "tema-39-q10"
+      },
+      {
+        "enunciado": "¿A través de qué instrumentos se manifiesta el derecho derivado de la UE como fuente del Derecho laboral?",
+        "opciones": [
+          "El TFUE y el TUE, como tratados constitutivos originarios",
+          "Los convenios colectivos de ámbito sectorial europeo",
+          "Reglamentos y Directivas, aprobados conforme al procedimiento previsto",
+          "Las Leyes Orgánicas aprobadas por el Parlamento nacional"
+        ],
+        "correcta": 2,
+        "explicacion": "Cuidado, el TFUE y el TUE son derecho originario, no derivado → el derecho derivado se manifiesta a través de Reglamentos y Directivas → tema 39.",
+        "parte": 1,
+        "id": "tema-39-q11"
+      },
+      {
+        "enunciado": "¿Qué instituciones aprueban en codecisión los Reglamentos y Directivas de la UE?",
+        "opciones": [
+          "La Comisión y el Tribunal de Justicia de la Unión Europea",
+          "El Consejo Europeo junto con el Banco Central Europeo",
+          "El Parlamento Europeo junto con la Comisión Europea",
+          "El Parlamento y el Consejo, mediante el procedimiento de codecisión"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, ni la Comisión ni el Tribunal de Justicia intervienen en esta codecisión según el texto → los Reglamentos y Directivas son aprobados en codecisión por el Parlamento y el Consejo → tema 39.",
+        "parte": 1,
+        "id": "tema-39-q12"
+      },
+      {
+        "enunciado": "Entre los Tratados Internacionales como fuente del Derecho laboral, ¿cuáles destaca especialmente el tema?",
+        "opciones": [
+          "Los Tratados de la OIT, por su especial relevancia laboral",
+          "Los Tratados de la ONU, por su alcance universal",
+          "Los Tratados del Consejo de Europa, por su proximidad",
+          "Los Tratados de la OMC, por su contenido comercial"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, el texto no menciona la ONU, el Consejo de Europa ni la OMC → destaca especialmente los Tratados de la OIT → tema 39.",
+        "parte": 1,
+        "id": "tema-39-q13"
+      },
+      {
+        "enunciado": "¿En qué parte de la CE de 1978 se reconoce el derecho a la libertad sindical y a la huelga?",
+        "opciones": [
+          "Entre los derechos de la Sección 2ª, en el art. 35",
+          "Entre los derechos fundamentales y libertades públicas, en el art. 28",
+          "Entre los principios rectores, citados en el art. 37",
+          "En el Título Preliminar, dentro del art. 1 de la CE"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés, el art. 35 recoge el derecho al trabajo, no la libertad sindical → la libertad sindical y la huelga se reconocen dentro de los derechos fundamentales y libertades públicas, en el art. 28 CE → tema 39.",
+        "parte": 1,
+        "id": "tema-39-q14"
+      },
+      {
+        "enunciado": "¿En qué artículo de la Constitución Española de 1978 se reconoce el derecho al trabajo, ubicado entre los derechos y deberes de la Sección 2ª (y no entre los derechos fundamentales)?",
+        "opciones": [
+          "El art. 35 CE",
+          "El art. 28 CE",
+          "El art. 37 CE",
+          "El art. 14 CE"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: no hay que confundirlo con la libertad sindical y la huelga del art. 28 CE (derechos fundamentales). El derecho al trabajo se reconoce en el art. 35 CE, dentro de la Sección 2ª del Capítulo II, con una protección constitucional distinta.",
+        "parte": 1,
+        "id": "tema-39-q15"
+      },
+      {
+        "enunciado": "Dentro de los derechos y libertades de la Sección 2ª de la CE, ¿qué derecho reconoce el art. 35?",
+        "opciones": [
+          "El derecho a la negociación colectiva, propio del art. 37",
+          "El derecho a la libertad sindical, propio del art. 28",
+          "El derecho de huelga, también recogido en el art. 28",
+          "El derecho al trabajo, reconocido expresamente en ese artículo"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, la negociación colectiva se regula en el art. 37, no en el 35 → el art. 35 CE reconoce el derecho al trabajo → tema 39.",
+        "parte": 1,
+        "id": "tema-39-q16"
+      },
+      {
+        "enunciado": "¿Qué artículo de la CE, dentro de la Sección 2ª, reconoce la negociación colectiva?",
+        "opciones": [
+          "El art. 37, situado en la Sección 2ª de la CE",
+          "El art. 35, situado también en la Sección 2ª",
+          "El art. 28, entre los derechos fundamentales",
+          "El art. 3, en el Título Preliminar de la CE"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, el art. 35 recoge el derecho al trabajo, no la negociación colectiva → la negociación colectiva se reconoce en el art. 37 CE → tema 39.",
+        "parte": 1,
+        "id": "tema-39-q17"
+      },
+      {
+        "enunciado": "¿En qué Sección de la CE se sitúan los derechos al trabajo y a la negociación colectiva?",
+        "opciones": [
+          "En la Sección 1ª, junto a los derechos fundamentales",
+          "En la Sección 2ª, junto a otros derechos y libertades",
+          "En el Capítulo III, de los principios rectores",
+          "En el Título Preliminar, junto al art. 1 de la CE"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés, el Capítulo III recoge los principios rectores, categoría distinta → el derecho al trabajo (art. 35) y la negociación colectiva (art. 37) se sitúan en la Sección 2ª de la CE → tema 39.",
+        "parte": 1,
+        "id": "tema-39-q18"
+      },
+      {
+        "enunciado": "Además de en los arts. 28, 35 y 37, ¿de qué otra forma reconoce la CE el Derecho laboral?",
+        "opciones": [
+          "Como un derecho fundamental de aplicación exclusivamente directa",
+          "Como una competencia exclusiva de las Comunidades Autónomas",
+          "Como uno de los principios rectores de la política económica y social",
+          "Como una materia reservada en todo caso a reglamento"
+        ],
+        "correcta": 2,
+        "explicacion": "Cuidado, el texto no habla de competencia autonómica ni de reserva reglamentaria → la CE también reconoce el Derecho laboral como uno de los principios rectores de la política económica y social → tema 39.",
+        "parte": 1,
+        "id": "tema-39-q19"
+      },
+      {
+        "enunciado": "Entre las leyes en sentido estricto, ¿mediante qué tipo de norma se regulan el derecho a la libertad sindical y el derecho de huelga?",
+        "opciones": [
+          "Mediante leyes ordinarias, como la Ley de procedimiento laboral",
+          "Mediante Reales Decretos Legislativos, como el Texto Refundido",
+          "Mediante Órdenes Ministeriales, de carácter ejecutivo",
+          "Mediante Leyes Orgánicas, dado su carácter de derecho fundamental"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, los Reales Decretos Legislativos se citan para otra materia, no para estos derechos → la libertad sindical y el derecho de huelga se regulan mediante Leyes Orgánicas → tema 39.",
+        "parte": 1,
+        "id": "tema-39-q20"
+      },
+      {
+        "enunciado": "¿Qué ejemplo de ley ordinaria se cita entre las leyes en sentido estricto del Derecho laboral?",
+        "opciones": [
+          "La Ley de procedimiento laboral, citada expresamente en el tema",
+          "La Ley Orgánica de libertad sindical, de rango distinto",
+          "El Texto Refundido del ET, aprobado por Real Decreto Legislativo",
+          "El Texto Articulado de la SS, aprobado por Real Decreto Legislativo"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, el Texto Refundido del ET y el Texto Articulado de la SS son actos de gobierno con fuerza de ley, no leyes ordinarias → el ejemplo de ley ordinaria citado es la Ley de procedimiento laboral → tema 39.",
+        "parte": 1,
+        "id": "tema-39-q21"
+      },
+      {
+        "enunciado": "¿Qué norma se cita como acto del gobierno con fuerza de ley para aprobar el Texto Articulado regulador de la SS?",
+        "opciones": [
+          "La Ley Orgánica, aprobada por las Cortes Generales",
+          "El Real Decreto Legislativo, acto del gobierno con fuerza de ley",
+          "La Orden Ministerial, de carácter reglamentario",
+          "El Real Decreto del Consejo de Ministros, también reglamentario"
+        ],
+        "correcta": 1,
+        "explicacion": "Cuidado, la Orden Ministerial y el Real Decreto del Consejo de Ministros son reglamentos, no actos con fuerza de ley → el Texto Articulado regulador de la SS se aprueba mediante Real Decreto Legislativo → tema 39.",
+        "parte": 1,
+        "id": "tema-39-q22"
+      },
+      {
+        "enunciado": "¿Qué norma, del mismo rango que el Texto Articulado de la SS, aprueba el Texto Refundido del Estatuto de los Trabajadores?",
+        "opciones": [
+          "Una Ley Orgánica, aprobada por mayoría absoluta",
+          "Un Real Decreto del Consejo de Ministros, de carácter reglamentario",
+          "Un Real Decreto Legislativo, acto del gobierno con fuerza de ley",
+          "Una Orden Ministerial, también de carácter reglamentario"
+        ],
+        "correcta": 2,
+        "explicacion": "Al revés, el Real Decreto del Consejo de Ministros y la Orden Ministerial son reglamentos, no actos con fuerza de ley → el Texto Refundido del ET se aprueba, como el Texto Articulado de la SS, mediante Real Decreto Legislativo → tema 39.",
+        "parte": 1,
+        "id": "tema-39-q23"
+      },
+      {
+        "enunciado": "¿Cómo califica el tema al Estatuto de los Trabajadores dentro de las leyes en sentido estricto?",
+        "opciones": [
+          "Como un simple reglamento de desarrollo de la ley",
+          "Como una norma de rango inferior al convenio colectivo",
+          "Como un acto administrativo carente de fuerza de ley",
+          "Como la gran ley en materia laboral, según indica el tema"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, el ET tiene rango de ley, no de reglamento ni de acto administrativo → el tema lo califica como la gran ley en materia laboral → tema 39.",
+        "parte": 1,
+        "id": "tema-39-q24"
+      },
+      {
+        "enunciado": "¿Cuántos títulos vigentes tiene actualmente el Estatuto de los Trabajadores según el tema?",
+        "opciones": [
+          "Tres títulos, tras desaparecer el antiguo título IV",
+          "Cuatro títulos, incluido el de infracciones laborales",
+          "Dos títulos, uno individual y otro colectivo",
+          "Cinco títulos, incluyendo uno sobre procedimiento"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, el ET llegó a tener un cuarto título que ha desaparecido → actualmente tiene tres títulos vigentes → tema 39.",
+        "parte": 1,
+        "id": "tema-39-q25"
+      },
+      {
+        "enunciado": "¿Qué regula el Título I vigente del Estatuto de los Trabajadores?",
+        "opciones": [
+          "Los derechos de representación colectiva y de reunión",
+          "La relación individual de trabajo, conforme señala el tema",
+          "La negociación colectiva y los convenios colectivos",
+          "Las infracciones laborales, en el título ya desaparecido"
+        ],
+        "correcta": 1,
+        "explicacion": "Cuidado, las infracciones laborales correspondían al título que ha desaparecido → el Título I vigente regula la relación individual de trabajo → tema 39.",
+        "parte": 1,
+        "id": "tema-39-q26"
+      },
+      {
+        "enunciado": "¿Qué regula el Título II vigente del Estatuto de los Trabajadores?",
+        "opciones": [
+          "La relación individual de trabajo de cada trabajador",
+          "La negociación colectiva y los convenios colectivos",
+          "Los derechos de representación colectiva y de reunión en la empresa",
+          "Las infracciones laborales, ya suprimidas del ET"
+        ],
+        "correcta": 2,
+        "explicacion": "Al revés, la relación individual de trabajo corresponde al Título I → el Título II vigente regula los derechos de representación colectiva y de reunión de los trabajadores en la empresa → tema 39.",
+        "parte": 1,
+        "id": "tema-39-q27"
+      },
+      {
+        "enunciado": "¿Qué regula el Título III vigente del Estatuto de los Trabajadores?",
+        "opciones": [
+          "La relación individual de trabajo de cada trabajador",
+          "Los derechos de representación colectiva y de reunión",
+          "Las infracciones laborales, ya suprimidas del ET",
+          "La negociación colectiva y los convenios colectivos"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa, los derechos de representación colectiva y reunión corresponden al Título II → el Título III vigente regula la negociación colectiva y los convenios colectivos → tema 39.",
+        "parte": 1,
+        "id": "tema-39-q28"
+      },
+      {
+        "enunciado": "¿Qué título del antiguo Estatuto de los Trabajadores ha desaparecido según el tema?",
+        "opciones": [
+          "El Título IV, dedicado a las infracciones laborales",
+          "El Título I, de la relación individual de trabajo",
+          "El Título II, de representación colectiva y reunión",
+          "El Título III, de la negociación colectiva"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, los Títulos I, II y III siguen vigentes → el título desaparecido es el Título IV, dedicado a las infracciones laborales → tema 39.",
+        "parte": 1,
+        "id": "tema-39-q29"
+      },
+      {
+        "enunciado": "¿A través de qué instrumentos se manifiestan los reglamentos en materia laboral?",
+        "opciones": [
+          "Reales Decretos Legislativos o Leyes Orgánicas estatales",
+          "Reales Decretos del Consejo de Ministros u Órdenes Ministeriales",
+          "Directivas y Reglamentos aprobados por la Unión Europea",
+          "Convenios colectivos de ámbito sectorial o de empresa"
+        ],
+        "correcta": 1,
+        "explicacion": "Cuidado, los Reales Decretos Legislativos y las Leyes Orgánicas tienen rango de ley, no de reglamento → los reglamentos laborales se manifiestan a través de Reales Decretos del Consejo de Ministros u Órdenes Ministeriales → tema 39.",
+        "parte": 1,
+        "id": "tema-39-q30"
+      },
+      {
+        "enunciado": "¿Qué carácter tiene la mayor parte de los reglamentos en materia laboral según el tema?",
+        "opciones": [
+          "Independiente, al no derivar de ninguna ley previa",
+          "Originario, al proceder directamente del derecho de la UE",
+          "Ejecutivo, al tratarse mayoritariamente de normas de desarrollo",
+          "Supletorio, frente a lo dispuesto en el convenio colectivo"
+        ],
+        "correcta": 2,
+        "explicacion": "Al revés, el tema señala que los reglamentos independientes tienen poca cabida → la mayor parte de los reglamentos laborales son de desarrollo, por lo que tienen carácter ejecutivo → tema 39.",
+        "parte": 1,
+        "id": "tema-39-q31"
+      },
+      {
+        "enunciado": "Según el tema, ¿qué tipo de reglamentos tienen poca cabida en materia laboral?",
+        "opciones": [
+          "Los reglamentos de desarrollo, mayoritarios en la práctica",
+          "Los reglamentos ejecutivos, aprobados por desarrollo legal",
+          "Las Órdenes Ministeriales, de carácter habitual",
+          "Los reglamentos independientes, según señala expresamente el tema"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa, los reglamentos de desarrollo o ejecutivos son precisamente la mayoría → los que tienen poca cabida son los reglamentos independientes → tema 39.",
+        "parte": 1,
+        "id": "tema-39-q32"
+      },
+      {
+        "enunciado": "¿Cómo se denomina, dentro de las leyes en sentido estricto, a los Reales Decretos Legislativos citados en el tema?",
+        "opciones": [
+          "Actos del gobierno con fuerza de ley",
+          "Reglamentos ejecutivos de desarrollo legal",
+          "Leyes Orgánicas de desarrollo constitucional",
+          "Principios rectores de la política social"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se trata de reglamentos ni de Leyes Orgánicas → los Reales Decretos Legislativos se denominan actos del gobierno con fuerza de ley → tema 39.",
+        "parte": 1,
+        "id": "tema-39-q33"
+      },
+      {
+        "enunciado": "¿Qué apartado del art. 3.1 ET regula la voluntad de las partes manifestada en el contrato de trabajo?",
+        "opciones": [
+          "El apartado a), las disposiciones legales y reglamentarias",
+          "El apartado c), la voluntad de las partes contratantes",
+          "El apartado b), los convenios colectivos aplicables",
+          "El apartado d), los usos y costumbres profesionales"
+        ],
+        "correcta": 1,
+        "explicacion": "Cuidado, el apartado a) regula las disposiciones legales y reglamentarias del Estado → la voluntad de las partes se regula en el apartado c) del art. 3.1 ET.",
+        "parte": 1,
+        "id": "tema-39-q34"
+      },
+      {
+        "enunciado": "¿Qué tienen en común el Texto Articulado de la SS y el Texto Refundido del ET, según el tema?",
+        "opciones": [
+          "Ambos se aprueban mediante Leyes Orgánicas de las Cortes",
+          "Ambos son reglamentos de desarrollo aprobados por Orden",
+          "Ambos se aprueban mediante Reales Decretos Legislativos, con fuerza de ley",
+          "Ambos forman parte de los Tratados Internacionales de la OIT"
+        ],
+        "correcta": 2,
+        "explicacion": "Al revés, no se trata de reglamentos ni de Tratados Internacionales → ambos se aprueban mediante Reales Decretos Legislativos, actos del gobierno con fuerza de ley → tema 39.",
+        "parte": 1,
+        "id": "tema-39-q35"
+      },
+      {
+        "enunciado": "¿Qué diferencia, según el tema, al derecho originario del derecho derivado de la UE como fuente laboral?",
+        "opciones": [
+          "El originario lo integran los Reglamentos, y el derivado las Directivas",
+          "El originario procede de la OIT, y el derivado de la ONU",
+          "El originario es de rango reglamentario, y el derivado de rango legal",
+          "El originario lo integran el TFUE y el TUE, y el derivado los Reglamentos y Directivas"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa, tanto los Reglamentos como las Directivas pertenecen al derecho derivado, no se reparten entre originario y derivado → el derecho originario lo integran el TFUE y el TUE, y el derivado los Reglamentos y Directivas → tema 39.",
+        "parte": 1,
+        "id": "tema-39-q36"
+      },
+      {
+        "enunciado": "¿Qué órgano aprueba los Reales Decretos en materia laboral, según el tema?",
+        "opciones": [
+          "El Consejo de Ministros, como órgano aprobante de estas normas",
+          "El Parlamento y el Consejo de la Unión Europea",
+          "Las Cortes Generales reunidas en sesión plenaria",
+          "La Comisión Europea, junto con los Estados miembros"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, el Parlamento y el Consejo son instituciones de la UE que codeciden Reglamentos y Directivas comunitarios, no reglamentos laborales internos → los Reales Decretos en materia laboral los aprueba el Consejo de Ministros → tema 39.",
+        "parte": 1,
+        "id": "tema-39-q37"
+      },
+      {
+        "enunciado": "¿Qué afirmación resume correctamente el régimen de los reglamentos laborales según el tema?",
+        "opciones": [
+          "Se manifiestan por RD del Consejo de Ministros u Órdenes Ministeriales, mayoritariamente independientes, con poca cabida de los de desarrollo",
+          "Se manifiestan por RD del Consejo de Ministros u Órdenes Ministeriales, mayoritariamente de desarrollo y ejecutivos, con poca cabida de los independientes",
+          "Se manifiestan exclusivamente por Leyes Orgánicas, de carácter ejecutivo y con amplia cabida de los independientes",
+          "Se manifiestan por Reales Decretos Legislativos, mayoritariamente de desarrollo, con poca cabida de las Órdenes Ministeriales"
+        ],
+        "correcta": 1,
+        "explicacion": "Cuidado, el tema no dice que sean mayoritariamente independientes ni que se aprueben solo por Leyes Orgánicas o Reales Decretos Legislativos → se manifiestan por RD del Consejo de Ministros u Órdenes Ministeriales, mayoritariamente de desarrollo y ejecutivos, con poca cabida de los independientes → tema 39.",
+        "parte": 1,
+        "id": "tema-39-q38"
+      },
+      {
+        "enunciado": "Al estudiar pormenorizadamente las fuentes, ¿en qué tres bloques distingue el análisis el tema?",
+        "opciones": [
+          "Los Tratados Internacionales, la UE y los convenios colectivos",
+          "La voluntad de las partes, los usos y costumbres y la ley",
+          "La CE de 1978, las leyes en sentido estricto y los reglamentos",
+          "El ET, la Ley de procedimiento laboral y la OIT"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa, esos no son los tres bloques del estudio pormenorizado que distingue el tema → el tema distingue la CE de 1978, las leyes en sentido estricto y los reglamentos → tema 39.",
+        "parte": 1,
+        "id": "tema-39-q39"
+      },
+      {
+        "enunciado": "¿Qué institución de la UE NO interviene, según el tema, en la codecisión de Reglamentos y Directivas?",
+        "opciones": [
+          "El Parlamento Europeo, que sí interviene en la codecisión",
+          "El Consejo de la Unión Europea, que también interviene",
+          "Ninguna, pues las tres instituciones citadas intervienen",
+          "La Comisión Europea, no mencionada en ese procedimiento"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, el Parlamento y el Consejo sí intervienen conforme al texto → la Comisión no se menciona como parte de esa codecisión → tema 39.",
+        "parte": 1,
+        "id": "tema-39-q40"
+      },
+      {
+        "enunciado": "¿En qué país se sitúan las primeras experiencias de negociación colectiva, ya en el Siglo XIX?",
+        "opciones": [
+          "En Inglaterra, en el Siglo XIX",
+          "En Alemania, en el Siglo XIX",
+          "En Francia, en el Siglo XIX",
+          "En España, en el Siglo XIX"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, Alemania y Francia aparecen después, ya en el Siglo XX → las primeras experiencias se dan en Inglaterra, en el Siglo XIX → aunque todavía sin reconocimiento de eficacia normativa.",
+        "parte": 2,
+        "id": "tema-39-q41"
+      },
+      {
+        "enunciado": "¿En qué países se empieza a reconocer eficacia normativa a la negociación colectiva a partir del Siglo XX?",
+        "opciones": [
+          "Primero en Alemania y después en Francia",
+          "Primero en Inglaterra y después en Alemania",
+          "Primero en Francia y después en España",
+          "Primero en España y después en Inglaterra"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, Inglaterra fue la pionera pero en el Siglo XIX y sin eficacia normativa → el reconocimiento de eficacia normativa llega en el Siglo XX en Alemania y después en Francia → momento en que la negociación colectiva gana fuerza jurídica.",
+        "parte": 2,
+        "id": "tema-39-q42"
+      },
+      {
+        "enunciado": "¿A qué año se remontan los orígenes de la negociación colectiva en España, según el texto?",
+        "opciones": [
+          "A 1926",
+          "A 1958",
+          "A 1976",
+          "A 1919"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, 1958 y 1976 son fechas posteriores de reintroducción → los orígenes españoles se remontan a 1926 → siendo 1958 y sobre todo 1976 cuando se reintroduce de nuevo en el ordenamiento jurídico.",
+        "parte": 2,
+        "id": "tema-39-q43"
+      },
+      {
+        "enunciado": "¿A partir de qué año se reintroduce de forma destacada la negociación colectiva en el ordenamiento jurídico español, según el texto?",
+        "opciones": [
+          "Sobre todo a partir de 1976",
+          "Sobre todo a partir de 1926",
+          "Sobre todo a partir de 1931",
+          "Sobre todo a partir de 1986"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, 1926 es la fecha de los orígenes remotos, no de la reintroducción → el texto señala que es a partir de 1976 cuando se reintroduce sobre todo en el ordenamiento → tras un paso previo por 1958.",
+        "parte": 2,
+        "id": "tema-39-q44"
+      },
+      {
+        "enunciado": "¿En qué artículo del Estatuto de los Trabajadores se encuentra definido el concepto de convenio colectivo?",
+        "opciones": [
+          "En el artículo 82 del ET",
+          "En el artículo 37 del ET",
+          "En el artículo 49 del ET",
+          "En el artículo 2 del ET"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el 37 y el 49 son otros preceptos citados en el tema para otras cuestiones → el concepto de convenio colectivo se define en el artículo 82 del ET → que lo configura como expresión del acuerdo entre representantes de trabajadores y empresarios.",
+        "parte": 2,
+        "id": "tema-39-q45"
+      },
+      {
+        "enunciado": "Según el artículo 82 ET, el convenio colectivo es la expresión del acuerdo libremente adoptado por los representantes de los trabajadores y los empresarios en virtud de:",
+        "opciones": [
+          "Su autonomía colectiva",
+          "Su potestad reglamentaria",
+          "Su autonomía de la voluntad individual",
+          "Su capacidad normativa delegada"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, la autonomía de la voluntad individual es propia del contrato de trabajo, no del convenio → el 82 ET habla de autonomía colectiva → como fundamento del acuerdo entre representantes de trabajadores y empresarios.",
+        "parte": 2,
+        "id": "tema-39-q46"
+      },
+      {
+        "enunciado": "¿Cuáles son los tres contenidos que, según el artículo 82 ET, regula el convenio colectivo?",
+        "opciones": [
+          "Condiciones de trabajo, productividad y paz laboral",
+          "Condiciones de trabajo, salario mínimo y jornada máxima",
+          "Productividad, huelga y cierre patronal",
+          "Paz laboral, afiliación sindical y elecciones sindicales"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, huelga, cierre patronal y elecciones sindicales no aparecen como contenido del 82 ET en el texto → el convenio regula condiciones de trabajo, productividad y paz laboral → los tres elementos citados expresamente por el artículo.",
+        "parte": 2,
+        "id": "tema-39-q47"
+      },
+      {
+        "enunciado": "¿Cómo denomina la doctrina a los convenios colectivos, en atención a su naturaleza jurídica discutida?",
+        "opciones": [
+          "Contratos normativos",
+          "Reglamentos pactados",
+          "Actos administrativos bilaterales",
+          "Normas consuetudinarias"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, 'reglamento pactado' y 'acto administrativo' no son las expresiones del texto → la doctrina los llama contratos normativos → reflejando su doble naturaleza jurídica discutida.",
+        "parte": 2,
+        "id": "tema-39-q48"
+      },
+      {
+        "enunciado": "¿Qué frase utiliza CARNELUTTI para describir la doble naturaleza jurídica de los convenios colectivos?",
+        "opciones": [
+          "Que tienen cuerpo de contrato y alma de ley",
+          "Que tienen cuerpo de ley y alma de contrato",
+          "Que son contratos con fuerza de sentencia",
+          "Que son leyes con forma de reglamento"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el texto no invierte los términos ni habla de sentencia o reglamento → CARNELUTTI dice que tienen cuerpo de contrato y alma de ley → expresando así la doble naturaleza, contractual y normativa, del convenio.",
+        "parte": 2,
+        "id": "tema-39-q49"
+      },
+      {
+        "enunciado": "¿En qué artículo de la Constitución Española se reconoce la negociación colectiva?",
+        "opciones": [
+          "En el artículo 37.1 CE",
+          "En el artículo 28.1 CE",
+          "En el artículo 35.1 CE",
+          "En el artículo 14 CE"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el 28.1 CE regula la libertad sindical, que es distinta de la negociación colectiva → la negociación colectiva se reconoce en el artículo 37.1 CE → precepto del que además se infiere que no es un derecho fundamental.",
+        "parte": 2,
+        "id": "tema-39-q50"
+      },
+      {
+        "enunciado": "Por su ubicación en la Constitución, ¿qué naturaleza tiene la negociación colectiva según el texto?",
+        "opciones": [
+          "No es un derecho fundamental, al no estar en la Sección 1ª del Título I Capítulo II",
+          "Es un derecho fundamental, al estar en la Sección 1ª del Título I Capítulo II",
+          "Es un principio rector de la política social sin más desarrollo",
+          "Es un valor superior del ordenamiento jurídico, equiparado a un derecho fundamental"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, justo lo contrario, el texto dice expresamente que no estamos ante un derecho fundamental → la negociación colectiva queda fuera de la Sección 1ª del Título I Capítulo II → por lo que no es un derecho fundamental en sentido estricto.",
+        "parte": 2,
+        "id": "tema-39-q51"
+      },
+      {
+        "enunciado": "Según el Tribunal Supremo, la negociación colectiva forma parte esencial de un derecho fundamental, ¿de cuál?",
+        "opciones": [
+          "De la libertad sindical",
+          "De la libertad de expresión",
+          "Del derecho de huelga",
+          "Del derecho a la igualdad"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, la huelga y la igualdad no son el derecho citado por el Tribunal Supremo en este punto → el TS vincula la negociación colectiva con la libertad sindical → que sí es un derecho fundamental.",
+        "parte": 2,
+        "id": "tema-39-q52"
+      },
+      {
+        "enunciado": "Según la jurisprudencia citada, lesionar el derecho a la negociación colectiva puede dar lugar a:",
+        "opciones": [
+          "Amparo constitucional, por atentar indirectamente contra la libertad sindical",
+          "Amparo constitucional directo, por ser ella misma derecho fundamental",
+          "Recurso de inconstitucionalidad exclusivamente, sin vía de amparo posible",
+          "Ninguna vía de protección constitucional, al carecer de cobertura alguna"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el amparo no es directo porque la negociación colectiva no es derecho fundamental por sí misma → al lesionarla se atenta indirectamente contra la libertad sindical → cabiendo por ello amparo constitucional.",
+        "parte": 2,
+        "id": "tema-39-q53"
+      },
+      {
+        "enunciado": "Según el artículo 82 ET, la negociación colectiva vincula únicamente a:",
+        "opciones": [
+          "Empresarios y representantes de los trabajadores",
+          "Poderes públicos, sindicatos y organizaciones empresariales",
+          "Sindicatos y partidos políticos",
+          "Gobierno y organizaciones empresariales"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, esa combinación de poderes públicos, sindicatos y empresarios es la concertación social, no la negociación colectiva del 82 ET → el 82 ET vincula únicamente a empresarios y representantes de los trabajadores → quedando fuera otros actores.",
+        "parte": 2,
+        "id": "tema-39-q54"
+      },
+      {
+        "enunciado": "La negociación entre poderes públicos, sindicatos y organizaciones empresariales, que queda fuera del concepto del 82 ET, se conoce como:",
+        "opciones": [
+          "Concertación social",
+          "Negociación colectiva estatutaria",
+          "Diálogo normativo institucional",
+          "Pacto de empresa"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es negociación colectiva estatutaria ni un pacto de empresa, figuras distintas tratadas en el tema → esa negociación tripartita recibe el nombre de concertación social → excluida del concepto estricto del artículo 82 ET.",
+        "parte": 2,
+        "id": "tema-39-q55"
+      },
+      {
+        "enunciado": "Según el artículo 37.1 CE, la ley garantizará el derecho a la negociación colectiva laboral, así como:",
+        "opciones": [
+          "La fuerza vinculante de los convenios",
+          "La eficacia retroactiva de los convenios",
+          "La aprobación gubernamental de los convenios",
+          "La publicación de los convenios en el BOE"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el texto no menciona retroactividad ni aprobación gubernamental como contenido del 37.1 CE → el precepto garantiza la fuerza vinculante de los convenios → literalidad que origina el debate doctrinal sobre su eficacia normativa general.",
+        "parte": 2,
+        "id": "tema-39-q56"
+      },
+      {
+        "enunciado": "Para parte de la doctrina, ¿cómo debe establecerse la eficacia normativa general de los convenios colectivos?",
+        "opciones": [
+          "Debe establecerla expresamente la Ley, sin poder deducirse del 37.1 CE",
+          "Se deduce siempre y en todo caso del 37.1 CE sin necesidad de ley",
+          "La establece directamente el Tribunal Constitucional en cada caso",
+          "La determina libremente cada convenio en su clausulado"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el texto señala justo lo contrario a que se deduzca directamente del precepto constitucional → para esta parte de la doctrina la eficacia normativa la debe fijar expresamente la Ley → y no cabe deducirla con carácter general del 37.1 CE.",
+        "parte": 2,
+        "id": "tema-39-q57"
+      },
+      {
+        "enunciado": "¿Qué tipo de convenio colectivo se ajusta a lo dispuesto en el ET y tiene eficacia normativa vinculante?",
+        "opciones": [
+          "El convenio estatutario",
+          "El convenio extraestatutario",
+          "El convenio de empresa concertado",
+          "El pacto colectivo atípico"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el extraestatutario es justo el que tiene eficacia confusa y no normativa → el convenio estatutario es el que se ajusta al ET y vincula con eficacia normativa → a empresarios y trabajadores de su ámbito.",
+        "parte": 2,
+        "id": "tema-39-q58"
+      },
+      {
+        "enunciado": "Respecto de los convenios extraestatutarios, ¿qué posición mantiene el Tribunal Constitucional según el texto?",
+        "opciones": [
+          "Les niega eficacia normativa, aunque reconoce su carácter vinculante contractual",
+          "Les reconoce plena eficacia normativa igual que a los estatutarios",
+          "Los declara nulos de pleno derecho en todo caso, sin efecto alguno",
+          "Les exige el mismo procedimiento que a los estatutarios para tener validez"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el TC no les reconoce eficacia normativa plena como a los estatutarios ni los declara nulos → el TC niega eficacia normativa a los extraestatutarios, pero sí reconoce su vinculación contractual → regidos por la autonomía de la voluntad.",
+        "parte": 2,
+        "id": "tema-39-q59"
+      },
+      {
+        "enunciado": "¿Qué significa la eficacia normativa o jurídica de un convenio colectivo?",
+        "opciones": [
+          "Que su contenido se impone automáticamente a las relaciones individuales sin necesidad de acuerdo",
+          "Que solo obliga a quienes hayan firmado expresamente el convenio",
+          "Que necesita ser incorporado al contrato individual para aplicarse",
+          "Que su aplicación depende de la aceptación voluntaria del trabajador"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no depende de la aceptación ni de la firma individual del trabajador → la eficacia normativa implica que el contenido se impone automáticamente a las relaciones individuales → siendo nulas las cláusulas que empeoren la situación respecto del convenio.",
+        "parte": 2,
+        "id": "tema-39-q60"
+      },
+      {
+        "enunciado": "En cuanto a la eficacia normativa, ¿qué ocurre con las cláusulas del contrato individual que empeoren lo dispuesto en el convenio?",
+        "opciones": [
+          "Son nulas",
+          "Son válidas si el trabajador las acepta expresamente",
+          "Son válidas durante el primer año de contrato",
+          "Quedan suspendidas hasta la siguiente negociación"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, ni la aceptación expresa ni el paso del tiempo convalidan esas cláusulas → las cláusulas que empeoren la situación del trabajador respecto del convenio son nulas → por la eficacia normativa que se impone automáticamente.",
+        "parte": 2,
+        "id": "tema-39-q61"
+      },
+      {
+        "enunciado": "¿A quiénes alcanza la eficacia personal del convenio colectivo, según el texto?",
+        "opciones": [
+          "A todas las personas incluidas en su ámbito de aplicación, aunque no hayan negociado",
+          "Únicamente a quienes hayan participado directamente en la negociación",
+          "Solo a los trabajadores afiliados a los sindicatos firmantes",
+          "Exclusivamente al personal que tenga suscrito un contrato de carácter indefinido"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se limita a los negociadores ni a los afiliados a los sindicatos firmantes → la eficacia personal alcanza a todas las personas incluidas en el ámbito de aplicación del convenio → aunque no hayan estado presentes en la negociación, y solo es predicable de los estatutarios.",
+        "parte": 2,
+        "id": "tema-39-q62"
+      },
+      {
+        "enunciado": "¿Cuál de los siguientes es parte del contenido mínimo que deben expresar los convenios colectivos, según el texto?",
+        "opciones": [
+          "La determinación de las partes que los conciertan",
+          "El importe exacto del salario mínimo interprofesional",
+          "La composición del Gobierno que lo tramita",
+          "El texto íntegro de la Constitución Española"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el salario mínimo interprofesional y la composición del Gobierno no forman parte del contenido mínimo listado → entre el contenido mínimo figura la determinación de las partes que conciertan el convenio → junto con el ámbito, la denuncia y la comisión paritaria.",
+        "parte": 2,
+        "id": "tema-39-q63"
+      },
+      {
+        "enunciado": "Entre el contenido mínimo de los convenios colectivos se exige la designación de una comisión paritaria para:",
+        "opciones": [
+          "Entender de las cuestiones establecidas en la ley y las que le sean atribuidas",
+          "Sustituir a la Inspección de Trabajo en todas sus funciones",
+          "Aprobar el presupuesto anual de la empresa en su totalidad",
+          "Nombrar a los representantes sindicales de cada centro de trabajo"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, ni la Inspección de Trabajo ni el presupuesto de la empresa son funciones de esta comisión según el texto → la comisión paritaria debe entender de las cuestiones establecidas en la ley y de las que se le atribuyan → incluyendo procedimientos y plazos de actuación.",
+        "parte": 2,
+        "id": "tema-39-q64"
+      },
+      {
+        "enunciado": "¿Qué convenio colectivo único del personal laboral de la AGE rige actualmente, según el texto?",
+        "opciones": [
+          "El IV Convenio Colectivo Único, de 2019",
+          "El III Convenio Colectivo Único, de 2009",
+          "El V Convenio Colectivo Único, de 2021",
+          "El II Convenio Colectivo Único, de 1998"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el V Convenio aún está en negociación sin acuerdo y el III es el anterior, ya sustituido → el que rige actualmente es el IV Convenio Colectivo Único, de 4 de marzo de 2019 → mientras el III Convenio tuvo una vigencia de 10 años.",
+        "parte": 2,
+        "id": "tema-39-q65"
+      },
+      {
+        "enunciado": "¿Hasta cuándo se fijó la vigencia inicial del IV Convenio Colectivo Único del personal laboral de la AGE?",
+        "opciones": [
+          "Hasta el 31 de diciembre de 2021",
+          "Hasta el 31 de diciembre de 2019",
+          "Hasta el 4 de marzo de 2029",
+          "Hasta el 31 de diciembre de 2025"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, ni la fecha de firma (2019) ni 2025 son la fecha de vigencia inicial fijada → la vigencia inicial del IV Convenio se estableció hasta el 31 de diciembre de 2021 → pudiendo ser denunciado dentro de los dos meses anteriores a esa fecha.",
+        "parte": 2,
+        "id": "tema-39-q66"
+      },
+      {
+        "enunciado": "¿En qué plazo puede denunciarse el IV Convenio Colectivo Único antes de la terminación de su vigencia?",
+        "opciones": [
+          "Dentro de los dos meses inmediatos anteriores a la terminación de su vigencia",
+          "Dentro de los seis meses inmediatos anteriores a la terminación de su vigencia",
+          "Dentro de los quince días inmediatos anteriores a la terminación de su vigencia",
+          "En cualquier momento posterior a su firma, sin plazo determinado"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, ni seis meses ni quince días son el plazo fijado, y tampoco cabe denunciarlo en cualquier momento → el convenio puede denunciarse dentro de los dos meses inmediatos anteriores a la terminación de su vigencia → por cualquiera de las partes.",
+        "parte": 2,
+        "id": "tema-39-q67"
+      },
+      {
+        "enunciado": "Si no se efectúa denuncia expresa del IV Convenio Único, y una vez denunciado hasta que se logre un acuerdo sustitutorio, ¿qué ocurre respectivamente?",
+        "opciones": [
+          "Se prorroga automáticamente por periodos anuales, y después se mantiene vigente por ultraactividad",
+          "El convenio queda extinguido de forma inmediata y total en ambos casos",
+          "Se reduce a la mitad su contenido salarial y normativo en ambos casos",
+          "Pasa a aplicarse directamente el Estatuto de los Trabajadores sin convenio"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el convenio no se extingue ni se sustituye automáticamente por el ET → de no denunciarse se prorroga por periodos anuales, y denunciado, se mantiene vigente por ultraactividad hasta nuevo acuerdo → como de hecho ocurre actualmente con el IV Convenio.",
+        "parte": 2,
+        "id": "tema-39-q68"
+      },
+      {
+        "enunciado": "¿A qué personal se aplica el IV Convenio Colectivo Único, según el texto?",
+        "opciones": [
+          "Al personal laboral de la AGE y de sus organismos autónomos",
+          "Exclusivamente al personal laboral de la Administración de Justicia transferida",
+          "Únicamente al personal de alta dirección de la AGE",
+          "Solo al personal funcionario de carrera de la AGE"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, la Administración de Justicia incluida es la no transferida, y la alta dirección y los funcionarios quedan fuera → el convenio se aplica al personal laboral de la AGE y sus organismos autónomos → entre otros colectivos citados expresamente.",
+        "parte": 2,
+        "id": "tema-39-q69"
+      },
+      {
+        "enunciado": "¿A qué personal del Instituto de Gestión Sanitaria (INGESA) se aplica el IV Convenio Único?",
+        "opciones": [
+          "Al que presta servicios en Servicios Centrales y Direcciones Territoriales o Provinciales",
+          "A todo el personal sanitario de INGESA, sin excepción alguna",
+          "Únicamente al personal directivo de INGESA, con exclusión del resto",
+          "A ningún colectivo de INGESA, que queda totalmente excluido"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el texto no incluye a todo el personal sanitario ni excluye por completo a INGESA del convenio → se aplica al personal que presta servicios en Servicios Centrales y Direcciones Territoriales/Provinciales y percibe retribuciones de esos créditos → distinto del personal de Instituciones Sanitarias, que sí queda excluido.",
+        "parte": 2,
+        "id": "tema-39-q70"
+      },
+      {
+        "enunciado": "¿Cuál de los siguientes colectivos queda expresamente excluido del ámbito de aplicación del IV Convenio Único?",
+        "opciones": [
+          "El personal de alta dirección, conforme al artículo 2.1.a) del ET",
+          "El personal laboral de los organismos autónomos de la AGE",
+          "El personal que presta servicios en la Administración de Justicia no transferida",
+          "El personal laboral que presta servicios en trabajo penitenciario"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, organismos autónomos, Justicia no transferida y trabajo penitenciario están dentro del ámbito de aplicación, no excluidos → el personal de alta dirección, conforme al artículo 2.1.a) del ET, queda expresamente excluido → junto con otros colectivos como el de contratación administrativa.",
+        "parte": 2,
+        "id": "tema-39-q71"
+      },
+      {
+        "enunciado": "¿Qué personal queda excluido del IV Convenio Único por prestar servicios fuera de España?",
+        "opciones": [
+          "El personal laboral que presta servicios en el exterior",
+          "El personal laboral del Museo Nacional Centro de Arte Reina Sofía",
+          "El personal laboral del Consejo de Seguridad Nuclear",
+          "El personal laboral de la Agencia de Protección de Datos"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el Reina Sofía, el Consejo de Seguridad Nuclear y la Agencia de Protección de Datos están dentro del ámbito de aplicación del convenio → el excluido por prestar servicios fuera de España es el personal laboral que presta servicios en el exterior → según el listado expreso de exclusiones.",
+        "parte": 2,
+        "id": "tema-39-q72"
+      },
+      {
+        "enunciado": "¿Qué significan las siglas CIVEA, en relación con la Comisión Paritaria del IV Convenio Único?",
+        "opciones": [
+          "Comisión de Interpretación, Vigilancia, Estudio y Aplicación",
+          "Comisión de Inspección, Valoración, Evaluación y Arbitraje",
+          "Comité Interno de Vigilancia de la Ejecución del Acuerdo",
+          "Consejo de Información, Vigilancia y Ejecución Administrativa"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, las otras denominaciones no corresponden a las siglas reales recogidas en el texto → CIVEA corresponde a la Comisión Paritaria de Interpretación, Vigilancia, Estudio y Aplicación del convenio → constituida dentro de los quince días siguientes a su firma.",
+        "parte": 2,
+        "id": "tema-39-q73"
+      },
+      {
+        "enunciado": "¿Cuántos miembros de cada parte componen la Comisión Paritaria CIVEA, según el texto?",
+        "opciones": [
+          "Quince miembros de cada parte",
+          "Diez miembros de cada parte",
+          "Veinte miembros de cada parte",
+          "Cinco miembros de cada parte"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, ni diez, ni veinte, ni cinco son el número recogido en el texto → la CIVEA está compuesta por quince miembros de cada una de las partes → que tendrán la condición de empleados públicos.",
+        "parte": 2,
+        "id": "tema-39-q74"
+      },
+      {
+        "enunciado": "¿Cuál de las siguientes es una función atribuida a la Comisión Paritaria CIVEA?",
+        "opciones": [
+          "Interpretar la totalidad de los artículos y cláusulas del Convenio",
+          "Aprobar los Presupuestos Generales del Estado",
+          "Convocar elecciones sindicales en toda la AGE",
+          "Fijar el salario mínimo interprofesional anual"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, los Presupuestos Generales, las elecciones sindicales y el salario mínimo interprofesional no son funciones de esta comisión → entre las funciones de la CIVEA está interpretar la totalidad de los artículos y cláusulas del Convenio → además de vigilar su cumplimiento e intervenir en la solución de conflictos.",
+        "parte": 2,
+        "id": "tema-39-q75"
+      },
+      {
+        "enunciado": "Según el IV Convenio Único, la organización del trabajo es facultad de:",
+        "opciones": [
+          "La Administración, en exclusiva",
+          "Los representantes de los trabajadores, en exclusiva",
+          "La Comisión Paritaria CIVEA, en exclusiva",
+          "Los sindicatos firmantes, de forma compartida con la empresa"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, ni los representantes de los trabajadores ni la CIVEA tienen esa facultad exclusiva según el texto → la organización del trabajo es facultad exclusiva de la Administración → sin perjuicio de los derechos de audiencia, consulta, información y negociación de los representantes.",
+        "parte": 2,
+        "id": "tema-39-q76"
+      },
+      {
+        "enunciado": "¿Cuál es la jornada laboral de trabajo efectivo fijada con carácter general en el IV Convenio Único?",
+        "opciones": [
+          "37,5 horas semanales de promedio en cómputo anual",
+          "40 horas semanales de promedio en cómputo anual",
+          "35 horas semanales de promedio en cómputo anual",
+          "30 horas semanales de promedio en cómputo anual"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, 40 horas es la jornada superior excepcional que cabe en determinados supuestos, no la general → la jornada laboral general es de 37,5 horas semanales de trabajo efectivo de promedio en cómputo anual → pudiendo ampliarse hasta 40 horas en ciertos casos.",
+        "parte": 2,
+        "id": "tema-39-q77"
+      },
+      {
+        "enunciado": "En materia de extinción del contrato, el régimen del IV Convenio Único se encuentra:",
+        "opciones": [
+          "En sintonía con el artículo 49 del ET",
+          "En sintonía con el artículo 82 del ET",
+          "En sintonía con el artículo 37 del ET",
+          "Completamente al margen de lo dispuesto en el ET"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el 82 y el 37 ET regulan la negociación colectiva, no la extinción del contrato → la regulación de la extinción del contrato en el Título XIV del convenio está en sintonía con el artículo 49 del ET → aunque la suspensión presenta peculiaridades propias.",
+        "parte": 2,
+        "id": "tema-39-q78"
+      },
+      {
+        "enunciado": "¿En qué Título del IV Convenio Único se regula la estructura salarial?",
+        "opciones": [
+          "En el Título VIII",
+          "En el Título XIV",
+          "En el Título I",
+          "En el Título III"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el Título XIV regula la suspensión y extinción del contrato, no la estructura salarial → la estructura salarial del convenio se regula en el Título VIII → comprendiendo salario base, pagas extraordinarias y diversos complementos.",
+        "parte": 2,
+        "id": "tema-39-q79"
+      },
+      {
+        "enunciado": "Dentro de la estructura retributiva del IV Convenio Único, ¿en qué apartado se incluyen las indemnizaciones y suplidos?",
+        "opciones": [
+          "En las percepciones no salariales",
+          "En el salario base mensual",
+          "En las pagas extraordinarias",
+          "En los complementos de puesto de trabajo"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el salario base, las pagas extraordinarias y los complementos de puesto son conceptos salariales distintos → las indemnizaciones y suplidos se incluyen en las percepciones no salariales → dentro de la estructura retributiva regulada en el Título VIII.",
+        "parte": 2,
+        "id": "tema-39-q80"
+      },
+      {
+        "enunciado": "El art. 3.1 ET enumera las fuentes del Derecho laboral de forma incompleta. ¿Cuáles son los tres elementos que, según el tema, quedan fuera de esa enumeración?",
+        "opciones": [
+          "La Constitución Española, las normas de la Unión Europea y los Tratados Internacionales (especialmente los de la OIT)",
+          "Los usos y costumbres locales, la voluntad de las partes y los convenios colectivos",
+          "Las Leyes Orgánicas, los Reales Decretos Legislativos y las Órdenes Ministeriales",
+          "El Tratado de Lisboa, el Convenio Europeo de Derechos Humanos y la jurisprudencia del TJUE"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no confundir con los elementos que SÍ cita el art. 3.1 ET (disposiciones legales y reglamentarias, convenios colectivos, voluntad de las partes, usos y costumbres). Lo que falta en esa enumeración es la CE, las normas de la UE (originario y derivado) y los Tratados Internacionales, singularmente los de la OIT.",
+        "nivel": "avanzado",
+        "id": "tema-39-q81"
+      },
+      {
+        "enunciado": "Respecto a los preceptos constitucionales en materia laboral, señale la afirmación correcta:",
+        "opciones": [
+          "El art. 28 CE reconoce la libertad sindical y la huelga dentro de los derechos fundamentales, mientras que el art. 37 CE reconoce la negociación colectiva dentro de los derechos de la Sección 2ª",
+          "El art. 35 CE reconoce la libertad sindical como derecho fundamental dentro de la Sección 1ª, y el art. 28 CE reconoce el derecho al trabajo entre los principios rectores",
+          "Tanto el art. 28 como el art. 37 CE se incluyen entre los derechos fundamentales de la Sección 1ª, sin distinción de rango entre libertad sindical y negociación colectiva",
+          "El art. 37 CE reconoce la huelga como principio rector de la política económica y social, mientras que el art. 28 CE regula el derecho al trabajo como derecho fundamental"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés estaría situar la negociación colectiva (art. 37) entre los derechos fundamentales: el art. 28 CE (libertad sindical y huelga) está en la Sección 1ª, mientras que los arts. 35 (derecho al trabajo) y 37 (negociación colectiva) CE pertenecen a la Sección 2ª de derechos y libertades.",
+        "nivel": "avanzado",
+        "id": "tema-39-q82"
+      },
+      {
+        "enunciado": "En cuanto a la estructura vigente del Estatuto de los Trabajadores (ET), ¿cuál de las siguientes afirmaciones es correcta?",
+        "opciones": [
+          "Mantiene tres títulos vigentes (relación individual, representación colectiva y reunión, negociación colectiva y convenios), habiendo desaparecido el título IV dedicado a las infracciones laborales",
+          "Mantiene cuatro títulos vigentes, siendo el título IV el relativo a la negociación colectiva y los convenios colectivos",
+          "El título III regula la relación individual de trabajo y el título I la negociación colectiva, manteniéndose además vigente el título IV de infracciones laborales",
+          "Solo conserva dos títulos vigentes, al haber desaparecido tanto el título III de negociación colectiva como el título IV dedicado a las infracciones laborales"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no han desaparecido dos títulos ni se ha alterado el orden de los tres restantes. El ET conserva tres títulos vigentes (I: relación individual; II: representación colectiva y reunión; III: negociación colectiva y convenios), habiendo desaparecido el título IV, que regulaba las infracciones laborales.",
+        "nivel": "avanzado",
+        "id": "tema-39-q83"
+      },
+      {
+        "enunciado": "Sobre los reglamentos en materia laboral, señale la respuesta correcta:",
+        "opciones": [
+          "Adoptan la forma de Reales Decretos del Consejo de Ministros u Órdenes Ministeriales, siendo mayoritariamente de desarrollo o carácter ejecutivo, con poca cabida para los independientes",
+          "Adoptan siempre la forma de Orden Ministerial, siendo mayoritariamente reglamentos independientes sin ley previa que desarrollar",
+          "Solo pueden aprobarse mediante Real Decreto Legislativo, correspondiendo su desarrollo ejecutivo a los convenios colectivos estatutarios",
+          "Se trata mayoritariamente de reglamentos independientes, reservándose el carácter ejecutivo a los casos excepcionales de Orden Ministerial"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: el texto señala que la mayoría de los reglamentos laborales son de desarrollo (carácter ejecutivo), teniendo poca cabida los independientes, no al contrario. Pueden revestir la forma de Real Decreto del Consejo de Ministros o de Orden Ministerial.",
+        "nivel": "avanzado",
+        "id": "tema-39-q84"
+      },
+      {
+        "enunciado": "Respecto a los orígenes históricos de la negociación colectiva señalados en el tema, ¿qué secuencia es correcta?",
+        "opciones": [
+          "Se origina en Inglaterra en el siglo XIX; su eficacia normativa se reconoce después en Alemania y Francia en el siglo XX; en España se admite desde 1926, se reintroduce en 1958 y se consolida sobre todo desde 1976",
+          "Se origina en Alemania en el siglo XIX; su eficacia normativa se reconoce en Inglaterra en el siglo XX; en España se admite desde 1958 y se consolida desde 1926",
+          "Se origina en España en 1926, extendiéndose después a Inglaterra en el siglo XIX y consolidándose su eficacia normativa en Francia y Alemania durante el siglo XX",
+          "Se origina en Francia en el siglo XIX, reconociéndose su eficacia normativa simultáneamente en Inglaterra y en España desde 1926"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con invertir países y siglos: el origen está en Inglaterra (s. XIX), la eficacia normativa se reconoce después en Alemania y Francia (s. XX), y en España el recorrido va de 1926 a la reintroducción en 1958 y la consolidación sobre todo desde 1976.",
+        "nivel": "avanzado",
+        "id": "tema-39-q85"
+      },
+      {
+        "enunciado": "Sobre la naturaleza doctrinal del convenio colectivo, señale la opción correcta:",
+        "opciones": [
+          "La doctrina los denomina \"contratos normativos\" y, según CARNELUTTI, tienen \"cuerpo de contrato y alma de ley\"",
+          "La doctrina los denomina \"actos administrativos normativos\" y, según CARNELUTTI, tienen \"cuerpo de ley y alma de contrato\"",
+          "Según CARNELUTTI, los convenios colectivos son disposiciones reglamentarias con cuerpo y alma de ley, careciendo de naturaleza contractual",
+          "La doctrina mayoritaria niega cualquier naturaleza jurídica mixta a los convenios, considerándolos exclusivamente contratos civiles"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: la célebre fórmula de CARNELUTTI es \"cuerpo de contrato y alma de ley\", no al revés (\"cuerpo de ley y alma de contrato\"). La doctrina califica los convenios como \"contratos normativos\" precisamente por esa doble naturaleza contractual y normativa.",
+        "nivel": "avanzado",
+        "id": "tema-39-q86"
+      },
+      {
+        "enunciado": "En relación con la naturaleza jurídico-constitucional de la negociación colectiva, ¿cuál de las siguientes afirmaciones es correcta?",
+        "opciones": [
+          "Al situarse el art. 37.1 CE fuera de la Sección 1ª del Título I Capítulo II, la negociación colectiva no es en sí misma un derecho fundamental, pero el TS la conecta con la libertad sindical, de modo que lesionarla indirectamente puede dar lugar a amparo constitucional",
+          "La negociación colectiva es un derecho fundamental pleno, reconocido en la Sección 1ª del Título I Capítulo II, por lo que cabe amparo constitucional de forma directa",
+          "El TS ha negado cualquier conexión entre la negociación colectiva y la libertad sindical, excluyendo en todo caso el recurso de amparo frente a lesiones indirectas",
+          "La negociación colectiva se regula en el art. 28 CE junto con la libertad sindical, compartiendo idéntico rango de derecho fundamental dentro de la Sección 1ª del Título I"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, la negociación colectiva no es un derecho fundamental autónomo (no está en la Sección 1ª), pero tampoco queda desconectada de la tutela reforzada: el TS vincula su lesión indirecta con la libertad sindical (art. 28, sí fundamental), permitiendo el amparo por esa vía.",
+        "nivel": "avanzado",
+        "id": "tema-39-q87"
+      },
+      {
+        "enunciado": "El concepto de convenio colectivo del art. 82 ET vincula la negociación a:",
+        "opciones": [
+          "Empresarios y representantes de los trabajadores exclusivamente, quedando fuera la concertación social entre poderes públicos, sindicatos y organizaciones empresariales",
+          "Los poderes públicos, los sindicatos y las organizaciones empresariales, en lo que se denomina concertación social",
+          "Exclusivamente a los sindicatos más representativos, sin intervención empresarial de ningún tipo ni participación de los poderes públicos",
+          "Empresarios, representantes de los trabajadores y poderes públicos conjuntamente, integrando así la concertación social dentro del propio concepto"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: la concertación social (poderes públicos, sindicatos y organizaciones empresariales) queda expresamente FUERA del concepto del art. 82 ET, que solo vincula a los empresarios y a los representantes de los trabajadores.",
+        "nivel": "avanzado",
+        "id": "tema-39-q88"
+      },
+      {
+        "enunciado": "Sobre la expresión del art. 37.1 CE según la cual \"la ley garantizará... la fuerza vinculante de los convenios\", el tema señala que:",
+        "opciones": [
+          "Genera debate doctrinal, pues para parte de la doctrina la eficacia normativa general debe establecerla expresamente la ley, sin deducirse directamente de ese precepto constitucional",
+          "Es una cuestión pacífica en la doctrina, que admite unánimemente que la eficacia normativa general se deduce directamente del propio precepto constitucional",
+          "Implica que todos los convenios, estatutarios y extraestatutarios, tienen idéntica eficacia normativa reconocida directamente por la Constitución",
+          "Ha sido derogada por el ET, que atribuye en exclusiva a los convenios extraestatutarios la fuerza vinculante general"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: no es una cuestión pacífica. El tema señala expresamente que genera debate doctrinal, existiendo una parte de la doctrina para la que la eficacia normativa general debe establecerla la ley de forma expresa, sin deducirse automáticamente del art. 37.1 CE.",
+        "nivel": "avanzado",
+        "id": "tema-39-q89"
+      },
+      {
+        "enunciado": "Respecto a la distinción entre convenios estatutarios y extraestatutarios, señale la afirmación correcta:",
+        "opciones": [
+          "Los estatutarios, ajustados al ET, tienen eficacia normativa que vincula a empresarios y trabajadores; los extraestatutarios, regidos por la autonomía de la voluntad, carecen de eficacia normativa según el TC, aunque sí son vinculantes en sentido contractual",
+          "Los extraestatutarios tienen eficacia normativa reconocida expresamente por el TC, mientras que los estatutarios solo producen efectos contractuales entre las partes firmantes",
+          "Ambos tipos de convenios tienen idéntica eficacia normativa y personal, sin que el ajuste o no al ET produzca ninguna diferencia jurídica relevante entre ambos",
+          "Los estatutarios carecen de toda eficacia jurídica, al ser los extraestatutarios los únicos tipos de convenio reconocidos y amparados expresamente por el ET"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con invertir los términos: es el convenio ESTATUTARIO el que tiene eficacia normativa (vincula automáticamente a empresarios y trabajadores), mientras que el EXTRAESTATUTARIO, según el TC, no tiene eficacia normativa, sino solo vinculación en sentido contractual.",
+        "nivel": "avanzado",
+        "id": "tema-39-q90"
+      },
+      {
+        "enunciado": "Sobre la eficacia jurídica y personal de los convenios colectivos, indique la afirmación correcta:",
+        "opciones": [
+          "La eficacia personal, que extiende la fuerza obligatoria a todos los incluidos en el ámbito del convenio aunque no hayan negociado, solo es predicable de los convenios estatutarios",
+          "La eficacia personal es predicable por igual de convenios estatutarios y extraestatutarios, a diferencia de la eficacia normativa, exclusiva de los estatutarios",
+          "La eficacia normativa implica que el contenido del convenio necesita siempre el acuerdo individual entre empresario y trabajador para desplegar efectos",
+          "Son nulas las cláusulas del contrato individual que mejoren la situación del trabajador respecto de lo dispuesto en el convenio colectivo"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa en la opción C (al revés: la eficacia normativa es que el contenido se impone automáticamente SIN necesidad de acuerdo individual) y en la D (son nulas las cláusulas que EMPEOREN, no las que mejoren, la situación del trabajador). La eficacia personal, en efecto, solo es predicable de los convenios estatutarios.",
+        "nivel": "avanzado",
+        "id": "tema-39-q91"
+      },
+      {
+        "enunciado": "Entre el contenido mínimo que deben tener los convenios colectivos, el tema cita el procedimiento para solventar las discrepancias surgidas en los supuestos de inaplicación de condiciones de trabajo. ¿A qué precepto del ET remite expresamente esta previsión?",
+        "opciones": [
+          "Al art. 82.3 ET",
+          "Al art. 37.1 CE",
+          "Al art. 49 ET",
+          "Al art. 3.1 ET"
+        ],
+        "correcta": 0,
+        "explicacion": "No debe confundirse con el art. 37.1 CE (que reconoce la negociación colectiva) ni con el art. 49 ET (extinción del contrato): el contenido mínimo del convenio debe incluir los procedimientos para solventar las discrepancias sobre inaplicación de condiciones previstas en el art. 82.3 ET.",
+        "nivel": "avanzado",
+        "id": "tema-39-q92"
+      },
+      {
+        "enunciado": "Dentro del contenido mínimo de los convenios colectivos, la designación de una comisión paritaria debe incluir, entre otros aspectos:",
+        "opciones": [
+          "Procedimientos y plazos de actuación, incluido el sometimiento de las discrepancias a los sistemas no judiciales de solución de conflictos establecidos mediante los acuerdos interprofesionales",
+          "La composición exclusivamente sindical de la comisión paritaria, sin representación empresarial de ningún tipo ni paridad entre las partes",
+          "La obligación de que toda discrepancia se resuelva necesariamente por vía judicial, excluyendo cualquier sistema no judicial de solución de conflictos",
+          "La determinación del salario base y de las pagas extraordinarias aplicables a toda la plantilla, excluyendo cualquier otro complemento retributivo"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se trata de excluir la vía no judicial (opción C, justo al revés) ni de cuestiones salariales (eso corresponde a la estructura salarial, no al contenido mínimo de la comisión paritaria). El contenido mínimo exige regular procedimientos y plazos, incluyendo el sometimiento a sistemas no judiciales de solución de conflictos de los acuerdos interprofesionales.",
+        "nivel": "avanzado",
+        "id": "tema-39-q93"
+      },
+      {
+        "enunciado": "Comparando el III y el IV Convenio Colectivo Único del personal laboral de la AGE, señale la afirmación correcta:",
+        "opciones": [
+          "El III Convenio tuvo una vigencia de 10 años, mientras que el IV Convenio, de 4 de marzo de 2019, tuvo una vigencia inicial solo hasta el 31 de diciembre de 2021",
+          "Ambos convenios tuvieron idéntica vigencia inicial de 10 años, sin que se haya producido ninguna denuncia posterior por las partes",
+          "El IV Convenio tuvo una vigencia de 10 años, mientras que el III Convenio solo estuvo vigente hasta el 31 de diciembre de 2021",
+          "El III Convenio es el actualmente vigente, habiendo sido derogado el IV Convenio por falta de acuerdo en su denuncia"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés estarían las opciones que intercambian las vigencias de ambos convenios: fue el III Convenio el que tuvo una vigencia de 10 años, mientras que el IV Convenio (4 de marzo de 2019) tuvo una vigencia inicial más corta, hasta el 31 de diciembre de 2021.",
+        "nivel": "avanzado",
+        "id": "tema-39-q94"
+      },
+      {
+        "enunciado": "Respecto al régimen de denuncia y prórroga del IV Convenio Colectivo Único, señale la opción correcta:",
+        "opciones": [
+          "Es denunciable por cualquiera de las partes dentro de los dos meses inmediatos anteriores a su terminación, prorrogándose automáticamente por periodos anuales en ausencia de denuncia expresa",
+          "Solo puede ser denunciado por la Administración, prorrogándose automáticamente por periodos de cinco años en caso de falta de denuncia expresa de cualquiera de las partes",
+          "Una vez denunciado, pierde automáticamente toda su vigencia desde el día siguiente, sin que exista ningún plazo de prórroga automática por periodos anuales",
+          "La denuncia debe realizarse dentro de los dos meses siguientes a su terminación, prorrogándose en todo caso el convenio solo por periodos mensuales sucesivos"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa en varias opciones: la denuncia es anterior a la terminación (dentro de los dos meses previos), no posterior ni exclusiva de la Administración; a falta de denuncia expresa, la prórroga automática es por periodos ANUALES, no de cinco años ni mensuales.",
+        "nivel": "avanzado",
+        "id": "tema-39-q95"
+      },
+      {
+        "enunciado": "¿Por qué razón, según el tema, el IV Convenio Colectivo Único sigue plenamente vigente en la actualidad pese a haber expirado su vigencia inicial el 31 de diciembre de 2021?",
+        "opciones": [
+          "Por la cláusula de ultraactividad, que mantiene vigente su contenido mientras se negocia sin acuerdo el V Convenio Único, con modificaciones parciales puntuales y actividad permanente de su Comisión Paritaria",
+          "Porque el V Convenio Único ya fue aprobado en 2021 y remite expresamente al contenido íntegro del IV Convenio sin ninguna modificación posterior",
+          "Porque la Ley 9/2017 de Contratos del Sector Público prorrogó automáticamente su vigencia hasta el año 2025 sin necesidad de aplicar la ultraactividad",
+          "Porque el III Convenio recuperó automáticamente su vigencia al no alcanzarse acuerdo sobre el IV Convenio dentro del plazo de diez años previsto"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no hay un \"V Convenio ya aprobado\" (opción B, contraria al texto, que indica que se negocia SIN acuerdo) ni intervención de la Ley 9/2017 en este punto. La vigencia actual del IV Convenio se debe a la ultraactividad, con modificaciones parciales puntuales (Anexo III.b).3, abril 2025) y actividad permanente de su Comisión Paritaria mientras se negocia el V Convenio.",
+        "nivel": "avanzado",
+        "id": "tema-39-q96"
+      },
+      {
+        "enunciado": "Dentro del ámbito de aplicación del IV Convenio, ¿cuál de los siguientes colectivos SÍ queda incluido?",
+        "opciones": [
+          "El personal laboral del Consejo de Seguridad Nuclear, de la Agencia de Protección de Datos y del Museo Nacional Centro de Arte Reina Sofía",
+          "El personal laboral que presta servicios en el BOE, la AEAT, Patrimonio Nacional y la Universidad Internacional Menéndez Pelayo (UIMP)",
+          "El personal de alta dirección conforme al art. 2.1.a ET y el personal de contratación administrativa excluido por la Ley 9/2017",
+          "El personal laboral en el exterior y el personal local al servicio de fuerzas de EEUU"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: el personal del BOE, AEAT y Patrimonio Nacional (opción B), el de alta dirección (opción C) y el que presta servicio en el exterior o para fuerzas de EEUU (opción D) están expresamente EXCLUIDOS del ámbito del convenio. Sí están incluidos, en cambio, el personal del Consejo de Seguridad Nuclear, la Agencia de Protección de Datos y el Museo Reina Sofía.",
+        "nivel": "avanzado",
+        "id": "tema-39-q97"
+      },
+      {
+        "enunciado": "Entre los colectivos excluidos del ámbito de aplicación del IV Convenio se encuentran, entre otros:",
+        "opciones": [
+          "Los profesionales vinculados por minuta o presupuesto para obra o servicio concreto, el personal declarado expresamente fuera de convenio y el profesorado de religión de los convenios con las distintas confesiones",
+          "El personal laboral de la Administración de Justicia no transferida y el personal laboral en trabajo penitenciario y formación para el empleo",
+          "El personal laboral de los organismos autónomos de la AGE y el de INGESA retribuido con cargo a sus Servicios Centrales y Direcciones Territoriales",
+          "El personal laboral de la AGE en general, salvo el adscrito a la Agencia de Protección de Datos y al Consejo de Seguridad Nuclear"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, las opciones B, C y D describen colectivos INCLUIDOS en el convenio, no excluidos. Los realmente excluidos comprenden, entre otros, a los profesionales por minuta o presupuesto para obra concreta, el personal expresamente fuera de convenio y el profesorado de religión.",
+        "nivel": "avanzado",
+        "id": "tema-39-q98"
+      },
+      {
+        "enunciado": "Sobre la constitución de la CIVEA (Comisión Paritaria de Interpretación, Vigilancia, Estudio y Aplicación) del IV Convenio, señale la opción correcta:",
+        "opciones": [
+          "Se constituye dentro de los 15 días siguientes a la firma del convenio, con 15 miembros de cada parte, que ostentan la condición de empleados públicos",
+          "Se constituye dentro de los 30 días siguientes a la firma del convenio, con 10 miembros de cada parte, sin exigencia de condición de empleado público",
+          "Se constituye en el plazo de un mes desde la firma, con un número ilimitado de miembros designados libremente por los sindicatos firmantes",
+          "Se constituye automáticamente en el momento de la firma del convenio, con 15 miembros designados exclusivamente por la Administración"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa en los plazos y composición: no son 30 días ni un mes, sino 15 días desde la firma; y la composición es paritaria, con 15 miembros de cada parte (no designados solo por la Administración), todos con condición de empleados públicos.",
+        "nivel": "avanzado",
+        "id": "tema-39-q99"
+      },
+      {
+        "enunciado": "¿Cuál de las siguientes NO es una función atribuida a la CIVEA según el tema?",
+        "opciones": [
+          "Decidir en exclusiva y sin participación alguna de la Administración la organización del trabajo en el ámbito de la AGE",
+          "Interpretar la totalidad de artículos y cláusulas del convenio ante cualquier duda planteada por la Administración o los sindicatos",
+          "Intervenir en la solución de los conflictos colectivos que puedan surgir en la aplicación del convenio, junto con otros órganos paritarios",
+          "Participar en los criterios generales de los procedimientos de modificación de condiciones de trabajo y de provisión de vacantes"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: la organización del trabajo es facultad EXCLUSIVA de la Administración (sin perjuicio de audiencia, consulta, información o negociación con los representantes), no una decisión de la CIVEA. Esta sí interpreta el convenio, interviene en conflictos colectivos y participa en los criterios de modificación de condiciones y provisión de vacantes.",
+        "nivel": "avanzado",
+        "id": "tema-39-q100"
+      },
+      {
+        "enunciado": "Respecto a la jornada laboral regulada en el IV Convenio, es correcto afirmar que:",
+        "opciones": [
+          "Es de 37,5 horas semanales de promedio anual, pudiendo llegar hasta 40 horas semanales en determinados supuestos",
+          "Es de 40 horas semanales de promedio anual con carácter general, reduciéndose excepcionalmente a 37,5 horas en determinados supuestos",
+          "Es de 35 horas semanales sin excepción alguna, no contemplándose ampliaciones en ningún supuesto concreto",
+          "Es de 37,5 horas semanales fijas, sin que en ningún caso se calcule como promedio anual"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es al revés (40 horas como regla general con reducción excepcional): la regla general es 37,5 horas semanales de promedio anual, existiendo determinados supuestos en los que la jornada puede llegar hasta 40 horas semanales.",
+        "nivel": "avanzado",
+        "id": "tema-39-q101"
+      },
+      {
+        "enunciado": "Sobre la regulación de la suspensión y extinción del contrato en el Título XIV del IV Convenio, señale la afirmación correcta:",
+        "opciones": [
+          "Presenta peculiaridades respecto del ET en materia de suspensión, pero está en sintonía con la regulación de la extinción del art. 49 ET",
+          "Presenta peculiaridades respecto del ET tanto en suspensión como en extinción, apartándose por completo del art. 49 ET",
+          "Remite íntegramente al ET tanto en materia de suspensión como de extinción, sin ninguna peculiaridad propia",
+          "Está en sintonía con el ET en materia de suspensión, pero presenta peculiaridades propias respecto de la extinción regulada en el art. 49 ET"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa al invertir los términos (opción D): las peculiaridades respecto del ET se dan en la SUSPENSIÓN, mientras que en la EXTINCIÓN el Título XIV está en sintonía con el art. 49 ET, no al contrario.",
+        "nivel": "avanzado",
+        "id": "tema-39-q102"
+      },
+      {
+        "enunciado": "Dentro de la estructura salarial del Título VIII del IV Convenio, ¿qué apartado incluye la antigüedad, el complemento personal de antigüedad, el complemento personal de unificación y los complementos personales absorbibles?",
+        "opciones": [
+          "El apartado C) \"otras retribuciones personales\"",
+          "El apartado A) \"salario base\"",
+          "El apartado D) \"complementos salariales\"",
+          "El apartado F) \"retribución en especie\""
+        ],
+        "correcta": 0,
+        "explicacion": "No debe confundirse con el apartado D) (complementos salariales de puesto de trabajo, cantidad/calidad de trabajo o residencia) ni con el salario base (A) o la retribución en especie (F): la antigüedad y figuras asimiladas se incluyen en el apartado C) \"otras retribuciones personales\".",
+        "nivel": "avanzado",
+        "id": "tema-39-q103"
+      },
+      {
+        "enunciado": "En la estructura salarial del Título VIII del IV Convenio, las indemnizaciones y suplidos se clasifican como:",
+        "opciones": [
+          "Percepciones no salariales, apartado E), distintas de la retribución en especie del apartado F)",
+          "Complementos salariales, apartado D), junto con el complemento de residencia",
+          "Retribución en especie, apartado F), al no tener naturaleza dineraria directa",
+          "Salario base, apartado A), por formar parte del núcleo retributivo esencial"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se incluyen entre los complementos salariales (D) ni se confunden con la retribución en especie (F, apartado distinto): las indemnizaciones y suplidos constituyen el apartado E) \"percepciones no salariales\", separado tanto de los complementos salariales como de la retribución en especie.",
+        "nivel": "avanzado",
+        "id": "tema-39-q104"
+      },
+      {
+        "enunciado": "Sobre las normas de la Unión Europea como fuente del Derecho laboral, señale la afirmación correcta:",
+        "opciones": [
+          "El derecho originario está formado por el TFUE y el TUE, mientras que el derecho derivado comprende los Reglamentos y Directivas, aprobados en codecisión por el Parlamento y el Consejo",
+          "El derecho derivado está formado por el TFUE y el TUE, mientras que el derecho originario comprende los Reglamentos y las Directivas",
+          "Tanto el derecho originario como el derivado se aprueban exclusivamente por el Consejo, sin intervención del Parlamento Europeo",
+          "Los Reglamentos y Directivas constituyen derecho originario, aprobado unilateralmente por la Comisión Europea sin intervención del Parlamento ni del Consejo"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés estarían las opciones que intercambian originario y derivado, o que atribuyen la aprobación a la Comisión en solitario: el derecho originario es el TFUE y el TUE, y el derivado (Reglamentos y Directivas) se aprueba en codecisión por el Parlamento Europeo y el Consejo.",
+        "nivel": "avanzado",
+        "id": "tema-39-q105"
+      },
+      {
+        "enunciado": "Según el art. 3.1 ET, ¿qué fuente del Derecho laboral ocupa el primer apartado de la enumeración?",
+        "opciones": [
+          "Las disposiciones legales y reglamentarias del Estado",
+          "Los convenios colectivos aplicables en cada sector o empresa",
+          "La voluntad de las partes manifestada en el contrato de trabajo",
+          "Los usos y costumbres locales y profesionales del lugar de trabajo"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, los convenios colectivos no ocupan el primer lugar, sino el segundo. El art. 3.1 ET sitúa en primer término las disposiciones legales y reglamentarias del Estado, antes que convenios, contrato y usos y costumbres.",
+        "nivel": "repaso1",
+        "id": "tema-39-q106"
+      },
+      {
+        "enunciado": "¿En qué apartado del art. 3.1 ET se recogen los convenios colectivos como fuente autónoma?",
+        "opciones": [
+          "En el apartado a), junto a las disposiciones legales del Estado",
+          "En el apartado b), como fuente situada entre la ley y el contrato",
+          "En el apartado c), junto a la voluntad de las partes",
+          "En el apartado d), junto a los usos y costumbres profesionales"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés, los convenios no comparten apartado con la voluntad de las partes ni con los usos y costumbres. El art. 3.1 ET los recoge en el apartado b), como fuente autónoma entre la ley y el contrato de trabajo.",
+        "nivel": "repaso1",
+        "id": "tema-39-q107"
+      },
+      {
+        "enunciado": "Según el art. 3.1 ET, la voluntad de las partes manifestada en el contrato de trabajo, además de tener objeto lícito, no puede...",
+        "opciones": [
+          "Establecer condiciones menos favorables para el trabajador que la ley o los convenios",
+          "Modificar en ningún caso lo pactado en el convenio colectivo de aplicación",
+          "Reconocer al trabajador condiciones superiores a las previstas legalmente",
+          "Remitirse a los usos y costumbres locales y profesionales de forma supletoria"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: el contrato sí puede mejorar las condiciones legales o convencionales, eso es lícito. Lo que el art. 3.1 ET prohíbe es que establezca, en perjuicio del trabajador, condiciones menos favorables que la ley o los convenios colectivos.",
+        "nivel": "repaso1",
+        "id": "tema-39-q108"
+      },
+      {
+        "enunciado": "¿Qué fuente cierra la enumeración del art. 3.1 ET, en su apartado d)?",
+        "opciones": [
+          "Los convenios colectivos de aplicación en el sector correspondiente",
+          "La voluntad de las partes manifestada en el contrato de trabajo",
+          "Los usos y costumbres locales y profesionales del lugar de trabajo",
+          "Las disposiciones legales y reglamentarias dictadas por el Estado"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, no es el contrato de trabajo el que cierra la lista, sino la fuente siguiente. El art. 3.1 ET termina, en su apartado d), con los usos y costumbres locales y profesionales.",
+        "nivel": "repaso1",
+        "id": "tema-39-q109"
+      },
+      {
+        "enunciado": "¿Cuáles son las fuentes que SÍ enumera expresamente el art. 3.1 ET, antes de valorar si la enumeración es completa?",
+        "opciones": [
+          "Las disposiciones legales y reglamentarias del Estado, los convenios colectivos, la voluntad de las partes y los usos y costumbres",
+          "La Constitución Española, las normas de la Unión Europea y los Tratados Internacionales de la OIT ratificados por España",
+          "Únicamente la ley estatal y el convenio colectivo aplicable, sin mención alguna a la voluntad de las partes contratantes",
+          "Exclusivamente los usos y costumbres de carácter local y profesional propios de cada sector de actividad"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de lo que a veces se cree, el art. 3.1 ET sí cita cuatro fuentes expresas; lo que se le critica es omitir la CE, el Derecho de la UE y los Tratados de la OIT.",
+        "nivel": "repaso1",
+        "id": "tema-39-q110"
+      },
+      {
+        "enunciado": "¿Cuál de las siguientes fuentes SÍ aparece mencionada expresamente en el art. 3.1 ET, a diferencia de la CE, las normas de la UE y los Tratados OIT?",
+        "opciones": [
+          "Las disposiciones legales y reglamentarias del Estado, citadas en el apartado a)",
+          "El derecho originario de la Unión Europea, como el TFUE y el TUE",
+          "Los Tratados Internacionales ratificados por España, en especial los de la OIT",
+          "La Constitución española, calificada como fuente de fuentes del ordenamiento"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, la CE, el derecho de la UE y los Tratados OIT son justamente lo que el art. 3.1 ET omite. Lo que sí recoge expresamente, en su apartado a), son las disposiciones legales y reglamentarias del Estado.",
+        "nivel": "repaso1",
+        "id": "tema-39-q111"
+      },
+      {
+        "enunciado": "¿Cómo se califica a la Constitución respecto de las fuentes del Derecho laboral, pese a no citarse expresamente en el art. 3.1 ET?",
+        "opciones": [
+          "Como fuente de fuentes, aunque puede entenderse incluida dentro del concepto de 'leyes'",
+          "Como una fuente meramente supletoria de los usos y costumbres",
+          "Como una norma sin eficacia directa sobre las relaciones laborales",
+          "Como una fuente subordinada jerárquicamente a los convenios colectivos"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: la CE no es supletoria ni carece de eficacia directa, es la norma suprema del ordenamiento. El texto la califica como fuente de fuentes, incluible dentro de las 'leyes' que sí cita el art. 3.1 ET.",
+        "nivel": "repaso1",
+        "id": "tema-39-q112"
+      },
+      {
+        "enunciado": "Dentro del derecho originario de la Unión Europea, que el art. 3.1 ET no menciona, ¿qué normas cita el texto?",
+        "opciones": [
+          "El TFUE y el TUE, como derecho originario de la Unión Europea",
+          "Los Reglamentos y las Directivas, aprobados en codecisión por las instituciones",
+          "Las Decisiones y las Recomendaciones, de carácter no vinculante para los Estados",
+          "Los Tratados y Convenios de la Organización Internacional del Trabajo"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, Reglamentos y Directivas son derecho derivado, no originario, y los Tratados OIT son otra categoría distinta. El derecho originario de la UE que cita el texto está formado por el TFUE y el TUE.",
+        "nivel": "repaso1",
+        "id": "tema-39-q113"
+      },
+      {
+        "enunciado": "¿Cómo se aprueban los Reglamentos y Directivas de la Unión Europea, como derecho derivado, según el texto?",
+        "opciones": [
+          "En codecisión por el Parlamento Europeo y el Consejo de la Unión",
+          "Exclusivamente por la Comisión Europea, sin intervención del Parlamento",
+          "Por el Tribunal de Justicia de la Unión Europea en sus sentencias",
+          "Mediante referéndum convocado en cada uno de los Estados miembros"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no los aprueba unilateralmente la Comisión ni el Tribunal de Justicia. El texto señala que Reglamentos y Directivas, como derecho derivado, se aprueban en codecisión por el Parlamento y el Consejo.",
+        "nivel": "repaso1",
+        "id": "tema-39-q114"
+      },
+      {
+        "enunciado": "Entre los Tratados Internacionales que el art. 3.1 ET omite citar, ¿cuáles destaca especialmente el texto?",
+        "opciones": [
+          "Los Tratados de la Organización Internacional del Trabajo (OIT)",
+          "Los acuerdos de la Organización Mundial del Comercio en materia social",
+          "Los convenios suscritos en el marco del Consejo de Europa",
+          "Los acuerdos bilaterales de Seguridad Social entre Estados"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el texto no se refiere a acuerdos comerciales, del Consejo de Europa ni de Seguridad Social. Entre los Tratados Internacionales ausentes de la enumeración, destaca especialmente los de la OIT.",
+        "nivel": "repaso1",
+        "id": "tema-39-q115"
+      },
+      {
+        "enunciado": "Según el orden en que el texto enumera los elementos que faltan en el art. 3.1 ET, ¿qué ocupa el segundo lugar?",
+        "opciones": [
+          "Las normas de la Unión Europea, tanto derecho originario como derivado",
+          "La Constitución, calificada como fuente de fuentes del ordenamiento",
+          "Los Tratados Internacionales, destacando los de la Organización Internacional del Trabajo",
+          "Los convenios colectivos de ámbito sectorial o de empresa"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, la Constitución ocupa el primer lugar de la enumeración y los Tratados Internacionales el tercero, no el segundo. El texto cita en segundo lugar las normas de la UE, tanto derecho originario como derivado.",
+        "nivel": "repaso1",
+        "id": "tema-39-q116"
+      },
+      {
+        "enunciado": "Los Reglamentos y Directivas de la Unión Europea se encuadran, según el texto, dentro de:",
+        "opciones": [
+          "El derecho derivado de la Unión Europea, aprobado en codecisión",
+          "El derecho originario de la Unión Europea, junto al TFUE y el TUE",
+          "Los Tratados Internacionales suscritos en el seno de la OIT",
+          "Las leyes orgánicas que regulan derechos fundamentales en España"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, el derecho originario de la UE son el TFUE y el TUE, y los Tratados OIT son otra fuente distinta. Reglamentos y Directivas, aprobados en codecisión, constituyen el derecho derivado de la Unión Europea.",
+        "nivel": "repaso1",
+        "id": "tema-39-q117"
+      },
+      {
+        "enunciado": "¿Qué derechos reconoce el art. 28 CE, dentro de los derechos fundamentales y libertades públicas?",
+        "opciones": [
+          "La libertad sindical y el derecho de huelga, como derechos fundamentales",
+          "El derecho al trabajo y la negociación colectiva",
+          "La libertad de empresa y la propiedad privada",
+          "El derecho a la Seguridad Social y a la protección de la salud"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, el derecho al trabajo y la negociación colectiva se recogen en los arts. 35 y 37, no en el 28. El art. 28 CE, entre los derechos fundamentales, reconoce la libertad sindical y la huelga.",
+        "nivel": "repaso1",
+        "id": "tema-39-q118"
+      },
+      {
+        "enunciado": "El art. 35 CE, situado en la Sección 2ª de derechos y libertades, reconoce:",
+        "opciones": [
+          "El derecho al trabajo, reconocido en la Sección 2ª de la CE",
+          "La libertad sindical, reconocida entre los derechos fundamentales",
+          "El derecho de huelga, reconocido en el art. 28 de la CE",
+          "La negociación colectiva, reconocida en la Sección 2ª de la CE"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, la libertad sindical y la huelga están en el art. 28, y la negociación colectiva en el art. 37, no en el 35. El art. 35 CE reconoce el derecho al trabajo.",
+        "nivel": "repaso1",
+        "id": "tema-39-q119"
+      },
+      {
+        "enunciado": "¿Qué artículo de la CE reconoce el derecho a la negociación colectiva, dentro de la Sección 2ª de derechos y libertades?",
+        "opciones": [
+          "El art. 37 CE, que reconoce la negociación colectiva",
+          "El art. 28 CE, que reconoce la libertad sindical y la huelga",
+          "El art. 35 CE, que reconoce el derecho al trabajo",
+          "El art. 7 CE, relativo a sindicatos y asociaciones empresariales"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: el art. 28 recoge libertad sindical y huelga, y el art. 35 el derecho al trabajo. El que reconoce la negociación colectiva, dentro de la Sección 2ª, es el art. 37 CE.",
+        "nivel": "repaso1",
+        "id": "tema-39-q120"
+      },
+      {
+        "enunciado": "¿En qué parte de la CE se ubica la libertad sindical y la huelga, a diferencia del derecho al trabajo y la negociación colectiva?",
+        "opciones": [
+          "Entre los derechos fundamentales y libertades públicas, con mayor protección",
+          "Entre los principios rectores de la política económica y social",
+          "En la Sección 2ª de derechos y libertades, igual que el resto",
+          "En el Título Preliminar de la Constitución, junto a los valores superiores"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el derecho al trabajo y la negociación colectiva sí están en la Sección 2ª, pero la libertad sindical y la huelga se sitúan en un nivel distinto: entre los derechos fundamentales y libertades públicas.",
+        "nivel": "repaso1",
+        "id": "tema-39-q121"
+      },
+      {
+        "enunciado": "Además de reconocerse como derecho, ¿de qué otra forma recoge la CE la materia laboral, según el texto?",
+        "opciones": [
+          "Como principio rector de la política económica y social",
+          "Como derecho fundamental de aplicación exclusivamente autonómica",
+          "Como competencia exclusiva atribuida a los Tratados Internacionales",
+          "Como materia reservada únicamente a la negociación colectiva"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no se trata de una competencia autonómica ni de una reserva a la negociación colectiva. El texto señala que la materia laboral también se reconoce como principio rector de la política económica y social.",
+        "nivel": "repaso1",
+        "id": "tema-39-q122"
+      },
+      {
+        "enunciado": "Los arts. 35 y 37 CE, relativos al derecho al trabajo y a la negociación colectiva, se ubican en:",
+        "opciones": [
+          "La Sección 2ª de derechos y libertades",
+          "El Capítulo de derechos fundamentales y libertades públicas",
+          "Los principios rectores de la política económica y social",
+          "El Título Preliminar de la Constitución española"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no están entre los derechos fundamentales, pues eso corresponde al art. 28, ni entre los principios rectores. Los arts. 35 y 37 CE se ubican en la Sección 2ª de derechos y libertades.",
+        "nivel": "repaso1",
+        "id": "tema-39-q123"
+      },
+      {
+        "enunciado": "¿Qué materia laboral se regula mediante Ley Orgánica, entre las leyes en sentido estricto?",
+        "opciones": [
+          "La libertad sindical y la huelga, mediante Ley Orgánica",
+          "El procedimiento laboral, regulado por ley ordinaria",
+          "El Texto Refundido del Estatuto de los Trabajadores, por RDL",
+          "El Texto Articulado de la Seguridad Social, por RDL"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el procedimiento laboral se regula por ley ordinaria y los textos refundido y articulado por RDL, no por Ley Orgánica. La libertad sindical y la huelga son la materia reservada a Ley Orgánica.",
+        "nivel": "repaso1",
+        "id": "tema-39-q124"
+      },
+      {
+        "enunciado": "¿Qué ejemplo de ley ordinaria cita el texto entre las leyes en sentido estricto?",
+        "opciones": [
+          "La ley de procedimiento laboral, como ejemplo de ley ordinaria",
+          "La ley de libertad sindical, de carácter orgánico",
+          "El Texto Articulado de la Seguridad Social, aprobado por RDL",
+          "El Texto Refundido del Estatuto de los Trabajadores, aprobado por RDL"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: la ley de libertad sindical sería Orgánica, y los textos articulado y refundido se aprueban por RDL, no como ley ordinaria. El texto cita como ejemplo de ley ordinaria la ley de procedimiento laboral.",
+        "nivel": "repaso1",
+        "id": "tema-39-q125"
+      },
+      {
+        "enunciado": "¿Qué instrumento normativo se utilizó para aprobar el Texto Articulado de la Seguridad Social y el Texto Refundido del ET?",
+        "opciones": [
+          "El Real Decreto-Ley, como acto del Gobierno con fuerza de ley",
+          "La Ley Orgánica, reservada a libertad sindical y huelga",
+          "La Orden Ministerial, como reglamento de desarrollo",
+          "El Real Decreto del Consejo de Ministros, como reglamento ejecutivo"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se aprobaron como reglamentos ni como Ley Orgánica, sino como actos del Gobierno con fuerza de ley. El texto señala el Real Decreto-Ley como la vía usada para ambos textos.",
+        "nivel": "repaso1",
+        "id": "tema-39-q126"
+      },
+      {
+        "enunciado": "¿Qué forma puede revestir una 'ley en sentido estricto' en materia laboral, según el tema?",
+        "opciones": [
+          "Ley Orgánica, ley ordinaria o Real Decreto-Ley",
+          "Únicamente un Real Decreto de desarrollo",
+          "Solo una Orden Ministerial del ministerio competente",
+          "Exclusivamente un convenio colectivo estatutario"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: los reglamentos (RD/OM) no son leyes en sentido estricto, son normas de desarrollo. Las leyes en sentido estricto pueden ser Ley Orgánica, ley ordinaria o Real Decreto-Ley.",
+        "nivel": "repaso1",
+        "id": "tema-39-q127"
+      },
+      {
+        "enunciado": "¿Qué título del ET regula los derechos de representación colectiva y reunión de los trabajadores en la empresa?",
+        "opciones": [
+          "El Título II, de representación colectiva y reunión en la empresa",
+          "El Título I, de la relación individual de trabajo",
+          "El Título III, de la negociación colectiva y los convenios",
+          "El Título IV, de las infracciones laborales, ya desaparecido"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el Título I trata la relación individual y el Título III la negociación colectiva. Los derechos de representación colectiva y reunión en la empresa se regulan en el Título II del ET.",
+        "nivel": "repaso1",
+        "id": "tema-39-q128"
+      },
+      {
+        "enunciado": "La negociación colectiva y los convenios colectivos se regulan, dentro del ET, en:",
+        "opciones": [
+          "El Título III, vigente, de negociación colectiva y convenios colectivos",
+          "El Título I, de la relación individual de trabajo",
+          "El Título II, de representación colectiva y reunión en la empresa",
+          "El Título IV, de infracciones laborales, ya desaparecido"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: el Título IV ya no existe, y los Títulos I y II regulan otras materias. La negociación colectiva y los convenios colectivos se recogen en el Título III del ET, actualmente vigente.",
+        "nivel": "repaso1",
+        "id": "tema-39-q129"
+      },
+      {
+        "enunciado": "El Estatuto de los Trabajadores vigente, ¿mediante qué tipo de norma fue aprobado?",
+        "opciones": [
+          "Un Real Decreto Legislativo, como texto refundido",
+          "Una Ley Orgánica de desarrollo de derechos fundamentales",
+          "Un Real Decreto-Ley por razones de urgente necesidad",
+          "Una Orden Ministerial del Ministerio de Trabajo"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no confundir con una Ley Orgánica: el ET actualmente vigente es el texto refundido aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre.",
+        "nivel": "repaso1",
+        "id": "tema-39-q130"
+      },
+      {
+        "enunciado": "Respecto a los títulos vigentes del Estatuto de los Trabajadores, señale la afirmación CORRECTA:",
+        "opciones": [
+          "El Título I regula la relación individual, el Título II la representación colectiva y el Título III la negociación colectiva",
+          "El Título I regula la negociación colectiva, el Título II la relación individual y el Título III la representación colectiva",
+          "El Título IV, dedicado a infracciones laborales, continúa vigente junto a los otros tres títulos",
+          "Los tres títulos vigentes regulan exclusivamente materia procesal y sancionadora del orden social"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con invertir el orden: el Título I regula la relación individual de trabajo, el Título II los derechos de representación colectiva y reunión, y el Título III la negociación colectiva y los convenios colectivos; el antiguo Título IV (infracciones laborales) ha desaparecido.",
+        "nivel": "repaso1",
+        "id": "tema-39-q131"
+      },
+      {
+        "enunciado": "¿Cómo califica el texto a los Reales Decretos-Leyes, dentro de las leyes en sentido estricto?",
+        "opciones": [
+          "Como actos del Gobierno con fuerza de ley",
+          "Como reglamentos de desarrollo dictados por el Estado",
+          "Como normas de derecho derivado de la Unión Europea",
+          "Como usos y costumbres con reconocimiento legal expreso"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se trata de reglamentos ni de normas de la UE. El texto califica a los Reales Decretos-Leyes como actos del Gobierno con fuerza de ley, dentro de las leyes en sentido estricto.",
+        "nivel": "repaso1",
+        "id": "tema-39-q132"
+      },
+      {
+        "enunciado": "¿Qué tipo de normas constituyen los reglamentos en materia laboral, según el texto?",
+        "opciones": [
+          "Reales Decretos del Consejo de Ministros u Órdenes Ministeriales",
+          "Reales Decretos-Leyes aprobados por el Gobierno de la Nación",
+          "Directivas de la Unión Europea traspuestas al ordenamiento español",
+          "Convenios colectivos de ámbito sectorial o de empresa"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, los RDL son leyes en sentido estricto y las Directivas son normas de la UE, no reglamentos. Los reglamentos laborales son Reales Decretos del Consejo de Ministros u Órdenes Ministeriales.",
+        "nivel": "repaso1",
+        "id": "tema-39-q133"
+      },
+      {
+        "enunciado": "¿Qué papel desempeñan los usos y costumbres como fuente del Derecho del Trabajo según el art. 3.1 ET?",
+        "opciones": [
+          "Una fuente supletoria, aplicable solo en defecto de disposición legal, convencional o contractual",
+          "La fuente de aplicación preferente sobre la ley estatal y el convenio colectivo aplicable",
+          "Una fuente exclusiva reservada únicamente para regular la negociación colectiva sectorial",
+          "Una fuente con el mismo rango jerárquico que la Constitución Española de 1978"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de lo que podría pensarse, los usos y costumbres no tienen aplicación preferente: son fuente supletoria, que solo entra en juego cuando no hay ley, convenio colectivo ni contrato que resuelvan la cuestión.",
+        "nivel": "repaso1",
+        "id": "tema-39-q134"
+      },
+      {
+        "enunciado": "Según el texto, ¿qué ocurre con los reglamentos independientes en materia laboral?",
+        "opciones": [
+          "Tienen poca cabida frente a los reglamentos de desarrollo",
+          "Son el tipo predominante frente a los de desarrollo",
+          "Han sido sustituidos totalmente por las Órdenes Ministeriales",
+          "Equivalen en rango normativo a las leyes orgánicas"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no son los predominantes ni equivalen a leyes orgánicas. El texto señala que los reglamentos independientes tienen poca cabida, frente a la mayoría que son de desarrollo y carácter ejecutivo.",
+        "nivel": "repaso1",
+        "id": "tema-39-q135"
+      },
+      {
+        "enunciado": "Según el tema, ¿en qué país y siglo se sitúan los orígenes históricos de la negociación colectiva?",
+        "opciones": [
+          "Inglaterra, en el siglo XIX",
+          "Alemania, en el siglo XIX",
+          "Francia, en el siglo XVIII",
+          "España, en el siglo XVIII"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no confundir con Alemania o Francia, donde la eficacia normativa se reconoció después, ya en el siglo XX → el origen histórico de la negociación colectiva se sitúa en Inglaterra, en el siglo XIX → en España no se reconoce hasta 1926.",
+        "nivel": "repaso2",
+        "id": "tema-39-q136"
+      },
+      {
+        "enunciado": "¿En qué países se reconoció, con posterioridad al origen inglés, la eficacia normativa de la negociación colectiva, y en qué siglo?",
+        "opciones": [
+          "En Alemania y Francia, durante el siglo XX",
+          "En Inglaterra y Estados Unidos, durante el siglo XIX",
+          "En Italia y Portugal, durante el siglo XX",
+          "En España y Francia, durante el siglo XIX"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: Inglaterra en el siglo XIX es donde se originó la negociación colectiva, no donde se reconoció después su eficacia normativa → esa eficacia normativa se reconoce más tarde en Alemania y Francia, ya en el siglo XX → en España el reconocimiento es aún posterior.",
+        "nivel": "repaso2",
+        "id": "tema-39-q137"
+      },
+      {
+        "enunciado": "En España, la negociación colectiva existe desde 1926 y se reintroduce en 1958, pero según el tema su impulso definitivo se produce sobre todo desde...",
+        "opciones": [
+          "1976",
+          "1958",
+          "1926",
+          "1978"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, 1958 es el año de la reintroducción y 1978 corresponde a la Constitución, no al impulso definitivo → el tema señala que la negociación colectiva se impulsa sobre todo desde 1976 → año inmediatamente anterior a la Constitución de 1978.",
+        "nivel": "repaso2",
+        "id": "tema-39-q138"
+      },
+      {
+        "enunciado": "¿Cómo define el art. 82 ET el convenio colectivo?",
+        "opciones": [
+          "La expresión del acuerdo libremente adoptado por representantes de trabajadores y empresarios, en virtud de su autonomía colectiva, para regular condiciones de trabajo y productividad",
+          "El acuerdo alcanzado entre los poderes públicos, los sindicatos y las organizaciones empresariales para fijar conjuntamente la política general de rentas y empleo",
+          "La norma dictada unilateralmente por la Administración que fija con carácter imperativo las condiciones mínimas de trabajo aplicables a cada sector productivo",
+          "El pacto estrictamente individual entre un empresario y un trabajador que desarrolla y concreta lo dispuesto con carácter general en el Estatuto de los Trabajadores"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, eso describe la concertación social (poderes públicos, sindicatos y organizaciones empresariales), que el art. 82 ET deja fuera → el convenio colectivo es el acuerdo entre representantes de trabajadores y empresarios en ejercicio de su autonomía colectiva → por eso la concertación social no es negociación colectiva en sentido estricto.",
+        "nivel": "repaso2",
+        "id": "tema-39-q139"
+      },
+      {
+        "enunciado": "Además de 'contratos normativos', ¿qué otra expresión emplea la doctrina para subrayar el carácter híbrido del convenio colectivo?",
+        "opciones": [
+          "Norma pactada o pacto normado",
+          "Reglamento autónomo de origen parlamentario",
+          "Acto administrativo bilateral sometido a recurso",
+          "Costumbre profesional codificada por ley"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es un 'reglamento' en sentido técnico-administrativo: junto a 'contratos normativos', la doctrina también habla de 'norma pactada' o 'pacto normado'.",
+        "nivel": "repaso2",
+        "id": "tema-39-q140"
+      },
+      {
+        "enunciado": "Para CARNELUTTI, ¿qué elemento del convenio colectivo representa el 'cuerpo de contrato'?",
+        "opciones": [
+          "Su origen en el acuerdo de voluntades entre las partes negociadoras",
+          "Su eficacia normativa, que se impone a quienes no lo firmaron",
+          "Su publicación obligatoria en un boletín oficial",
+          "Su control de legalidad por la autoridad laboral"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: el 'alma de ley' alude a su eficacia normativa (se impone erga omnes), mientras que el 'cuerpo de contrato' se refiere a su origen, un acuerdo de voluntades entre las partes negociadoras.",
+        "nivel": "repaso2",
+        "id": "tema-39-q141"
+      },
+      {
+        "enunciado": "¿Por qué la negociación colectiva, reconocida en el art. 37.1 CE, no constituye un derecho fundamental en sí mismo?",
+        "opciones": [
+          "Porque se ubica fuera de la Sección 1ª del Capítulo II del Título I de la Constitución",
+          "Porque el Tribunal Constitucional ha declarado expresamente su inconstitucionalidad",
+          "Porque el Estatuto de los Trabajadores deroga tácitamente el art. 37.1 CE",
+          "Porque solo se reconoce a nivel de ley orgánica y no en la propia Constitución"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el art. 37.1 CE sigue vigente y nada tiene que ver con una derogación tácita → la negociación colectiva no es derecho fundamental porque se sitúa fuera de la Sección 1ª del Capítulo II del Título I CE → aunque el TS la conecta con la libertad sindical, que sí es fundamental.",
+        "nivel": "repaso2",
+        "id": "tema-39-q142"
+      },
+      {
+        "enunciado": "¿Qué relación establece el Tribunal Supremo entre la negociación colectiva y la libertad sindical?",
+        "opciones": [
+          "Que lesionar indirectamente la negociación colectiva puede atentar contra la libertad sindical, cabiendo entonces amparo constitucional",
+          "Que ambos derechos son completamente independientes y no existe ninguna conexión jurídica relevante entre ellos",
+          "Que la libertad sindical queda siempre subordinada a lo que resulte pactado en el correspondiente convenio colectivo",
+          "Que únicamente cabe recurso de amparo cuando se vulnera de forma directa y expresa el propio art. 37.1 CE"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no son derechos desconectados, ni el amparo se limita a la vulneración directa del art. 37.1 CE, que no es fundamental → el TS conecta ambos de modo que lesionar indirectamente la negociación colectiva puede atentar contra la libertad sindical → por eso cabe amparo constitucional pese a no ser aquella un derecho fundamental autónomo.",
+        "nivel": "repaso2",
+        "id": "tema-39-q143"
+      },
+      {
+        "enunciado": "Respecto a la expresión del art. 37.1 CE según la cual 'la ley garantizará... la fuerza vinculante de los convenios', ¿qué debate doctrinal señala el tema?",
+        "opciones": [
+          "Si la eficacia normativa general debe establecerla expresamente la ley, sin poder deducirse directamente de ese precepto constitucional",
+          "Si dicha fuerza vinculante debe extenderse también a los acuerdos de concertación social entre poderes públicos y sindicatos",
+          "Si la eficacia normativa debe reconocerse únicamente a los convenios extraestatutarios y no a los estatutarios",
+          "Si corresponde a los tribunales laborales, y no a la ley, fijar caso por caso la fuerza vinculante de cada convenio"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el debate no afecta a la concertación social ni invierte la regla entre estatutarios y extraestatutarios → la discusión doctrinal es si la eficacia normativa general debe establecerla expresamente la ley, y no deducirse directamente del art. 37.1 CE → cuestión distinta de a quién vincula el art. 82 ET.",
+        "nivel": "repaso2",
+        "id": "tema-39-q144"
+      },
+      {
+        "enunciado": "¿Qué caracteriza a los convenios colectivos estatutarios?",
+        "opciones": [
+          "Que se ajustan al Estatuto de los Trabajadores y tienen eficacia normativa, vinculando a empresarios y trabajadores",
+          "Que se rigen exclusivamente por la autonomía de la voluntad y carecen de eficacia normativa",
+          "Que solo vinculan a quienes los hayan negociado y firmado de forma expresa",
+          "Que su eficacia jurídica es confusa y depende de la interpretación judicial en cada caso"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, eso describe a los convenios extraestatutarios, de eficacia confusa y regidos por la autonomía de la voluntad → los estatutarios son los ajustados al ET, con eficacia normativa que vincula a empresarios y trabajadores → aunque no hayan intervenido individualmente en su negociación.",
+        "nivel": "repaso2",
+        "id": "tema-39-q145"
+      },
+      {
+        "enunciado": "¿Qué ocurre con la eficacia normativa de los convenios colectivos extraestatutarios, según el Tribunal Constitucional?",
+        "opciones": [
+          "Que no tienen eficacia normativa, aunque sí resultan vinculantes en sentido contractual",
+          "Que tienen la misma eficacia normativa que los convenios estatutarios ajustados al ET",
+          "Que carecen de cualquier efecto jurídico, ni siquiera entre quienes los suscriben",
+          "Que su eficacia normativa depende de que sean ratificados posteriormente por ley"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no equivalen a los estatutarios ni carecen de todo efecto → según el TC, los extraestatutarios no tienen eficacia normativa, pero sí son vinculantes en sentido contractual → se rigen por la autonomía de la voluntad de quienes los suscriben.",
+        "nivel": "repaso2",
+        "id": "tema-39-q146"
+      },
+      {
+        "enunciado": "La eficacia normativa del convenio colectivo estatutario, ¿frente a qué se impone, siendo nulas las cláusulas que empeoren lo pactado en convenio?",
+        "opciones": [
+          "Frente al contrato individual de trabajo",
+          "Frente a otro convenio colectivo de ámbito superior únicamente",
+          "Frente a la normativa de la Unión Europea",
+          "Frente a los Tratados Internacionales de la OIT"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: la eficacia normativa opera sobre todo frente al contrato individual de trabajo, que no puede establecer condiciones menos favorables que las del convenio aplicable.",
+        "nivel": "repaso2",
+        "id": "tema-39-q147"
+      },
+      {
+        "enunciado": "¿Qué es la eficacia personal del convenio colectivo y a qué tipo de convenios es predicable?",
+        "opciones": [
+          "Que la fuerza obligatoria alcanza a todos los incluidos en su ámbito aunque no hayan negociado, y solo es predicable de los estatutarios",
+          "Que solo obliga a los trabajadores afiliados al sindicato firmante, sea cual sea el tipo de convenio",
+          "Que alcanza a todos los incluidos en su ámbito, siendo predicable tanto de estatutarios como de extraestatutarios",
+          "Que la fuerza obligatoria depende de la adhesión expresa de cada trabajador, en ambos tipos de convenio"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se limita a los afiliados al sindicato firmante ni es predicable de ambos tipos de convenio por igual → la eficacia personal implica que la fuerza obligatoria alcanza a todos los incluidos en el ámbito del convenio, aunque no hayan negociado → pero esto solo es predicable de los convenios estatutarios.",
+        "nivel": "repaso2",
+        "id": "tema-39-q148"
+      },
+      {
+        "enunciado": "Entre el contenido mínimo de los convenios colectivos, ¿qué ámbitos deben determinarse?",
+        "opciones": [
+          "El ámbito personal, funcional, territorial y temporal",
+          "El ámbito personal, económico, territorial y procesal",
+          "El ámbito funcional, territorial, presupuestario y temporal",
+          "El ámbito personal, funcional, internacional y temporal"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con sustituir alguno de los cuatro ámbitos por otro que no aparece en el texto, como económico, procesal, presupuestario o internacional → el contenido mínimo exige determinar el ámbito personal, funcional, territorial y temporal → como parte de las menciones obligatorias del convenio.",
+        "nivel": "repaso2",
+        "id": "tema-39-q149"
+      },
+      {
+        "enunciado": "¿Qué debe incluir el convenio colectivo en relación con el art. 82.3 ET, como parte de su contenido mínimo?",
+        "opciones": [
+          "Procedimientos para solventar las discrepancias sobre la inaplicación de condiciones de trabajo",
+          "Procedimientos para la elección directa de los representantes sindicales en la empresa",
+          "Procedimientos para la fijación unilateral del salario mínimo interprofesional",
+          "Procedimientos para la convocatoria de elecciones a los órganos de representación unitaria"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se trata de elecciones sindicales ni del salario mínimo interprofesional → el contenido mínimo debe incluir procedimientos para solventar discrepancias sobre la inaplicación de condiciones de trabajo, conforme al art. 82.3 ET → mecanismo vinculado al llamado descuelgue del convenio.",
+        "nivel": "repaso2",
+        "id": "tema-39-q150"
+      },
+      {
+        "enunciado": "¿Qué otro elemento exige el contenido mínimo del convenio colectivo en relación con su terminación?",
+        "opciones": [
+          "La forma, condiciones y plazo mínimo para su denuncia antes de finalizar la vigencia",
+          "La forma y el plazo máximo en que debe renovarse automáticamente sin posibilidad de denuncia",
+          "El procedimiento exclusivo para que la autoridad laboral extinga de oficio el convenio",
+          "La forma en que los tribunales pueden declarar la nulidad del convenio una vez vencido"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no habla de renovación automática sin denuncia ni de extinción de oficio por la autoridad laboral → el contenido mínimo exige fijar la forma, condiciones y plazo mínimo de denuncia antes de que finalice la vigencia del convenio → previsión distinta de la prórroga o la ultraactividad.",
+        "nivel": "repaso2",
+        "id": "tema-39-q151"
+      },
+      {
+        "enunciado": "¿Qué debe designar el convenio colectivo, con procedimientos y plazos, incluyendo el sometimiento de discrepancias a sistemas no judiciales de solución de conflictos?",
+        "opciones": [
+          "Una comisión paritaria",
+          "Un juzgado de lo social especializado",
+          "Una inspección de trabajo permanente",
+          "Un árbitro designado unilateralmente por la empresa"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se trata de un órgano judicial ni de un árbitro impuesto unilateralmente por la empresa → el contenido mínimo exige designar una comisión paritaria, con procedimientos y plazos, incluido el sometimiento de discrepancias a sistemas no judiciales de solución de conflictos → previstos en los acuerdos interprofesionales.",
+        "nivel": "repaso2",
+        "id": "tema-39-q152"
+      },
+      {
+        "enunciado": "¿En qué fecha se firmó el IV Convenio Colectivo Único para el personal laboral de la AGE?",
+        "opciones": [
+          "El 4 de marzo de 2019",
+          "El 4 de marzo de 2021",
+          "El 31 de diciembre de 2019",
+          "El 14 de marzo de 2019"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con confundir la fecha de firma con la fecha de fin de vigencia inicial, que fue el 31 de diciembre de 2021 → el IV Convenio Colectivo Único se firmó el 4 de marzo de 2019 → sustituyendo al III Convenio.",
+        "nivel": "repaso2",
+        "id": "tema-39-q153"
+      },
+      {
+        "enunciado": "¿Cuánto duró la vigencia del III Convenio Colectivo Único del personal laboral de la AGE, según el tema?",
+        "opciones": [
+          "10 años",
+          "4 años",
+          "2 años",
+          "15 años"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no debe confundirse con la vigencia inicial del IV Convenio, mucho más corta, hasta 2021 → el tema señala que el III Convenio tuvo una vigencia de 10 años → dato que contrasta con la ultraactividad prolongada del IV Convenio.",
+        "nivel": "repaso2",
+        "id": "tema-39-q154"
+      },
+      {
+        "enunciado": "Tras la vigencia inicial del IV Convenio Colectivo Único de la AGE, ¿qué ocurre con el convenio una vez denunciado si no se alcanza un nuevo acuerdo?",
+        "opciones": [
+          "Entra en juego el régimen de ultraactividad previsto",
+          "El convenio queda automáticamente derogado sin más efectos",
+          "Se aplica directamente el Estatuto de los Trabajadores sin convenio",
+          "Se reduce la jornada pactada a la mitad de forma automática"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de pensar que denunciar el convenio lo deja sin efecto inmediatamente: tras la denuncia sin nuevo acuerdo, opera el régimen de ultraactividad, que mantiene su vigencia.",
+        "nivel": "repaso2",
+        "id": "tema-39-q155"
+      },
+      {
+        "enunciado": "¿En qué plazo puede denunciarse el IV Convenio Colectivo Único de la AGE por cualquiera de las partes?",
+        "opciones": [
+          "Dentro de los dos meses inmediatos anteriores a su terminación",
+          "Dentro del mes inmediato posterior a su terminación",
+          "En cualquier momento de los seis meses siguientes a su firma",
+          "Dentro de los seis meses inmediatos anteriores a su terminación"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es un plazo posterior a la terminación ni de seis meses antes → el convenio es denunciable dentro de los dos meses inmediatos anteriores a su terminación → por cualquiera de las partes firmantes.",
+        "nivel": "repaso2",
+        "id": "tema-39-q156"
+      },
+      {
+        "enunciado": "¿Qué sucede con el IV Convenio si ninguna de las partes lo denuncia expresamente?",
+        "opciones": [
+          "Se prorroga automáticamente por periodos anuales",
+          "Se extingue automáticamente sin posibilidad de prórroga",
+          "Se prorroga automáticamente por periodos de cinco años",
+          "Queda suspendido hasta que se apruebe un nuevo convenio"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se extingue ni queda en suspenso por falta de denuncia → sin denuncia expresa, el convenio se prorroga automáticamente por periodos anuales → mecanismo distinto de la ultraactividad, que opera tras la denuncia.",
+        "nivel": "repaso2",
+        "id": "tema-39-q157"
+      },
+      {
+        "enunciado": "Una vez denunciado el IV Convenio, y mientras no se logre un acuerdo expreso que lo sustituya, ¿qué ocurre con su contenido, en virtud de la cláusula de ultraactividad?",
+        "opciones": [
+          "Se mantiene vigente todo su contenido",
+          "Se mantiene vigente solo la estructura salarial, decayendo el resto",
+          "Queda automáticamente derogado en su totalidad",
+          "Se mantiene vigente únicamente durante un máximo de seis meses"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no decae ni se limita a un plazo máximo de seis meses, ni se reduce a la estructura salarial → la cláusula de ultraactividad mantiene vigente todo el contenido del convenio denunciado hasta lograr un acuerdo expreso que lo sustituya → por eso el IV Convenio sigue vigente hoy pese a haber expirado su vigencia inicial.",
+        "nivel": "repaso2",
+        "id": "tema-39-q158"
+      },
+      {
+        "enunciado": "¿Cuál de los siguientes colectivos está incluido en el ámbito de aplicación del IV Convenio Colectivo Único de la AGE?",
+        "opciones": [
+          "El personal laboral del Museo Nacional Centro de Arte Reina Sofía",
+          "El personal laboral que presta servicios en el exterior del territorio nacional",
+          "El personal de alta dirección, conforme al art. 2.1.a ET",
+          "El personal laboral del Boletín Oficial del Estado"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el personal en el exterior, el de alta dirección y el del BOE están expresamente excluidos del convenio → sí está incluido, en cambio, el personal laboral del Museo Nacional Centro de Arte Reina Sofía → junto con el del Consejo de Seguridad Nuclear o la Agencia de Protección de Datos.",
+        "nivel": "repaso2",
+        "id": "tema-39-q159"
+      },
+      {
+        "enunciado": "¿Cuántas horas de jornada semanal se establecen, con carácter general, en el IV Convenio Colectivo Único del personal laboral de la AGE?",
+        "opciones": [
+          "37,5 horas semanales",
+          "40 horas semanales",
+          "35 horas semanales",
+          "42,5 horas semanales"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con confundirlo con la jornada general de 40 horas: el IV Convenio Único de la AGE fija la jornada ordinaria en 37,5 horas semanales.",
+        "nivel": "repaso2",
+        "id": "tema-39-q160"
+      },
+      {
+        "enunciado": "¿En qué título del IV Convenio Colectivo Único de la AGE se regula la estructura salarial del personal laboral?",
+        "opciones": [
+          "En el Título VIII",
+          "En el Título XIV",
+          "En el Título I",
+          "En el Título IV"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: el Título XIV regula la suspensión y extinción del contrato, no los salarios. La estructura salarial se aborda en el Título VIII del IV Convenio.",
+        "nivel": "repaso2",
+        "id": "tema-39-q161"
+      },
+      {
+        "enunciado": "¿Cuál de las siguientes es una función de la CIVEA según el IV Convenio?",
+        "opciones": [
+          "Interpretar la totalidad de los artículos y cláusulas del convenio",
+          "Aprobar en exclusiva los presupuestos generales del Estado",
+          "Nombrar directamente a los altos cargos de la Administración",
+          "Fijar el salario mínimo interprofesional de aplicación general"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no tiene competencias presupuestarias generales ni nombra altos cargos ni fija el SMI → entre sus funciones, la CIVEA interpreta la totalidad de artículos y cláusulas del convenio → además de vigilar su cumplimiento e intervenir en la solución de conflictos colectivos.",
+        "nivel": "repaso2",
+        "id": "tema-39-q162"
+      },
+      {
+        "enunciado": "Según el IV Convenio, ¿a quién corresponde la facultad de organizar el trabajo?",
+        "opciones": [
+          "Es facultad exclusiva de la Administración, sin perjuicio de audiencia, consulta, información y negociación con los representantes",
+          "Es facultad compartida al cincuenta por ciento entre la Administración y la CIVEA",
+          "Corresponde en exclusiva a los representantes de los trabajadores, sin intervención de la Administración",
+          "Corresponde a la autoridad laboral, previa consulta no vinculante a la Administración"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es una facultad compartida con la CIVEA ni corresponde a los representantes de los trabajadores o a la autoridad laboral → la organización del trabajo es facultad exclusiva de la Administración → sin perjuicio de audiencia, consulta, información y negociación con los representantes, buscando la óptima utilización de recursos.",
+        "nivel": "repaso2",
+        "id": "tema-39-q163"
+      },
+      {
+        "enunciado": "¿Cuál es la jornada laboral de promedio anual fijada por el IV Convenio para el personal laboral de la AGE?",
+        "opciones": [
+          "37,5 horas semanales, pudiendo llegar hasta 40 horas semanales en determinados supuestos",
+          "35 horas semanales, sin posibilidad de ampliación en ningún supuesto",
+          "40 horas semanales, pudiendo reducirse hasta 35 horas en determinados supuestos",
+          "37,5 horas semanales de forma fija, sin excepción alguna"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es una jornada fija sin excepciones, ni de 35 o 40 horas como regla general → la jornada laboral del IV Convenio es de 37,5 horas semanales de promedio anual → pudiendo llegar hasta 40 horas semanales en determinados supuestos.",
+        "nivel": "repaso2",
+        "id": "tema-39-q164"
+      },
+      {
+        "enunciado": "¿Cuál de los siguientes conceptos forma parte de la estructura salarial regulada en el Título VIII del IV Convenio?",
+        "opciones": [
+          "Las percepciones no salariales, como indemnizaciones y suplidos",
+          "Las sanciones disciplinarias por faltas graves y muy graves",
+          "Los permisos y licencias por motivos de conciliación familiar",
+          "Los criterios generales de provisión de vacantes por concurso"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, las sanciones disciplinarias, los permisos y la provisión de vacantes se regulan en otros títulos del convenio, no en la estructura salarial → el Título VIII incluye, entre otros conceptos, las percepciones no salariales como indemnizaciones y suplidos → junto con el salario base, las pagas extraordinarias y los complementos salariales.",
+        "nivel": "repaso2",
+        "id": "tema-39-q165"
+      }
+    ]
+  },
+  {
+    "id": "tema-40",
+    "bloque": "Bloque II. Derecho Administrativo",
+    "titulo": "Tema 40. Causa y efectos de la suspensión del contrato de trabajo del personal laboral al servicio de la AGE.",
+    "preguntas": [
+      {
+        "enunciado": "Segun el texto, ¿como debe entenderse la suspension del contrato de trabajo?",
+        "opciones": [
+          "Como la cesacion temporal de las prestaciones basicas de ambas partes de la relacion laboral",
+          "Como la cesacion definitiva del vinculo laboral entre empresario y trabajador",
+          "Como la cesacion temporal, pero solo de las obligaciones del empresario",
+          "Como la cesacion temporal, pero solo de las obligaciones del trabajador"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, la suspension no afecta a una sola parte → el texto la define como cesacion temporal de las prestaciones basicas de AMBAS partes de la relacion laboral; es un concepto bilateral y temporal, distinto de la extincion.",
+        "parte": 1,
+        "id": "tema-40-q1"
+      },
+      {
+        "enunciado": "El articulo 45.2 ET contempla como efecto de la suspension que esta exonerara de...",
+        "opciones": [
+          "las obligaciones reciprocas de trabajar y de remunerar el trabajo",
+          "unicamente la obligacion de trabajar, mantenendose la de remunerar",
+          "unicamente la obligacion de remunerar, mantenendose la de trabajar",
+          "todas las obligaciones del contrato, incluidos los deberes de buena fe"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no es una exoneracion de un solo lado → el 45.2 ET exonera de las obligaciones RECIPROCAS de trabajar y remunerar; ademas, pese a ello, pervivien ciertos deberes de buena fe.",
+        "parte": 1,
+        "id": "tema-40-q2"
+      },
+      {
+        "enunciado": "¿Que deber, segun el texto, pervive durante la suspension pese a la exoneracion de trabajar y remunerar?",
+        "opciones": [
+          "El deber de secreto, vinculado al comportamiento de buena fe del trabajador",
+          "El deber de acudir diariamente al centro de trabajo",
+          "El derecho a percibir el salario integro durante toda la suspension",
+          "La obligacion de cumplir la jornada laboral ordinaria"
+        ],
+        "correcta": 0,
+        "explicacion": "Al reves de lo que pudiera pensarse, no todo cesa → pervivien deberes de buena fe como el deber de secreto, aunque se exonere de trabajar y remunerar.",
+        "parte": 1,
+        "id": "tema-40-q3"
+      },
+      {
+        "enunciado": "¿Cual es, segun el texto, el dato basico que permite diferenciar la suspension de la extincion del contrato?",
+        "opciones": [
+          "La temporalidad",
+          "La existencia de una causa economica",
+          "Que la decision proceda del trabajador",
+          "Que exista sentencia condenatoria"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es la causa ni quien la promueve → lo que distingue la suspension de la extincion es la TEMPORALIDAD, es decir, que la cesacion de prestaciones es pasajera y no definitiva.",
+        "parte": 1,
+        "id": "tema-40-q4"
+      },
+      {
+        "enunciado": "¿En que norma y articulos se regula el regimen de la suspension del contrato de trabajo del personal laboral de la AGE?",
+        "opciones": [
+          "En el Real Decreto Legislativo 2/2015, ET, articulos 45 a 48",
+          "En el Estatuto Basico del Empleado Publico, articulos 45 a 48",
+          "En el Real Decreto Legislativo 5/2015, TREBEP",
+          "En la Ley 39/2015, del Procedimiento Administrativo Comun"
+        ],
+        "correcta": 0,
+        "explicacion": "Cuidado con confundir ET y EBEP → el regimen es el mismo que el del Real Decreto Legislativo 2/2015 del Estatuto de los Trabajadores, en concreto sus articulos 45 a 48.",
+        "parte": 1,
+        "id": "tema-40-q5"
+      },
+      {
+        "enunciado": "Segun el texto, las causas de suspension se diferencian en dos grandes grupos atendiendo a...",
+        "opciones": [
+          "de quien sea la voluntad en que trae causa la suspension",
+          "la duracion temporal de cada causa de suspension",
+          "el tamano o numero de trabajadores de la empresa",
+          "si la causa esta o no regulada en convenio colectivo"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: el criterio no es la duracion ni el tamano de empresa → el texto distingue las causas segun DE QUIEN sea la voluntad de la que trae causa la suspension (trabajador o empresario), ademas de un grupo residual.",
+        "parte": 1,
+        "id": "tema-40-q6"
+      },
+      {
+        "enunciado": "El ejercicio de cargo publico representativo es una causa de suspension por voluntad de...",
+        "opciones": [
+          "el trabajador",
+          "el empresario",
+          "ninguna de las partes, pues es ajena a su voluntad",
+          "la autoridad laboral competente"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no depende del empresario → el ejercicio de cargo publico representativo aparece listado por el texto entre las causas de suspension por VOLUNTAD DEL TRABAJADOR.",
+        "parte": 1,
+        "id": "tema-40-q7"
+      },
+      {
+        "enunciado": "¿Que situacion de la trabajadora se recoge como causa de suspension por voluntad del trabajador?",
+        "opciones": [
+          "La decision de la trabajadora que se vea obligada a abandonar su puesto por ser victima de violencia de genero",
+          "La decision del empresario de suspender a la trabajadora victima de violencia de genero",
+          "Una resolucion judicial que obligue al cese temporal de la trabajadora",
+          "El mutuo acuerdo entre empresario y trabajadora victima de violencia de genero"
+        ],
+        "correcta": 0,
+        "explicacion": "Al reves de lo que parece, no es el empresario quien decide → el texto habla de la DECISION de la propia trabajadora obligada a abandonar su puesto por ser victima de violencia de genero.",
+        "parte": 1,
+        "id": "tema-40-q8"
+      },
+      {
+        "enunciado": "El ejercicio del derecho de huelga se clasifica, segun el texto, como causa de suspension por voluntad de...",
+        "opciones": [
+          "el trabajador",
+          "el empresario",
+          "ambas partes conjuntamente",
+          "la autoridad laboral competente"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, la huelga la ejerce el trabajador, no el empresario → por eso el texto la incluye entre las causas de suspension por VOLUNTAD DEL TRABAJADOR.",
+        "parte": 1,
+        "id": "tema-40-q9"
+      },
+      {
+        "enunciado": "Para que la adopcion o el acogimiento (preadoptivo, permanente o simple) sean causa de suspension, el texto exige que su duracion no sea inferior a...",
+        "opciones": [
+          "un ano, aunque sean provisionales",
+          "seis meses, siempre que sean definitivos",
+          "dos anos, salvo supuestos de urgencia",
+          "tres anos, sin excepcion posible"
+        ],
+        "correcta": 0,
+        "explicacion": "Cuidado con rebajar el plazo → el texto exige una duracion no inferior a UN ANO, aunque esos acogimientos o adopciones sean provisionales.",
+        "parte": 1,
+        "id": "tema-40-q10"
+      },
+      {
+        "enunciado": "¿Cual es la edad general del menor que el texto exige para que la adopcion o el acogimiento constituyan causa de suspension?",
+        "opciones": [
+          "Menores de seis anos",
+          "Menores de tres anos",
+          "Menores de doce anos",
+          "Menores de dieciocho anos, sin excepcion"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: la regla general no llega hasta la mayoria de edad → el texto fija como regla general MENORES DE SEIS ANOS, con una excepcion especifica para mayores de esa edad.",
+        "parte": 1,
+        "id": "tema-40-q11"
+      },
+      {
+        "enunciado": "¿En que supuesto se admite como causa de suspension la adopcion o acogimiento de un menor de edad mayor de seis anos?",
+        "opciones": [
+          "Cuando sean discapacitados o tengan especiales dificultades de insercion por sus circunstancias o por venir del extranjero",
+          "Cuando el acogimiento sea de caracter simple y no preadoptivo en ningun supuesto especial",
+          "Cuando los adoptantes formen parte de una familia numerosa de categoria general o especial",
+          "En ningun caso, pues la edad de seis anos no admite ninguna clase de excepcion legal"
+        ],
+        "correcta": 0,
+        "explicacion": "Al reves de pensar que no hay excepcion → si se trata de menores discapacitados, o con especiales dificultades de insercion por sus circunstancias o por venir del extranjero, la causa se admite aunque sean mayores de seis anos.",
+        "parte": 1,
+        "id": "tema-40-q12"
+      },
+      {
+        "enunciado": "El riesgo durante la lactancia natural como causa de suspension se contempla respecto de un menor de...",
+        "opciones": [
+          "nueve meses",
+          "seis meses",
+          "doce meses",
+          "dos anos"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con confundir con otros plazos del tema → el texto habla de riesgo durante la lactancia natural de un menor de NUEVE MESES, junto al riesgo durante el embarazo.",
+        "parte": 1,
+        "id": "tema-40-q13"
+      },
+      {
+        "enunciado": "La formacion o perfeccionamiento profesional, como causa de suspension por voluntad del trabajador, se caracteriza porque...",
+        "opciones": [
+          "se realiza con reserva del puesto de trabajo",
+          "conlleva la extincion automatica del contrato al finalizar",
+          "implica la perdida de la antiguedad acumulada",
+          "excluye cualquier posibilidad de reingreso posterior"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no se pierde el puesto → la formacion o perfeccionamiento profesional se suspende el contrato pero CON RESERVA DEL PUESTO DE TRABAJO.",
+        "parte": 1,
+        "id": "tema-40-q14"
+      },
+      {
+        "enunciado": "La suspension de sueldo y empleo por razones disciplinarias, causa de suspension por voluntad del empresario, procede por...",
+        "opciones": [
+          "causas graves o muy graves",
+          "cualquier incumplimiento, sea leve, grave o muy grave",
+          "causas exclusivamente muy graves",
+          "causas exclusivamente leves"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no vale cualquier falta → el texto exige que la suspension disciplinaria de sueldo y empleo responda a causas GRAVES O MUY GRAVES.",
+        "parte": 1,
+        "id": "tema-40-q15"
+      },
+      {
+        "enunciado": "¿Cual de las siguientes NO aparece entre las causas de suspension por voluntad del empresario?",
+        "opciones": [
+          "El ejercicio de cargo publico representativo por parte del trabajador",
+          "La suspension de sueldo y empleo por razones disciplinarias graves",
+          "La excedencia forzosa reconocida al trabajador por ley o convenio",
+          "El cierre legal de la empresa acordado por el propio empresario"
+        ],
+        "correcta": 0,
+        "explicacion": "Al reves de lo que parece, el cargo publico representativo esta en el otro grupo → esa causa es por VOLUNTAD DEL TRABAJADOR, mientras que la disciplinaria, la excedencia forzosa y el cierre legal son por voluntad del empresario.",
+        "parte": 1,
+        "id": "tema-40-q16"
+      },
+      {
+        "enunciado": "La suspension por causas economicas, tecnicas, organizativas o de produccion (ETOP) resulta aplicable...",
+        "opciones": [
+          "cualquiera que sea el numero de trabajadores de la empresa y el de afectados por la suspension",
+          "unicamente en las empresas que cuenten con mas de cincuenta trabajadores en plantilla",
+          "solo cuando el numero de trabajadores afectados supere los diez trabajadores",
+          "unicamente en las empresas que cuenten con menos de diez trabajadores en plantilla"
+        ],
+        "correcta": 0,
+        "explicacion": "Cuidado con pensar que hay un umbral minimo o maximo de plantilla → el texto es claro en que es aplicable CUALQUIERA QUE SEA el numero de trabajadores de la empresa y de afectados.",
+        "parte": 1,
+        "id": "tema-40-q17"
+      },
+      {
+        "enunciado": "¿Como se inicia el procedimiento de suspension por causas economicas, tecnicas, organizativas o de produccion?",
+        "opciones": [
+          "Mediante comunicacion a la autoridad laboral competente y apertura simultanea de un periodo de consultas con los representantes legales de los trabajadores",
+          "Mediante una resolucion previa y vinculante que debe dictar en todo caso la autoridad laboral competente",
+          "Mediante comunicacion exclusiva a la Inspeccion de Trabajo, sin apertura de periodo de consultas",
+          "Mediante la firma de un acuerdo individual previo con cada uno de los trabajadores afectados por la medida"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, la autoridad laboral no resuelve de forma vinculante previa → el procedimiento se inicia con comunicacion a la autoridad laboral y, a la vez, se abre un periodo de consultas con los representantes legales de los trabajadores.",
+        "parte": 1,
+        "id": "tema-40-q18"
+      },
+      {
+        "enunciado": "¿Cual es la duracion maxima del periodo de consultas con los representantes legales de los trabajadores en la suspension por causas ETOP?",
+        "opciones": [
+          "No superior a quince dias",
+          "No superior a treinta dias",
+          "No superior a siete dias",
+          "No superior a sesenta dias"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no se confunda con otros plazos mas largos → el texto fija una duracion de ese periodo de consultas NO SUPERIOR A QUINCE DIAS.",
+        "parte": 1,
+        "id": "tema-40-q19"
+      },
+      {
+        "enunciado": "Por causas economicas, tecnicas, organizativas o de produccion, la jornada de trabajo tambien podra reducirse. ¿En que porcentaje, segun el texto?",
+        "opciones": [
+          "Entre un 10 y un 70 por ciento",
+          "Entre un 20 y un 50 por ciento",
+          "Entre un 5 y un 50 por ciento",
+          "Entre un 30 y un 100 por ciento"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con los porcentajes aproximados → el texto habla de una disminucion temporal de entre un 10 Y UN 70 POR CIENTO de la jornada de trabajo.",
+        "parte": 1,
+        "id": "tema-40-q20"
+      },
+      {
+        "enunciado": "Durante el periodo de reduccion de jornada por causas ETOP, el texto establece que...",
+        "opciones": [
+          "no podran realizarse horas extraordinarias, salvo fuerza mayor",
+          "podran realizarse horas extraordinarias sin ninguna limitacion",
+          "queda prohibida cualquier hora extraordinaria, incluso por fuerza mayor",
+          "solo podran realizarse horas extraordinarias de caracter estructural"
+        ],
+        "correcta": 0,
+        "explicacion": "Al reves de una prohibicion absoluta → no podran realizarse horas extraordinarias, SALVO FUERZA MAYOR, que si las permite.",
+        "parte": 1,
+        "id": "tema-40-q21"
+      },
+      {
+        "enunciado": "¿Sobre que bases se computa la jornada de trabajo para calcular la reduccion por causas economicas, tecnicas, organizativas o de produccion?",
+        "opciones": [
+          "Jornada diaria, semanal, mensual o anual",
+          "Exclusivamente la jornada anual",
+          "Exclusivamente la jornada semanal",
+          "Unicamente la jornada quincenal"
+        ],
+        "correcta": 0,
+        "explicacion": "Cuidado con limitarlo a un solo periodo → el texto admite el computo sobre la base de una jornada DIARIA, SEMANAL, MENSUAL O ANUAL.",
+        "parte": 1,
+        "id": "tema-40-q22"
+      },
+      {
+        "enunciado": "¿Cual de las siguientes causas de suspension se situa, segun el texto, FUERA de la clasificacion por voluntad del trabajador o del empresario?",
+        "opciones": [
+          "El mutuo acuerdo de las partes",
+          "El ejercicio de cargo publico representativo",
+          "La excedencia forzosa",
+          "El cierre legal de la empresa"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: las otras tres si encajan en alguno de los dos grupos de voluntad → el mutuo acuerdo de las partes aparece en el grupo residual, FUERA de esa clasificacion por voluntades.",
+        "parte": 1,
+        "id": "tema-40-q23"
+      },
+      {
+        "enunciado": "Las causas validamente consignadas en el contrato de trabajo se situan, segun el texto, en...",
+        "opciones": [
+          "el grupo de causas de suspension ajeno a la voluntad del trabajador o del empresario",
+          "el grupo de causas de suspension por voluntad del trabajador",
+          "el grupo de causas de suspension por voluntad del empresario",
+          "ninguna categoria, pues no constituyen causa valida de suspension"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no pertenecen a ninguno de los dos grupos de voluntad → las causas consignadas validamente en el contrato se situan, como el mutuo acuerdo, FUERA de esa clasificacion.",
+        "parte": 1,
+        "id": "tema-40-q24"
+      },
+      {
+        "enunciado": "La incapacidad temporal de los trabajadores se clasifica, segun el texto, como...",
+        "opciones": [
+          "causa de suspension situada fuera de la clasificacion por voluntad de las partes",
+          "causa de suspension incluida entre las que dependen de la voluntad del trabajador",
+          "causa de suspension incluida entre las que dependen de la voluntad del empresario",
+          "causa de extincion directa del contrato, y nunca de mera suspension"
+        ],
+        "correcta": 0,
+        "explicacion": "Al reves de pensar que depende de la voluntad del trabajador → la incapacidad temporal figura entre las causas ajenas a esa clasificacion por voluntades, junto al mutuo acuerdo y la fuerza mayor.",
+        "parte": 1,
+        "id": "tema-40-q25"
+      },
+      {
+        "enunciado": "La fuerza mayor temporal, como causa de suspension del contrato, se ubica...",
+        "opciones": [
+          "fuera de la clasificacion por voluntad del trabajador o del empresario",
+          "dentro de las causas de suspension por voluntad del empresario",
+          "dentro de las causas de suspension por voluntad del trabajador",
+          "unicamente entre las causas que producen efectos extintivos"
+        ],
+        "correcta": 0,
+        "explicacion": "Cuidado con atribuirla a la voluntad empresarial → la fuerza mayor temporal se incluye en el grupo residual, FUERA de la clasificacion segun la voluntad de las partes.",
+        "parte": 1,
+        "id": "tema-40-q26"
+      },
+      {
+        "enunciado": "La privacion de libertad del trabajador constituye causa de suspension del contrato...",
+        "opciones": [
+          "mientras no exista sentencia condenatoria",
+          "unicamente si existe sentencia condenatoria firme",
+          "en todo caso, exista o no sentencia condenatoria",
+          "solo si la privacion de libertad se prolonga mas de un ano"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el efecto cambia segun haya o no condena → la privacion de libertad suspende el contrato MIENTRAS NO EXISTA SENTENCIA CONDENATORIA; si la hay, los efectos son otros.",
+        "parte": 1,
+        "id": "tema-40-q27"
+      },
+      {
+        "enunciado": "Si tras la privacion de libertad del trabajador recae sentencia condenatoria, el contrato de trabajo...",
+        "opciones": [
+          "tendra efectos extintivos",
+          "continua suspendido de forma indefinida",
+          "se transforma automaticamente en excedencia voluntaria",
+          "se mantiene plenamente vigente, sin ningun efecto"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no sigue simplemente suspendido → de existir sentencia condenatoria, el texto indica que tendra EFECTOS EXTINTIVOS, dejando de ser una mera suspension.",
+        "parte": 1,
+        "id": "tema-40-q28"
+      },
+      {
+        "enunciado": "La distincion entre excedencias voluntarias y forzosas que sigue el ET, segun el texto, atiende a...",
+        "opciones": [
+          "sus efectos, y no al criterio clasico de separacion segun la voluntad",
+          "el criterio clasico de separacion segun la voluntad del trabajador",
+          "exclusivamente la duracion de cada excedencia",
+          "el tamano de la empresa en la que se presta servicios"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es el criterio clasico de la voluntad → el ET distingue ambos tipos de excedencia segun sus EFECTOS, apartandose del criterio clasico basado en la voluntad.",
+        "parte": 1,
+        "id": "tema-40-q29"
+      },
+      {
+        "enunciado": "En las excedencias forzosas se mantiene...",
+        "opciones": [
+          "el derecho a la reserva del puesto de trabajo y el computo de antiguedad",
+          "unicamente el computo de antiguedad, sin reserva de puesto",
+          "unicamente la reserva de puesto, sin computo de antiguedad",
+          "ni la reserva de puesto ni el computo de antiguedad"
+        ],
+        "correcta": 0,
+        "explicacion": "Al reves de pensar que solo se mantiene un derecho → las excedencias forzosas mantienen AMBOS, la reserva del puesto de trabajo y el computo de antiguedad.",
+        "parte": 1,
+        "id": "tema-40-q30"
+      },
+      {
+        "enunciado": "En las excedencias voluntarias, el trabajador ostenta...",
+        "opciones": [
+          "una mera expectativa de derecho a reingreso condicionada a la existencia de vacante de puesto igual o analogo",
+          "un derecho pleno e incondicionado a la reserva de su mismo puesto de trabajo anterior",
+          "el mismo derecho al computo de antiguedad que se reconoce en las excedencias forzosas",
+          "un derecho preferente absoluto frente a cualquier vacante futura que pueda producirse"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no hay reserva de puesto en la voluntaria → solo se ostenta una MERA EXPECTATIVA de reingreso, condicionada a que exista vacante de puesto igual o analogo.",
+        "parte": 1,
+        "id": "tema-40-q31"
+      },
+      {
+        "enunciado": "Si en una excedencia voluntaria la plaza resulta amortizada o cubierta, segun el texto...",
+        "opciones": [
+          "la suspension se ve desplazada por la extincion",
+          "el trabajador conserva el derecho a la reserva de puesto",
+          "la excedencia se convierte automaticamente en forzosa",
+          "la empresa debe crear obligatoriamente una plaza equivalente"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se mantiene la situacion de suspension → de amortizarse o cubrirse la plaza, la suspension queda DESPLAZADA POR LA EXTINCION del contrato.",
+        "parte": 1,
+        "id": "tema-40-q32"
+      },
+      {
+        "enunciado": "Durante la excedencia forzosa, el trabajador tiene derecho a...",
+        "opciones": [
+          "la asistencia a cursos de formacion profesional, a cuya participacion debera ser convocado por el empresario",
+          "percibir el salario integro de su puesto de trabajo durante toda la excedencia forzosa",
+          "ocupar simultaneamente otro puesto de trabajo en otra empresa, sin ninguna limitacion",
+          "la promocion automatica al grupo profesional inmediatamente superior al que ocupaba"
+        ],
+        "correcta": 0,
+        "explicacion": "Cuidado con pensar que se pierde todo vinculo con la empresa → el texto reconoce el derecho a asistir a cursos de FORMACION PROFESIONAL, a los que debe ser convocado especialmente con ocasion de su reincorporacion.",
+        "parte": 1,
+        "id": "tema-40-q33"
+      },
+      {
+        "enunciado": "En la excedencia forzosa, ¿durante que periodo se tiene derecho a la reserva del mismo puesto de trabajo en sentido estricto?",
+        "opciones": [
+          "Durante el primer ano",
+          "Durante los tres primeros anos",
+          "Durante los dos primeros anos",
+          "Durante toda la duracion de la excedencia, sin limite"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, la reserva estricta no se extiende indefinidamente → el texto situa esa reserva en sentido estricto DURANTE EL PRIMER ANO de la excedencia forzosa.",
+        "parte": 1,
+        "id": "tema-40-q34"
+      },
+      {
+        "enunciado": "Transcurrido el primer ano de excedencia forzosa, la reserva de puesto de trabajo queda referida a...",
+        "opciones": [
+          "un puesto de trabajo del mismo grupo profesional o categoria equivalente",
+          "el mismo puesto exacto que ocupaba antes de la excedencia",
+          "cualquier puesto vacante, sin relacion con su grupo profesional",
+          "ningun puesto, pues la reserva se extingue por completo"
+        ],
+        "correcta": 0,
+        "explicacion": "Al reves de pensar que desaparece la reserva → la reserva continua, pero referida a un puesto del MISMO GRUPO PROFESIONAL O CATEGORIA EQUIVALENTE, no al puesto exacto anterior.",
+        "parte": 1,
+        "id": "tema-40-q35"
+      },
+      {
+        "enunciado": "¿Cual de los siguientes es, segun el texto, un supuesto de excedencia forzosa?",
+        "opciones": [
+          "La designacion o eleccion para un cargo publico que imposibilite la asistencia al trabajo",
+          "El disfrute anual de las vacaciones retribuidas que correspondan al trabajador",
+          "La asistencia puntual a un curso de formacion profesional de corta duracion",
+          "El traslado voluntario del trabajador a otro centro de trabajo de la empresa"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: las otras opciones no son supuestos de excedencia forzosa en el texto → el supuesto reconocido es la DESIGNACION O ELECCION para un cargo publico que imposibilite la asistencia al trabajo.",
+        "parte": 1,
+        "id": "tema-40-q36"
+      },
+      {
+        "enunciado": "Tras el cese en el cargo publico que dio lugar a la excedencia forzosa, ¿en que plazo debe solicitarse el reingreso?",
+        "opciones": [
+          "Dentro del mes siguiente al cese en el cargo publico",
+          "Dentro de los tres meses siguientes al cese",
+          "Dentro de los quince dias siguientes al cese",
+          "Dentro del ano siguiente al cese"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el plazo es breve → el reingreso debe solicitarse DENTRO DEL MES SIGUIENTE al cese en el cargo publico.",
+        "parte": 1,
+        "id": "tema-40-q37"
+      },
+      {
+        "enunciado": "¿Cual es la duracion maxima de la excedencia forzosa para atender al cuidado de cada hijo?",
+        "opciones": [
+          "No superior a tres anos",
+          "No superior a un ano",
+          "No superior a dos anos",
+          "No superior a cinco anos"
+        ],
+        "correcta": 0,
+        "explicacion": "Cuidado con confundirla con el plazo de reserva estricta de otras excedencias → la excedencia por cuidado de cada hijo tiene una duracion de hasta TRES ANOS, por naturaleza, adopcion o acogimiento.",
+        "parte": 1,
+        "id": "tema-40-q38"
+      },
+      {
+        "enunciado": "Si dos o mas trabajadores de la misma empresa generasen el derecho a excedencia por cuidado del mismo sujeto causante, el empresario...",
+        "opciones": [
+          "podra limitar su ejercicio simultaneo por razones justificadas de funcionamiento de la empresa",
+          "debera conceder la excedencia simultanea a ambos trabajadores sin excepcion alguna",
+          "debera denegar la excedencia solicitada por ambos trabajadores en todo caso",
+          "debera sustituir obligatoriamente en su puesto a ambos trabajadores afectados"
+        ],
+        "correcta": 0,
+        "explicacion": "Al reves de una concesion automatica → el empresario PODRA LIMITAR el ejercicio simultaneo, pero solo por razones justificadas de funcionamiento de la empresa.",
+        "parte": 1,
+        "id": "tema-40-q39"
+      },
+      {
+        "enunciado": "En la excedencia por cuidado de hijo, si el trabajador forma parte de una familia numerosa de categoria especial, la reserva del puesto de trabajo se extiende hasta un maximo de...",
+        "opciones": [
+          "dieciocho meses",
+          "doce meses",
+          "quince meses",
+          "veinticuatro meses"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no confundir con la categoria general → para familia numerosa de categoria general el maximo es de quince meses, mientras que para categoria especial se extiende hasta DIECIOCHO MESES.",
+        "parte": 1,
+        "id": "tema-40-q40"
+      },
+      {
+        "enunciado": "¿En qué artículo del ET no se menciona expresamente el abandono como causa de incumplimiento, debiendo deducirse lógicamente a sensu contrario de la prestación efectiva y voluntaria del trabajo?",
+        "opciones": [
+          "Artículo 49.1 ET",
+          "Artículo 50 ET",
+          "Artículo 54 ET",
+          "Artículo 52 ET"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, podría pensarse que está regulado expresamente en otro precepto → el 49.1 ET no menciona el abandono como causa de incumplimiento, se deduce a sensu contrario de la prestación efectiva y voluntaria del trabajo; el 50 ET regula, en cambio, la resolución causal a instancia del trabajador.",
+        "parte": 2,
+        "id": "tema-40-q41"
+      },
+      {
+        "enunciado": "Si el despido objetivo se declara improcedente y el empresario opta por la readmisión del trabajador, ¿qué ocurre con la indemnización ya percibida por este?",
+        "opciones": [
+          "Debe reintegrarla, o se descuenta de la compensación económica si esta sustituye finalmente a la readmisión",
+          "La conserva íntegramente, sin obligación alguna de devolverla en ningún caso posterior",
+          "Tiene derecho a conservarla y, además, a una indemnización adicional equivalente al 50% de su importe",
+          "Pierde automáticamente el derecho a impugnar el despido ante los tribunales laborales en el futuro"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no la conserva sin más → el trabajador debe reintegrar la indemnización percibida si hay readmisión, o se descuenta de la compensación económica cuando esta sustituye a la readmisión, según el texto.",
+        "parte": 2,
+        "id": "tema-40-q42"
+      },
+      {
+        "enunciado": "En caso de baja por incapacidad temporal, ¿cuántos días como mínimo debe esperar la empresa, según el tema, antes de entender que hay abandono?",
+        "opciones": [
+          "3 días",
+          "5 días",
+          "10 días",
+          "15 días"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no son 5, 10 ni 15 días → el texto fija un mínimo de 3 días de espera en los casos en que la baja se deba a una incapacidad laboral, antes de entender producido el abandono.",
+        "parte": 2,
+        "id": "tema-40-q43"
+      },
+      {
+        "enunciado": "¿En qué casos el abandono SÍ comporta consecuencias indemnizatorias según el tema?",
+        "opciones": [
+          "Cuando exista pacto de permanencia o se incumpla el plazo de preaviso fijado en convenio colectivo",
+          "Siempre, con independencia de que exista pacto de permanencia o preaviso",
+          "Nunca, en ningún supuesto, ni siquiera con pacto de permanencia",
+          "Solo cuando la empresa así lo decida unilateralmente, sin necesidad de pacto"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, por regla general el abandono no genera indemnización → solo la genera si existe pacto de permanencia o se incumple el plazo de preaviso de convenio, por razones lógicas señaladas en el texto.",
+        "parte": 2,
+        "id": "tema-40-q44"
+      },
+      {
+        "enunciado": "Si la empresa opta por el despido disciplinario por ausencias injustificadas en lugar de considerar la dimisión tácita del trabajador, ¿qué efecto tiene esto sobre la prestación por desempleo?",
+        "opciones": [
+          "El trabajador sí puede solicitar la prestación por desempleo, al no tratarse de una baja voluntaria",
+          "El trabajador pierde todo derecho a desempleo igual que en la dimisión tácita",
+          "El trabajador solo puede cobrar desempleo si existía pacto de permanencia",
+          "El trabajador debe esperar un año desde el despido para solicitar el desempleo"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, podría pensarse que el resultado es idéntico al de la dimisión tácita → si la empresa opta por el despido, el trabajador sí tiene derecho al desempleo, porque no se trata de una baja voluntaria, según el texto.",
+        "parte": 2,
+        "id": "tema-40-q45"
+      },
+      {
+        "enunciado": "¿Qué caracteriza a la dimisión o extinción ad nutum, propia de los contratos de duración indefinida?",
+        "opciones": [
+          "Es una extinción voluntaria sin necesidad de justa causa, con la sola carga de preavisar en 10, 20 o 30 días según convenio o costumbre",
+          "Requiere la concurrencia de una justa causa acreditada previamente ante el juez laboral competente",
+          "Solo puede ejercitarse válidamente en los contratos de duración determinada vigentes",
+          "Genera siempre una indemnización equivalente a la reconocida en el despido improcedente"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, el art. 50 ET sí exige justa causa, pero la dimisión ad nutum no → es una extinción voluntaria sin justa causa, con la sola carga de preavisar según los plazos de 10, 20 o 30 días citados en el texto.",
+        "parte": 2,
+        "id": "tema-40-q46"
+      },
+      {
+        "enunciado": "La resolución causal del art. 50 ET, cuando concurre justa causa, permite al trabajador extinguir el contrato...",
+        "opciones": [
+          "sin obligación de preavisar y con la indemnización señalada para el despido improcedente",
+          "con obligación de preavisar y sin derecho a indemnización alguna",
+          "solo mediante acuerdo expreso con la empresa y sin indemnización",
+          "con un preaviso de 15 días y la indemnización propia del despido objetivo"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no exige preaviso → el art. 50 ET permite extinguir el contrato sin preaviso y con las indemnizaciones señaladas para el supuesto de despido improcedente, según el texto.",
+        "parte": 2,
+        "id": "tema-40-q47"
+      },
+      {
+        "enunciado": "¿Cuál de las siguientes es una causa justa reconocida por el tema para la resolución causal del art. 50 ET?",
+        "opciones": [
+          "La falta de pago o los retrasos continuados en el abono del salario pactado",
+          "Un retraso aislado y puntual en el pago de una sola paga extraordinaria",
+          "Cualquier incumplimiento del empresario, incluido el debido a fuerza mayor",
+          "La simple disconformidad del trabajador con el convenio colectivo aplicable"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, un retraso aislado o un incumplimiento por fuerza mayor quedan excluidos → el texto exige falta de pago o retrasos continuados, y excluye expresamente la fuerza mayor como causa justa del art. 50 ET.",
+        "parte": 2,
+        "id": "tema-40-q48"
+      },
+      {
+        "enunciado": "¿Cuál es la indemnización que corresponde en el despido colectivo según el tema?",
+        "opciones": [
+          "20 días de salario por año trabajado, con un máximo de 12 mensualidades",
+          "33 días de salario por año trabajado, con un máximo de 24 mensualidades",
+          "45 días de salario por año trabajado, con un máximo de 42 mensualidades",
+          "15 días de salario por año trabajado, sin máximo de mensualidades"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se confunda con la indemnización por improcedencia → el despido colectivo implica indemnizar a razón de 20 días por año trabajado, con un máximo de 12 mensualidades, según el texto.",
+        "parte": 2,
+        "id": "tema-40-q49"
+      },
+      {
+        "enunciado": "Respecto al procedimiento de la resolución causal del art. 50 ET, el tema señala que...",
+        "opciones": [
+          "el plazo para ejercitar la acción es de un año (art. 59.1 ET) y debe formularse con la relación laboral vigente, salvo excepciones jurisprudenciales",
+          "el plazo para ejercitar la acción es de 20 días y debe formularse una vez extinguido ya el contrato",
+          "el plazo para ejercitar la acción es de seis meses y no cabe excepción alguna a la vigencia del contrato",
+          "el plazo para ejercitar la acción es indefinido y puede formularse en cualquier momento posterior"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se confunda con el plazo de caducidad del despido (20 días) → el plazo es de un año conforme al art. 59.1 ET, y la petición debe formularse con la relación laboral vigente, salvo excepciones jurisprudenciales como riesgo físico, agravio a la dignidad o imposibilidad de convivencia.",
+        "parte": 2,
+        "id": "tema-40-q50"
+      },
+      {
+        "enunciado": "¿Cómo describe el tema la naturaleza jurídica discutida del despido como decisión extintiva empresarial?",
+        "opciones": [
+          "Pivota entre incumplimiento contractual (1124 CCi) y sanción disciplinaria, inclinándose el ET por esta última construcción",
+          "Es considerada unánimemente por la doctrina como una sanción de naturaleza administrativa",
+          "Se configura siempre como un acto bilateral pactado entre empresa y trabajador",
+          "El ET la configura exclusivamente como incumplimiento contractual del art. 1124 CCi"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no hay unanimidad ni carácter bilateral → la naturaleza es discutida entre incumplimiento contractual y sanción disciplinaria, inclinándose el ET por esta segunda construcción, según el texto.",
+        "parte": 2,
+        "id": "tema-40-q51"
+      },
+      {
+        "enunciado": "¿Cuál de los siguientes se tipifica en el tema como incumplimiento contractual causa de despido disciplinario (arts. 54-55)?",
+        "opciones": [
+          "La indisciplina o desobediencia, y las ofensas verbales o físicas al empresario o a compañeros",
+          "El ejercicio legítimo del derecho de huelga por parte del trabajador",
+          "La discrepancia razonada con una instrucción empresarial legítima",
+          "La solicitud de permisos retribuidos previstos en convenio colectivo"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el ejercicio de huelga o una discrepancia razonada no son incumplimientos → el texto tipifica la indisciplina o desobediencia y las ofensas verbales o físicas como causas de despido disciplinario.",
+        "parte": 2,
+        "id": "tema-40-q52"
+      },
+      {
+        "enunciado": "¿Qué incumplimiento contractual del art. 54 ET se ilustra en el tema con el ejemplo de trabajar estando de baja?",
+        "opciones": [
+          "La transgresión de la buena fe contractual y el abuso de confianza",
+          "La disminución continuada y voluntaria del rendimiento pactado",
+          "Las faltas repetidas e injustificadas de asistencia",
+          "El acoso por razón de sexo o de origen racial"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se trata de bajo rendimiento ni de absentismo → el ejemplo de trabajar estando de baja ilustra la transgresión de la buena fe contractual y el abuso de confianza, según el texto.",
+        "parte": 2,
+        "id": "tema-40-q53"
+      },
+      {
+        "enunciado": "Según el tema, la embriaguez habitual o la toxicomanía son causa de despido disciplinario cuando...",
+        "opciones": [
+          "repercuten negativamente en el trabajo y se trata de un vicio, no de una enfermedad",
+          "se producen en cualquier momento, sea enfermedad o vicio, repercutan o no en el trabajo",
+          "ocurren fuera del horario laboral, sin repercusión alguna en el trabajo",
+          "el trabajador las reconoce voluntariamente ante la empresa"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, si se trata de una enfermedad no cuenta → solo es causa de despido si repercute negativamente en el trabajo y responde a un vicio, no a una enfermedad, según el texto.",
+        "parte": 2,
+        "id": "tema-40-q54"
+      },
+      {
+        "enunciado": "Según el tema, ¿qué tipos de acoso se tipifican como incumplimiento contractual causa de despido disciplinario?",
+        "opciones": [
+          "El acoso por razón de origen racial o étnico, religión, discapacidad, edad u orientación sexual, y el acoso sexual o por razón de sexo",
+          "Únicamente el acoso moral producido entre compañeros de un mismo departamento o sección",
+          "Solo el acoso sexual propiamente dicho, quedando excluidos los demás tipos de acoso discriminatorio",
+          "El acoso derivado exclusivamente de discrepancias de carácter sindical entre trabajadores"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se limita solo al acoso sexual → el texto incluye el acoso por origen racial/étnico, religión, discapacidad, edad u orientación sexual, además del acoso sexual o por razón de sexo.",
+        "parte": 2,
+        "id": "tema-40-q55"
+      },
+      {
+        "enunciado": "¿Qué debe contener necesariamente la carta de despido disciplinario según el tema?",
+        "opciones": [
+          "Los hechos que lo motivan y la fecha de efectos",
+          "Solo la fecha de efectos, sin necesidad de motivar los hechos",
+          "La firma de dos testigos junto con los hechos imputados",
+          "Una propuesta de indemnización alternativa a la readmisión"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no basta con indicar solo la fecha → la carta debe notificarse por escrito haciendo constar los hechos que lo motivan y la fecha de efectos.",
+        "parte": 2,
+        "id": "tema-40-q56"
+      },
+      {
+        "enunciado": "Si la carta de despido incumple los requisitos formales exigidos, ¿en qué plazo puede el empresario realizar un nuevo despido subsanando los defectos?",
+        "opciones": [
+          "20 días desde el día siguiente al primer despido",
+          "10 días desde la notificación del primer despido",
+          "30 días naturales desde la fecha del despido",
+          "Un año desde el despido inicial"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se confunda con otros plazos del tema → el nuevo despido subsanando defectos solo cabe en el plazo de 20 días desde el día siguiente al primero, surtiendo efectos únicamente desde la nueva fecha.",
+        "parte": 2,
+        "id": "tema-40-q57"
+      },
+      {
+        "enunciado": "El despido disciplinario calificado como procedente, según el tema...",
+        "opciones": [
+          "no genera indemnización ni salarios de tramitación, pero sí da derecho a la prestación por desempleo",
+          "no genera indemnización ni derecho a la prestación por desempleo",
+          "genera una indemnización reducida y también derecho a desempleo",
+          "genera salarios de tramitación, pero no da derecho a indemnización"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de lo que se cree habitualmente → el despido disciplinario procedente no genera indemnización ni salarios de tramitación, pero SÍ da derecho a la prestación por desempleo, según el texto.",
+        "parte": 2,
+        "id": "tema-40-q58"
+      },
+      {
+        "enunciado": "En el despido improcedente, ¿en qué plazo desde la notificación de la sentencia puede el empresario optar entre readmisión o indemnización?",
+        "opciones": [
+          "5 días",
+          "10 días",
+          "15 días",
+          "20 días"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se confunda con el plazo de caducidad de la acción de despido (20 días) → el empresario dispone de 5 días desde la notificación de la sentencia para optar entre readmisión o indemnización.",
+        "parte": 2,
+        "id": "tema-40-q59"
+      },
+      {
+        "enunciado": "¿Cuál es la indemnización ordinaria por despido disciplinario improcedente según el tema?",
+        "opciones": [
+          "33 días de salario por año de servicio, con un máximo de 24 mensualidades",
+          "45 días de salario por año de servicio, con un máximo de 42 mensualidades",
+          "20 días de salario por año de servicio, con un máximo de 12 mensualidades",
+          "15 días de salario por año de servicio, sin límite de mensualidades"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no confunda con el régimen transitorio ni con el despido objetivo → la indemnización ordinaria por improcedencia es de 33 días por año de servicio, con un máximo de 24 mensualidades.",
+        "parte": 2,
+        "id": "tema-40-q60"
+      },
+      {
+        "enunciado": "Cuando el despedido es representante legal de los trabajadores o delegado sindical, la opción entre readmisión e indemnización...",
+        "opciones": [
+          "corresponde siempre a él, entendiéndose obligada la readmisión si no la ejerce",
+          "corresponde siempre al empresario, sin excepción alguna",
+          "se decide mediante sorteo acordado entre ambas partes",
+          "queda en suspenso hasta que lo decida directamente el juez laboral"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de la regla general, donde opta el empresario → si el despedido es representante legal o delegado sindical, la opción corresponde siempre a él, y si no opta se entiende que es por la readmisión, que se vuelve obligada.",
+        "parte": 2,
+        "id": "tema-40-q61"
+      },
+      {
+        "enunciado": "El despido se califica como nulo, según el tema, cuando...",
+        "opciones": [
+          "el móvil sea una causa de discriminación prohibida o se viole un derecho fundamental",
+          "el empresario no logre acreditar el incumplimiento alegado en la carta",
+          "falte únicamente la fecha de efectos en la carta de despido",
+          "el trabajador acumule más de diez años de antigüedad en la empresa"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, la falta de acreditación del incumplimiento da lugar a improcedencia, no a nulidad → el despido es nulo cuando el móvil sea discriminatorio o viole un derecho fundamental, según el texto.",
+        "parte": 2,
+        "id": "tema-40-q62"
+      },
+      {
+        "enunciado": "Entre los supuestos tasados de nulidad del art. 55.5 ET se encuentra el despido de trabajadores...",
+        "opciones": [
+          "durante la suspensión del contrato por maternidad, riesgo durante el embarazo o riesgo durante la lactancia natural",
+          "que hayan disfrutado de vacaciones anuales el año anterior al despido",
+          "con contrato de duración determinada próximo a su fecha de vencimiento",
+          "que hayan solicitado simplemente un cambio de turno de trabajo habitual"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, disfrutar vacaciones o pedir un cambio de turno no son supuestos tasados → el art. 55.5 ET tasa como nulo el despido durante la suspensión por maternidad, riesgo durante el embarazo o la lactancia natural, entre otros.",
+        "parte": 2,
+        "id": "tema-40-q63"
+      },
+      {
+        "enunciado": "El art. 55.5 ET también tasa como nulo el despido de...",
+        "opciones": [
+          "víctimas de violencia de género o sexual por ejercer su derecho a la tutela judicial efectiva o derechos de protección",
+          "trabajadores que hayan sido sancionados previamente por faltas leves reiteradas",
+          "trabajadores que se encuentren en situación de excedencia voluntaria ordinaria",
+          "trabajadores que hayan rechazado simplemente un ascenso propuesto por la empresa"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, una sanción previa o rechazar un ascenso no son supuestos de nulidad tasada → el art. 55.5 ET protege a las víctimas de violencia de género o sexual que ejerzan su derecho a la tutela judicial efectiva o derechos de protección.",
+        "parte": 2,
+        "id": "tema-40-q64"
+      },
+      {
+        "enunciado": "El despido de quienes se hayan reintegrado al trabajo tras una suspensión por nacimiento o adopción es nulo...",
+        "opciones": [
+          "si no han transcurrido más de 12 meses desde esa fecha, salvo que se declare procedente por motivos no relacionados con esos permisos",
+          "siempre, sin excepción posible, cualquiera que sea el motivo alegado por la empresa",
+          "solo si han transcurrido más de 12 meses completos desde la fecha de reincorporación",
+          "únicamente cuando el despido tenga, además, un carácter colectivo expresamente declarado"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa, sí cabe una excepción → es nulo si no han transcurrido más de 12 meses desde la reincorporación, salvo que se declare procedente por motivos ajenos a esos permisos o excedencia, según el texto.",
+        "parte": 2,
+        "id": "tema-40-q65"
+      },
+      {
+        "enunciado": "¿Cuál es el efecto del despido declarado nulo según el tema?",
+        "opciones": [
+          "La readmisión inmediata del trabajador con abono de los salarios dejados de percibir",
+          "Una indemnización de 33 días por año sin derecho a readmisión",
+          "La posibilidad de que el trabajador elija entre readmisión e indemnización",
+          "La readmisión diferida a los 20 días desde la sentencia"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, en la nulidad no hay opción ni indemnización sustitutiva → el efecto es la readmisión inmediata del trabajador con abono de los salarios dejados de percibir.",
+        "parte": 2,
+        "id": "tema-40-q66"
+      },
+      {
+        "enunciado": "Según MONTOYA MELGAR, el fundamento de la extinción por causas objetivas del art. 52 ET es...",
+        "opciones": [
+          "liberar al empresario del perjuicio de mantener la relación laboral ante necesidades de la empresa o incumplimientos no culpables del trabajador",
+          "sancionar disciplinariamente al trabajador por sus faltas reiteradas y graves cometidas",
+          "proteger de forma exclusiva al trabajador frente a decisiones arbitrarias del empresario",
+          "garantizar la estabilidad en el empleo frente a cualquier causa económica de la empresa"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se trata de una sanción ni de una garantía de estabilidad → el fundamento, según Montoya Melgar, es liberar al empresario del perjuicio de mantener la relación ante necesidades de empresa o incumplimientos no culpables.",
+        "parte": 2,
+        "id": "tema-40-q67"
+      },
+      {
+        "enunciado": "Respecto a la ineptitud como causa objetiva del art. 52 ET, el tema señala que...",
+        "opciones": [
+          "la ineptitud anterior al periodo de prueba no puede alegarse después de cumplido éste",
+          "solo puede alegarse la ineptitud sobrevenida tras diez años de antigüedad en la empresa",
+          "la ineptitud debe acreditarse siempre mediante un expediente disciplinario previo",
+          "la ineptitud conocida antes de la contratación siempre puede alegarse después"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, la ineptitud conocida durante el periodo de prueba no puede alegarse luego → el texto precisa que la ineptitud anterior al periodo de prueba no puede alegarse tras cumplirse este.",
+        "parte": 2,
+        "id": "tema-40-q68"
+      },
+      {
+        "enunciado": "En la falta de adaptación a modificaciones técnicas como causa objetiva, ¿cuánto tiempo mínimo debe transcurrir desde la modificación o el fin de la formación para poder acordar la extinción?",
+        "opciones": [
+          "Dos meses",
+          "Un mes",
+          "Quince días",
+          "Seis meses"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se confunda con el preaviso de 15 días propio del art. 52 ET → debe transcurrir un mínimo de dos meses desde la modificación o desde que finalizó la formación.",
+        "parte": 2,
+        "id": "tema-40-q69"
+      },
+      {
+        "enunciado": "¿Qué porcentaje de faltas de asistencia en dos meses consecutivos, con un 5% en los 12 meses anteriores, habilita la extinción objetiva por este motivo?",
+        "opciones": [
+          "20%",
+          "10%",
+          "25%",
+          "30%"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el 25% corresponde al otro supuesto, el de 4 meses discontinuos → el umbral en dos meses consecutivos es el 20% de las jornadas hábiles, si el total en 12 meses alcanza el 5%.",
+        "parte": 2,
+        "id": "tema-40-q70"
+      },
+      {
+        "enunciado": "El procedimiento del art. 52 ET exige una comunicación escrita al trabajador que incluya...",
+        "opciones": [
+          "la expresión de la causa y la puesta a disposición simultánea de la indemnización de 20 días por año, máximo 12 mensualidades",
+          "la expresión de la causa, sin necesidad de poner a disposición indemnización alguna",
+          "un periodo de consultas previo de 30 días con los representantes de los trabajadores",
+          "la oferta obligatoria de un plan de recolocación externa de al menos 6 meses"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el periodo de consultas y el plan de recolocación son propios del despido colectivo → en el art. 52 ET se exige comunicación escrita con la causa y la puesta a disposición simultánea de 20 días por año, máximo 12 mensualidades.",
+        "parte": 2,
+        "id": "tema-40-q71"
+      },
+      {
+        "enunciado": "Durante el preaviso de 15 días del despido objetivo, el trabajador tiene derecho, sin pérdida de retribución, a...",
+        "opciones": [
+          "una licencia de 6 horas semanales para buscar nuevo empleo",
+          "una licencia de 6 horas diarias para recibir formación",
+          "vacaciones anticipadas proporcionales al tiempo trabajado",
+          "el doble de la indemnización si no encuentra nuevo empleo"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no son horas diarias ni vacaciones anticipadas → el derecho reconocido es una licencia de 6 horas semanales, sin pérdida de retribución, para buscar nuevo empleo.",
+        "parte": 2,
+        "id": "tema-40-q72"
+      },
+      {
+        "enunciado": "¿Qué umbral convierte una extinción por causas ETOP en despido colectivo en una empresa de entre 100 y 300 trabajadores?",
+        "opciones": [
+          "El 10% de la plantilla afectada en 90 días",
+          "10 trabajadores afectados en 90 días, en cualquier caso",
+          "30 trabajadores afectados en 90 días, en cualquier caso",
+          "El 25% de la plantilla afectada en 90 días"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, 10 y 30 trabajadores son los umbrales fijados para otros tramos de plantilla → en empresas de 100 a 300 trabajadores el umbral es el 10% de la plantilla afectada en 90 días.",
+        "parte": 2,
+        "id": "tema-40-q73"
+      },
+      {
+        "enunciado": "¿Cuál es la duración máxima general del periodo de consultas previo al despido colectivo?",
+        "opciones": [
+          "30 días naturales",
+          "15 días naturales",
+          "20 días hábiles",
+          "60 días naturales"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, los 15 días se aplican solo cuando la empresa tiene menos de 50 trabajadores → la duración máxima general del periodo de consultas es de 30 días naturales.",
+        "parte": 2,
+        "id": "tema-40-q74"
+      },
+      {
+        "enunciado": "Tras el periodo de consultas del despido colectivo, si el empresario no comunica su decisión final a la autoridad laboral en el plazo señalado desde la última reunión, el procedimiento...",
+        "opciones": [
+          "caduca, si han transcurrido 15 días desde la última reunión sin esa comunicación",
+          "se prorroga automáticamente por otros 30 días naturales",
+          "se entiende tácitamente aprobado conforme al acuerdo inicial",
+          "pasa a resolverse directamente por la jurisdicción laboral sin más trámite"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se prorroga ni se aprueba tácitamente → el procedimiento caduca si transcurren 15 días desde la última reunión sin que el empresario comunique su decisión a la autoridad laboral.",
+        "parte": 2,
+        "id": "tema-40-q75"
+      },
+      {
+        "enunciado": "El plan de recolocación externa, en el despido colectivo que afecte a más de 50 trabajadores, debe tener una duración mínima de...",
+        "opciones": [
+          "6 meses",
+          "3 meses",
+          "12 meses",
+          "1 mes"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no son 3 ni 12 meses → el tema exige una duración mínima de 6 meses, incluyendo formación, orientación y búsqueda activa de empleo, salvo en empresas en procedimiento concursal.",
+        "parte": 2,
+        "id": "tema-40-q76"
+      },
+      {
+        "enunciado": "La extinción por fuerza mayor del art. 49 ET exige que la causa...",
+        "opciones": [
+          "sea constatada por la autoridad laboral, cualquiera que sea el número de trabajadores afectados",
+          "sea constatada por el juez laboral, únicamente si afecta a más de 50 trabajadores",
+          "no requiera constatación alguna cuando el hecho sea notorio",
+          "sea aprobada por los representantes de los trabajadores en periodo de consultas"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no depende del número de afectados ni de los representantes → la fuerza mayor debe ser constatada por la autoridad laboral, cualquiera que sea el número de trabajadores afectados, según el texto.",
+        "parte": 2,
+        "id": "tema-40-q77"
+      },
+      {
+        "enunciado": "Según la infografía, el régimen transitorio de indemnización por despido improcedente, para quienes a 12 de febrero de 2012 ya superaban 24 mensualidades, combina...",
+        "opciones": [
+          "45 días por año hasta el 12/2/2012 y 33 días por año desde esa fecha, con un máximo conjunto de 42 mensualidades",
+          "33 días por año hasta el 12/2/2012 y 45 días por año desde esa fecha, con un máximo de 24 mensualidades",
+          "20 días por año en todo el periodo, con un máximo de 12 mensualidades",
+          "45 días por año en todo el periodo trabajado, sin límite alguno de mensualidades"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés del orden real → el tramo anterior al 12/2/2012 se calcula a 45 días por año y el posterior a esa fecha a 33 días por año, sumando ambos tramos hasta un máximo conjunto de 42 mensualidades.",
+        "parte": 2,
+        "id": "tema-40-q78"
+      },
+      {
+        "enunciado": "Según la infografía, el despido objetivo, ya sea individual o colectivo, lleva aparejada una indemnización de...",
+        "opciones": [
+          "20 días de salario por año trabajado, con un máximo de 12 mensualidades",
+          "33 días de salario por año trabajado, con un máximo de 24 mensualidades",
+          "45 días de salario por año trabajado, con un máximo de 42 mensualidades",
+          "Ninguna indemnización, por tratarse de causas no imputables a la empresa"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se confunda con la indemnización por improcedencia → la infografía fija para el despido objetivo, individual o colectivo, 20 días por año trabajado, con un máximo de 12 mensualidades.",
+        "parte": 2,
+        "id": "tema-40-q79"
+      },
+      {
+        "enunciado": "Entre las causas objetivas del art. 52 ET se incluyen las causas ETOP del art. 51.1 ET cuando...",
+        "opciones": [
+          "la extinción afecte a un número de trabajadores inferior al establecido para el despido colectivo",
+          "la extinción afecte a la totalidad de la plantilla de la empresa, sin excepción",
+          "la extinción afecte a un número de trabajadores igual o superior al del despido colectivo",
+          "la empresa cuente con menos de 10 trabajadores en su plantilla total"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, si el número fuera igual o superior se trataría de despido colectivo → las causas ETOP se encauzan por el art. 52 ET cuando afectan a un número de trabajadores inferior al umbral del despido colectivo.",
+        "parte": 2,
+        "id": "tema-40-q80"
+      },
+      {
+        "enunciado": "¿Cuál es el rango de reducción de jornada permitido en la suspensión del contrato por causas ETOP, y qué ocurre con las horas extraordinarias durante dicha reducción?",
+        "opciones": [
+          "Entre el 10% y el 70% de la jornada, sin horas extraordinarias salvo fuerza mayor",
+          "Entre el 20% y el 50% de la jornada, sin admitirse horas extraordinarias en ningún caso",
+          "Entre el 10% y el 70% de la jornada, permitiéndose horas extraordinarias si se compensan después",
+          "Entre el 30% y el 70% de la jornada, sin horas extraordinarias salvo que lo autorice el convenio"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con la prohibición absoluta de horas extraordinarias o con rangos distintos de reducción: la suspensión por causas ETOP admite una reducción de entre el 10% y el 70% de la jornada, y solo permite horas extraordinarias en caso de fuerza mayor.",
+        "nivel": "avanzado",
+        "id": "tema-40-q81"
+      },
+      {
+        "enunciado": "En cuanto a los efectos de las excedencias, ¿qué diferencia fundamentalmente a la forzosa de la voluntaria?",
+        "opciones": [
+          "La forzosa no computa antigüedad pero reserva el puesto concreto; la voluntaria computa antigüedad pero no reserva puesto",
+          "La forzosa mantiene reserva de puesto y cómputo de antigüedad; la voluntaria solo genera una expectativa de reingreso condicionada a vacante igual o análoga",
+          "Ambas mantienen reserva del puesto concreto durante toda su duración, diferenciándose solo en la causa que las origina",
+          "La voluntaria mantiene reserva de puesto y antigüedad; la forzosa solo genera una expectativa de reingreso"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés de lo que podría pensarse, no es la voluntaria la que conserva reserva de puesto y antigüedad: es la forzosa la que mantiene ambos efectos en plenitud, mientras que la voluntaria solo da derecho a reingresar si existe vacante igual o análoga, desplazándose a extinción si la plaza se amortiza o cubre.",
+        "nivel": "avanzado",
+        "id": "tema-40-q82"
+      },
+      {
+        "enunciado": "Respecto a la excedencia de hasta 3 años por cuidado de hijo, ¿cómo evoluciona la reserva de puesto a lo largo de su duración, y qué ocurre en familias numerosas?",
+        "opciones": [
+          "Los tres años completos de la excedencia mantienen reserva del puesto concreto desempeñado antes de iniciarla, sin que exista distinción alguna por tipo de familia numerosa ni variación en el plazo",
+          "El primer año es voluntaria con mera expectativa de reingreso; los dos años siguientes se convierten en forzosa plena con reserva de puesto concreto",
+          "El primer año es forzosa en efectos con reserva de puesto concreto; los dos años siguientes se aproximan a forzosa pero con reserva solo del mismo grupo o categoría, ampliándose a 15 meses en familia numerosa general y 18 en especial",
+          "El primer año es forzoso con reserva de puesto concreto; los dos años siguientes pierden toda reserva, salvo en familia numerosa especial donde se amplía a 18 meses"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa en quienes eliminan por completo la reserva en los años segundo y tercero: en realidad se mantiene, aunque rebajada al mismo grupo o categoría profesional, y el plazo se amplía (no se reduce) en familias numerosas: 15 meses en la general y 18 en la especial.",
+        "nivel": "avanzado",
+        "id": "tema-40-q83"
+      },
+      {
+        "enunciado": "Si dos trabajadores de la misma empresa generan el derecho a excedencia por cuidado del mismo hijo, ¿puede la empresa limitar su ejercicio simultáneo?",
+        "opciones": [
+          "No, el ET prohíbe cualquier limitación cuando ambos progenitores trabajan en la misma empresa",
+          "Sí, pero solo si la empresa tiene menos de 50 trabajadores en plantilla",
+          "No, salvo que así se hubiera pactado expresamente en el contrato de trabajo",
+          "Sí, el empresario puede limitar su ejercicio simultáneo por razones justificadas"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo con las opciones que lo prohíben de forma absoluta o lo condicionan al tamaño de plantilla o a un pacto contractual: el ET sí permite al empresario limitar el ejercicio simultáneo del derecho por el mismo sujeto causante, bastando que existan razones justificadas.",
+        "nivel": "avanzado",
+        "id": "tema-40-q84"
+      },
+      {
+        "enunciado": "¿En qué plazo debe solicitarse el reingreso tras cesar en el cargo público que dio lugar a la excedencia forzosa?",
+        "opciones": [
+          "En el plazo de un mes siguiente al cese en el cargo público que dio origen a la excedencia forzosa",
+          "En los 15 días siguientes al cese, igual que el preaviso de la extinción por causas objetivas",
+          "En el plazo de 3 meses desde el cese, equiparable al plazo de prescripción de las faltas graves",
+          "No existe plazo alguno, pudiendo solicitarse el reingreso en cualquier momento posterior al cese"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa en quienes igualan este plazo al preaviso de 15 días de la extinción objetiva o lo eliminan directamente: el reingreso tras la excedencia forzosa por cargo público debe solicitarse en el mes siguiente al cese.",
+        "nivel": "avanzado",
+        "id": "tema-40-q85"
+      },
+      {
+        "enunciado": "Un trabajador que abandona su puesto sin comunicación y un trabajador despedido disciplinariamente por faltas repetidas e injustificadas de asistencia coinciden en que, en ambos casos...",
+        "opciones": [
+          "Ambos generan derecho a una indemnización equivalente a la del despido improcedente y además a la prestación por desempleo",
+          "Ninguno de los dos tiene derecho a indemnización, pero solo el despedido disciplinariamente tiene derecho a la prestación por desempleo, no así quien abandona",
+          "Ninguno de los dos tiene derecho a la prestación por desempleo, al tratarse de situaciones voluntariamente provocadas por el trabajador",
+          "Ambos tienen derecho a la prestación por desempleo, aunque solo el abandono genera derecho a indemnización si existe pacto de permanencia"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo con quienes extienden la falta de desempleo también al despedido: ambos coinciden en la ausencia de indemnización, pero el despido disciplinario por ausencias (a diferencia del abandono) sí genera derecho a la prestación por desempleo.",
+        "nivel": "avanzado",
+        "id": "tema-40-q86"
+      },
+      {
+        "enunciado": "Si un trabajador causa baja por incapacidad temporal sin que la empresa tenga constancia previa y deja de acudir al puesto, ¿cuánto tiempo mínimo debe esperar la empresa antes de poder calificar la situación como abandono?",
+        "opciones": [
+          "Un mínimo de 10 días, equiparable al menor de los plazos de preaviso de la dimisión",
+          "Un mínimo de 24 horas desde la última comunicación conocida del trabajador",
+          "Un mínimo de 3 días, antes de poder apreciar que existe un abandono del puesto de trabajo",
+          "Un mínimo de 15 días, igual que el preaviso exigido en la extinción por causas objetivas"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa en quienes igualan este plazo con el preaviso de la dimisión (10 días) o de la extinción objetiva (15 días): son instituciones distintas; el plazo mínimo de espera por incapacidad temporal antes de apreciar abandono es de 3 días.",
+        "nivel": "avanzado",
+        "id": "tema-40-q87"
+      },
+      {
+        "enunciado": "¿Qué diferencia principal existe entre la dimisión ad nutum y la resolución causal del art. 50 ET?",
+        "opciones": [
+          "Ambas exigen preaviso, aunque solo la resolución causal da derecho a la indemnización del despido improcedente",
+          "La dimisión no exige preaviso y da derecho a una indemnización reducida frente a la resolución causal",
+          "Ambas carecen de preaviso, diferenciándose solo en el plazo de ejercicio ante el juzgado de lo social",
+          "La dimisión exige preaviso y no da derecho a indemnización; la resolución causal no exige preaviso y da derecho a la indemnización del despido improcedente"
+        ],
+        "correcta": 3,
+        "explicacion": "Al revés de lo que sugiere atribuir preaviso a ambas o indemnización a la dimisión: es esta última la que exige preaviso sin indemnizar, mientras que la resolución causal, al fundarse en un incumplimiento grave del empresario, no exige preaviso y equipara su indemnización a la del despido improcedente.",
+        "nivel": "avanzado",
+        "id": "tema-40-q88"
+      },
+      {
+        "enunciado": "¿Cuál es el plazo para ejercitar la acción de resolución causal del art. 50 ET, y qué ocurre con la relación laboral mientras tanto?",
+        "opciones": [
+          "Un año conforme al art. 59.1 ET, debiendo permanecer vigente la relación laboral salvo excepciones jurisprudenciales como riesgo físico o agravio a la dignidad",
+          "Dos meses, plazo común a la impugnación de cualquier despido, quedando automáticamente suspendida la relación laboral",
+          "Un año, si bien se entiende que el contrato queda extinguido automáticamente desde el mismo momento de presentar la demanda ante el juzgado",
+          "Veinte días, igual que el plazo del despido subsanador, permaneciendo vigente la relación laboral en todo caso sin excepción"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con confundir este plazo con la caducidad de 20 días del despido, institución distinta: la resolución causal se ejercita en el plazo de un año del art. 59.1 ET, y aunque la regla es mantener vigente la relación laboral, la jurisprudencia admite excepciones como el riesgo físico o el agravio a la dignidad.",
+        "nivel": "avanzado",
+        "id": "tema-40-q89"
+      },
+      {
+        "enunciado": "Sobre la naturaleza jurídica del despido, el texto señala que...",
+        "opciones": [
+          "El ET lo configura exclusivamente como un incumplimiento contractual regulado por el art. 1124 CCi, sin que quepa discusión doctrinal al respecto",
+          "Se discute entre su consideración como incumplimiento contractual del art. 1124 CCi o como sanción disciplinaria jurídico-privada, inclinándose el ET por esta segunda tesis",
+          "Se discute entre su naturaleza administrativa sancionadora y su naturaleza contractual, inclinándose el ET por la primera",
+          "Es pacífica su consideración como sanción disciplinaria de naturaleza jurídico-pública impuesta por la autoridad laboral"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa en quienes presentan como pacífica una naturaleza u otra: la naturaleza del despido es discutida entre incumplimiento contractual (art. 1124 CCi) y sanción disciplinaria jurídico-privada, inclinándose el ET por esta última, sin que en ningún caso se trate de una sanción de naturaleza pública.",
+        "nivel": "avanzado",
+        "id": "tema-40-q90"
+      },
+      {
+        "enunciado": "¿En qué supuesto puede fundamentar un despido disciplinario la embriaguez o toxicomanía del trabajador?",
+        "opciones": [
+          "Siempre que repercuta negativamente en el trabajo, con independencia de que se trate de un vicio o de una enfermedad",
+          "Únicamente cuando se produzca dentro del centro de trabajo y en horario laboral, al margen de que constituya vicio o enfermedad",
+          "Solo cuando repercuta negativamente en el trabajo y se configure como un vicio, no cuando derive de una enfermedad",
+          "Nunca, al considerarse en todo caso una circunstancia protegida que impide el despido disciplinario"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo con quienes igualan vicio y enfermedad a estos efectos: el texto matiza que solo cabe el despido cuando la embriaguez o toxicomanía se configura como un vicio que repercute negativamente en el trabajo, no cuando la causa es una enfermedad.",
+        "nivel": "avanzado",
+        "id": "tema-40-q91"
+      },
+      {
+        "enunciado": "Si el empresario incumple los requisitos formales de la carta de despido disciplinario, ¿puede subsanarlo mediante un nuevo despido?",
+        "opciones": [
+          "Sí, sin límite temporal, siempre que se notifique igualmente por escrito, manteniendo los efectos desde la fecha del primer despido",
+          "No, un despido mal notificado no admite subsanación posterior bajo ningún concepto",
+          "Sí, dentro del plazo de un año del art. 59.1 ET, produciendo efectos retroactivos a la fecha del primer despido",
+          "Sí, pero solo dentro de los 20 días siguientes al primero, y los efectos se producen únicamente desde la nueva fecha"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa en quienes confunden este plazo con el de un año de la resolución causal, o le dan efectos retroactivos: el despido subsanador solo cabe dentro de los 20 días siguientes al primero, y sus efectos corren solo desde la nueva fecha.",
+        "nivel": "avanzado",
+        "id": "tema-40-q92"
+      },
+      {
+        "enunciado": "Respecto al despido disciplinario calificado como procedente, ¿es correcto afirmar que el trabajador no tiene derecho a ninguna prestación pública?",
+        "opciones": [
+          "No es correcto: aunque no genera indemnización ni salarios de tramitación, sí genera derecho a la prestación por desempleo, contrariamente a la creencia habitual",
+          "Es correcto: el despido procedente excluye tanto la indemnización como cualquier derecho a la prestación por desempleo",
+          "Es correcto solo si el despido se debe a faltas de asistencia, pero no en el resto de causas disciplinarias",
+          "No es correcto: genera tanto una indemnización reducida como derecho a la prestación por desempleo"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de la creencia habitual que excluye el desempleo en todo despido procedente: no genera indemnización ni salarios de tramitación, pero sí da derecho a la prestación por desempleo (y tampoco genera indemnización alguna, ni siquiera reducida).",
+        "nivel": "avanzado",
+        "id": "tema-40-q93"
+      },
+      {
+        "enunciado": "En el despido improcedente, ¿quién ostenta la opción entre readmisión e indemnización, y qué ocurre si el trabajador es representante legal o delegado sindical?",
+        "opciones": [
+          "La opción corresponde siempre al propio trabajador despedido en el plazo de 20 días desde que se dicta la sentencia, con independencia de que sea o no representante legal",
+          "La opción corresponde al empresario en 5 días desde la sentencia; si el trabajador es representante legal o delegado sindical, la opción es siempre suya, y si no opta se entiende por la readmisión, que es obligada",
+          "La opción corresponde al empresario en 5 días; si el trabajador es representante legal, la opción sigue siendo del empresario pero se amplía el plazo a 20 días",
+          "La opción corresponde al empresario en 5 días; si el trabajador es representante legal y no opta en plazo, se entiende por la indemnización"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo con quienes invierten el efecto del silencio del representante legal: cuando la opción es suya y no la ejerce en plazo, se entiende que opta por la readmisión (que además es obligada), no por la indemnización.",
+        "nivel": "avanzado",
+        "id": "tema-40-q94"
+      },
+      {
+        "enunciado": "¿Qué efecto produce la calificación de nulidad del despido conforme al art. 55.5 ET?",
+        "opciones": [
+          "El empresario puede optar, igual que en el despido improcedente, entre readmisión con salarios de tramitación o indemnización de 33 días por año",
+          "Extinción automática del contrato con derecho a una indemnización agravada superior a la del despido improcedente",
+          "Readmisión inmediata del trabajador con abono de los salarios dejados de percibir, sin que quepa la opción empresarial por la indemnización",
+          "Readmisión condicionada a la existencia de vacante, y de no haberla, indemnización de 33 días por año"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa en quienes introducen una opción empresarial o una condición de vacante propias de otros regímenes: en el despido nulo no cabe opción alguna, procediendo siempre la readmisión inmediata con abono de los salarios dejados de percibir.",
+        "nivel": "avanzado",
+        "id": "tema-40-q95"
+      },
+      {
+        "enunciado": "Según el art. 55.5 ET, ¿en qué supuesto relacionado con la violencia de género se declara nulo el despido?",
+        "opciones": [
+          "En cualquier caso en que la trabajadora haya denunciado violencia de género, con independencia del motivo alegado por la empresa para el despido",
+          "Solo cuando la situación de violencia de género haya sido previamente declarada mediante sentencia penal firme anterior al despido",
+          "Únicamente durante el periodo de suspensión del contrato por esta causa, no en ningún otro momento posterior",
+          "Cuando se ejercita por las víctimas de violencia de género o sexual en ejercicio de su derecho a la tutela judicial efectiva o de los derechos de protección reconocidos"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo con eliminar el requisito de conexión con el ejercicio de esos derechos: la nulidad tasada opera cuando el despido se produce por el ejercicio del derecho a la tutela judicial o de protección, no por el mero hecho de haber denunciado, ni se exige sentencia penal firme previa.",
+        "nivel": "avanzado",
+        "id": "tema-40-q96"
+      },
+      {
+        "enunciado": "A diferencia del despido disciplinario, concebido como una sanción frente a un incumplimiento culpable, ¿qué naturaleza tiene la extinción por causas objetivas del art. 52 ET?",
+        "opciones": [
+          "Libera al empresario de mantener la relación ante necesidades propias o incumplimientos no culpables del trabajador",
+          "Es también una sanción disciplinaria encubierta, solo que de menor gravedad que el despido",
+          "Es una modalidad de despido colectivo encubierto, sujeta al mismo procedimiento y plazos",
+          "Es una forma de extinción exclusivamente imputable al trabajador, como el abandono o la dimisión"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: no es una sanción, a diferencia del despido disciplinario. Según MONTOYA MELGAR, la extinción por causas objetivas libera al empresario del perjuicio de mantener la relación laboral ante necesidades de la empresa o incumplimientos no culpables.",
+        "nivel": "avanzado",
+        "id": "tema-40-q97"
+      },
+      {
+        "enunciado": "¿Puede alegarse como causa objetiva de extinción una ineptitud que ya era conocida durante el periodo de prueba?",
+        "opciones": [
+          "Sí, siempre que se alegue dentro de los 2 meses siguientes a la finalización del periodo de prueba",
+          "No, la ineptitud anterior al periodo de prueba no puede alegarse después; solo cabe la sobrevenida tras la colocación efectiva",
+          "Sí, sin ninguna limitación temporal, bastando con que sea conocida por el empresario en cualquier momento",
+          "No, en ningún caso puede alegarse la ineptitud como causa de extinción objetiva, cualquiera que sea el momento en que se conozca"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo con quienes eliminan por completo esta causa de extinción: sí cabe alegar la ineptitud, pero únicamente la conocida o sobrevenida tras la colocación efectiva, no la que ya era conocida durante el periodo de prueba.",
+        "nivel": "avanzado",
+        "id": "tema-40-q98"
+      },
+      {
+        "enunciado": "En la extinción objetiva por falta de adaptación a cambios técnicos, ¿cómo se computa el tiempo de formación y cuándo puede producirse la extinción?",
+        "opciones": [
+          "El tiempo de formación no se retribuye, y la extinción puede producirse inmediatamente tras finalizar el curso de formación",
+          "El tiempo de formación se computa como tiempo de trabajo efectivo, pero la extinción puede producirse desde el mismo momento en que se introduce el cambio técnico",
+          "El tiempo de formación se computa como tiempo de trabajo efectivo con salario medio, y la extinción no puede producirse antes de 2 meses desde la modificación o desde que finalizó la formación",
+          "El tiempo de formación se retribuye al salario mínimo interprofesional, y la extinción no puede producirse antes de 6 meses desde la modificación"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa en quienes permiten extinguir desde el cambio técnico sin esperar, o rebajan la retribución: la ley exige un plazo mínimo de 2 meses desde la modificación o desde que terminó la formación, que además se retribuye al salario medio, no al SMI.",
+        "nivel": "avanzado",
+        "id": "tema-40-q99"
+      },
+      {
+        "enunciado": "Sobre el mecanismo extintivo por faltas de asistencia que fijaba porcentajes del 20% y el 25%, ¿qué ha ocurrido con él?",
+        "opciones": [
+          "Sigue plenamente vigente, aplicándose el 20% en 2 meses consecutivos y el 25% en 4 meses discontinuos dentro de 12 meses",
+          "Fue derogado, pero únicamente en el porcentaje del 25% en 4 meses discontinuos, manteniéndose vigente el del 20%",
+          "Fue declarado inconstitucional por el Tribunal Constitucional por vulnerar el derecho a la salud",
+          "Fue derogado en su integridad por la Ley 1/2020 por constituir una forma de discriminación indirecta"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo con quienes lo mantienen vigente o lo derogan solo parcialmente, o con atribuirlo al Tribunal Constitucional: la Ley 1/2020 derogó por completo el mecanismo (ambos umbrales) por discriminación indirecta, mediante derogación legal, no por inconstitucionalidad declarada por el TC.",
+        "nivel": "avanzado",
+        "id": "tema-40-q100"
+      },
+      {
+        "enunciado": "De las siguientes, ¿cuál NO computaba como falta de asistencia a efectos del umbral extintivo (ya derogado) del art. 52 ET?",
+        "opciones": [
+          "El accidente de trabajo, que queda expresamente excluido del cómputo de faltas de asistencia",
+          "Las faltas injustificadas por motivos personales no comunicados a la empresa",
+          "Los retrasos reiterados sin justificación aportada por el trabajador",
+          "Las ausencias derivadas de sanciones disciplinarias impuestas por el empresario"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa en las demás opciones, que son justo los supuestos que sí computaban por tratarse de ausencias injustificadas o sancionables: el accidente de trabajo estaba expresamente excluido del cómputo, junto con la huelga legal, la maternidad o las licencias y vacaciones, entre otras causas.",
+        "nivel": "avanzado",
+        "id": "tema-40-q101"
+      },
+      {
+        "enunciado": "Comparando las indemnizaciones del Tema 40, ¿cuál de las siguientes afirmaciones es correcta?",
+        "opciones": [
+          "La extinción objetiva individual se indemniza con 20 días por año, pero el despido colectivo se indemniza con 33 días por año al afectar a más trabajadores",
+          "Tanto la extinción objetiva individual como el despido colectivo se indemnizan con 20 días por año y máximo 12 mensualidades, mientras que el despido disciplinario improcedente asciende a 33 días por año con máximo de 24 mensualidades",
+          "El despido disciplinario improcedente y la extinción objetiva por causas objetivas comparten exactamente la misma cuantía de 20 días por año de servicio y 12 mensualidades",
+          "El despido colectivo se indemniza siempre con 45 días de salario por año de servicio, un régimen reservado exclusivamente a este tipo de extinción contractual"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo con elevar la cuantía del despido colectivo o igualarla a la del improcedente: tanto el despido colectivo como la extinción objetiva individual comparten la misma indemnización (20 días/año, máximo 12 mensualidades), mientras que los 33 días/año corresponden al disciplinario improcedente, y los 45 días/año solo aparecen en el régimen transitorio anterior a 2012.",
+        "nivel": "avanzado",
+        "id": "tema-40-q102"
+      },
+      {
+        "enunciado": "Un trabajador indefinido que a 12 de febrero de 2012 ya acumulaba una indemnización superior a 24 mensualidades, y es despedido improcedentemente después de esa fecha, ¿cómo se calcula su indemnización?",
+        "opciones": [
+          "Se aplica directamente el nuevo régimen de 33 días por año con máximo de 24 mensualidades a toda su antigüedad, sin distinguir periodos",
+          "Se aplica el régimen antiguo de 45 días por año a toda su antigüedad, al haber superado ya las 24 mensualidades antes del cambio normativo",
+          "Se suman dos tramos: hasta el 12-2-2012, a razón de 45 días por año con un máximo conjunto de 42 mensualidades; desde esa fecha, a razón de 33 días por año con máximo de 24 mensualidades",
+          "Se suman dos tramos calculados ambos a razón de 33 días de salario por año de servicio, con un máximo conjunto resultante de 48 mensualidades"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa en aplicar un único régimen a toda la antigüedad: para quienes ya superaban las 24 mensualidades en 2012 se respeta el periodo anterior a razón de 45 días/año (tope 42 mensualidades) y se suma el periodo posterior a 33 días/año (tope 24 mensualidades); quienes empezaron después de 2012 sí aplican directamente el régimen nuevo.",
+        "nivel": "avanzado",
+        "id": "tema-40-q103"
+      },
+      {
+        "enunciado": "¿En qué casos se considera despido colectivo la extinción de la totalidad de la plantilla por causas ETOP?",
+        "opciones": [
+          "Siempre que la empresa tenga más de 300 trabajadores, con independencia del número de extinciones",
+          "Únicamente cuando afecte a 30 trabajadores o más, igual que el umbral general de las empresas de más de 300 trabajadores",
+          "En cualquier caso de cese de actividad, sin exigirse un número mínimo de trabajadores afectados ni que el cese se funde en causas ETOP",
+          "Cuando afecte a más de 5 trabajadores, fundándose en un cese total de la actividad empresarial basado en causas ETOP"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo con eliminar tanto el umbral numérico como la exigencia causal: la extinción de toda la plantilla se considera despido colectivo cuando afecta a más de 5 trabajadores y el cese total de actividad se funda en causas ETOP, sin confundirse con un cese por otras causas.",
+        "nivel": "avanzado",
+        "id": "tema-40-q104"
+      },
+      {
+        "enunciado": "¿Cuál es la duración máxima del periodo de consultas en el despido colectivo, y cuándo es obligatorio el plan de recolocación externa?",
+        "opciones": [
+          "Máximo 30 días naturales (15 si la empresa tiene menos de 50 trabajadores), y el plan de recolocación externa, de mínimo 6 meses, es obligatorio si afecta a más de 50 trabajadores, salvo concurso",
+          "Máximo 15 días naturales en todo caso, siendo el plan de recolocación obligatorio siempre que exista despido colectivo, sin excepción",
+          "Máximo 30 días naturales (45 si la empresa tiene más de 300 trabajadores), y el plan de recolocación es voluntario en todo caso",
+          "Máximo 30 días naturales, igual cualquiera que sea el tamaño de la empresa, y el plan de recolocación es obligatorio desde 30 trabajadores afectados"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa en igualar la duración para toda empresa o cambiar el umbral del plan de recolocación: el plazo se reduce a 15 días si la empresa tiene menos de 50 trabajadores, y el plan de recolocación (mínimo 6 meses) es obligatorio cuando se ve afectado a más de 50 trabajadores, salvo concurso.",
+        "nivel": "avanzado",
+        "id": "tema-40-q105"
+      },
+      {
+        "enunciado": "Según el art. 45.2 ET, ¿qué efecto principal produce la suspensión del contrato de trabajo?",
+        "opciones": [
+          "Exonera a ambas partes de las obligaciones básicas de trabajar y remunerar, sin extinguir el vínculo laboral",
+          "Extingue de forma definitiva la relación laboral entre el empresario y el trabajador afectado",
+          "Exonera únicamente al trabajador de prestar servicios, sin afectar la obligación de pago del salario",
+          "Exonera únicamente al empresario del pago del salario, manteniendo la obligación de trabajar"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es una extinción → la suspensión exonera recíprocamente de trabajar y remunerar sin romper el vínculo contractual → conforme al art. 45.2 ET la relación laboral se mantiene en estado latente.",
+        "nivel": "repaso1",
+        "id": "tema-40-q106"
+      },
+      {
+        "enunciado": "Durante la suspensión del contrato de trabajo, ¿qué obligación sigue vigente pese a la exoneración de trabajar y remunerar?",
+        "opciones": [
+          "El deber de buena fe contractual, como el deber de secreto, que no desaparece con la suspensión",
+          "La obligación de abonar el salario completo durante todo el periodo de suspensión",
+          "La obligación de prestar servicios a tiempo parcial mientras dure la suspensión",
+          "El deber de preavisar con un mes de antelación la reincorporación al puesto"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: pensar que la suspensión exonera de toda obligación → en realidad pervive el deber de buena fe, como el secreto → así lo recoge el art. 45.2 ET respecto a las obligaciones que no se extinguen con la suspensión.",
+        "nivel": "repaso1",
+        "id": "tema-40-q107"
+      },
+      {
+        "enunciado": "¿Cuál es el criterio que distingue la suspensión del contrato de trabajo de su extinción?",
+        "opciones": [
+          "La temporalidad, ya que la suspensión es una cesación transitoria y la extinción es definitiva",
+          "El número de trabajadores afectados por la medida adoptada en la empresa",
+          "La naturaleza disciplinaria o no disciplinaria de la causa que motiva la medida",
+          "La existencia o no de comunicación previa a la autoridad laboral competente"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no depende del número de afectados ni de si hay comunicación previa → el criterio diferenciador es la temporalidad: la suspensión es transitoria, la extinción rompe el vínculo → es la clave que separa ambas figuras según el texto.",
+        "nivel": "repaso1",
+        "id": "tema-40-q108"
+      },
+      {
+        "enunciado": "El desempeño de un cargo público representativo por el trabajador constituye una causa de suspensión del contrato por:",
+        "opciones": [
+          "Voluntad del trabajador",
+          "Voluntad del empresario",
+          "Mutuo acuerdo entre las partes",
+          "Fuerza mayor temporal"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no es una decisión del empresario ni un mutuo acuerdo → el desempeño de cargo público representativo es una causa de suspensión por voluntad del trabajador → se enmarca entre las causas que dependen de la decisión del propio trabajador.",
+        "nivel": "repaso1",
+        "id": "tema-40-q109"
+      },
+      {
+        "enunciado": "¿Entre qué tipo de causas de suspensión del contrato se incluye la condición de víctima de violencia de género?",
+        "opciones": [
+          "Causas de suspensión por voluntad del trabajador",
+          "Causas de suspensión por voluntad del empresario",
+          "Causas de suspensión de naturaleza ETOP",
+          "Causas situadas fuera de la clasificación trabajador/empresario"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: confundirla con causas ETOP o ajenas a la voluntad de las partes → ser víctima de violencia de género se clasifica como causa de suspensión por voluntad del trabajador → junto con el cargo público representativo y la huelga.",
+        "nivel": "repaso1",
+        "id": "tema-40-q110"
+      },
+      {
+        "enunciado": "El ejercicio del derecho de huelga por el trabajador suspende el contrato de trabajo como causa:",
+        "opciones": [
+          "Dependiente de la voluntad del trabajador",
+          "Dependiente de la voluntad del empresario",
+          "Ajena a la voluntad de ambas partes",
+          "Derivada de un acuerdo pactado en convenio colectivo"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es una causa ajena a las partes ni pactada en convenio → el ejercicio del derecho de huelga es una causa de suspensión por voluntad del trabajador → se incluye junto al cargo público y la violencia de género.",
+        "nivel": "repaso1",
+        "id": "tema-40-q111"
+      },
+      {
+        "enunciado": "La suspensión por maternidad, paternidad, adopción o acogimiento exige que este último tenga una duración:",
+        "opciones": [
+          "No inferior a un año",
+          "No inferior a seis meses",
+          "No inferior a dos años",
+          "No inferior a tres meses"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con plazos más cortos → el texto exige que el acogimiento tenga una duración no inferior a un año → requisito temporal mínimo para que opere esta causa de suspensión.",
+        "nivel": "repaso1",
+        "id": "tema-40-q112"
+      },
+      {
+        "enunciado": "En la suspensión por adopción o acogimiento, ¿qué edad límite se exige para los menores, salvo excepciones?",
+        "opciones": [
+          "Menores de 6 años, salvo discapacidad o especiales dificultades de inserción",
+          "Menores de 3 años, sin que se admita excepción alguna por discapacidad",
+          "Menores de 12 años, en todo caso y sin excepciones adicionales",
+          "Menores de 6 años, sin que quepa ampliar el límite en ningún supuesto"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, la opción D niega las excepciones que sí existen → la edad límite son los 6 años, pero se amplía si el menor tiene discapacidad o especiales dificultades de inserción → matiza la regla general del texto.",
+        "nivel": "repaso1",
+        "id": "tema-40-q113"
+      },
+      {
+        "enunciado": "La suspensión por riesgo durante la lactancia natural se vincula a un hijo menor de:",
+        "opciones": [
+          "9 meses",
+          "6 meses",
+          "12 meses",
+          "3 meses"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con edades próximas → el texto fija el límite en un menor de 9 meses para la lactancia natural → junto con el riesgo durante el embarazo, como causa de suspensión por voluntad del trabajador.",
+        "nivel": "repaso1",
+        "id": "tema-40-q114"
+      },
+      {
+        "enunciado": "La suspensión por formación, cuando es causa dependiente del trabajador, conlleva:",
+        "opciones": [
+          "Reserva del puesto de trabajo",
+          "Pérdida definitiva del puesto de trabajo",
+          "Extinción automática de la relación laboral",
+          "Reducción salarial permanente al reincorporarse"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no implica pérdida ni extinción → la formación como causa de suspensión por voluntad del trabajador conlleva reserva del puesto → garantiza la reincorporación tras el periodo formativo.",
+        "nivel": "repaso1",
+        "id": "tema-40-q115"
+      },
+      {
+        "enunciado": "La suspensión de sueldo y empleo por razones disciplinarias es una causa de suspensión del contrato por voluntad del empresario cuando las faltas son:",
+        "opciones": [
+          "Graves o muy graves",
+          "Leves o graves",
+          "Únicamente muy graves",
+          "Leves, graves o muy graves"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa incluyendo las faltas leves → el texto exige que las razones disciplinarias sean graves o muy graves → para que la suspensión de sueldo y empleo opere como causa imputable al empresario.",
+        "nivel": "repaso1",
+        "id": "tema-40-q116"
+      },
+      {
+        "enunciado": "Entre las causas de suspensión del contrato por voluntad del empresario, el texto incluye expresamente:",
+        "opciones": [
+          "La excedencia forzosa",
+          "La excedencia voluntaria",
+          "El mutuo acuerdo de las partes",
+          "La incapacidad temporal del trabajador"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no confundir con la voluntaria, que no depende del empresario → la excedencia forzosa se enumera entre las causas de suspensión por voluntad del empresario → junto a la suspensión disciplinaria, el cierre legal y las causas ETOP.",
+        "nivel": "repaso1",
+        "id": "tema-40-q117"
+      },
+      {
+        "enunciado": "El cierre legal de la empresa se configura en el texto como una causa de suspensión del contrato por:",
+        "opciones": [
+          "Voluntad del empresario",
+          "Voluntad del trabajador",
+          "Mutuo acuerdo entre empresario y trabajador",
+          "Fuerza mayor de carácter temporal"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con la fuerza mayor, que es una causa distinta fuera de esa clasificación → el cierre legal de la empresa se clasifica como causa de suspensión por voluntad del empresario → junto a la excedencia forzosa y las causas ETOP.",
+        "nivel": "repaso1",
+        "id": "tema-40-q118"
+      },
+      {
+        "enunciado": "Respecto a la suspensión por causas ETOP, el texto señala que resulta aplicable:",
+        "opciones": [
+          "Cualquiera que sea el número de trabajadores de la empresa",
+          "Solo en empresas de más de 50 trabajadores",
+          "Solo en empresas de menos de 10 trabajadores",
+          "Únicamente en empresas con representación sindical"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no hay umbral mínimo de plantilla → las causas ETOP para suspender el contrato son aplicables cualquiera que sea el número de trabajadores → a diferencia de otros procedimientos que sí distinguen por tamaño de empresa.",
+        "nivel": "repaso1",
+        "id": "tema-40-q119"
+      },
+      {
+        "enunciado": "En la suspensión por causas ETOP, el procedimiento exige comunicación a la autoridad laboral y un periodo de consultas de hasta:",
+        "opciones": [
+          "15 días",
+          "30 días",
+          "7 días",
+          "45 días"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con plazos propios del despido colectivo → en la suspensión por causas ETOP el periodo de consultas es de hasta 15 días → junto con la comunicación a la autoridad laboral competente.",
+        "nivel": "repaso1",
+        "id": "tema-40-q120"
+      },
+      {
+        "enunciado": "En la suspensión por causas ETOP mediante reducción de jornada, el porcentaje de reducción se sitúa entre:",
+        "opciones": [
+          "El 10% y el 70%",
+          "El 20% y el 50%",
+          "El 5% y el 80%",
+          "El 10% y el 50%"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con los márgenes similares pero distintos → el texto fija la reducción de jornada entre el 10% y el 70% → como modalidad de suspensión por causas ETOP.",
+        "nivel": "repaso1",
+        "id": "tema-40-q121"
+      },
+      {
+        "enunciado": "Durante la reducción de jornada por causas ETOP, ¿qué ocurre con las horas extraordinarias?",
+        "opciones": [
+          "No se pueden realizar, salvo en caso de fuerza mayor",
+          "Se pueden realizar libremente sin ninguna restricción",
+          "Solo se permiten con autorización sindical expresa",
+          "Quedan prohibidas en todo caso, sin excepción"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa al suprimir la excepción → la regla general prohíbe las horas extraordinarias, pero el texto admite la excepción de fuerza mayor → matiz importante frente a una prohibición absoluta.",
+        "nivel": "repaso1",
+        "id": "tema-40-q122"
+      },
+      {
+        "enunciado": "El mutuo acuerdo de las partes como causa de suspensión del contrato se sitúa en el texto:",
+        "opciones": [
+          "Fuera de la clasificación por voluntad del trabajador o del empresario",
+          "Dentro de las causas de suspensión por voluntad del trabajador",
+          "Dentro de las causas de suspensión por voluntad del empresario",
+          "Dentro de las causas de suspensión de naturaleza ETOP"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no pertenece a ninguna de las dos voluntades individuales → el mutuo acuerdo se sitúa fuera de esa clasificación → junto con la incapacidad temporal y la fuerza mayor temporal.",
+        "nivel": "repaso1",
+        "id": "tema-40-q123"
+      },
+      {
+        "enunciado": "¿Qué otra causa de suspensión, además del mutuo acuerdo, se sitúa fuera de la clasificación trabajador/empresario?",
+        "opciones": [
+          "Lo válidamente consignado en el contrato de trabajo",
+          "La excedencia forzosa por cuidado de hijo",
+          "El ejercicio del derecho de huelga",
+          "La suspensión disciplinaria por falta muy grave"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, las otras opciones pertenecen a causas del trabajador o del empresario → lo válidamente consignado en el contrato es, junto al mutuo acuerdo, una causa fuera de esa clasificación → ambas dependen de lo pactado entre las partes.",
+        "nivel": "repaso1",
+        "id": "tema-40-q124"
+      },
+      {
+        "enunciado": "La incapacidad temporal del trabajador se clasifica en el texto como causa de suspensión:",
+        "opciones": [
+          "Fuera de la clasificación por voluntad del trabajador o del empresario",
+          "Por voluntad del trabajador, igual que el ejercicio de huelga",
+          "Por voluntad del empresario, igual que el cierre legal",
+          "Dentro de las causas de suspensión de naturaleza ETOP"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa al atribuirla a la voluntad del trabajador → la incapacidad temporal se sitúa fuera de esa clasificación → junto con la fuerza mayor temporal y la privación de libertad sin sentencia condenatoria.",
+        "nivel": "repaso1",
+        "id": "tema-40-q125"
+      },
+      {
+        "enunciado": "La incapacidad temporal de los trabajadores, como causa de suspensión del contrato, ¿dónde se ubica dentro de la clasificación de causas?",
+        "opciones": [
+          "Fuera de la clasificación por voluntad del trabajador o del empresario",
+          "Dentro de las causas de suspensión por voluntad del trabajador",
+          "Dentro de las causas de suspensión por voluntad del empresario",
+          "Únicamente entre las causas de naturaleza disciplinaria"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: ni depende de la voluntad del trabajador ni de la del empresario. Junto al mutuo acuerdo, lo pactado en contrato, la fuerza mayor temporal y la privación de libertad sin sentencia, se sitúa fuera de esa clasificación.",
+        "nivel": "repaso1",
+        "id": "tema-40-q126"
+      },
+      {
+        "enunciado": "La privación de libertad del trabajador suspende el contrato de trabajo siempre que:",
+        "opciones": [
+          "No exista sentencia condenatoria, ya que de haberla los efectos serían extintivos",
+          "Exista sentencia condenatoria firme, cualquiera que sea su duración",
+          "La privación de libertad se prolongue durante más de un año completo",
+          "El trabajador lo solicite expresamente y por escrito al empresario"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, si hay sentencia condenatoria los efectos no son de suspensión sino extintivos → la suspensión opera cuando no hay sentencia condenatoria → distinción clave señalada expresamente en el texto.",
+        "nivel": "repaso1",
+        "id": "tema-40-q127"
+      },
+      {
+        "enunciado": "El Estatuto de los Trabajadores distingue las excedencias forzosas de las voluntarias atendiendo a:",
+        "opciones": [
+          "Sus efectos, y no al criterio clásico de las voluntades",
+          "Exclusivamente a la voluntad de las partes que las originan",
+          "La duración máxima legalmente permitida en cada caso",
+          "El tamaño de la empresa en la que se solicitan"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con el criterio clásico de voluntades → el ET distingue forzosas y voluntarias según sus efectos, no según quién las origina → matiz importante respecto al criterio tradicional.",
+        "nivel": "repaso1",
+        "id": "tema-40-q128"
+      },
+      {
+        "enunciado": "En la excedencia forzosa, la reserva del puesto de trabajo durante el primer año se refiere a:",
+        "opciones": [
+          "El puesto concreto que ocupaba el trabajador",
+          "Un puesto de cualquier grupo o categoría disponible",
+          "Solo una expectativa de reingreso sin reserva efectiva",
+          "Un puesto en otro centro de trabajo de la empresa"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es una mera expectativa como en la voluntaria → en la excedencia forzosa el primer año se reserva el puesto concreto, y después uno del mismo grupo o categoría → diferencia clave frente a la excedencia voluntaria.",
+        "nivel": "repaso1",
+        "id": "tema-40-q129"
+      },
+      {
+        "enunciado": "Además de la reserva del puesto, la excedencia forzosa reconoce al trabajador:",
+        "opciones": [
+          "El cómputo de antigüedad y el derecho a formación al reincorporarse",
+          "El derecho a un ascenso automático al finalizar la excedencia",
+          "El abono íntegro del salario durante toda la excedencia",
+          "La exención total de cotizar a la Seguridad Social"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con beneficios económicos que el texto no reconoce → la excedencia forzosa mantiene el cómputo de antigüedad y da derecho a formación convocada por el empresario al reincorporarse → no implica salario ni ascenso automático.",
+        "nivel": "repaso1",
+        "id": "tema-40-q130"
+      },
+      {
+        "enunciado": "En la excedencia voluntaria, el derecho del trabajador se limita a:",
+        "opciones": [
+          "Una expectativa de reingreso condicionada a vacante de categoría igual o análoga",
+          "La reserva efectiva del puesto concreto que ocupaba",
+          "El cómputo de antigüedad durante todo el periodo de excedencia",
+          "La reserva de un puesto del mismo grupo profesional garantizada"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no hay reserva efectiva como en la forzosa → la excedencia voluntaria solo otorga una expectativa de reingreso condicionada a vacante igual o análoga → por eso sus efectos son más débiles que los de la forzosa.",
+        "nivel": "repaso1",
+        "id": "tema-40-q131"
+      },
+      {
+        "enunciado": "Si durante la excedencia voluntaria se amortiza o se cubre la plaza del trabajador, ¿qué ocurre?",
+        "opciones": [
+          "La suspensión se desplaza por efectos extintivos",
+          "El trabajador conserva de forma automática el derecho al reingreso inmediato",
+          "La empresa queda obligada a crear una plaza equivalente",
+          "La excedencia se transforma automáticamente en forzosa"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no hay reingreso automático ni conversión en forzosa → si se amortiza o cubre la plaza, la suspensión se desplaza por efectos extintivos → consecuencia propia de la debilidad de la excedencia voluntaria.",
+        "nivel": "repaso1",
+        "id": "tema-40-q132"
+      },
+      {
+        "enunciado": "En la excedencia forzosa por designación o elección para cargo público que imposibilite la asistencia al trabajo, el reingreso debe producirse:",
+        "opciones": [
+          "En el mes siguiente al cese en el cargo público",
+          "En el plazo de 15 días desde el cese en el cargo público",
+          "En el plazo de tres meses desde el cese en el cargo público",
+          "En el plazo de un año desde el cese en el cargo público"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa con plazos más largos o más cortos → el texto fija el reingreso en el mes siguiente al cese en el cargo público → como uno de los supuestos de excedencia forzosa.",
+        "nivel": "repaso1",
+        "id": "tema-40-q133"
+      },
+      {
+        "enunciado": "Durante los dos años siguientes al primer año de excedencia por cuidado de hijo, ¿a qué tipo de puesto tiene derecho el trabajador?",
+        "opciones": [
+          "A un puesto del mismo grupo profesional o categoría equivalente",
+          "Al mismo puesto de trabajo concreto que ocupaba antes de la excedencia",
+          "A cualquier puesto vacante, sin relación con su grupo profesional",
+          "A ningún puesto, pues decae todo derecho de reingreso"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: la reserva del puesto exacto solo opera durante el primer año (excedencia forzosa a todos los efectos). En los dos años siguientes, la reserva queda referida a un puesto del mismo grupo profesional o categoría equivalente.",
+        "nivel": "repaso1",
+        "id": "tema-40-q134"
+      },
+      {
+        "enunciado": "Respecto a la excedencia por cuidado de hijo y los supuestos de excedencia forzosa, el texto señala que:",
+        "opciones": [
+          "El primer año tiene efectos de excedencia forzosa, con extensión a 15 o 18 meses en familia numerosa, y las pactadas en convenio no son una lista cerrada",
+          "Todo el periodo de tres años tiene siempre y en todo caso efectos de excedencia forzosa plena",
+          "La extensión por familia numerosa se limita a 6 meses en todos los casos, sin distinguir tipos",
+          "Las excedencias pactadas en convenio colectivo constituyen siempre una lista cerrada y no ampliable"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no todo el periodo de tres años tiene efectos de forzosa plena, ni la lista de convenio es cerrada → el primer año es forzosa, con extensión de 15 o 18 meses según el tipo de familia numerosa, y las excedencias de convenio no son cerradas → síntesis de los tres supuestos del texto.",
+        "nivel": "repaso1",
+        "id": "tema-40-q135"
+      },
+      {
+        "enunciado": "Según el tema, el abandono del puesto de trabajo por parte del trabajador...",
+        "opciones": [
+          "Es una dimisión tácita: cesación en el trabajo sin declaración expresa pero con intención de extinguir el contrato, sin comunicación al empresario",
+          "Aparece mencionado expresamente como causa de extinción en el artículo 49.1 del Estatuto de los Trabajadores",
+          "Es una dimisión expresa que exige comunicación escrita previa al empresario junto con una causa justificada",
+          "Equivale siempre a un despido disciplinario por faltas injustificadas de asistencia al trabajo"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: creer que el abandono está regulado expresamente en el art. 49.1 ET. Al revés → no se menciona expresamente, se deduce a sensu contrario, y consiste en una dimisión tácita: cesación sin declaración expresa, con intención de extinguir, sin comunicación.",
+        "nivel": "repaso2",
+        "id": "tema-40-q136"
+      },
+      {
+        "enunciado": "En relación con el abandono, ¿cuánto tiempo espera la empresa, según el tema, antes de considerarlo producido cuando la ausencia se debe a una baja por incapacidad laboral?",
+        "opciones": [
+          "Un mínimo de 3 días desde que se produce la ausencia por incapacidad laboral",
+          "Un mínimo de 15 días naturales desde el inicio de la baja médica",
+          "Un mínimo de 24 horas desde que se produce la primera ausencia al trabajo",
+          "Un mínimo de 10 días hábiles contados desde la última comunicación del trabajador"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con alargar el plazo de espera: el tema no habla de 15 días ni de 10 días hábiles. Dato correcto → la empresa espera un mínimo de 3 días cuando la ausencia se debe a una baja por incapacidad laboral, antes de valorarla como abandono.",
+        "nivel": "repaso2",
+        "id": "tema-40-q137"
+      },
+      {
+        "enunciado": "¿Qué indemnización corresponde, según el tema, al trabajador que extingue su contrato mediante abandono?",
+        "opciones": [
+          "Ninguna, salvo que exista pacto de permanencia en la empresa o incumplimiento del preaviso fijado en convenio",
+          "La misma indemnización que corresponde al despido improcedente, de 33 días de salario por año de servicio",
+          "La indemnización de 20 días de salario por año de servicio prevista para las extinciones por causas objetivas",
+          "Una indemnización equivalente a un mes de salario por cada año trabajado, sin excepción alguna"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: aplicar al abandono las indemnizaciones del despido. Al revés → el abandono no genera indemnización, salvo pacto de permanencia o incumplimiento del preaviso de convenio, al tratarse de una extinción por voluntad unilateral del trabajador.",
+        "nivel": "repaso2",
+        "id": "tema-40-q138"
+      },
+      {
+        "enunciado": "El tema señala una diferencia relevante entre el abandono y el despido disciplinario por faltas injustificadas de asistencia. ¿Cuál es?",
+        "opciones": [
+          "En ambos casos no hay indemnización, pero el despido disciplinario sí genera derecho a prestación por desempleo, a diferencia de la baja voluntaria",
+          "El abandono genera derecho a prestación por desempleo, mientras que el despido disciplinario lo excluye en todo caso",
+          "El despido disciplinario por faltas de asistencia siempre lleva aparejada indemnización, mientras que el abandono nunca la genera",
+          "Ambas figuras generan idéntico derecho a prestación por desempleo y a indemnización por despido"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: no es el abandono el que da acceso al desempleo. Dato correcto → ambos casos carecen de indemnización, pero solo el despido disciplinario genera derecho a prestación por desempleo, a diferencia de la baja voluntaria (abandono).",
+        "nivel": "repaso2",
+        "id": "tema-40-q139"
+      },
+      {
+        "enunciado": "La dimisión del trabajador, según el tema, se caracteriza por ser una extinción...",
+        "opciones": [
+          "Voluntaria, de duración indefinida y sin justa causa, sujeta solo a la carga de preavisar",
+          "Causal, que exige necesariamente la concurrencia de un incumplimiento grave del empresario",
+          "Tácita, equivalente al abandono, que no requiere preaviso alguno al empresario",
+          "Que solo puede ejercitarse mediante demanda judicial previa ante el juzgado de lo social"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: confundir la dimisión con la resolución causal del art. 50 ET. Al revés → la dimisión es una extinción ad nutum: voluntaria, indefinida y sin justa causa, con la única carga de preavisar.",
+        "nivel": "repaso2",
+        "id": "tema-40-q140"
+      },
+      {
+        "enunciado": "¿Qué plazos de preaviso cita el tema para la dimisión del trabajador?",
+        "opciones": [
+          "10, 20 o 30 días, según lo establecido por convenio colectivo o costumbre",
+          "15 días en todo caso, sin posibilidad de modulación por convenio colectivo",
+          "1, 2 o 3 meses, en función de la antigüedad del trabajador en la empresa",
+          "No existe plazo de preaviso, al ser la dimisión una extinción ad nutum e inmediata"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: que la dimisión no requiera justa causa no significa que carezca de preaviso. Dato correcto → el tema recoge plazos de 10, 20 o 30 días según convenio o costumbre.",
+        "nivel": "repaso2",
+        "id": "tema-40-q141"
+      },
+      {
+        "enunciado": "¿Qué carácter tienen las causas de resolución causal del artículo 50 ET, según el tema?",
+        "opciones": [
+          "Tienen carácter no taxativo, admitiendo causas no enumeradas expresamente en el precepto",
+          "Tienen carácter taxativo y cerrado, sin admitir ninguna causa distinta a las enumeradas",
+          "Son de carácter exclusivamente reglamentario, reguladas por norma de desarrollo y no por ley",
+          "Tienen carácter taxativo, aunque ampliable únicamente mediante pacto expreso en el contrato"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: pensar que el art. 50 ET es una lista cerrada. Al revés → el tema precisa expresamente que las causas de resolución causal no son taxativas.",
+        "nivel": "repaso2",
+        "id": "tema-40-q142"
+      },
+      {
+        "enunciado": "Entre las causas del artículo 50 ET para la resolución causal por el trabajador, el tema cita...",
+        "opciones": [
+          "Las modificaciones sustanciales de las condiciones de trabajo realizadas sin respetar el artículo 41 ET que menoscaben la dignidad del trabajador",
+          "Cualquier modificación sustancial de condiciones de trabajo, aunque se haya tramitado conforme al artículo 41 ET y no menoscabe la dignidad",
+          "El simple desacuerdo del trabajador con una movilidad funcional ordinaria dentro de su grupo profesional",
+          "La modificación no sustancial de condiciones de trabajo acordada de mutuo acuerdo entre las partes"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: no toda modificación sustancial habilita la resolución causal. Dato correcto → solo las realizadas sin respetar el art. 41 ET y que menoscaben la dignidad del trabajador.",
+        "nivel": "repaso2",
+        "id": "tema-40-q143"
+      },
+      {
+        "enunciado": "¿Qué otra causa de resolución causal del artículo 50 ET recoge el tema?",
+        "opciones": [
+          "La falta de pago o los retrasos continuados en el abono del salario pactado",
+          "El retraso puntual y aislado de un día en el abono de la nómina mensual",
+          "La reducción de jornada acordada legalmente con disminución proporcional del salario",
+          "El impago de complementos salariales no consolidados de carácter estrictamente voluntario"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: un retraso aislado no basta. Al revés → el tema exige falta de pago o retrasos continuados del salario para habilitar la resolución causal.",
+        "nivel": "repaso2",
+        "id": "tema-40-q144"
+      },
+      {
+        "enunciado": "¿Qué efectos produce, según el tema, la resolución causal del artículo 50 ET ejercitada con éxito por el trabajador?",
+        "opciones": [
+          "Extingue el contrato sin preaviso y con derecho a la indemnización propia del despido improcedente",
+          "Extingue el contrato con un preaviso obligatorio de 30 días y sin derecho a indemnización alguna",
+          "Extingue el contrato con la indemnización reducida de 20 días por año prevista para causas objetivas",
+          "Suspende temporalmente el contrato hasta que el empresario corrija el incumplimiento alegado"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: la resolución causal no es una suspensión ni exige preaviso. Dato correcto → extingue el contrato sin preaviso y con la indemnización propia del despido improcedente.",
+        "nivel": "repaso2",
+        "id": "tema-40-q145"
+      },
+      {
+        "enunciado": "¿Cómo debe tramitarse, según el tema, la resolución causal del artículo 50 ET?",
+        "opciones": [
+          "Mediante demanda ante el juez de lo social, en el plazo de un año, permaneciendo vigente la relación laboral salvo excepciones jurisprudenciales",
+          "Mediante una comunicación escrita directa y resolutoria dirigida al empresario, sin necesidad de intervención judicial alguna",
+          "Mediante demanda ante el juez de lo social, en el plazo de veinte días hábiles, con cese inmediato de la actividad laboral",
+          "Mediante solicitud a la autoridad laboral competente, que resuelve mediante un procedimiento administrativo específico"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: confundir el plazo con el de impugnación del despido (20 días). Al revés → el tema fija un plazo de un año, mediante demanda judicial, con la relación laboral vigente salvo excepciones jurisprudenciales.",
+        "nivel": "repaso2",
+        "id": "tema-40-q146"
+      },
+      {
+        "enunciado": "El despido, en los términos del tema, se define como...",
+        "opciones": [
+          "Un acto unilateral y recepticio del empresario, que no requiere el acuerdo del trabajador",
+          "Un acto bilateral que exige el acuerdo previo y expreso del trabajador afectado",
+          "Un acto unilateral del trabajador que pone fin a la relación laboral sin necesidad de notificación",
+          "Un acto administrativo, dictado por la autoridad laboral a petición expresa del empresario"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: el despido no es un acto del trabajador ni de la Administración. Dato correcto → es un acto unilateral y recepticio del empresario.",
+        "nivel": "repaso2",
+        "id": "tema-40-q147"
+      },
+      {
+        "enunciado": "¿Cuál de las siguientes es una causa tasada de despido disciplinario conforme a los artículos 54-55?",
+        "opciones": [
+          "La indisciplina o la desobediencia del trabajador en el desempeño de su puesto de trabajo",
+          "La disminución ocasional y justificada del rendimiento por causa de enfermedad acreditada",
+          "La solicitud razonable de adaptación del puesto de trabajo tras una ineptitud sobrevenida",
+          "El ejercicio legítimo del derecho de huelga convocada conforme a la normativa vigente"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: confundir causas objetivas (ineptitud) o derechos del trabajador (huelga) con causas disciplinarias. Al revés → la indisciplina o desobediencia sí es una causa tasada de despido disciplinario.",
+        "nivel": "repaso2",
+        "id": "tema-40-q148"
+      },
+      {
+        "enunciado": "Entre las causas tasadas de despido disciplinario, el tema cita...",
+        "opciones": [
+          "La transgresión de la buena fe contractual y el abuso de confianza en el desempeño del trabajo",
+          "El incumplimiento de objetivos comerciales fijados unilateralmente sin negociación colectiva",
+          "La disminución continuada e involuntaria del rendimiento derivada de una incapacidad reconocida",
+          "La ausencia justificada y debidamente comunicada por motivos de salud del trabajador"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: la disminución debe ser voluntaria para ser causa disciplinaria, no involuntaria. Dato correcto → la transgresión de la buena fe contractual y el abuso de confianza sí están tasados como causa de despido disciplinario.",
+        "nivel": "repaso2",
+        "id": "tema-40-q149"
+      },
+      {
+        "enunciado": "¿Qué otra conducta se incluye entre las causas tasadas de despido disciplinario?",
+        "opciones": [
+          "El acoso de cualquier tipo ejercido en el ámbito de la relación laboral",
+          "La participación legítima en actividades sindicales dentro del horario de trabajo",
+          "La negativa justificada a realizar horas extraordinarias no pactadas previamente",
+          "La reclamación formal de derechos laborales ante la Inspección de Trabajo"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: confundir el ejercicio legítimo de derechos con causas de despido. Al revés → el acoso de cualquier tipo sí constituye causa tasada de despido disciplinario.",
+        "nivel": "repaso2",
+        "id": "tema-40-q150"
+      },
+      {
+        "enunciado": "¿Qué requisito formal exige el tema para la notificación del despido disciplinario?",
+        "opciones": [
+          "Comunicación por escrito que exprese los hechos que lo motivan y la fecha en que tendrá efectos",
+          "Comunicación verbal inmediata, sin necesidad de constancia escrita posterior",
+          "Comunicación por escrito exclusivamente ante la autoridad laboral, sin notificación directa al trabajador",
+          "Comunicación escrita en la que basta con citar el artículo legal aplicable, sin detallar los hechos"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: citar solo el artículo no es suficiente. Dato correcto → la carta de despido debe expresar por escrito los hechos que lo motivan y la fecha de efectos.",
+        "nivel": "repaso2",
+        "id": "tema-40-q151"
+      },
+      {
+        "enunciado": "Si el empresario pretende subsanar defectos formales de un despido disciplinario mediante un nuevo despido, ¿en qué plazo debe hacerlo según el tema?",
+        "opciones": [
+          "Dentro de los 20 días siguientes al día después del primer despido",
+          "Dentro de los 60 días naturales siguientes a la fecha de efectos del primer despido",
+          "Dentro de los 15 días hábiles contados desde que el trabajador impugna el despido",
+          "No existe plazo, pudiendo subsanarse en cualquier momento mientras no haya sentencia firme"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: alargar el plazo o negar su existencia. Al revés → el nuevo despido subsanador solo cabe dentro de los 20 días siguientes al día después del primer despido.",
+        "nivel": "repaso2",
+        "id": "tema-40-q152"
+      },
+      {
+        "enunciado": "¿Qué efectos produce la calificación de despido disciplinario como procedente?",
+        "opciones": [
+          "No genera indemnización ni salarios de tramitación, pero sí da derecho a la prestación por desempleo",
+          "No genera indemnización ni derecho a prestación por desempleo en ningún caso",
+          "Genera la indemnización de 20 días de salario por año de servicio propia de las causas objetivas",
+          "Genera la readmisión obligatoria del trabajador con abono de los salarios dejados de percibir"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: negar el desempleo en el despido procedente es el error típico. Dato correcto → no hay indemnización ni salarios de tramitación, pero sí derecho a prestación por desempleo.",
+        "nivel": "repaso2",
+        "id": "tema-40-q153"
+      },
+      {
+        "enunciado": "Ante un despido disciplinario calificado como improcedente, ¿de qué plazo dispone el empresario para optar entre readmisión o indemnización?",
+        "opciones": [
+          "En un plazo de 5 días desde la notificación de la sentencia",
+          "En un plazo de 10 días hábiles desde la notificación de la sentencia",
+          "En un plazo de 20 días naturales desde que la sentencia adquiere firmeza",
+          "En un plazo de 30 días, coincidiendo con el preaviso de las causas objetivas"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: confundir este plazo con el de impugnación del despido (20 días) o con el preaviso de causas objetivas (15-30 días). Al revés → el tema fija un plazo de 5 días para la opción empresarial.",
+        "nivel": "repaso2",
+        "id": "tema-40-q154"
+      },
+      {
+        "enunciado": "¿Cuál es la indemnización prevista si el empresario opta por la extinción en un despido disciplinario improcedente?",
+        "opciones": [
+          "33 días de salario por año de servicio, con un máximo de 24 mensualidades",
+          "20 días de salario por año de servicio, con un máximo de 12 mensualidades",
+          "45 días de salario por año de servicio, sin límite máximo de mensualidades",
+          "33 días de salario por año de servicio, con un máximo de 12 mensualidades"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: no mezclar los topes del despido improcedente con los de las causas objetivas (20 días/12 mensualidades) ni con el régimen transitorio anterior a 2012 (45 días). Dato correcto → 33 días por año, máximo 24 mensualidades.",
+        "nivel": "repaso2",
+        "id": "tema-40-q155"
+      },
+      {
+        "enunciado": "Si el trabajador despedido improcedentemente es representante legal de los trabajadores o delegado sindical, ¿a quién corresponde la opción entre readmisión e indemnización?",
+        "opciones": [
+          "Siempre corresponde al trabajador despedido, por su condición de representante legal o delegado sindical",
+          "Siempre corresponde al empresario, igual que en el régimen general de los despidos improcedentes",
+          "Corresponde al juez de lo social, que decide según las circunstancias concretas del caso",
+          "Corresponde a la autoridad laboral, mediante resolución administrativa expresamente motivada"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: aplicar el régimen general de opción empresarial. Al revés → cuando el despedido es representante legal o delegado sindical, la opción corresponde siempre a él.",
+        "nivel": "repaso2",
+        "id": "tema-40-q156"
+      },
+      {
+        "enunciado": "¿Cuál de los siguientes supuestos determina la calificación de despido nulo conforme al artículo 55.5?",
+        "opciones": [
+          "El despido de una trabajadora víctima de violencia de género o violencia sexual",
+          "El despido fundado en una ineptitud sobrevenida del trabajador debidamente acreditada",
+          "El despido por faltas repetidas e injustificadas de asistencia al trabajo",
+          "El despido motivado por una disminución continuada y voluntaria del rendimiento"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: las otras opciones son causas de despido disciplinario u objetivo, no supuestos de nulidad. Dato correcto → el despido de víctimas de violencia de género o sexual está tasado como nulo en el art. 55.5.",
+        "nivel": "repaso2",
+        "id": "tema-40-q157"
+      },
+      {
+        "enunciado": "¿Qué efectos produce la calificación de despido nulo?",
+        "opciones": [
+          "La readmisión inmediata del trabajador con abono de los salarios dejados de percibir",
+          "La opción empresarial entre readmisión e indemnización, igual que en el despido improcedente",
+          "La extinción definitiva del contrato con indemnización de 33 días por año de servicio",
+          "La extinción del contrato sin indemnización, aunque con derecho a prestación por desempleo"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: aplicar al despido nulo la opción propia del improcedente. Al revés → el despido nulo conlleva la readmisión inmediata con abono de los salarios dejados de percibir.",
+        "nivel": "repaso2",
+        "id": "tema-40-q158"
+      },
+      {
+        "enunciado": "¿Cuál de las siguientes es una causa de extinción por causas objetivas del artículo 52?",
+        "opciones": [
+          "La ineptitud sobrevenida del trabajador o su falta de adaptación a modificaciones técnicas tras habérsele ofrecido formación",
+          "La transgresión de la buena fe contractual y el abuso de confianza en el desempeño del puesto",
+          "Las ofensas verbales o físicas al empresario o a otros trabajadores de la empresa",
+          "El acoso de cualquier tipo ejercido por el trabajador sobre otro compañero de trabajo"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: las demás son causas de despido disciplinario, no objetivo. Dato correcto → la ineptitud sobrevenida y la falta de adaptación tras formación ofrecida son causas objetivas del art. 52.",
+        "nivel": "repaso2",
+        "id": "tema-40-q159"
+      },
+      {
+        "enunciado": "Respecto a las faltas de asistencia como causa objetiva de extinción (20% en 2 meses o 25% en 4 meses), el tema precisa que...",
+        "opciones": [
+          "Este mecanismo de extinción por faltas de asistencia ha sido derogado por la Ley 1/2020",
+          "Sigue plenamente vigente en la actualidad, sin ninguna modificación legislativa posterior",
+          "Fue sustituido por un umbral único del 10% de jornadas hábiles en un periodo de 6 meses",
+          "Solo resulta aplicable a las empresas de más de 300 trabajadores desde su aprobación"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: dar por vigente un mecanismo ya derogado. Al revés → la causa objetiva de faltas de asistencia (20% en 2 meses o 25% en 4 meses) fue derogada por la Ley 1/2020.",
+        "nivel": "repaso2",
+        "id": "tema-40-q160"
+      },
+      {
+        "enunciado": "¿Qué exige el procedimiento de extinción por causas objetivas del artículo 52 en cuanto a indemnización y preaviso?",
+        "opciones": [
+          "Indemnización de 20 días de salario por año, máximo 12 mensualidades, y preaviso de 15 días con licencia de 6 horas semanales para buscar empleo",
+          "Indemnización de 33 días de salario por año, máximo 24 mensualidades, y preaviso de 30 días sin licencia para buscar empleo",
+          "Indemnización de 20 días de salario por año, máximo 24 mensualidades, y preaviso de 10 días con licencia de 4 horas semanales",
+          "Indemnización de 45 días de salario por año, máximo 12 mensualidades, y preaviso de 15 días sin licencia alguna"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: no confundir estos topes con los del despido improcedente (33 días/24 mensualidades). Dato correcto → causas objetivas: 20 días/año, máximo 12 mensualidades, preaviso de 15 días y licencia de 6 horas semanales.",
+        "nivel": "repaso2",
+        "id": "tema-40-q161"
+      },
+      {
+        "enunciado": "¿Qué umbrales de trabajadores afectados en 90 días determinan la existencia de un despido colectivo, según el tema?",
+        "opciones": [
+          "10 trabajadores en empresas de menos de 100, el 10% de la plantilla en empresas de 100 a 300, o 30 trabajadores en empresas de más de 300",
+          "5 trabajadores en empresas de menos de 50, el 20% de la plantilla en empresas de 50 a 200, o 50 trabajadores en empresas de más de 200",
+          "10 trabajadores en empresas de menos de 100, el 25% de la plantilla en empresas de 100 a 300, o 50 trabajadores en empresas de más de 300",
+          "15 trabajadores en empresas de menos de 150, el 10% de la plantilla en empresas de 150 a 300, o 30 trabajadores en empresas de más de 300"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: alterar los tramos de plantilla o los porcentajes. Al revés → los umbrales correctos son 10 trabajadores (<100), 10% de plantilla (100-300) o 30 trabajadores (>300), en 90 días.",
+        "nivel": "repaso2",
+        "id": "tema-40-q162"
+      },
+      {
+        "enunciado": "En el despido colectivo, ¿qué duración tiene el periodo de consultas y cuándo es obligatorio el plan de recolocación externa, según el tema?",
+        "opciones": [
+          "Periodo de consultas de máximo 30 días naturales (15 si la empresa tiene menos de 50 trabajadores), y plan de recolocación obligatorio si afecta a más de 50 trabajadores",
+          "Periodo de consultas de máximo 15 días naturales en todo caso, y plan de recolocación obligatorio si afecta a más de 100 trabajadores",
+          "Periodo de consultas de máximo 60 días naturales, y plan de recolocación voluntario cualquiera que sea el número de afectados",
+          "Periodo de consultas de máximo 30 días naturales (45 si la empresa tiene menos de 50 trabajadores), y plan de recolocación obligatorio si afecta a más de 30 trabajadores"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: no invertir el plazo reducido (15 días es para empresas pequeñas, no al revés). Dato correcto → máximo 30 días naturales (15 si <50 trabajadores), y plan de recolocación externa obligatorio si afecta a más de 50 trabajadores, con duración mínima de 6 meses.",
+        "nivel": "repaso2",
+        "id": "tema-40-q163"
+      },
+      {
+        "enunciado": "La extinción del contrato por fuerza mayor, regulada en el artículo 49, se caracteriza porque...",
+        "opciones": [
+          "Debe ser constatada por la autoridad laboral, por un hecho extraordinario que impide la continuidad normal de la actividad con efectos definitivos",
+          "Puede ser declarada unilateralmente por el propio empresario, sin necesidad de intervención alguna de la autoridad laboral competente",
+          "Exige siempre la tramitación previa de un despido colectivo, cualquiera que sea el número de trabajadores afectados por la medida",
+          "Produce únicamente efectos temporales, equiparándose en todo caso a una suspensión del contrato de trabajo"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: pensar que basta la decisión unilateral del empresario o que sus efectos son solo temporales. Al revés → la fuerza mayor debe ser constatada por la autoridad laboral y supone un hecho extraordinario con efectos previsiblemente definitivos.",
+        "nivel": "repaso2",
+        "id": "tema-40-q164"
+      },
+      {
+        "enunciado": "Según la infografía de indemnizaciones, ¿cómo se calcula la indemnización por despido improcedente de un trabajador indefinido que a 12-2-2012 ya acumulaba más de 24 mensualidades?",
+        "opciones": [
+          "Sumando dos tramos: hasta el 12-2-2012, 45 días por año con un máximo de 42 mensualidades en total; y desde esa fecha, 33 días por año con un máximo de 24 mensualidades",
+          "Aplicando un único tramo de 33 días por año de servicio desde el inicio de toda la relación laboral, con un máximo de 24 mensualidades",
+          "Aplicando un único tramo de 45 días por año de servicio desde el inicio de toda la relación laboral, sin ningún límite máximo de mensualidades",
+          "Sumando dos tramos invertidos: hasta el 12-2-2012, 33 días por año con un máximo de 24 mensualidades; y desde esa fecha, 45 días por año sin límite"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo: no aplicar un único régimen ni invertir los tramos. Dato correcto → el régimen transitorio suma dos tramos: hasta 12-2-2012, 45 días/año (máximo 42 mensualidades en total) y desde esa fecha, 33 días/año (máximo 24 mensualidades).",
+        "nivel": "repaso2",
+        "id": "tema-40-q165"
+      }
+    ]
+  },
+  {
+    "id": "tema-41",
+    "bloque": "Bloque II. Derecho Administrativo",
+    "titulo": "Tema 41. El sistema español de Seguridad Social.",
+    "preguntas": [
+      {
+        "enunciado": "¿En qué año impulsó Bismarck el modelo alemán de seguros sociales que inspira el sistema español de Seguridad Social?",
+        "opciones": [
+          "1881",
+          "1900",
+          "1942",
+          "1919"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo con confundir fechas de otros hitos sociales → el texto sitúa el impulso de Bismarck en 1881 → es el origen del modelo profesional y contributivo.",
+        "parte": 1,
+        "id": "tema-41-q1"
+      },
+      {
+        "enunciado": "¿Qué autor impulsó el modelo inglés de corte universalista que también influye en el sistema español?",
+        "opciones": [
+          "Beveridge",
+          "Bismarck",
+          "Keynes",
+          "Attlee"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: Bismarck es el otro modelo citado, el alemán → el modelo inglés universalista lo impulsó Beveridge → financiado vía impuestos para toda la población.",
+        "parte": 1,
+        "id": "tema-41-q2"
+      },
+      {
+        "enunciado": "El modelo alemán impulsado por Bismarck en 1881 se caracteriza, según el texto, por ser de corte:",
+        "opciones": [
+          "Profesional y contributivo",
+          "Universalista y asistencial",
+          "Voluntario y complementario",
+          "Autonómico y descentralizado"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: lo universalista y financiado por impuestos es el modelo inglés → el modelo alemán es profesional y contributivo, basado en seguros sociales obligatorios vinculados al trabajo.",
+        "parte": 1,
+        "id": "tema-41-q3"
+      },
+      {
+        "enunciado": "El modelo inglés impulsado por Beveridge se caracteriza por estar dirigido a:",
+        "opciones": [
+          "Toda la población, con independencia de su situación laboral",
+          "Solo a los trabajadores por cuenta ajena asegurados",
+          "Exclusivamente a los funcionarios públicos",
+          "Solo a quienes cotizasen previamente un mínimo de años"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, eso describe el modelo bismarckiano vinculado al trabajo → el modelo de Beveridge es universalista y se dirige a toda la población con independencia de su situación laboral.",
+        "parte": 1,
+        "id": "tema-41-q4"
+      },
+      {
+        "enunciado": "¿Cómo se financia, según el texto, el modelo inglés de Beveridge?",
+        "opciones": [
+          "Vía impuestos",
+          "Vía seguros sociales obligatorios vinculados al trabajo",
+          "Vía cuotas empresariales exclusivamente",
+          "Vía aportaciones voluntarias de mutualidades"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: los seguros obligatorios vinculados al trabajo son el rasgo bismarckiano → el modelo inglés se financia vía impuestos, de ahí su carácter universalista.",
+        "parte": 1,
+        "id": "tema-41-q5"
+      },
+      {
+        "enunciado": "El sistema español de Seguridad Social, según el texto, combina elementos de ambos modelos europeos mediante:",
+        "opciones": [
+          "Un núcleo contributivo de inspiración bismarckiana y prestaciones no contributivas de inspiración beveridgiana",
+          "Un núcleo únicamente asistencial, sin ningún componente contributivo vinculado al trabajo",
+          "Un sistema exclusivamente contributivo sin prestaciones universalistas",
+          "Un sistema basado solo en el modelo inglés sin rasgos bismarckianos"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el texto no excluye ninguno de los dos modelos → el sistema español combina un núcleo contributivo (bismarckiano) con prestaciones no contributivas universalistas (beveridgianas).",
+        "parte": 1,
+        "id": "tema-41-q6"
+      },
+      {
+        "enunciado": "El modelo alemán de Bismarck, según el texto, se basa en:",
+        "opciones": [
+          "Seguros sociales obligatorios vinculados al trabajo",
+          "Impuestos generales dirigidos a toda la población",
+          "Aportaciones libres de colegios profesionales",
+          "Convenios internacionales de reciprocidad"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: los impuestos generales para toda la población son rasgo del modelo inglés → el modelo alemán se basa en seguros sociales obligatorios vinculados al trabajo.",
+        "parte": 1,
+        "id": "tema-41-q7"
+      },
+      {
+        "enunciado": "¿En qué artículo de la Constitución Española se encuentra el fundamento del sistema de Seguridad Social?",
+        "opciones": [
+          "Artículo 41",
+          "Artículo 14",
+          "Artículo 35",
+          "Artículo 50"
+        ],
+        "correcta": 0,
+        "explicacion": "Cuidado, no lo confundas con otros derechos sociales de la CE → el fundamento constitucional de la Seguridad Social está en el artículo 41 CE.",
+        "parte": 1,
+        "id": "tema-41-q8"
+      },
+      {
+        "enunciado": "Según el artículo 41 CE, los poderes públicos mantendrán un régimen público de Seguridad Social para:",
+        "opciones": [
+          "Todos los ciudadanos",
+          "Únicamente los trabajadores por cuenta ajena",
+          "Solo quienes acrediten residencia legal ininterrumpida",
+          "Exclusivamente los funcionarios públicos"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el texto no limita el régimen público a un colectivo concreto de trabajadores → el art. 41 CE habla de mantener un régimen público para todos los ciudadanos.",
+        "parte": 1,
+        "id": "tema-41-q9"
+      },
+      {
+        "enunciado": "El artículo 41 CE dispone que el régimen público de Seguridad Social garantizará asistencia y prestaciones sociales suficientes ante situaciones de necesidad, especialmente en caso de:",
+        "opciones": [
+          "Desempleo",
+          "Jubilación anticipada",
+          "Incapacidad permanente total",
+          "Accidente de trabajo"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: todas suenan a contingencias de Seguridad Social, pero el texto cita expresamente una → el art. 41 CE menciona especialmente el caso de desempleo.",
+        "parte": 1,
+        "id": "tema-41-q10"
+      },
+      {
+        "enunciado": "Según el artículo 41 CE, la asistencia y prestaciones complementarias serán:",
+        "opciones": [
+          "Libres",
+          "Obligatorias para todos los ciudadanos",
+          "Gestionadas exclusivamente por el Estado",
+          "Financiadas únicamente con cotizaciones"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: lo obligatorio es el régimen público, no el complementario → el art. 41 CE establece que la asistencia y prestaciones complementarias serán libres.",
+        "parte": 1,
+        "id": "tema-41-q11"
+      },
+      {
+        "enunciado": "Del artículo 41 CE se extraen dos ámbitos del sistema de Seguridad Social, que son:",
+        "opciones": [
+          "El ámbito público y obligatorio, y el ámbito voluntario y complementario",
+          "El ámbito estatal centralizado y el ámbito autonómico descentralizado",
+          "El ámbito contributivo y el ámbito sancionador",
+          "El ámbito nacional y el ámbito internacional"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se trata de un reparto territorial de competencias → los dos ámbitos que distingue el texto son el público y obligatorio, y el voluntario y complementario.",
+        "parte": 1,
+        "id": "tema-41-q12"
+      },
+      {
+        "enunciado": "El ámbito público y obligatorio del sistema de Seguridad Social se caracteriza, según el texto, por:",
+        "opciones": [
+          "Constituir el núcleo del sistema, obligatorio para quienes estén incluidos en su campo de aplicación",
+          "Ser de carácter libre y poder ser desarrollado por mutualidades",
+          "Limitarse únicamente al desarrollo de planes de pensiones privados individuales",
+          "Depender exclusivamente de la iniciativa de los colegios profesionales privados"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: lo libre y desarrollado por mutualidades es el ámbito voluntario → el ámbito público y obligatorio constituye el núcleo del sistema y es obligatorio para los incluidos en su campo de aplicación.",
+        "parte": 1,
+        "id": "tema-41-q13"
+      },
+      {
+        "enunciado": "El ámbito voluntario y complementario del sistema de Seguridad Social puede ser desarrollado, según el texto, por:",
+        "opciones": [
+          "Colegios profesionales, mutualidades y planes de pensiones",
+          "Únicamente el Instituto Nacional de la Seguridad Social",
+          "Exclusivamente los regímenes especiales",
+          "Solo las Comunidades Autónomas competentes en la materia"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es un ámbito gestionado en exclusiva por un organismo público → el ámbito voluntario puede desarrollarse por colegios profesionales, mutualidades, planes de pensiones, etc.",
+        "parte": 1,
+        "id": "tema-41-q14"
+      },
+      {
+        "enunciado": "¿A qué españoles protege el sistema de Seguridad Social según el texto, con carácter general?",
+        "opciones": [
+          "A los españoles residentes en España",
+          "Solo a los españoles que coticen en el extranjero",
+          "Únicamente a los españoles mayores de 65 años",
+          "Solo a los españoles afiliados a un colegio profesional"
+        ],
+        "correcta": 0,
+        "explicacion": "Cuidado, el texto no limita la protección por edad ni por colegiación → protege con carácter general a los españoles residentes en España.",
+        "parte": 1,
+        "id": "tema-41-q15"
+      },
+      {
+        "enunciado": "¿En qué casos protege el sistema a los españoles NO residentes en España, según el texto?",
+        "opciones": [
+          "En los casos específicamente previstos en normas especiales o internacionales",
+          "En todos los casos, sin excepción ni necesidad de norma especial",
+          "Nunca, quedan excluidos totalmente de cualquier protección",
+          "Solo si trabajan para una empresa española en el extranjero"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: no es ni protección total ni exclusión total → el texto prevé su protección en los casos específicamente contemplados en normas especiales o internacionales.",
+        "parte": 1,
+        "id": "tema-41-q16"
+      },
+      {
+        "enunciado": "¿En qué términos protege el sistema a los extranjeros que residan o se encuentren legalmente en España?",
+        "opciones": [
+          "En los previstos en la normativa de extranjería y en Convenios Internacionales y Reglamentos de la UE",
+          "En los mismos términos que a los españoles no residentes en el extranjero",
+          "Solo mediante convenio especial suscrito de forma individual y voluntaria",
+          "Únicamente si acreditan diez años de residencia legal continuada"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el texto no exige un plazo mínimo de residencia para esta regla general → remite a la normativa de extranjería y a los Convenios Internacionales y Reglamentos de la UE.",
+        "parte": 1,
+        "id": "tema-41-q17"
+      },
+      {
+        "enunciado": "La estructura del sistema de Seguridad Social, según el texto, está regulada en:",
+        "opciones": [
+          "El Real Decreto Legislativo 8/2015, de 30 de octubre",
+          "La Ley 40/2015, de 1 de octubre, de Régimen Jurídico",
+          "El Real Decreto Legislativo 1/1994, de 20 de junio",
+          "La Ley Orgánica 3/2007, de 22 de marzo"
+        ],
+        "correcta": 0,
+        "explicacion": "Cuidado con confundir con otras normas administrativas → la estructura se regula en el RDL 8/2015, de 30 de octubre, que aprueba el Texto Refundido de la Ley General de la Seguridad Social.",
+        "parte": 1,
+        "id": "tema-41-q18"
+      },
+      {
+        "enunciado": "¿Qué texto legal aprueba el Real Decreto Legislativo 8/2015, de 30 de octubre?",
+        "opciones": [
+          "El Texto Refundido de la Ley General de la Seguridad Social",
+          "El Texto Refundido del Estatuto de los Trabajadores",
+          "El Texto Refundido de la Ley del Estatuto Básico del Empleado Público",
+          "La Ley de Procedimiento Administrativo Común"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: hay otros textos refundidos laborales, pero el texto es claro → el RDL 8/2015 aprueba el Texto Refundido de la Ley General de la Seguridad Social (TRLGSS).",
+        "parte": 1,
+        "id": "tema-41-q19"
+      },
+      {
+        "enunciado": "Según el texto, la estructura del sistema de Seguridad Social se compone de cuatro elementos: el Régimen General, los regímenes especiales, los sistemas especiales y:",
+        "opciones": [
+          "Los regímenes voluntarios",
+          "Los regímenes autonómicos",
+          "Los regímenes transitorios",
+          "Los regímenes profesionales"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no existe esa categoría autonómica en el texto → el cuarto elemento de la estructura son los regímenes voluntarios (convenio especial, seguro escolar, etc.).",
+        "parte": 1,
+        "id": "tema-41-q20"
+      },
+      {
+        "enunciado": "¿Cómo define el texto a los sistemas especiales dentro de la estructura de la Seguridad Social?",
+        "opciones": [
+          "No son regímenes distintos, sino especialidades dentro de un régimen, generalmente el General",
+          "Son regímenes totalmente independientes del Régimen General",
+          "Son la denominación alternativa de los regímenes voluntarios",
+          "Son el conjunto de convenios internacionales de Seguridad Social"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: no constituyen regímenes aparte → los sistemas especiales son especialidades dentro de un régimen, normalmente el Régimen General, por las peculiaridades de ciertas actividades.",
+        "parte": 1,
+        "id": "tema-41-q21"
+      },
+      {
+        "enunciado": "¿Qué ejemplos de regímenes voluntarios cita el texto?",
+        "opciones": [
+          "El convenio especial y el seguro escolar",
+          "El RETA y el Régimen Especial del Mar",
+          "La industria resinera y los empleados de hogar",
+          "El personal de alta dirección y los socios de cooperativas"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, esas otras opciones son regímenes especiales o sistemas especiales, no voluntarios → el texto cita como regímenes voluntarios el convenio especial y el seguro escolar.",
+        "parte": 1,
+        "id": "tema-41-q22"
+      },
+      {
+        "enunciado": "El artículo 136.1 TRLGSS incluye en el Régimen General, en condición de trabajadores por cuenta ajena, a:",
+        "opciones": [
+          "Quienes presten servicios retribuidos por cuenta ajena",
+          "Quienes realicen trabajos de amistad o buena vecindad",
+          "Quienes trabajen exclusivamente en el Régimen Especial del Mar",
+          "Quienes estén matriculados en el Régimen Especial de Estudiantes"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: los trabajos de amistad o buena vecindad están excluidos, no incluidos → el art. 136.1 incluye a quienes presten servicios retribuidos por cuenta ajena.",
+        "parte": 1,
+        "id": "tema-41-q23"
+      },
+      {
+        "enunciado": "¿Qué colectivos recoge el artículo 136.2 TRLGSS como asimilados a trabajadores por cuenta ajena en el Régimen General?",
+        "opciones": [
+          "El personal al servicio de la Administración, el personal de alta dirección y los socios trabajadores de cooperativas de trabajo asociado",
+          "Los trabajadores incluidos en el Régimen Especial del Mar y en el de la Minería del Carbón",
+          "Los trabajadores agrarios por cuenta ajena dedicados a labores de frutas y hortalizas",
+          "Los militares integrados en el Instituto Social de las Fuerzas Armadas, un régimen distinto"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, esas otras opciones pertenecen a regímenes o sistemas especiales distintos → el art. 136.2 asimila, entre otros, al personal de la Administración, al de alta dirección y a los socios trabajadores de cooperativas de trabajo asociado.",
+        "parte": 1,
+        "id": "tema-41-q24"
+      },
+      {
+        "enunciado": "Según el artículo 137 TRLGSS, quedan excluidos del Régimen General los trabajos realizados a título de:",
+        "opciones": [
+          "Amistad, benevolencia o buena vecindad",
+          "Contrato temporal de corta duración",
+          "Prácticas formativas no remuneradas",
+          "Voluntariado social reconocido por ley"
+        ],
+        "correcta": 0,
+        "explicacion": "Cuidado, no se trata de prácticas ni de voluntariado reglado → el art. 137 excluye expresamente los trabajos a título de amistad, benevolencia o buena vecindad.",
+        "parte": 1,
+        "id": "tema-41-q25"
+      },
+      {
+        "enunciado": "El artículo 137 TRLGSS excluye también del Régimen General los trabajos comprendidos en el campo de aplicación de:",
+        "opciones": [
+          "El Régimen Especial del Mar y el Régimen Especial de la Minería del Carbón",
+          "El Régimen Especial de Autónomos y el de Estudiantes",
+          "Los sistemas especiales de industria resinera y empleados de hogar",
+          "El régimen de clases pasivas de los funcionarios"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: autónomos, estudiantes, sistemas especiales o clases pasivas no son los citados en este artículo → el art. 137 excluye los trabajos del Régimen Especial del Mar y de la Minería del Carbón.",
+        "parte": 1,
+        "id": "tema-41-q26"
+      },
+      {
+        "enunciado": "¿Cuál de los siguientes es, según el texto, un sistema especial dentro del Régimen General?",
+        "opciones": [
+          "El de la industria resinera",
+          "El de los trabajadores autónomos",
+          "El de los trabajadores del mar",
+          "El de los funcionarios públicos"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: autónomos, mar y funcionarios son regímenes especiales del art. 10.2, no sistemas especiales → la industria resinera sí es un sistema especial dentro del Régimen General.",
+        "parte": 1,
+        "id": "tema-41-q27"
+      },
+      {
+        "enunciado": "El sistema especial de trabajadores agrarios por cuenta ajena se refiere, según el texto, a labores de:",
+        "opciones": [
+          "Frutas y hortalizas",
+          "Minería del carbón",
+          "Industria textil",
+          "Construcción naval"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, minería, textil y construcción naval no aparecen como sistemas especiales en el texto → el sistema especial agrario citado es el dedicado a labores de frutas y hortalizas.",
+        "parte": 1,
+        "id": "tema-41-q28"
+      },
+      {
+        "enunciado": "¿Qué sistema especial cita el texto para los trabajadores de salas de fiestas y discotecas?",
+        "opciones": [
+          "El de artistas de salas de fiestas y discotecas",
+          "El del personal de alta dirección",
+          "El de empleados de hogar y del servicio doméstico",
+          "El de estudiantes en prácticas"
+        ],
+        "correcta": 0,
+        "explicacion": "Cuidado, no lo confundas con otros sistemas especiales del texto → existe un sistema especial propio para los trabajadores de salas de fiestas y discotecas (artistas).",
+        "parte": 1,
+        "id": "tema-41-q29"
+      },
+      {
+        "enunciado": "¿Cuál de estos es, según el texto, un sistema especial dentro del Régimen General por las peculiaridades de la actividad?",
+        "opciones": [
+          "El de empleados de hogar",
+          "El de los trabajadores del mar",
+          "El del Instituto Social de las Fuerzas Armadas",
+          "El de los funcionarios civiles del Estado"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: mar, ISFAS y funcionarios civiles son regímenes especiales del art. 10.2 → el de empleados de hogar es uno de los sistemas especiales que cita el texto.",
+        "parte": 1,
+        "id": "tema-41-q30"
+      },
+      {
+        "enunciado": "El artículo 10.2 TRLGSS prevé el establecimiento de regímenes especiales para actividades profesionales en las que sea preciso, por su naturaleza o peculiares condiciones de tiempo, lugar o procesos productivos, asegurar:",
+        "opciones": [
+          "La adecuada aplicación de los beneficios de la Seguridad Social",
+          "La reducción de las cotizaciones empresariales",
+          "La exclusión total de dichas actividades del sistema",
+          "La aplicación exclusiva del ámbito voluntario"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el fin no es reducir cotizaciones ni excluir actividades → el art. 10.2 busca precisamente la adecuada aplicación de los beneficios de la Seguridad Social a esas actividades.",
+        "parte": 1,
+        "id": "tema-41-q31"
+      },
+      {
+        "enunciado": "¿Qué régimen especial del artículo 10.2 TRLGSS protege a los trabajadores por cuenta propia?",
+        "opciones": [
+          "El Régimen Especial de Trabajadores por Cuenta Propia o Autónomos (RETA)",
+          "El Régimen Especial de los Trabajadores del Mar",
+          "El Régimen Especial de los Estudiantes matriculados",
+          "El Régimen Especial de los Funcionarios Públicos"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: mar, estudiantes y funcionarios son otros regímenes especiales distintos → el que protege a los trabajadores por cuenta propia es el RETA.",
+        "parte": 1,
+        "id": "tema-41-q32"
+      },
+      {
+        "enunciado": "Según el texto, ¿qué régimen especial protege a los trabajadores del mar?",
+        "opciones": [
+          "El Régimen Especial de los Trabajadores del Mar",
+          "El Régimen Especial de Autónomos",
+          "El sistema especial de la industria resinera",
+          "El Régimen Especial de los Estudiantes"
+        ],
+        "correcta": 0,
+        "explicacion": "Cuidado, la industria resinera es un sistema especial del Régimen General, no de este colectivo → los trabajadores del mar se encuadran en el Régimen Especial de los Trabajadores del Mar.",
+        "parte": 1,
+        "id": "tema-41-q33"
+      },
+      {
+        "enunciado": "El Régimen Especial de los Funcionarios Públicos, civiles y militares, se vincula, según el texto, al:",
+        "opciones": [
+          "Régimen de clases pasivas",
+          "Régimen General sin especialidad alguna",
+          "Sistema especial de empleados de hogar",
+          "Convenio especial de Seguridad Social"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se trata de una mera especialidad del Régimen General ni de un convenio especial → el texto lo vincula al régimen de clases pasivas.",
+        "parte": 1,
+        "id": "tema-41-q34"
+      },
+      {
+        "enunciado": "¿Qué organismo gestiona, según el texto, el Régimen Especial de los Funcionarios Públicos para el personal militar?",
+        "opciones": [
+          "El Instituto Social de las Fuerzas Armadas (ISFAS)",
+          "El Instituto Nacional de la Seguridad Social (INSS)",
+          "La Tesorería General de la Seguridad Social (TGSS)",
+          "El Instituto Nacional de Gestión Sanitaria (INGESA)"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: INSS, TGSS e INGESA son organismos generales de la Seguridad Social → el texto señala específicamente al ISFAS como gestor para el personal militar.",
+        "parte": 1,
+        "id": "tema-41-q35"
+      },
+      {
+        "enunciado": "¿Qué régimen especial del artículo 10.2 TRLGSS protege a un colectivo definido por su condición académica?",
+        "opciones": [
+          "El Régimen Especial de los Estudiantes",
+          "El Régimen Especial de los Trabajadores del Mar",
+          "El Régimen Especial de Autónomos",
+          "El Régimen Especial de Funcionarios Públicos"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: mar, autónomos y funcionarios se definen por su actividad laboral, no académica → el Régimen Especial de los Estudiantes es el que menciona el texto para ese colectivo.",
+        "parte": 1,
+        "id": "tema-41-q36"
+      },
+      {
+        "enunciado": "Además de los regímenes especiales citados expresamente, el artículo 10.2 TRLGSS prevé que se puedan establecer regímenes especiales para:",
+        "opciones": [
+          "Otros cualesquiera grupos que puedan determinarse por Ley",
+          "Cualquier colectivo que lo solicite mediante convenio especial",
+          "Los trabajadores que superen una determinada edad",
+          "Las empresas con más de cincuenta trabajadores"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no basta una solicitud, una edad o un tamaño de empresa → el art. 10.2 deja abierta la posibilidad de establecer regímenes para otros grupos que se determinen por Ley.",
+        "parte": 1,
+        "id": "tema-41-q37"
+      },
+      {
+        "enunciado": "¿Cuál de los siguientes NO es, según el texto, un sistema especial dentro del Régimen General?",
+        "opciones": [
+          "El Régimen Especial de los Trabajadores del Mar",
+          "El de la industria resinera forestal",
+          "El de empleados de hogar y servicio doméstico",
+          "El de trabajadores de salas de fiestas y discotecas"
+        ],
+        "correcta": 0,
+        "explicacion": "Cuidado, las otras tres sí son sistemas especiales citados en el texto → el Régimen Especial del Mar es un régimen especial del art. 10.2, no un sistema especial.",
+        "parte": 1,
+        "id": "tema-41-q38"
+      },
+      {
+        "enunciado": "¿Cuál de los siguientes NO figura entre los regímenes especiales del artículo 10.2 TRLGSS citados en el texto?",
+        "opciones": [
+          "El sistema especial de empleados de hogar",
+          "El Régimen Especial de Trabajadores por Cuenta Propia o Autónomos",
+          "El Régimen Especial de los Trabajadores del Mar",
+          "El Régimen Especial de los Funcionarios Públicos"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: autónomos, mar y funcionarios sí son regímenes especiales del art. 10.2 → empleados de hogar es un sistema especial del Régimen General, no un régimen especial.",
+        "parte": 1,
+        "id": "tema-41-q39"
+      },
+      {
+        "enunciado": "En síntesis, el sistema español de Seguridad Social se estructura sobre un núcleo contributivo de inspiración bismarckiana y prestaciones no contributivas de carácter:",
+        "opciones": [
+          "Universalista, de inspiración beveridgiana",
+          "Exclusivamente profesional, de inspiración bismarckiana",
+          "Autonómico, de inspiración territorial",
+          "Voluntario, gestionado solo por mutualidades"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: lo profesional y vinculado al trabajo es el rasgo bismarckiano del núcleo contributivo → las prestaciones no contributivas son de carácter universalista, de inspiración beveridgiana.",
+        "parte": 1,
+        "id": "tema-41-q40"
+      },
+      {
+        "enunciado": "¿A cargo de qué organismo se realiza la afiliación a la Seguridad Social?",
+        "opciones": [
+          "El Instituto Nacional de la Seguridad Social (INSS)",
+          "La Tesorería General de la Seguridad Social (TGSS)",
+          "El Servicio Público de Empleo Estatal (SPEE)",
+          "Las Mutuas Colaboradoras con la Seguridad Social (MCSS)"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no es el INSS, que gestiona las prestaciones económicas → la afiliación corresponde en exclusiva a la TGSS → es un acto administrativo único en la vida laboral del trabajador.",
+        "parte": 2,
+        "id": "tema-41-q41"
+      },
+      {
+        "enunciado": "La afiliación, para quienes están incluidos en el campo de aplicación del sistema, tiene carácter:",
+        "opciones": [
+          "Voluntaria",
+          "Obligatoria",
+          "Potestativa",
+          "Discrecional"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés: no es voluntaria ni potestativa → la afiliación es obligatoria para quienes estén incluidos en el campo de aplicación del sistema.",
+        "parte": 2,
+        "id": "tema-41-q42"
+      },
+      {
+        "enunciado": "El hecho de que exista una sola afiliación para toda la vida laboral, con independencia de los cambios de actividad o de régimen, responde a su carácter:",
+        "opciones": [
+          "Temporal",
+          "Revisable",
+          "Única",
+          "Periódica"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, no es temporal ni periódica → es única: una sola afiliación para toda la vida laboral, con independencia de los cambios de actividad o de régimen.",
+        "parte": 2,
+        "id": "tema-41-q43"
+      },
+      {
+        "enunciado": "Que la afiliación no se extinga aunque el trabajador deje de prestar servicios es consecuencia de su carácter:",
+        "opciones": [
+          "Vitalicio",
+          "Renovable",
+          "Suspendido",
+          "Condicionado"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se suspende ni se renueva → la afiliación es vitalicia: no se extingue aunque el trabajador deje de prestar servicios.",
+        "parte": 2,
+        "id": "tema-41-q44"
+      },
+      {
+        "enunciado": "El hecho de que no quepa una doble afiliación de un mismo trabajador responde a su carácter:",
+        "opciones": [
+          "Vitalicio",
+          "Compartido",
+          "Exclusivo",
+          "Obligatorio"
+        ],
+        "correcta": 2,
+        "explicacion": "Cuidado, no se confunda con el carácter único (una sola afiliación para toda la vida) → aquí se trata del carácter exclusivo: no cabe doble afiliación.",
+        "parte": 2,
+        "id": "tema-41-q45"
+      },
+      {
+        "enunciado": "¿Quién puede solicitar la afiliación de un trabajador, según el texto?",
+        "opciones": [
+          "Solo el propio trabajador, nunca el empresario ni la TGSS",
+          "Solo el empresario, en el caso de trabajadores por cuenta ajena",
+          "El propio trabajador, el empresario o, de oficio, la TGSS",
+          "Únicamente de oficio la TGSS, sin intervención de nadie más"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, no es solo el trabajador ni solo el empresario → puede solicitarla el propio trabajador, el empresario (para trabajadores por cuenta ajena) o de oficio la propia TGSS.",
+        "parte": 2,
+        "id": "tema-41-q46"
+      },
+      {
+        "enunciado": "El alta real se produce:",
+        "opciones": [
+          "Con el inicio efectivo de la prestación de servicios",
+          "Con la firma del contrato de trabajo",
+          "Con la solicitud de afiliación del trabajador",
+          "Con la comunicación previa del empresario a la TGSS"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no basta con firmar el contrato o solicitar la afiliación → el alta real se produce con el inicio efectivo de la prestación de servicios.",
+        "parte": 2,
+        "id": "tema-41-q47"
+      },
+      {
+        "enunciado": "El alta asimilada se caracteriza por:",
+        "opciones": [
+          "Mantener los efectos del alta a ciertos fines sin prestación efectiva de servicios",
+          "Exigir siempre la prestación efectiva de servicios del trabajador",
+          "Aplicarse solo a los supuestos de huelga o cierre patronal",
+          "No admitir en ningún caso prueba en contrario sobre la situación"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no exige prestación efectiva → el alta asimilada mantiene los efectos del alta a determinados fines aunque no haya prestación efectiva de servicios.",
+        "parte": 2,
+        "id": "tema-41-q48"
+      },
+      {
+        "enunciado": "Entre los supuestos de alta asimilada se incluye la situación de:",
+        "opciones": [
+          "Incapacidad permanente absoluta",
+          "Desempleo total y contributivo",
+          "Jubilación anticipada voluntaria",
+          "Excedencia voluntaria por interés particular"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no es la excedencia voluntaria por interés particular (que no aparece como supuesto de alta asimilada) → el desempleo total y contributivo sí es un supuesto expreso de alta asimilada.",
+        "parte": 2,
+        "id": "tema-41-q49"
+      },
+      {
+        "enunciado": "Son alta asimilada las vacaciones anuales:",
+        "opciones": [
+          "Disfrutadas durante la vigencia del contrato",
+          "No retribuidas al finalizar el contrato",
+          "Retribuidas y no disfrutadas al finalizar el contrato",
+          "Acumuladas de años anteriores ya compensadas"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, no son las disfrutadas durante el contrato → el supuesto de alta asimilada son las vacaciones anuales retribuidas y no disfrutadas al finalizar el contrato.",
+        "parte": 2,
+        "id": "tema-41-q50"
+      },
+      {
+        "enunciado": "¿Qué tipo de excedencia constituye un supuesto de alta asimilada?",
+        "opciones": [
+          "La excedencia voluntaria por interés particular",
+          "La excedencia forzosa",
+          "La excedencia por incompatibilidad",
+          "La excedencia sin reserva de puesto"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no es la excedencia voluntaria por interés particular → el texto cita expresamente la excedencia forzosa como supuesto de alta asimilada.",
+        "parte": 2,
+        "id": "tema-41-q51"
+      },
+      {
+        "enunciado": "La excedencia por cuidado de hijos constituye alta asimilada:",
+        "opciones": [
+          "Durante el primer año o el periodo con reserva de puesto",
+          "Durante toda la duración máxima legal de la excedencia",
+          "Solo durante el segundo y tercer año",
+          "Únicamente si la empresa lo autoriza expresamente"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es toda la duración máxima → la excedencia por cuidado de hijos es alta asimilada durante el primer año o el periodo con reserva de puesto.",
+        "parte": 2,
+        "id": "tema-41-q52"
+      },
+      {
+        "enunciado": "También se considera alta asimilada:",
+        "opciones": [
+          "El traslado del trabajador por la empresa fuera del territorio nacional",
+          "El traslado del trabajador dentro de la misma provincia",
+          "El cambio de centro de trabajo dentro de España",
+          "La movilidad funcional del trabajador dentro de la misma empresa"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es un traslado dentro de España → el supuesto de alta asimilada es el traslado del trabajador por la empresa fuera del territorio nacional.",
+        "parte": 2,
+        "id": "tema-41-q53"
+      },
+      {
+        "enunciado": "El alta presunta o de pleno derecho opera:",
+        "opciones": [
+          "Solo si el empresario ha cumplido su obligación de solicitar el alta",
+          "Incluso si el empresario ha incumplido su obligación de solicitar el alta",
+          "Únicamente cuando lo solicita el propio trabajador afectado",
+          "Solo tras una resolución expresa y previa de la TGSS"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés: no requiere que el empresario haya cumplido → el alta presunta opera incluso si el empresario ha incumplido su obligación de solicitar el alta.",
+        "parte": 2,
+        "id": "tema-41-q54"
+      },
+      {
+        "enunciado": "La presunción que opera en el alta presunta o de pleno derecho:",
+        "opciones": [
+          "Admite siempre prueba en contrario a favor del empresario incumplidor",
+          "No admite prueba en contrario, en beneficio del trabajador afectado",
+          "Solo admite prueba en contrario si existe dolo del trabajador",
+          "Admite prueba en contrario, pero solo en vía judicial ordinaria"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no admite prueba en contrario (al contrario de lo que ocurre con la presunción del accidente de trabajo) → en el alta presunta la presunción es iure et de iure, en beneficio del trabajador.",
+        "parte": 2,
+        "id": "tema-41-q55"
+      },
+      {
+        "enunciado": "El alta presunta o de pleno derecho se aplica para el caso de:",
+        "opciones": [
+          "Vacaciones no disfrutadas al finalizar el contrato",
+          "Accidente de trabajo o enfermedad profesional",
+          "Excedencia forzosa del trabajador afectado",
+          "Traslado del trabajador al extranjero"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no se trata de vacaciones ni excedencia (que son alta asimilada) → el alta presunta opera para el caso de accidente de trabajo o enfermedad profesional.",
+        "parte": 2,
+        "id": "tema-41-q56"
+      },
+      {
+        "enunciado": "El alta especial se da en situaciones de:",
+        "opciones": [
+          "Incapacidad temporal derivada de enfermedad común",
+          "Huelga legal o cierre patronal",
+          "Excedencia por cuidado de hijos",
+          "Desempleo total y contributivo"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no son supuestos de alta asimilada como la excedencia o el desempleo → el alta especial corresponde a las situaciones de huelga legal o cierre patronal.",
+        "parte": 2,
+        "id": "tema-41-q57"
+      },
+      {
+        "enunciado": "¿En qué plazo debe solicitarse la baja tras el cese en el trabajo o actividad?",
+        "opciones": [
+          "3 días naturales",
+          "6 días naturales",
+          "10 días naturales",
+          "15 días naturales"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no son 3 ni 10 días → la baja debe solicitarse en el plazo de 6 días naturales siguientes al cese en el trabajo o actividad.",
+        "parte": 2,
+        "id": "tema-41-q58"
+      },
+      {
+        "enunciado": "¿Qué entidad gestora gestiona las prestaciones económicas del sistema de Seguridad Social?",
+        "opciones": [
+          "El INSS",
+          "El INGESA",
+          "El IMSERSO",
+          "El SPEE"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es el INGESA ni el IMSERSO → el Instituto Nacional de la Seguridad Social (INSS) gestiona las prestaciones económicas del sistema.",
+        "parte": 2,
+        "id": "tema-41-q59"
+      },
+      {
+        "enunciado": "La asistencia sanitaria en Ceuta y Melilla es gestionada por:",
+        "opciones": [
+          "El INSS",
+          "El IMSERSO",
+          "El INGESA",
+          "La TGSS"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, no es el INSS (prestaciones económicas) → el Instituto Nacional de Gestión Sanitaria (INGESA) gestiona la asistencia sanitaria en Ceuta y Melilla.",
+        "parte": 2,
+        "id": "tema-41-q60"
+      },
+      {
+        "enunciado": "Los servicios sociales complementarios son gestionados por:",
+        "opciones": [
+          "El SPEE",
+          "El IMSERSO",
+          "El INGESA",
+          "El INSS"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no es el SPEE (desempleo) → el Instituto de Mayores y Servicios Sociales (IMSERSO) gestiona los servicios sociales complementarios.",
+        "parte": 2,
+        "id": "tema-41-q61"
+      },
+      {
+        "enunciado": "¿Qué entidad gestora gestiona las prestaciones por desempleo?",
+        "opciones": [
+          "El INSS",
+          "El INGESA",
+          "El SPEE",
+          "El IMSERSO"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, no es el INSS → el Servicio Público de Empleo Estatal (SPEE) gestiona las prestaciones por desempleo.",
+        "parte": 2,
+        "id": "tema-41-q62"
+      },
+      {
+        "enunciado": "La gestión de los recursos económicos y de la afiliación, altas, bajas y cotización corresponde, como servicio común, a:",
+        "opciones": [
+          "El INSS",
+          "La TGSS",
+          "El SPEE",
+          "El IMSERSO"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no es una entidad gestora sino un servicio común → la Tesorería General de la Seguridad Social (TGSS) gestiona los recursos económicos y la afiliación, altas, bajas y cotización.",
+        "parte": 2,
+        "id": "tema-41-q63"
+      },
+      {
+        "enunciado": "Además de la TGSS, ¿cuáles son los otros dos servicios comunes del sistema de Seguridad Social?",
+        "opciones": [
+          "El INSS y el INGESA, que son en realidad entidades gestoras",
+          "El SPEE y el IMSERSO, que son en realidad entidades gestoras",
+          "El Servicio Jurídico de la Administración de la Seguridad Social y la Gerencia de Informática",
+          "Las Mutuas Colaboradoras y el Fondo de Garantía Salarial del sistema"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, el INSS, el INGESA, el IMSERSO y el SPEE son entidades gestoras, no servicios comunes → los otros servicios comunes son el Servicio Jurídico de la Administración de la Seguridad Social y la Gerencia de Informática de la Seguridad Social.",
+        "parte": 2,
+        "id": "tema-41-q64"
+      },
+      {
+        "enunciado": "Las actuales Mutuas Colaboradoras con la Seguridad Social (MCSS) se denominaban anteriormente:",
+        "opciones": [
+          "Instituto Nacional de Previsión del Sistema de Seguridad Social",
+          "Mutuas de Accidentes de Trabajo y Enfermedades Profesionales de la Seguridad Social (MATEPSS)",
+          "Servicio de Mutualismo Laboral de la Administración del Estado",
+          "Entidades Colaboradoras de la Seguridad Social, denominadas ECSS"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no es el Instituto Nacional de Previsión → las MCSS se denominaban antes Mutuas de Accidentes de Trabajo y Enfermedades Profesionales de la Seguridad Social (MATEPSS).",
+        "parte": 2,
+        "id": "tema-41-q65"
+      },
+      {
+        "enunciado": "Las Mutuas Colaboradoras con la Seguridad Social son:",
+        "opciones": [
+          "Sociedades mercantiles con ánimo de lucro",
+          "Órganos de la Administración General del Estado",
+          "Asociaciones de empresarios, sin ánimo de lucro",
+          "Fundaciones públicas dependientes del INSS"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, no son sociedades mercantiles ni órganos de la Administración → las MCSS son asociaciones de empresarios, sin ánimo de lucro.",
+        "parte": 2,
+        "id": "tema-41-q66"
+      },
+      {
+        "enunciado": "Las MCSS colaboran en la gestión de:",
+        "opciones": [
+          "Las contingencias comunes",
+          "Las prestaciones familiares",
+          "Las contingencias profesionales",
+          "Las prestaciones de jubilación"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, no son las contingencias comunes → las Mutuas Colaboradoras con la Seguridad Social colaboran en la gestión de las contingencias profesionales.",
+        "parte": 2,
+        "id": "tema-41-q67"
+      },
+      {
+        "enunciado": "Para constituirse, una Mutua Colaboradora con la Seguridad Social requiere un mínimo de:",
+        "opciones": [
+          "25 empresarios asociados o 15.000 trabajadores protegidos",
+          "50 empresarios asociados o 30.000 trabajadores protegidos",
+          "100 empresarios asociados o 50.000 trabajadores protegidos",
+          "10 empresarios asociados o 5.000 trabajadores protegidos"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no son 25 ni 100 empresarios → se requiere un mínimo de 50 empresarios asociados o 30.000 trabajadores protegidos.",
+        "parte": 2,
+        "id": "tema-41-q68"
+      },
+      {
+        "enunciado": "La colaboración voluntaria de las empresas regulada en el artículo 102 del TRLGSS permite, por ejemplo:",
+        "opciones": [
+          "El pago delegado de prestaciones de incapacidad temporal",
+          "La constitución de una Mutua Colaboradora propia",
+          "La afiliación directa de sus trabajadores sin pasar por la TGSS",
+          "La exención total de la obligación de cotizar"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no supone crear una Mutua ni eximirse de cotizar → la colaboración voluntaria de las empresas del art. 102 permite, por ejemplo, el pago delegado de prestaciones de incapacidad temporal.",
+        "parte": 2,
+        "id": "tema-41-q69"
+      },
+      {
+        "enunciado": "La obligación de cotizar recae sobre:",
+        "opciones": [
+          "Únicamente el empresario",
+          "Únicamente el trabajador",
+          "Tanto el empresario como el trabajador",
+          "Exclusivamente la TGSS como gestora"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, no recae solo en el empresario ni solo en el trabajador → están obligados a cotizar tanto el empresario como el trabajador.",
+        "parte": 2,
+        "id": "tema-41-q70"
+      },
+      {
+        "enunciado": "La parte de cotización a cargo del trabajador se denomina:",
+        "opciones": [
+          "Cuota empresarial",
+          "Cuota obrera",
+          "Cuota complementaria",
+          "Cuota de solidaridad"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no es la cuota empresarial (a cargo del empresario) → la parte a cargo del trabajador se denomina cuota obrera.",
+        "parte": 2,
+        "id": "tema-41-q71"
+      },
+      {
+        "enunciado": "¿Qué cotizaciones corren exclusivamente a cargo del empresario, como excepción a la regla general?",
+        "opciones": [
+          "La cuota obrera y la cuota de jubilación",
+          "Las contingencias de AT/EP y la aportación al FOGASA",
+          "Las contingencias comunes y la cuota obrera",
+          "La asistencia sanitaria y los servicios sociales"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no es la cuota obrera ni las contingencias comunes → como excepción, la cotización por AT/EP y la aportación al FOGASA corren exclusivamente a cargo del empresario.",
+        "parte": 2,
+        "id": "tema-41-q72"
+      },
+      {
+        "enunciado": "¿Cuál de los siguientes NO forma parte de la acción protectora del sistema según el texto?",
+        "opciones": [
+          "La asistencia sanitaria",
+          "La recuperación profesional",
+          "Las prestaciones familiares",
+          "La afiliación al sistema"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, la afiliación es un acto de encuadramiento, no una prestación → la acción protectora comprende asistencia sanitaria, recuperación profesional, prestaciones económicas, prestaciones familiares y servicios sociales.",
+        "parte": 2,
+        "id": "tema-41-q73"
+      },
+      {
+        "enunciado": "Las contingencias comunes comprenden:",
+        "opciones": [
+          "El accidente de trabajo y la enfermedad profesional del sistema",
+          "La enfermedad común y el accidente no laboral del trabajador",
+          "La enfermedad profesional y el accidente no laboral sufrido",
+          "El accidente de trabajo y la enfermedad común padecida"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no incluyen el accidente de trabajo ni la enfermedad profesional (que son profesionales) → las contingencias comunes son la enfermedad común y el accidente no laboral.",
+        "parte": 2,
+        "id": "tema-41-q74"
+      },
+      {
+        "enunciado": "Las contingencias profesionales comprenden:",
+        "opciones": [
+          "La enfermedad común y el accidente no laboral del trabajador",
+          "El accidente de trabajo y la enfermedad profesional del sistema",
+          "Solo el accidente de trabajo sufrido por el trabajador",
+          "Solo la enfermedad profesional contraída por el trabajador"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no son la enfermedad común ni el accidente no laboral (que son contingencias comunes) → las contingencias profesionales son el accidente de trabajo y la enfermedad profesional.",
+        "parte": 2,
+        "id": "tema-41-q75"
+      },
+      {
+        "enunciado": "Según el artículo 156 del TRLGSS, el accidente de trabajo se define como:",
+        "opciones": [
+          "Toda lesión corporal sufrida por el trabajador, sea cual sea su causa",
+          "Toda lesión corporal que el trabajador sufra con ocasión o por consecuencia del trabajo por cuenta ajena",
+          "Toda enfermedad contraída por el trabajador en el lugar de trabajo",
+          "Toda lesión sufrida exclusivamente dentro del centro de trabajo"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no vale cualquier lesión ni se limita al centro de trabajo → el art. 156 TRLGSS exige que sea con ocasión o por consecuencia del trabajo que el trabajador ejecute por cuenta ajena.",
+        "parte": 2,
+        "id": "tema-41-q76"
+      },
+      {
+        "enunciado": "La presunción de que son accidente de trabajo las lesiones sufridas durante el tiempo y en el lugar de trabajo es:",
+        "opciones": [
+          "Iuris tantum, admite prueba en contrario",
+          "Iure et de iure, no admite prueba en contrario",
+          "Una presunción absoluta sin excepciones",
+          "Una presunción que solo opera a favor del empresario"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es una presunción absoluta (esa es la del alta presunta) → esta presunción es iuris tantum, es decir, admite prueba en contrario.",
+        "parte": 2,
+        "id": "tema-41-q77"
+      },
+      {
+        "enunciado": "Se denomina accidente in itínere:",
+        "opciones": [
+          "El que ocurre dentro del centro de trabajo durante la jornada",
+          "El que sufre el trabajador al ir o volver del lugar de trabajo",
+          "El que ocurre en un desplazamiento por motivos personales ajenos al trabajo",
+          "El causado por fuerza mayor extraña al trabajo"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no es el ocurrido dentro del centro de trabajo → el accidente in itínere es el que sufre el trabajador al ir o volver del lugar de trabajo.",
+        "parte": 2,
+        "id": "tema-41-q78"
+      },
+      {
+        "enunciado": "¿Cuáles de las siguientes causas excluyen la calificación de accidente de trabajo?",
+        "opciones": [
+          "La fuerza mayor extraña al trabajo y el dolo o imprudencia temeraria del propio trabajador",
+          "El accidente in itínere y la imprudencia profesional del trabajador",
+          "La negligencia leve del trabajador y el caso fortuito ordinario",
+          "La culpa del empresario y la fuerza mayor relacionada con el trabajo"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el accidente in itínere sí se incluye, no se excluye → se excluyen los debidos a fuerza mayor extraña al trabajo y los debidos a dolo o imprudencia temeraria del propio trabajador accidentado.",
+        "parte": 2,
+        "id": "tema-41-q79"
+      },
+      {
+        "enunciado": "La enfermedad profesional se define legalmente mediante:",
+        "opciones": [
+          "Una cláusula general abierta valorada caso por caso",
+          "Un sistema de lista cerrada, regulado en el RD 1299/2006",
+          "Una presunción iuris tantum similar a la del accidente de trabajo",
+          "Remisión exclusiva a los convenios colectivos de cada sector"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, no es una cláusula abierta ni una presunción → la enfermedad profesional se define mediante un sistema de lista cerrada, actualmente regulada en el Real Decreto 1299/2006.",
+        "parte": 2,
+        "id": "tema-41-q80"
+      },
+      {
+        "enunciado": "Comparando los modelos bismarckiano y beveridgiano que inspiran el sistema español de Seguridad Social, ¿cuál de las siguientes afirmaciones es correcta?",
+        "opciones": [
+          "El modelo bismarckiano es universalista y se financia vía impuestos, mientras que el beveridgiano es profesional y contributivo",
+          "El modelo beveridgiano, impulsado en Alemania en el año 1881, se basa en seguros sociales obligatorios vinculados estrictamente al trabajo",
+          "El modelo bismarckiano, de corte profesional y contributivo, se basa en seguros sociales obligatorios vinculados al trabajo, mientras que el beveridgiano es universalista y financiado vía impuestos",
+          "Ambos modelos son idénticos en su forma de financiación, basándose exclusivamente en cotizaciones vinculadas al trabajo por cuenta ajena"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa: las opciones A y B invierten los modelos (Bismarck no es universalista, y Beveridge no nació en Alemania en 1881). Dato correcto: Bismarck (Alemania, 1881) es profesional y contributivo; Beveridge (Inglaterra) es universalista y financiado vía impuestos. Contexto: el sistema español combina un núcleo contributivo bismarckiano con prestaciones no contributivas de inspiración beveridgiana.",
+        "nivel": "avanzado",
+        "id": "tema-41-q81"
+      },
+      {
+        "enunciado": "Según el artículo 41 de la Constitución Española, ¿cuál de las siguientes situaciones de necesidad se menciona expresamente como merecedora de especial garantía por los poderes públicos?",
+        "opciones": [
+          "La jubilación",
+          "El desempleo",
+          "La incapacidad permanente",
+          "La maternidad"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, el texto constitucional no cita de forma expresa ni la jubilación, ni la incapacidad permanente, ni la maternidad como supuesto destacado. Dato correcto: el art. 41 CE menciona expresamente el desempleo como situación de necesidad especialmente garantizada. Contexto: el precepto exige asistencia y prestaciones sociales suficientes ante situaciones de necesidad en general.",
+        "nivel": "avanzado",
+        "id": "tema-41-q82"
+      },
+      {
+        "enunciado": "Dentro del ámbito voluntario y complementario del sistema, que conforme al art. 41 CE tiene carácter libre, ¿qué entidades lo desarrollan según el texto?",
+        "opciones": [
+          "Exclusivamente el INSS y el SPEE, como entidades gestoras del núcleo contributivo del sistema",
+          "Colegios profesionales, mutualidades y planes de pensiones, entre otros",
+          "Las Mutuas Colaboradoras con la Seguridad Social, en su labor de gestión de contingencias profesionales",
+          "La Tesorería General de la Seguridad Social, mediante la figura del convenio especial"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: INSS, SPEE, Mutuas y TGSS pertenecen al ámbito público y obligatorio o a la colaboración en la gestión, no al ámbito voluntario. Dato correcto: el ámbito voluntario y complementario es desarrollado por colegios profesionales, mutualidades y planes de pensiones. Contexto: el art. 41 CE distingue el régimen público obligatorio del ámbito libre y complementario.",
+        "nivel": "avanzado",
+        "id": "tema-41-q83"
+      },
+      {
+        "enunciado": "Respecto a los sujetos protegidos por el sistema, ¿qué régimen de protección se aplica a los españoles que NO residen en España?",
+        "opciones": [
+          "Quedan automáticamente excluidos del sistema en todo caso, sin excepción posible",
+          "Se les aplica el mismo régimen jurídico que a los extranjeros en situación irregular",
+          "Están protegidos en los casos previstos en normas especiales o en normas internacionales",
+          "Solo se les protege si acreditan haber cotizado previamente quince años en territorio español"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa: el texto no establece una exclusión automática ni exige quince años de cotización previa. Dato correcto: los españoles no residentes están protegidos en los casos previstos en normas especiales o internacionales. Contexto: junto a ellos, están protegidos los españoles residentes y los extranjeros que residan o se encuentren legalmente en España.",
+        "nivel": "avanzado",
+        "id": "tema-41-q84"
+      },
+      {
+        "enunciado": "Sobre la relación entre regímenes y sistemas especiales dentro de la estructura del sistema fijada por el RDL 8/2015 (TRLGSS), ¿cuál de las siguientes afirmaciones es correcta?",
+        "opciones": [
+          "Los sistemas especiales son regímenes autónomos e independientes, con entidades gestoras propias distintas del Régimen General",
+          "Los sistemas especiales no constituyen regímenes distintos, sino especialidades dentro de un régimen, generalmente el General",
+          "Los regímenes especiales son una subcategoría de los sistemas especiales, aplicable únicamente a los empleados de hogar",
+          "Tanto los regímenes como los sistemas especiales desaparecieron tras la aprobación del RDL 8/2015"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: tratar los sistemas especiales como regímenes autónomos invierte la relación jerárquica real. Dato correcto: los sistemas especiales no son regímenes distintos, sino especialidades dentro de un régimen, generalmente el General. Contexto: la estructura del sistema combina Régimen General, regímenes especiales, sistemas especiales y regímenes voluntarios.",
+        "nivel": "avanzado",
+        "id": "tema-41-q85"
+      },
+      {
+        "enunciado": "Comparando el art. 136.2 y el art. 137 del TRLGSS en materia de inclusión en el Régimen General, ¿cuál de las siguientes diferencias es correcta?",
+        "opciones": [
+          "El art. 136.2 excluye a los socios trabajadores de cooperativas de trabajo asociado, mientras que el art. 137 los incluye expresamente",
+          "El art. 136.2 incluye expresamente a colectivos asimilados como el personal de alta dirección, mientras que el art. 137 excluye los trabajos de amistad, benevolencia o buena vecindad",
+          "Ambos artículos regulan exactamente las mismas exclusiones, sin ninguna diferencia real entre inclusión y exclusión de colectivos",
+          "El art. 136.2 excluye el Régimen Especial del Mar, mientras que el art. 137 incluye a la Administración Pública"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: invertir qué artículo incluye y cuál excluye (A y D) o negar cualquier diferencia (C). Dato correcto: el art. 136.2 incluye colectivos asimilados (personal de la Administración, alta dirección, socios de cooperativas de trabajo asociado), y el art. 137 excluye trabajos de amistad, benevolencia o buena vecindad, y el Régimen Especial del Mar y de la Minería del Carbón. Contexto: ambos artículos delimitan el campo de aplicación del Régimen General.",
+        "nivel": "avanzado",
+        "id": "tema-41-q86"
+      },
+      {
+        "enunciado": "¿Cuál de los siguientes colectivos NO figura entre los sistemas especiales mencionados en el texto?",
+        "opciones": [
+          "La industria resinera, incluida como sistema especial dentro del Régimen General",
+          "Los trabajadores agrarios de frutas y hortalizas, incluidos como sistema especial",
+          "Los empleados de hogar, incluidos igualmente como sistema especial del Régimen General",
+          "El Régimen Especial de Estudiantes, que constituye un régimen especial autónomo y no un sistema especial"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo con confundir categorías: el Régimen Especial de Estudiantes es precisamente eso, un régimen especial del art. 10.2, no un sistema especial. Dato correcto: los sistemas especiales citados son industria resinera, trabajadores agrarios de frutas y hortalizas, salas de fiestas y discotecas, y empleados de hogar. Contexto: los sistemas especiales son especialidades dentro de un régimen, no regímenes distintos como sí lo es el de Estudiantes.",
+        "nivel": "avanzado",
+        "id": "tema-41-q87"
+      },
+      {
+        "enunciado": "Dentro de los regímenes especiales del art. 10.2, en relación con la protección del personal militar frente a la de los funcionarios civiles, ¿qué entidad gestiona específicamente a los militares?",
+        "opciones": [
+          "El INSS, exactamente igual que al resto de funcionarios civiles sometidos a clases pasivas",
+          "El ISFAS, de forma diferenciada respecto del régimen de clases pasivas de los funcionarios civiles",
+          "La TGSS, mediante su afiliación directa al Régimen General de la Seguridad Social",
+          "El IMSERSO, como parte integrante de los servicios sociales complementarios"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: equiparar la gestión militar a la de los funcionarios civiles (clases pasivas) ignora la especialidad del texto. Dato correcto: dentro del Régimen Especial de Funcionarios Públicos civiles y militares, los militares son gestionados por el ISFAS, mientras que los civiles se rigen por clases pasivas. Contexto: este régimen especial forma parte de los enumerados en el art. 10.2 TRLGSS.",
+        "nivel": "avanzado",
+        "id": "tema-41-q88"
+      },
+      {
+        "enunciado": "Sobre las características de la afiliación a la Seguridad Social, ¿cuál de las siguientes afirmaciones NO es correcta?",
+        "opciones": [
+          "Es única, válida para toda la vida laboral con independencia de los cambios de actividad o de régimen",
+          "Es vitalicia, no se extingue aunque cese la prestación de servicios del trabajador",
+          "Es exclusiva, de modo que en ningún caso cabe una doble afiliación simultánea",
+          "Es revocable, pudiendo el trabajador solicitar su cancelación definitiva al finalizar cada contrato de trabajo"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa: presentar la afiliación como revocable contradice directamente su carácter vitalicio. Dato correcto: la afiliación es obligatoria, única, vitalicia y exclusiva; no se extingue ni se cancela aunque cese la prestación de servicios. Contexto: es un acto administrativo único a cargo de la TGSS.",
+        "nivel": "avanzado",
+        "id": "tema-41-q89"
+      },
+      {
+        "enunciado": "¿Quién puede solicitar la afiliación de un trabajador a la Seguridad Social, conforme al texto?",
+        "opciones": [
+          "Únicamente el propio trabajador, sin que quepa la actuación de oficio",
+          "El trabajador, el empresario, o de oficio la propia TGSS",
+          "Únicamente el empresario, como único responsable de la relación laboral",
+          "Únicamente el INSS, como entidad gestora de las prestaciones económicas"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: limitar la solicitud a un solo sujeto (trabajador, empresario o INSS) deja fuera las demás vías previstas. Dato correcto: la afiliación puede solicitarla el trabajador, el empresario, o practicarla de oficio la TGSS. Contexto: la TGSS es el Servicio Común encargado de la afiliación.",
+        "nivel": "avanzado",
+        "id": "tema-41-q90"
+      },
+      {
+        "enunciado": "Comparando los distintos tipos de alta en la Seguridad Social, ¿cuál de los siguientes supuestos corresponde a un alta ASIMILADA?",
+        "opciones": [
+          "El inicio efectivo de la prestación de servicios por cuenta ajena",
+          "La situación de excedencia forzosa o de excedencia por cuidado de hijos con reserva de puesto",
+          "La situación de huelga legal declarada o de cierre patronal de la empresa",
+          "La lesión producida por accidente de trabajo cuando el empresario ha incumplido su obligación de dar de alta"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: el inicio efectivo de servicios es alta real (opción A), la huelga o cierre patronal es alta especial (opción C), y el accidente de trabajo con incumplimiento empresarial es alta presunta (opción D). Dato correcto: la excedencia forzosa y la excedencia por cuidado de hijos con reserva de puesto son supuestos de alta asimilada, junto con el desempleo, las vacaciones no disfrutadas y el traslado al extranjero por la empresa.",
+        "nivel": "avanzado",
+        "id": "tema-41-q91"
+      },
+      {
+        "enunciado": "Sobre el alta presunta o de pleno derecho, ¿qué característica la distingue de los demás tipos de alta?",
+        "opciones": [
+          "Admite siempre prueba en contrario por parte del empresario, lo que le permite eximirse de cualquier responsabilidad frente al trabajador",
+          "Solo opera cuando el propio trabajador ha solicitado expresamente su afiliación con anterioridad al hecho causante de la contingencia",
+          "No admite prueba en contrario y opera aunque el empresario haya incumplido el alta, en beneficio del trabajador, para accidente de trabajo o enfermedad profesional",
+          "Se aplica exclusivamente a los supuestos de desempleo y de vacaciones anuales retribuidas no disfrutadas al finalizar el contrato"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa: afirmar que admite prueba en contrario (A) contradice su propia naturaleza de presunción de pleno derecho. Dato correcto: el alta presunta no admite prueba en contrario y opera aunque el empresario incumpla el alta, en beneficio del trabajador, para accidente de trabajo o enfermedad profesional. Contexto: se diferencia del alta asimilada, que cubre desempleo o excedencias, no contingencias profesionales.",
+        "nivel": "avanzado",
+        "id": "tema-41-q92"
+      },
+      {
+        "enunciado": "¿Qué supuestos dan lugar específicamente a un alta ESPECIAL según el texto?",
+        "opciones": [
+          "El traslado al extranjero por decisión de la empresa",
+          "La huelga legal o el cierre patronal",
+          "Las vacaciones anuales retribuidas y no disfrutadas al finalizar el contrato",
+          "El accidente de trabajo o la enfermedad profesional sin alta previa"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: el traslado al extranjero y las vacaciones no disfrutadas son supuestos de alta asimilada, y el accidente de trabajo sin alta previa remite al alta presunta. Dato correcto: la huelga legal y el cierre patronal constituyen el supuesto de alta especial. Contexto: el texto distingue cuatro tipos de alta: real, asimilada, presunta y especial.",
+        "nivel": "avanzado",
+        "id": "tema-41-q93"
+      },
+      {
+        "enunciado": "¿Cuál es el plazo previsto para comunicar la baja en la Seguridad Social tras el cese en la actividad?",
+        "opciones": [
+          "3 días naturales",
+          "6 días naturales",
+          "10 días hábiles",
+          "15 días naturales"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo con confundir el plazo con otros plazos administrativos habituales (3, 10 o 15 días). Dato correcto: el plazo de baja es de 6 días naturales desde el cese en la actividad. Contexto: este plazo se enmarca en la gestión de altas y bajas a cargo de la TGSS.",
+        "nivel": "avanzado",
+        "id": "tema-41-q94"
+      },
+      {
+        "enunciado": "Comparando el INSS y la TGSS dentro del esquema de gestión de la Seguridad Social, ¿cuál de las siguientes diferencias es correcta?",
+        "opciones": [
+          "El INSS es un Servicio Común que gestiona la afiliación, mientras que la TGSS es una Entidad Gestora de prestaciones económicas",
+          "El INSS es una Entidad Gestora de prestaciones económicas, mientras que la TGSS es un Servicio Común encargado de recursos económicos, afiliación, altas, bajas y cotización",
+          "Ambos son Entidades Gestoras con idénticas competencias sobre las prestaciones económicas de todo el sistema",
+          "Ambos son Servicios Comunes encargados exclusivamente de la asistencia sanitaria en todo el territorio nacional"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: invertir las categorías (A) o negar la diferencia entre ambas (C y D) desdibuja el reparto real de competencias. Dato correcto: el INSS es Entidad Gestora de las prestaciones económicas, y la TGSS es Servicio Común responsable de los recursos económicos, la afiliación, las altas, las bajas y la cotización. Contexto: junto a la TGSS, son Servicios Comunes el Servicio Jurídico de la Administración de la Seguridad Social y la Gerencia de Informática.",
+        "nivel": "avanzado",
+        "id": "tema-41-q95"
+      },
+      {
+        "enunciado": "Respecto a las Entidades Gestoras del sistema, ¿qué diferencia existe entre el INGESA y el IMSERSO?",
+        "opciones": [
+          "El INGESA gestiona la asistencia sanitaria en Ceuta y Melilla, mientras que el IMSERSO gestiona los servicios sociales complementarios",
+          "El INGESA gestiona las prestaciones por desempleo, mientras que el IMSERSO gestiona la asistencia sanitaria en todo el territorio nacional",
+          "Ambos gestionan exclusivamente las prestaciones económicas por jubilación del sistema",
+          "El IMSERSO es un Servicio Común, mientras que el INGESA es una entidad de colaboración voluntaria de empresas"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: atribuir el desempleo al INGESA (esa función corresponde al SPEE) o negar la diferencia entre ambas entidades. Dato correcto: el INGESA gestiona la asistencia sanitaria en Ceuta y Melilla, y el IMSERSO los servicios sociales complementarios. Contexto: ambos son Entidades Gestoras, junto con el INSS y el SPEE.",
+        "nivel": "avanzado",
+        "id": "tema-41-q96"
+      },
+      {
+        "enunciado": "¿Qué Entidad Gestora se encarga específicamente de las prestaciones por desempleo?",
+        "opciones": [
+          "El INSS",
+          "El SPEE",
+          "El IMSERSO",
+          "La TGSS"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, el INSS gestiona prestaciones económicas en general y la TGSS es un Servicio Común, no una Entidad Gestora de prestaciones. Dato correcto: el SPEE es la Entidad Gestora de las prestaciones por desempleo. Contexto: junto al SPEE, son Entidades Gestoras el INSS, el INGESA y el IMSERSO.",
+        "nivel": "avanzado",
+        "id": "tema-41-q97"
+      },
+      {
+        "enunciado": "Para constituirse válidamente como Mutua Colaboradora con la Seguridad Social, ¿qué requisito mínimo exige el texto?",
+        "opciones": [
+          "100 empresarios asociados o 50.000 trabajadores protegidos",
+          "50 empresarios asociados o 30.000 trabajadores protegidos",
+          "30 empresarios asociados o 10.000 trabajadores protegidos",
+          "Ningún requisito numérico mínimo, bastando la voluntad de asociación sin ánimo de lucro"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo con alterar las cifras exactas al alza o a la baja, o con negar que exista un umbral mínimo. Dato correcto: se exige un mínimo de 50 empresarios asociados o 30.000 trabajadores protegidos. Contexto: las Mutuas son asociaciones de empresarios sin ánimo de lucro para la gestión de contingencias profesionales.",
+        "nivel": "avanzado",
+        "id": "tema-41-q98"
+      },
+      {
+        "enunciado": "Sobre la colaboración voluntaria de empresas regulada en el art. 102 TRLGSS, y a diferencia de la actuación de las Mutuas, ¿en qué consiste?",
+        "opciones": [
+          "En constituir asociaciones de empresarios sin ánimo de lucro con un mínimo de 50 asociados",
+          "En asumir directamente el pago de prestaciones, como el pago delegado de la incapacidad temporal",
+          "En gestionar en exclusiva la asistencia sanitaria prestada en Ceuta y Melilla",
+          "En sustituir a la TGSS en las funciones de afiliación y cotización de los trabajadores"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: confundir la colaboración voluntaria de empresas con la constitución de Mutuas (que exige el requisito asociativo mínimo) o con competencias propias del INGESA o la TGSS. Dato correcto: la colaboración voluntaria de empresas consiste en asumir directamente el pago de prestaciones, como el pago delegado de la incapacidad temporal. Contexto: es una forma distinta de colaboración en la gestión, junto a las Mutuas Colaboradoras.",
+        "nivel": "avanzado",
+        "id": "tema-41-q99"
+      },
+      {
+        "enunciado": "En cuanto a la obligación de cotizar, ¿qué cuotas corren EXCLUSIVAMENTE a cargo del empresario, como excepción a la regla general?",
+        "opciones": [
+          "La cuota obrera y la cuota empresarial correspondientes a contingencias comunes",
+          "La cotización por accidente de trabajo y enfermedad profesional, y la aportación al FOGASA",
+          "Únicamente la cuota obrera que correspondería abonar al trabajador",
+          "La cotización por desempleo y por jubilación, en todo caso y sin excepción"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, la regla general combina cuota obrera y cuota empresarial; la excepción no afecta ni al desempleo ni a la jubilación. Dato correcto: la cotización por AT/EP y la aportación al FOGASA corren exclusivamente a cargo del empresario. Contexto: esta es la única excepción expresa a la regla general de reparto de cuotas entre trabajador y empresario.",
+        "nivel": "avanzado",
+        "id": "tema-41-q100"
+      },
+      {
+        "enunciado": "Dentro de la acción protectora del sistema, ¿cuáles son las prestaciones económicas citadas expresamente en el texto?",
+        "opciones": [
+          "Asistencia sanitaria, recuperación profesional y servicios sociales",
+          "Incapacidad temporal, incapacidad permanente, jubilación, muerte y supervivencia, y desempleo",
+          "Prestaciones familiares y asistencia sanitaria exclusivamente",
+          "Recuperación profesional y prestaciones familiares únicamente"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: la asistencia sanitaria, la recuperación profesional, las prestaciones familiares y los servicios sociales son otras ramas de la acción protectora, distintas de las prestaciones económicas. Dato correcto: las prestaciones económicas citadas son incapacidad temporal, incapacidad permanente, jubilación, muerte y supervivencia, y desempleo. Contexto: la acción protectora comprende además asistencia sanitaria, recuperación profesional, prestaciones familiares y servicios sociales.",
+        "nivel": "avanzado",
+        "id": "tema-41-q101"
+      },
+      {
+        "enunciado": "Comparando las contingencias comunes y las profesionales, ¿cuál de las siguientes agrupaciones es correcta?",
+        "opciones": [
+          "Enfermedad común y accidente no laboral son contingencias profesionales, mientras que accidente de trabajo y enfermedad profesional son comunes",
+          "Enfermedad común y accidente no laboral son contingencias comunes, mientras que accidente de trabajo y enfermedad profesional son profesionales, con régimen jurídico y de cotización diferenciado",
+          "Todas las contingencias, tanto las comunes como las profesionales, comparten idéntico régimen jurídico y de cotización en el sistema",
+          "La enfermedad profesional se clasifica como contingencia común por el simple hecho de seguir un sistema de lista cerrada y tasada"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: invertir las categorías (A) o negar que exista un régimen diferenciado (C y D). Dato correcto: enfermedad común y accidente no laboral son contingencias comunes, y accidente de trabajo y enfermedad profesional son contingencias profesionales, con régimen jurídico y de cotización diferenciado. Contexto: esta distinción condiciona tanto la cotización como el alcance de la protección.",
+        "nivel": "avanzado",
+        "id": "tema-41-q102"
+      },
+      {
+        "enunciado": "En relación con las presunciones aplicables en materia de accidente de trabajo, ¿qué diferencia existe entre la presunción del art. 156 TRLGSS para lesiones en tiempo y lugar de trabajo y el alta presunta o de pleno derecho?",
+        "opciones": [
+          "Ambas son presunciones iuris et de iure, que no admiten en ningún caso prueba en contrario",
+          "La del art. 156 es iuris tantum y admite prueba en contrario, mientras que el alta presunta no admite prueba en contrario",
+          "La del art. 156 no admite prueba en contrario, mientras que el alta presunta sí la admite en todo caso",
+          "Ninguna de las dos admite prueba en contrario, por lo que resultan equivalentes en sus efectos jurídicos"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: equiparar ambas presunciones (A y D) o invertir cuál de ellas admite prueba en contrario (C). Dato correcto: la presunción de laboralidad del art. 156 para lesiones en tiempo y lugar de trabajo es iuris tantum (admite prueba en contrario), mientras que el alta presunta no admite prueba en contrario. Contexto: ambas figuras operan en beneficio del trabajador, pero con distinta intensidad jurídica.",
+        "nivel": "avanzado",
+        "id": "tema-41-q103"
+      },
+      {
+        "enunciado": "Sobre el accidente de trabajo in itínere y las exclusiones del concepto de accidente de trabajo, ¿cuál de las siguientes afirmaciones es correcta?",
+        "opciones": [
+          "El accidente in itínere está excluido del concepto de accidente de trabajo, igual que la fuerza mayor extraña al trabajo",
+          "El accidente in itínere se incluye dentro del concepto de accidente de trabajo, mientras que se excluyen la fuerza mayor extraña al trabajo y el dolo o imprudencia temeraria del propio trabajador",
+          "Tanto el accidente in itínere como el dolo del propio trabajador están incluidos en el concepto de accidente de trabajo",
+          "La fuerza mayor extraña al trabajo se incluye en el concepto de accidente de trabajo, mientras que el accidente in itínere se excluye"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa: excluir el in itínere (A) o incluir el dolo del trabajador (C) invierte lo que dice el texto. Dato correcto: el accidente in itínere (yendo o volviendo del trabajo) se incluye en el concepto de accidente de trabajo, mientras que se excluyen la fuerza mayor extraña al trabajo y el dolo o imprudencia temeraria del propio trabajador. Contexto: esto se enmarca en la definición del art. 156 TRLGSS, con su presunción iuris tantum para lesiones en tiempo y lugar de trabajo.",
+        "nivel": "avanzado",
+        "id": "tema-41-q104"
+      },
+      {
+        "enunciado": "¿Qué sistema sigue el reconocimiento de la enfermedad profesional, conforme al texto?",
+        "opciones": [
+          "Un sistema de lista abierta, actualizado anualmente por el INSS",
+          "Un sistema de lista cerrada, actualmente regulado por el RD 1299/2006",
+          "Un sistema de presunción iuris tantum, equivalente al del accidente de trabajo",
+          "Un sistema de libre valoración médica, sin lista predeterminada de enfermedades"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo con confundirlo con el sistema de presunciones propio del accidente de trabajo, o con imaginar una lista abierta o una libre valoración médica. Dato correcto: la enfermedad profesional sigue un sistema de lista cerrada, actualmente regulado por el RD 1299/2006. Contexto: esto la diferencia del accidente de trabajo, que se define mediante una cláusula general con presunciones, no mediante un listado cerrado.",
+        "nivel": "avanzado",
+        "id": "tema-41-q105"
+      },
+      {
+        "enunciado": "El modelo de Seguridad Social impulsado por Bismarck en Alemania en 1881 se caracteriza principalmente por:",
+        "opciones": [
+          "Ser de corte profesional y contributivo, basado en seguros sociales obligatorios vinculados al trabajo",
+          "Ser de corte universalista, financiado mediante impuestos y dirigido a toda la población",
+          "Financiarse exclusivamente con aportaciones voluntarias de colegios profesionales y mutualidades",
+          "Proteger únicamente a los funcionarios públicos civiles y militares del Estado"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, la financiación vía impuestos para toda la población describe el modelo beveridgiano inglés, no el bismarckiano → el modelo alemán impulsado por Bismarck en 1881 es de corte profesional y contributivo, basado en seguros sociales obligatorios vinculados al trabajo → el sistema español combina elementos de ambos modelos.",
+        "nivel": "repaso1",
+        "id": "tema-41-q106"
+      },
+      {
+        "enunciado": "¿Qué caracteriza al modelo inglés impulsado por Beveridge dentro de los antecedentes del sistema de Seguridad Social?",
+        "opciones": [
+          "Es de corte profesional y contributivo, basado en seguros sociales obligatorios vinculados al trabajo",
+          "Es de corte universalista, financiado vía impuestos y dirigido a toda la población con independencia de su situación laboral",
+          "Se limita a cubrir exclusivamente las contingencias derivadas de accidentes de trabajo",
+          "Se financia mediante cotizaciones empresariales exclusivamente, sin participación del Estado"
+        ],
+        "correcta": 1,
+        "explicacion": "Al revés, la base profesional y contributiva vinculada al trabajo corresponde al modelo bismarckiano alemán → el modelo inglés de Beveridge es universalista, financiado vía impuestos y dirigido a toda la población con independencia de su situación laboral → el sistema español combina elementos de ambos modelos.",
+        "nivel": "repaso1",
+        "id": "tema-41-q107"
+      },
+      {
+        "enunciado": "Respecto a los dos grandes modelos europeos de Seguridad Social (alemán y británico), el sistema español:",
+        "opciones": [
+          "Se basa exclusivamente en el modelo universalista impulsado por Beveridge",
+          "Se basa exclusivamente en el modelo profesional y contributivo de Bismarck",
+          "Combina elementos de ambos modelos, el profesional-contributivo y el universalista",
+          "No tiene relación histórica con ninguno de los dos modelos europeos citados"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa, no se adscribe en exclusiva a uno solo de los dos modelos europeos → el sistema español combina elementos del modelo alemán (profesional y contributivo) y del modelo inglés (universalista) → de ahí conviven mecanismos contributivos y elementos asistenciales.",
+        "nivel": "repaso1",
+        "id": "tema-41-q108"
+      },
+      {
+        "enunciado": "El fundamento constitucional del sistema de Seguridad Social español se encuentra en:",
+        "opciones": [
+          "El artículo 14 de la Constitución Española",
+          "El artículo 149.1.17 de la Constitución Española",
+          "El artículo 1 de la Ley General de Seguridad Social",
+          "El artículo 41 de la Constitución Española"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, no confundir con el art. 149.1.17 CE, que fija la competencia estatal exclusiva en legislación básica de Seguridad Social → el fundamento del derecho a la Seguridad Social se encuentra en el artículo 41 de la Constitución Española → ese precepto obliga a los poderes públicos a mantener un régimen público de Seguridad Social.",
+        "nivel": "repaso1",
+        "id": "tema-41-q109"
+      },
+      {
+        "enunciado": "Según el art. 41 CE, ¿ante qué situación de necesidad se menciona EXPRESAMENTE la garantía de asistencia y prestaciones sociales suficientes?",
+        "opciones": [
+          "Especialmente en caso de desempleo",
+          "Especialmente en caso de jubilación anticipada",
+          "Especialmente en caso de maternidad y paternidad",
+          "Especialmente en caso de incapacidad permanente absoluta"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el artículo no destaca de forma expresa la jubilación ni la maternidad: el art. 41 CE cita de forma expresa el desempleo como situación de necesidad ante la que se garantizan asistencia y prestaciones sociales suficientes.",
+        "nivel": "repaso1",
+        "id": "tema-41-q110"
+      },
+      {
+        "enunciado": "El artículo 41 CE señala que el régimen público de Seguridad Social debe garantizar asistencia y prestaciones sociales suficientes:",
+        "opciones": [
+          "Ante situaciones de necesidad, especialmente en caso de desempleo",
+          "Ante cualquier circunstancia, sin mención expresa a ninguna contingencia concreta",
+          "Exclusivamente ante situaciones de incapacidad permanente absoluta",
+          "Exclusivamente ante situaciones de jubilación por edad ordinaria"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el precepto sí cita una contingencia concreta, no guarda silencio al respecto → el art. 41 CE garantiza asistencia y prestaciones suficientes ante situaciones de necesidad, especialmente en caso de desempleo → no limita esa garantía a la incapacidad permanente ni a la jubilación.",
+        "nivel": "repaso1",
+        "id": "tema-41-q111"
+      },
+      {
+        "enunciado": "Conforme al artículo 41 CE, las prestaciones y asistencia complementarias (más allá del núcleo público):",
+        "opciones": [
+          "Serán obligatorias para todos los ciudadanos por igual",
+          "Quedarán prohibidas fuera del régimen público de Seguridad Social",
+          "Tendrán carácter libre, es decir, voluntario",
+          "Solo podrán prestarlas organismos públicos estatales"
+        ],
+        "correcta": 2,
+        "explicacion": "Al revés, no son obligatorias ni quedan prohibidas fuera del régimen público → el art. 41 CE dispone que la asistencia y prestaciones complementarias tendrán carácter libre, es decir, voluntario → de ahí surge el ámbito voluntario y complementario, desarrollado por colegios profesionales, mutualidades o planes de pensiones.",
+        "nivel": "repaso1",
+        "id": "tema-41-q112"
+      },
+      {
+        "enunciado": "El ámbito público y obligatorio de la Seguridad Social, ¿para quiénes resulta obligatorio conforme al texto?",
+        "opciones": [
+          "Para quienes estén incluidos en su campo de aplicación",
+          "Únicamente para quienes lo soliciten voluntariamente",
+          "Solo para los trabajadores por cuenta propia",
+          "Exclusivamente para los funcionarios de carrera"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de pensar que es un régimen de adhesión voluntaria: el ámbito público y obligatorio es obligatorio para todo aquel que esté incluido en el campo de aplicación del sistema.",
+        "nivel": "repaso1",
+        "id": "tema-41-q113"
+      },
+      {
+        "enunciado": "A diferencia del ámbito voluntario y complementario, que es libre, ¿qué carácter tiene el ámbito público del sistema de Seguridad Social?",
+        "opciones": [
+          "Es obligatorio y constituye el núcleo del sistema",
+          "Es igualmente libre, aunque gestionado por el Estado",
+          "Depende de la afiliación previa a una mutualidad",
+          "Solo resulta aplicable a los extranjeros residentes"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no confundir ambos ámbitos: frente al voluntario y complementario (libre), el ámbito público es obligatorio y constituye el núcleo del sistema.",
+        "nivel": "repaso1",
+        "id": "tema-41-q114"
+      },
+      {
+        "enunciado": "¿Cuál de los siguientes NO es un ejemplo de desarrollo del ámbito voluntario y complementario de la Seguridad Social?",
+        "opciones": [
+          "El régimen público y obligatorio gestionado por el INSS para todos los incluidos en su campo de aplicación",
+          "Los planes de pensiones privados contratados voluntariamente por el trabajador",
+          "Las mutualidades de previsión social de carácter voluntario y complementario",
+          "Los colegios profesionales que desarrollan sistemas propios de previsión social"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés: el régimen público y obligatorio gestionado por el INSS pertenece al ámbito público, no al voluntario. El voluntario se desarrolla por colegios profesionales, mutualidades y planes de pensiones.",
+        "nivel": "repaso1",
+        "id": "tema-41-q115"
+      },
+      {
+        "enunciado": "Entre los sujetos protegidos por el sistema de Seguridad Social se incluye a:",
+        "opciones": [
+          "Únicamente los españoles con nacionalidad de origen",
+          "Únicamente los mayores de edad con contrato laboral vigente",
+          "Los españoles residentes en España",
+          "Únicamente los titulares de una pensión contributiva reconocida"
+        ],
+        "correcta": 2,
+        "explicacion": "Ojo, el criterio no es la nacionalidad de origen ni tener un contrato laboral vigente → entre los sujetos protegidos se incluye a los españoles residentes en España → junto a ellos, también se protege a españoles no residentes en ciertos casos y a extranjeros en situación legal.",
+        "nivel": "repaso1",
+        "id": "tema-41-q116"
+      },
+      {
+        "enunciado": "Los españoles no residentes en España pueden quedar protegidos por el sistema de Seguridad Social:",
+        "opciones": [
+          "En ningún caso, al exigirse siempre la residencia efectiva en España",
+          "Solo si renuncian expresamente a su residencia en el extranjero",
+          "Solo si cotizan simultáneamente en dos regímenes distintos",
+          "En los casos previstos en normas especiales o internacionales"
+        ],
+        "correcta": 3,
+        "explicacion": "Al revés, la residencia en España no es siempre un requisito absoluto → los españoles no residentes quedan protegidos en los casos previstos en normas especiales o internacionales → junto a ellos, el sistema también protege a los residentes en España y a ciertos extranjeros.",
+        "nivel": "repaso1",
+        "id": "tema-41-q117"
+      },
+      {
+        "enunciado": "La protección de los extranjeros por el sistema de Seguridad Social español se rige por:",
+        "opciones": [
+          "Exclusivamente por acuerdos bilaterales firmados con cada país de origen",
+          "La normativa de extranjería y los Convenios y Reglamentos de la Unión Europea",
+          "Exclusivamente por el principio de reciprocidad diplomática",
+          "Exclusivamente por lo dispuesto en el Código Civil sobre vecindad civil"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa, no se limita a acuerdos bilaterales ni al principio de reciprocidad diplomática → la protección de los extranjeros se rige por la normativa de extranjería y los Convenios y Reglamentos de la Unión Europea → es un criterio más amplio que el de origen nacional.",
+        "nivel": "repaso1",
+        "id": "tema-41-q118"
+      },
+      {
+        "enunciado": "Para que un extranjero quede protegido por el sistema español de Seguridad Social, el texto exige que:",
+        "opciones": [
+          "Resida o se encuentre legalmente en España",
+          "Posea la doble nacionalidad española y de su país de origen",
+          "Haya residido en España de forma ininterrumpida durante diez años",
+          "Cuente con la condición de refugiado reconocida formalmente"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se exige doble nacionalidad ni diez años de residencia continuada → basta con que el extranjero resida o se encuentre legalmente en España, conforme a la normativa de extranjería y a los Convenios/Reglamentos de la UE → es un requisito de legalidad de la situación, no de nacionalidad.",
+        "nivel": "repaso1",
+        "id": "tema-41-q119"
+      },
+      {
+        "enunciado": "La estructura del sistema de Seguridad Social español se regula actualmente en:",
+        "opciones": [
+          "La Ley 30/1992, de Régimen Jurídico de las Administraciones Públicas",
+          "El Real Decreto Legislativo 5/2015, del Estatuto Básico del Empleado Público",
+          "El Real Decreto Legislativo 8/2015 (Texto Refundido de la Ley General de la Seguridad Social)",
+          "La Ley Orgánica 3/2007, para la igualdad efectiva de mujeres y hombres"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa, esas otras normas regulan materias distintas, como la función pública o la igualdad → la estructura del sistema se recoge en el Real Decreto Legislativo 8/2015, Texto Refundido de la Ley General de la Seguridad Social → en él se definen el Régimen General, los regímenes especiales y los sistemas especiales.",
+        "nivel": "repaso1",
+        "id": "tema-41-q120"
+      },
+      {
+        "enunciado": "La estructura del sistema de Seguridad Social conforme al TRLGSS se compone de:",
+        "opciones": [
+          "Únicamente el Régimen General y el Régimen Especial de Autónomos",
+          "Únicamente los regímenes especiales y los sistemas especiales",
+          "El régimen contributivo y el régimen no contributivo exclusivamente",
+          "El Régimen General, los regímenes especiales, los sistemas especiales y los regímenes voluntarios"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, la estructura no se agota en dos bloques → el TRLGSS organiza el sistema en Régimen General, regímenes especiales, sistemas especiales y regímenes voluntarios (convenio especial, seguro escolar, etc.) → cada uno cumple una función distinta dentro del sistema.",
+        "nivel": "repaso1",
+        "id": "tema-41-q121"
+      },
+      {
+        "enunciado": "Respecto a la naturaleza de los sistemas especiales dentro del sistema de Seguridad Social, el texto señala que:",
+        "opciones": [
+          "Son regímenes totalmente independientes del Régimen General",
+          "No son regímenes distintos, sino especialidades dentro de un régimen, generalmente el General",
+          "Son idénticos en todo a los regímenes especiales previstos en el art. 10.2",
+          "Solo existen dentro del Régimen Especial de Trabajadores Autónomos"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa frecuente, confundir sistema especial con régimen especial → los sistemas especiales no constituyen regímenes distintos, sino especialidades dentro de un régimen, normalmente el General → por eso conviven con regímenes especiales como el RETA o el del Mar.",
+        "nivel": "repaso1",
+        "id": "tema-41-q122"
+      },
+      {
+        "enunciado": "Dentro de los regímenes voluntarios del sistema de Seguridad Social se incluyen, entre otros:",
+        "opciones": [
+          "El convenio especial y el seguro escolar",
+          "El Régimen Especial del Mar y el de la Minería del Carbón",
+          "El Régimen Especial de Funcionarios Públicos y el de Estudiantes",
+          "La industria resinera y los empleados de hogar"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no confundir con los regímenes o sistemas especiales citados en las demás opciones → como ejemplos de regímenes voluntarios el texto cita el convenio especial y el seguro escolar → se distinguen de los regímenes especiales del art. 10.2 y de los sistemas especiales del Régimen General.",
+        "nivel": "repaso1",
+        "id": "tema-41-q123"
+      },
+      {
+        "enunciado": "El artículo 136.1 del TRLGSS incluye en el Régimen General a:",
+        "opciones": [
+          "Quienes ejerzan una actividad profesional por cuenta propia habitual",
+          "Quienes realicen trabajos de amistad, benevolencia o buena vecindad",
+          "Quienes presten servicios retribuidos por cuenta ajena",
+          "Quienes estén encuadrados en el Régimen Especial del Mar"
+        ],
+        "correcta": 2,
+        "explicacion": "Al revés, el trabajo por cuenta propia habitual remite al RETA, no a este artículo → el art. 136.1 del TRLGSS incluye en el Régimen General a quienes presten servicios retribuidos por cuenta ajena → el art. 136.2 añade además una lista expresa de colectivos asimilados.",
+        "nivel": "repaso1",
+        "id": "tema-41-q124"
+      },
+      {
+        "enunciado": "El artículo 136.2 del TRLGSS recoge una lista expresa de colectivos asimilados al Régimen General, entre los que cita:",
+        "opciones": [
+          "Los trabajadores del Régimen Especial de la Minería del Carbón",
+          "Los trabajadores que realizan labores de amistad o buena vecindad",
+          "Los estudiantes incluidos en el Régimen Especial de Estudiantes",
+          "El personal al servicio de la Administración y el personal de alta dirección"
+        ],
+        "correcta": 3,
+        "explicacion": "Trampa, las demás opciones corresponden a exclusiones o a otro régimen especial → el art. 136.2 del TRLGSS asimila expresamente al Régimen General, entre otros, al personal al servicio de la Administración y al personal de alta dirección → también incluye a los socios trabajadores de cooperativas de trabajo asociado.",
+        "nivel": "repaso1",
+        "id": "tema-41-q125"
+      },
+      {
+        "enunciado": "Según el artículo 136.2 del TRLGSS, quedan asimilados al Régimen General, entre otros colectivos:",
+        "opciones": [
+          "Los trabajadores encuadrados en el Régimen Especial de Trabajadores Autónomos",
+          "Los socios trabajadores de cooperativas de trabajo asociado",
+          "Los trabajadores excluidos por realizar trabajos de buena vecindad",
+          "Los trabajadores del Régimen Especial del Mar exclusivamente"
+        ],
+        "correcta": 1,
+        "explicacion": "Ojo, los autónomos y los trabajadores del Mar tienen regímenes especiales propios, no asimilación al Régimen General → el art. 136.2 del TRLGSS asimila al Régimen General, entre otros colectivos, a los socios trabajadores de cooperativas de trabajo asociado → junto al personal de la Administración y al de alta dirección.",
+        "nivel": "repaso1",
+        "id": "tema-41-q126"
+      },
+      {
+        "enunciado": "El artículo 137 del TRLGSS excluye del Régimen General:",
+        "opciones": [
+          "Los trabajos de amistad, benevolencia o buena vecindad",
+          "Los servicios retribuidos prestados por cuenta ajena con carácter habitual",
+          "El personal de alta dirección de las empresas",
+          "Los socios trabajadores de cooperativas de trabajo asociado"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, los servicios por cuenta ajena, el personal de alta dirección y los socios de cooperativas están incluidos o asimilados al Régimen General, no excluidos → el art. 137 del TRLGSS excluye los trabajos de amistad, benevolencia o buena vecindad → también excluye a quienes están comprendidos en el Régimen Especial del Mar y de la Minería del Carbón.",
+        "nivel": "repaso1",
+        "id": "tema-41-q127"
+      },
+      {
+        "enunciado": "Además de los trabajos de amistad, benevolencia o buena vecindad, el artículo 137 del TRLGSS excluye del Régimen General a:",
+        "opciones": [
+          "Los comprendidos en el Régimen Especial de Trabajadores Autónomos",
+          "Los comprendidos en el Régimen Especial de Funcionarios Públicos",
+          "Los comprendidos en el Régimen Especial del Mar y de la Minería del Carbón",
+          "Los comprendidos en el Régimen Especial de Estudiantes"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa, el texto no menciona en esta exclusión concreta al RETA, a Funcionarios ni a Estudiantes → el art. 137 del TRLGSS excluye además a quienes están comprendidos en el Régimen Especial del Mar y en el de la Minería del Carbón → estos colectivos se rigen por su propio régimen especial.",
+        "nivel": "repaso1",
+        "id": "tema-41-q128"
+      },
+      {
+        "enunciado": "¿Cuál de los siguientes es un sistema especial dentro del Régimen General, según el texto?",
+        "opciones": [
+          "El Régimen Especial de Funcionarios Públicos civiles y militares",
+          "El Régimen Especial de Trabajadores Autónomos (RETA)",
+          "El Régimen Especial de Estudiantes",
+          "El sistema especial de la industria resinera"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, el Régimen de Funcionarios, el RETA y el de Estudiantes son regímenes especiales del art. 10.2, no sistemas especiales → el sistema especial de la industria resinera es uno de los sistemas especiales dentro del Régimen General → junto a él están los trabajadores agrarios de frutas y hortalizas, salas de fiestas y discotecas, y empleados de hogar.",
+        "nivel": "repaso1",
+        "id": "tema-41-q129"
+      },
+      {
+        "enunciado": "Dentro de los sistemas especiales del Régimen General se incluye a los trabajadores agrarios dedicados a:",
+        "opciones": [
+          "La minería del carbón a cielo abierto",
+          "La recolección de frutas y hortalizas",
+          "La actividad pesquera de bajura y altura",
+          "La construcción de infraestructuras públicas"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa, la minería del carbón y la actividad pesquera remiten a regímenes especiales, no a sistemas especiales → el texto cita como sistema especial la recolección de frutas y hortalizas por trabajadores agrarios → junto a la industria resinera, las salas de fiestas y discotecas, y los empleados de hogar.",
+        "nivel": "repaso1",
+        "id": "tema-41-q130"
+      },
+      {
+        "enunciado": "¿Cuáles de los siguientes son sistemas especiales dentro del Régimen General, según el texto?",
+        "opciones": [
+          "Trabajadores de salas de fiestas y discotecas, y empleados de hogar",
+          "Trabajadores del Régimen Especial de Estudiantes y del RETA",
+          "Personal de alta dirección y socios de cooperativas de trabajo asociado",
+          "Trabajadores del Régimen Especial de Funcionarios Públicos y del Mar"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, las demás combinaciones mezclan regímenes especiales del art. 10.2 o colectivos asimilados del art. 136.2, que no son sistemas especiales → los sistemas especiales citados en el texto son la industria resinera, los trabajadores agrarios de frutas y hortalizas, las salas de fiestas y discotecas, y los empleados de hogar.",
+        "nivel": "repaso1",
+        "id": "tema-41-q131"
+      },
+      {
+        "enunciado": "Los regímenes especiales del sistema de Seguridad Social se regulan, según el texto, en:",
+        "opciones": [
+          "El artículo 136.1 del TRLGSS",
+          "El artículo 137 del TRLGSS",
+          "El artículo 10.2 del TRLGSS",
+          "El artículo 41 de la Constitución Española"
+        ],
+        "correcta": 2,
+        "explicacion": "Trampa, el art. 136.1 y el 137 regulan inclusiones y exclusiones del Régimen General, y el art. 41 CE es el fundamento constitucional del sistema → los regímenes especiales se prevén en el artículo 10.2 del TRLGSS → entre ellos, el RETA, el Régimen del Mar o el de Funcionarios Públicos.",
+        "nivel": "repaso1",
+        "id": "tema-41-q132"
+      },
+      {
+        "enunciado": "El RETA, como régimen especial previsto en el artículo 10.2 del TRLGSS, está dirigido a:",
+        "opciones": [
+          "Los trabajadores del mar y actividades marítimo-pesqueras",
+          "Los funcionarios públicos civiles y militares",
+          "Los estudiantes matriculados en centros oficiales",
+          "Los trabajadores autónomos o por cuenta propia"
+        ],
+        "correcta": 3,
+        "explicacion": "Ojo, no debe confundirse con el Régimen del Mar, el de Funcionarios o el de Estudiantes, cada uno regulado por separado → el RETA es el régimen especial dirigido a los trabajadores autónomos o por cuenta propia → se encuadra entre los regímenes especiales previstos en el art. 10.2 del TRLGSS.",
+        "nivel": "repaso1",
+        "id": "tema-41-q133"
+      },
+      {
+        "enunciado": "Respecto al Régimen Especial de Funcionarios Públicos civiles y militares, el texto señala que:",
+        "opciones": [
+          "Se gestiona íntegramente por el Instituto Nacional de la Seguridad Social",
+          "Se gestiona mediante clases pasivas, y para los militares a través del ISFAS",
+          "Se gestiona íntegramente por la Tesorería General de la Seguridad Social",
+          "Se gestiona íntegramente por el Régimen Especial de Trabajadores Autónomos"
+        ],
+        "correcta": 1,
+        "explicacion": "Trampa, ni el INSS, ni la TGSS ni el RETA gestionan este régimen especial → el Régimen Especial de Funcionarios Públicos civiles y militares se gestiona mediante clases pasivas, y en el caso de los militares a través del ISFAS → es uno de los regímenes especiales previstos en el art. 10.2.",
+        "nivel": "repaso1",
+        "id": "tema-41-q134"
+      },
+      {
+        "enunciado": "Además del RETA, el Mar y el de Funcionarios Públicos, el artículo 10.2 del TRLGSS prevé como régimen especial:",
+        "opciones": [
+          "El Régimen Especial de Estudiantes, y otros que determine la Ley",
+          "El sistema especial de empleados de hogar exclusivamente",
+          "El sistema especial de la industria resinera exclusivamente",
+          "El régimen voluntario del convenio especial exclusivamente"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, las demás opciones son sistemas especiales o regímenes voluntarios, no regímenes especiales del art. 10.2 → este artículo también contempla el Régimen Especial de Estudiantes y otros que determine la Ley → completando así el listado de regímenes especiales del sistema.",
+        "nivel": "repaso1",
+        "id": "tema-41-q135"
+      },
+      {
+        "enunciado": "¿Qué naturaleza tiene el acto de afiliación a la Seguridad Social?",
+        "opciones": [
+          "Un acto administrativo único a cargo de la TGSS",
+          "Un contrato privado suscrito entre el trabajador y el empresario",
+          "Un acto administrativo que debe renovarse cada año de actividad",
+          "Una declaración voluntaria que no requiere intervención administrativa"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no es un contrato privado ni algo que deba renovarse cada año → la afiliación es un acto administrativo único a cargo de la TGSS → es la puerta de entrada obligatoria al sistema de Seguridad Social.",
+        "nivel": "repaso2",
+        "id": "tema-41-q136"
+      },
+      {
+        "enunciado": "Entre las características de la afiliación, ¿cuál es correcta?",
+        "opciones": [
+          "Es vitalicia, pues no se extingue aunque cese la prestación de servicios",
+          "Se extingue automáticamente al finalizar cada contrato de trabajo",
+          "Debe renovarse cada vez que el trabajador cambia de régimen",
+          "Es temporal, pues dura solo lo que dure la relación laboral"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no se extingue al acabar el contrato ni se renueva al cambiar de régimen → la afiliación es vitalicia, se mantiene durante toda la vida laboral → junto con ser obligatoria, única y exclusiva.",
+        "nivel": "repaso2",
+        "id": "tema-41-q137"
+      },
+      {
+        "enunciado": "La afiliación es \"única\" porque...",
+        "opciones": [
+          "Es válida para toda la vida laboral, con independencia de los cambios de actividad o de régimen",
+          "Solo puede solicitarla el trabajador, sin intervención del empresario",
+          "Solo se admite un alta por cada empresario para el que se trabaje",
+          "Únicamente puede tramitarse una vez durante cada año natural"
+        ],
+        "correcta": 0,
+        "explicacion": "Cuidado, \"única\" no limita quién la solicita ni su frecuencia anual → significa que es válida para toda la vida laboral pese a los cambios de actividad o de régimen → se complementa con el carácter exclusivo, que impide la doble afiliación.",
+        "nivel": "repaso2",
+        "id": "tema-41-q138"
+      },
+      {
+        "enunciado": "La afiliación a la Seguridad Social, una vez realizada, ¿qué característica presenta conforme al texto?",
+        "opciones": [
+          "Es vitalicia, pues no se extingue aunque el trabajador cese en la prestación de servicios",
+          "Debe renovarse cada vez que el trabajador cambia de empresa",
+          "Caduca automáticamente tras dos años sin actividad laboral",
+          "Debe solicitarse de nuevo en cada cambio de régimen o actividad"
+        ],
+        "correcta": 0,
+        "explicacion": "Trampa: no hay que renovarla ni repetirla en cada cambio de empleo. La afiliación es única y vitalicia: no se extingue aunque el trabajador deje de prestar servicios.",
+        "nivel": "repaso2",
+        "id": "tema-41-q139"
+      },
+      {
+        "enunciado": "La característica \"exclusiva\" de la afiliación implica que...",
+        "opciones": [
+          "No cabe una doble afiliación de una misma persona al sistema",
+          "Solo las grandes empresas pueden tramitar la afiliación de sus trabajadores",
+          "Queda excluida la afiliación de los trabajadores por cuenta propia",
+          "Solo resulta aplicable a un único régimen del sistema de Seguridad Social"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no excluye regímenes ni tipos de trabajador → \"exclusiva\" significa que no cabe una doble afiliación de la misma persona → distinto del carácter \"único\", que habla de la validez para toda la vida laboral.",
+        "nivel": "repaso2",
+        "id": "tema-41-q140"
+      },
+      {
+        "enunciado": "¿Qué es el \"alta real\" en el sistema de Seguridad Social?",
+        "opciones": [
+          "La que corresponde al inicio efectivo de la prestación de servicios",
+          "La que se produce durante una situación de desempleo del trabajador",
+          "La que opera sin admitir en ningún caso prueba en contrario",
+          "La que se da durante una huelga legal o un cierre patronal"
+        ],
+        "correcta": 0,
+        "explicacion": "Cuidado, el desempleo da lugar a un alta asimilada y la que no admite prueba en contrario es la presunta → el alta real es la que corresponde al inicio efectivo de la prestación de servicios → frente a las situaciones solo asimiladas al alta.",
+        "nivel": "repaso2",
+        "id": "tema-41-q141"
+      },
+      {
+        "enunciado": "¿Cuál de las siguientes situaciones da lugar a un alta asimilada al alta real?",
+        "opciones": [
+          "La excedencia forzosa del trabajador",
+          "El inicio efectivo de la prestación de servicios por cuenta ajena",
+          "La huelga legal o el cierre patronal declarados conforme a derecho",
+          "Un accidente de trabajo que el empresario no haya comunicado"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el inicio efectivo es alta real y la huelga o el cierre patronal son alta especial → la excedencia forzosa es una de las situaciones de alta asimilada, junto con el desempleo o la excedencia por cuidado de hijos → protege al trabajador cuando no hay prestación efectiva de servicios.",
+        "nivel": "repaso2",
+        "id": "tema-41-q142"
+      },
+      {
+        "enunciado": "El alta presunta o de pleno derecho se caracteriza porque...",
+        "opciones": [
+          "No admite prueba en contrario y opera, en beneficio del trabajador, aunque el empresario haya incumplido el alta",
+          "Admite siempre prueba en contrario por parte del empresario que incumplió el alta",
+          "Solo protege al trabajador en situaciones de desempleo o de excedencia forzosa",
+          "Exige que el trabajador acredite expresamente su situación ante el INSS"
+        ],
+        "correcta": 0,
+        "explicacion": "Cuidado, es justo lo contrario: no cabe prueba en contrario y no se limita al desempleo → el alta presunta opera en beneficio del trabajador aunque el empresario no lo haya dado de alta, para accidente de trabajo o enfermedad profesional → protege frente al incumplimiento empresarial.",
+        "nivel": "repaso2",
+        "id": "tema-41-q143"
+      },
+      {
+        "enunciado": "La huelga legal o el cierre patronal dan lugar a una situación de...",
+        "opciones": [
+          "Alta especial",
+          "Alta real, por continuar la prestación efectiva de servicios",
+          "Alta asimilada, igual que el desempleo o la excedencia forzosa",
+          "Baja definitiva en el sistema de Seguridad Social"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no implican baja ni son alta real ni asimilada en sentido estricto → la huelga legal o el cierre patronal constituyen un supuesto propio de alta especial → mantienen cierta vinculación del trabajador con el sistema durante esas situaciones.",
+        "nivel": "repaso2",
+        "id": "tema-41-q144"
+      },
+      {
+        "enunciado": "El alta real en la Seguridad Social, ¿con qué momento coincide según el texto?",
+        "opciones": [
+          "Con el inicio efectivo de la prestación de servicios",
+          "Con la firma del contrato de trabajo, aunque no se haya iniciado la actividad",
+          "Con la resolución administrativa de la TGSS, con independencia del inicio del trabajo",
+          "Con el primer día del mes siguiente a la contratación"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no basta con firmar el contrato: el alta real se produce con el inicio efectivo de la prestación de servicios, a diferencia del alta asimilada.",
+        "nivel": "repaso2",
+        "id": "tema-41-q145"
+      },
+      {
+        "enunciado": "¿Qué Entidad Gestora se encarga de las prestaciones económicas de la Seguridad Social?",
+        "opciones": [
+          "El INSS",
+          "El INGESA",
+          "El IMSERSO",
+          "La TGSS"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el INGESA gestiona la sanidad en Ceuta y Melilla, el IMSERSO los servicios sociales y la TGSS es un Servicio Común → el INSS es la Entidad Gestora de las prestaciones económicas → distinto del SPEE, que gestiona las prestaciones por desempleo.",
+        "nivel": "repaso2",
+        "id": "tema-41-q146"
+      },
+      {
+        "enunciado": "El INGESA es la Entidad Gestora responsable de...",
+        "opciones": [
+          "La asistencia sanitaria en Ceuta y Melilla",
+          "Las prestaciones económicas del sistema de Seguridad Social",
+          "Las prestaciones por desempleo de los trabajadores",
+          "Los servicios sociales complementarios del sistema"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, las prestaciones económicas son del INSS, el desempleo del SPEE y los servicios sociales del IMSERSO → el INGESA gestiona la asistencia sanitaria en Ceuta y Melilla → una competencia territorialmente específica entre las Entidades Gestoras.",
+        "nivel": "repaso2",
+        "id": "tema-41-q147"
+      },
+      {
+        "enunciado": "¿Qué Entidad Gestora tiene encomendados los servicios sociales complementarios del sistema?",
+        "opciones": [
+          "El IMSERSO",
+          "El INSS",
+          "El SPEE",
+          "El INGESA"
+        ],
+        "correcta": 0,
+        "explicacion": "Cuidado, el INSS gestiona prestaciones económicas, el SPEE el desempleo y el INGESA la sanidad en Ceuta y Melilla → el IMSERSO es la Entidad Gestora de los servicios sociales complementarios → completando el conjunto de las cuatro Entidades Gestoras citadas.",
+        "nivel": "repaso2",
+        "id": "tema-41-q148"
+      },
+      {
+        "enunciado": "Las prestaciones por desempleo son gestionadas en el sistema de Seguridad Social por...",
+        "opciones": [
+          "El SPEE",
+          "El INSS",
+          "El IMSERSO",
+          "La TGSS"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el INSS gestiona las prestaciones económicas en general, el IMSERSO los servicios sociales y la TGSS no es Entidad Gestora sino Servicio Común → el SPEE es la Entidad Gestora de las prestaciones por desempleo → cada Entidad Gestora tiene una competencia material diferenciada.",
+        "nivel": "repaso2",
+        "id": "tema-41-q149"
+      },
+      {
+        "enunciado": "¿Cuáles son funciones atribuidas a la Tesorería General de la Seguridad Social (TGSS) como Servicio Común?",
+        "opciones": [
+          "Recursos económicos, afiliación, altas, bajas y cotización",
+          "Asistencia sanitaria y gestión de servicios sociales complementarios",
+          "Reconocimiento y pago de las prestaciones por desempleo",
+          "Representación procesal y defensa jurídica del sistema"
+        ],
+        "correcta": 0,
+        "explicacion": "Cuidado, la sanidad y los servicios sociales corresponden a otras Entidades y la defensa jurídica al Servicio Jurídico → la TGSS gestiona los recursos económicos, la afiliación, las altas, las bajas y la cotización → como Servicio Común transversal a todo el sistema.",
+        "nivel": "repaso2",
+        "id": "tema-41-q150"
+      },
+      {
+        "enunciado": "Entre los Servicios Comunes de la Seguridad Social, junto a la TGSS, se encuentra...",
+        "opciones": [
+          "La Gerencia de Informática de la Seguridad Social",
+          "El Instituto Nacional de la Seguridad Social",
+          "El Instituto de Mayores y Servicios Sociales",
+          "El Servicio Público de Empleo Estatal"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el INSS, el IMSERSO y el SPEE son Entidades Gestoras, no Servicios Comunes → la Gerencia de Informática de la Seguridad Social es, junto con la TGSS y el Servicio Jurídico, uno de los Servicios Comunes → apoya transversalmente la gestión del sistema.",
+        "nivel": "repaso2",
+        "id": "tema-41-q151"
+      },
+      {
+        "enunciado": "Las Mutuas Colaboradoras con la Seguridad Social (MCSS) se definen como...",
+        "opciones": [
+          "Asociaciones de empresarios sin ánimo de lucro para la gestión de contingencias profesionales",
+          "Organismos públicos integrados en la estructura orgánica del INSS",
+          "Sociedades mercantiles con ánimo de lucro autorizadas por la TGSS",
+          "Entidades Gestoras creadas específicamente para el pago de pensiones de jubilación"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no son organismos públicos del INSS ni sociedades con ánimo de lucro → las MCSS son asociaciones de empresarios sin ánimo de lucro dedicadas a la gestión de las contingencias profesionales → antiguamente conocidas con otra denominación.",
+        "nivel": "repaso2",
+        "id": "tema-41-q152"
+      },
+      {
+        "enunciado": "¿Cómo se denominaban anteriormente las actuales Mutuas Colaboradoras con la Seguridad Social (MCSS)?",
+        "opciones": [
+          "MATEPSS",
+          "La TGSS",
+          "El INGESA",
+          "El FOGASA"
+        ],
+        "correcta": 0,
+        "explicacion": "Cuidado, la TGSS y el INGESA son organismos distintos y el FOGASA es el Fondo de Garantía Salarial → las actuales MCSS se denominaban antes MATEPSS → el cambio de denominación no alteró su función de colaboración en la gestión.",
+        "nivel": "repaso2",
+        "id": "tema-41-q153"
+      },
+      {
+        "enunciado": "Las Mutuas Colaboradoras con la Seguridad Social (MCSS), ¿qué naturaleza tienen según el texto?",
+        "opciones": [
+          "Asociaciones de empresarios sin ánimo de lucro",
+          "Sociedades mercantiles con ánimo de lucro",
+          "Organismos autónomos dependientes del INSS",
+          "Entidades privadas de seguros con fines comerciales"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no son sociedades con ánimo de lucro: las MCSS son asociaciones de empresarios sin ánimo de lucro que colaboran en la gestión de las contingencias profesionales.",
+        "nivel": "repaso2",
+        "id": "tema-41-q154"
+      },
+      {
+        "enunciado": "La colaboración voluntaria de las empresas regulada en el art. 102 TRLGSS consiste en...",
+        "opciones": [
+          "Asumir directamente el pago de determinadas prestaciones, como el pago delegado de la incapacidad temporal",
+          "Sustituir a la TGSS en las funciones de afiliación y alta de los trabajadores",
+          "Asumir la representación judicial del sistema de Seguridad Social",
+          "Gestionar con carácter exclusivo las prestaciones por desempleo de sus empleados"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, no sustituye a la TGSS en afiliación ni asume representación judicial o desempleo → la colaboración voluntaria de las empresas permite asumir directamente el pago de prestaciones, como el pago delegado de la incapacidad temporal → distinta de la colaboración mediante Mutuas.",
+        "nivel": "repaso2",
+        "id": "tema-41-q155"
+      },
+      {
+        "enunciado": "En la obligación de cotizar, la cotización por accidente de trabajo y enfermedad profesional, y la aportación al FOGASA, corren a cargo de...",
+        "opciones": [
+          "Exclusivamente el empresario",
+          "Exclusivamente el trabajador",
+          "A partes iguales entre empresario y trabajador",
+          "La TGSS con cargo a los Presupuestos Generales del Estado"
+        ],
+        "correcta": 0,
+        "explicacion": "Cuidado, no se reparte a partes iguales ni la asume la TGSS con fondos públicos → la cotización por AT/EP y la aportación al FOGASA corren exclusivamente a cargo del empresario → como excepción a la regla general de cuota obrera y cuota empresarial.",
+        "nivel": "repaso2",
+        "id": "tema-41-q156"
+      },
+      {
+        "enunciado": "Los conceptos de cuota obrera y cuota empresarial se refieren a...",
+        "opciones": [
+          "La obligación de cotizar, correspondiendo al trabajador y al empresario respectivamente",
+          "El reparto de las prestaciones económicas por incapacidad temporal",
+          "El reparto de funciones de gestión entre el INSS y la TGSS",
+          "Las aportaciones destinadas en exclusiva al FOGASA, sin relación con el trabajador"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, no se refieren al reparto de prestaciones de incapacidad temporal ni al reparto de funciones de gestión → la cuota obrera corresponde al trabajador y la cuota empresarial al empresario, dentro de la obligación general de cotizar → salvo las excepciones de AT/EP y FOGASA, a cargo solo del empresario.",
+        "nivel": "repaso2",
+        "id": "tema-41-q157"
+      },
+      {
+        "enunciado": "¿Cuál de las siguientes NO forma parte de la acción protectora del sistema según el texto?",
+        "opciones": [
+          "La colaboración voluntaria de las empresas en la gestión del sistema",
+          "La asistencia sanitaria a los beneficiarios del sistema",
+          "Las prestaciones familiares reconocidas por el sistema",
+          "Los servicios sociales complementarios del sistema"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, la asistencia sanitaria, las prestaciones familiares y los servicios sociales sí integran la acción protectora → la colaboración voluntaria de las empresas es un mecanismo de gestión, no una prestación de la acción protectora → conviene no confundir gestión con acción protectora.",
+        "nivel": "repaso2",
+        "id": "tema-41-q158"
+      },
+      {
+        "enunciado": "Entre las prestaciones económicas incluidas en la acción protectora del sistema se encuentra...",
+        "opciones": [
+          "La incapacidad permanente",
+          "La recuperación profesional",
+          "Los servicios sociales",
+          "La asistencia sanitaria"
+        ],
+        "correcta": 0,
+        "explicacion": "Cuidado, la recuperación profesional, los servicios sociales y la asistencia sanitaria son otras ramas de la acción protectora, no prestaciones económicas → la incapacidad permanente es una prestación económica, junto con la incapacidad temporal, la jubilación, la muerte y supervivencia y el desempleo.",
+        "nivel": "repaso2",
+        "id": "tema-41-q159"
+      },
+      {
+        "enunciado": "El sistema distingue entre contingencias comunes y profesionales porque...",
+        "opciones": [
+          "Tienen un régimen jurídico y de cotización diferenciado",
+          "Solo las contingencias profesionales generan derecho a prestaciones económicas",
+          "Las contingencias comunes incluyen el accidente de trabajo y la enfermedad profesional",
+          "Las contingencias profesionales quedan excluidas de la acción protectora del sistema"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, las contingencias comunes son la enfermedad común y el accidente no laboral, no el accidente de trabajo ni la EP, y ambas dan derecho a prestaciones → contingencias comunes y profesionales tienen un régimen jurídico y de cotización diferenciado → distinción clave del sistema de Seguridad Social.",
+        "nivel": "repaso2",
+        "id": "tema-41-q160"
+      },
+      {
+        "enunciado": "¿Qué se entiende por accidente de trabajo 'in itínere', según el texto?",
+        "opciones": [
+          "El que sufre el trabajador al ir o volver del lugar de trabajo",
+          "El que sufre el trabajador exclusivamente dentro del centro de trabajo",
+          "El que se produce por dolo o imprudencia temeraria del propio trabajador",
+          "El que se produce por una causa de fuerza mayor extraña al trabajo"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés de limitarlo al centro de trabajo: el accidente in itínere es precisamente el que ocurre fuera de él, al ir o volver el trabajador de su lugar de trabajo.",
+        "nivel": "repaso2",
+        "id": "tema-41-q161"
+      },
+      {
+        "enunciado": "La presunción de laboralidad del accidente sufrido en tiempo y lugar de trabajo es...",
+        "opciones": [
+          "Iuris tantum, pues admite prueba en contrario",
+          "Iuris et de iure, pues no admite prueba en contrario",
+          "Aplicable únicamente al accidente in itínere",
+          "Inexistente, ya que siempre debe probarse el nexo causal con el trabajo"
+        ],
+        "correcta": 0,
+        "explicacion": "Cuidado, no es una presunción absoluta ni se limita al accidente in itínere → la presunción de laboralidad en tiempo y lugar de trabajo es iuris tantum, es decir, admite prueba en contrario → distinta del alta presunta, que sí opera sin admitir prueba en contrario.",
+        "nivel": "repaso2",
+        "id": "tema-41-q162"
+      },
+      {
+        "enunciado": "El accidente in itínere, incluido dentro del concepto de accidente de trabajo, es...",
+        "opciones": [
+          "El que sufre el trabajador yendo o volviendo de su lugar de trabajo",
+          "El que sufre el trabajador exclusivamente dentro del centro de trabajo",
+          "El causado por fuerza mayor extraña al trabajo",
+          "El derivado de la imprudencia temeraria del propio trabajador"
+        ],
+        "correcta": 0,
+        "explicacion": "Al revés, fuerza mayor extraña e imprudencia temeraria son precisamente supuestos excluidos del accidente de trabajo → el accidente in itínere es el que sufre el trabajador yendo o volviendo de su lugar de trabajo → y queda incluido dentro del concepto legal de accidente de trabajo.",
+        "nivel": "repaso2",
+        "id": "tema-41-q163"
+      },
+      {
+        "enunciado": "¿Qué supuestos quedan excluidos del concepto de accidente de trabajo según el texto?",
+        "opciones": [
+          "La fuerza mayor extraña al trabajo y el dolo o imprudencia temeraria del propio trabajador",
+          "El accidente in itínere y las lesiones en tiempo y lugar de trabajo",
+          "Cualquier lesión corporal sufrida por el trabajador por cuenta ajena",
+          "Las enfermedades incluidas en el listado cerrado del RD 1299/2006"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojo, el accidente in itínere y las lesiones en tiempo y lugar de trabajo sí se incluyen en el concepto → quedan excluidos la fuerza mayor extraña al trabajo y el dolo o la imprudencia temeraria del propio trabajador → límites a la presunción de laboralidad del accidente de trabajo.",
+        "nivel": "repaso2",
+        "id": "tema-41-q164"
+      },
+      {
+        "enunciado": "La enfermedad profesional se regula mediante un sistema de...",
+        "opciones": [
+          "Lista cerrada, actualmente recogida en el RD 1299/2006",
+          "Lista abierta, que permite incluir cualquier enfermedad relacionada con el trabajo",
+          "Presunción iuris tantum similar a la del accidente de trabajo",
+          "Libre apreciación judicial caso por caso, sin listado normativo previo"
+        ],
+        "correcta": 0,
+        "explicacion": "Cuidado, no es un sistema de lista abierta ni de libre apreciación judicial → la enfermedad profesional se rige por un sistema de lista cerrada, actualmente el RD 1299/2006 → a diferencia de la presunción iuris tantum propia del accidente de trabajo.",
+        "nivel": "repaso2",
+        "id": "tema-41-q165"
+      }
+    ]
+  },
+  {
     "id": "cont-1",
     "bloque": "Bloque III. Contabilidad",
     "titulo": "Tema 1. Contabilidad General. Marco conceptual de la contabilidad.",
@@ -79379,6 +90398,7 @@ const TEMAS = [
     ]
   }
 ];
+
 const SIMULACROS = [
   {
     "id": "simulacro-1",

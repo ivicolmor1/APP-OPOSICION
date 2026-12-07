@@ -285,7 +285,11 @@ function availableApartados(temaId) {
   if (parteQuestions(temaId, 1).length) opts.push({ value: 'parte1', label: 'Parte 1' });
   if (parteQuestions(temaId, 2).length) opts.push({ value: 'parte2', label: 'Parte 2' });
   if (advancedQuestions(temaId).length) opts.push({ value: 'avanzado', label: 'Examen final / Nivel avanzado' });
-  if (repasoQuestions(temaId).length) opts.push({ value: 'repaso', label: 'Repaso general' });
+  const rGroupsForApartados = repasoGroups(temaId);
+  rGroupsForApartados.forEach((g, idx) => {
+    const label = rGroupsForApartados.length > 1 ? `Repaso general ${idx + 1}` : 'Repaso general';
+    opts.push({ value: g.nivel, label });
+  });
   return opts;
 }
 function temaHasPartes(temaId) {
@@ -306,6 +310,16 @@ function advancedQuestions(temaId) {
 
 function repasoQuestions(temaId) {
   return temaQuestions(temaId).filter(q => q.nivel === 'repaso');
+}
+
+// Devuelve los distintos repasos generales de un tema: normalmente uno solo
+// (nivel "repaso"), pero un tema puede tener varios (nivel "repaso1",
+// "repaso2", ...). Genérico: no depende de cuántos haya.
+function repasoGroups(temaId) {
+  const qs = temaQuestions(temaId);
+  const niveles = Array.from(new Set(qs.map(q => q.nivel).filter(n => n && n.indexOf('repaso') === 0)));
+  niveles.sort();
+  return niveles.map(n => ({ nivel: n, count: qs.filter(q => q.nivel === n).length }));
 }
 
 function parteQuestions(temaId, parteNum) {
@@ -601,12 +615,17 @@ function renderTemaDetail(tema) {
     wrap.appendChild(btnAdvanced);
   }
 
-  const repasoCount = repasoQuestions(tema.id).length;
-  if (repasoCount) {
+  const rGroups = repasoGroups(tema.id);
+  if (rGroups.length) {
     wrap.appendChild(el(`<div class="section-title">Repaso general</div>`));
-    const btnRepaso = el(`<button class="btn btn-repaso">🔄 Repaso general (${repasoCount} preguntas de todo el tema)</button>`);
-    btnRepaso.addEventListener('click', () => startQuiz('repaso', tema.id, repasoCount));
-    wrap.appendChild(btnRepaso);
+    rGroups.forEach((g, idx) => {
+      const label = rGroups.length > 1
+        ? `🔄 Repaso general ${idx + 1} (${g.count} preguntas)`
+        : `🔄 Repaso general (${g.count} preguntas de todo el tema)`;
+      const btnRepaso = el(`<button class="btn btn-repaso">${label}</button>`);
+      btnRepaso.addEventListener('click', () => startQuiz(g.nivel, tema.id, g.count));
+      wrap.appendChild(btnRepaso);
+    });
   }
 
   const btnFails = el(`<button class="btn ${failCount ? 'btn-outline-danger' : 'btn-secondary'}">Repasar solo falladas (${failCount})</button>`);
@@ -637,7 +656,7 @@ function startQuiz(mode, temaId, count) {
   else if (mode === 'parte1') pool = parteQuestions(temaId, 1);
   else if (mode === 'parte2') pool = parteQuestions(temaId, 2);
   else if (mode === 'avanzado') pool = advancedQuestions(temaId);
-  else if (mode === 'repaso') pool = repasoQuestions(temaId);
+  else if (mode.indexOf('repaso') === 0) pool = temaQuestions(temaId).filter(q => q.nivel === mode);
   else if (mode === 'custom') pool = temaQuestions(temaId).filter(q => q.custom);
   else if (mode === 'simulacro') pool = simulacroQuestions(temaId);
   else if (mode === 'fails') pool = failingQuestions(temaId);
@@ -1045,7 +1064,7 @@ function renderAddEditQuestion(view) {
       if (existing.parte === 1) presetApartado = 'parte1';
       else if (existing.parte === 2) presetApartado = 'parte2';
       else if (existing.nivel === 'avanzado') presetApartado = 'avanzado';
-      else if (existing.nivel === 'repaso') presetApartado = 'repaso';
+      else if (existing.nivel && existing.nivel.indexOf('repaso') === 0) presetApartado = existing.nivel;
       else presetApartado = 'general';
     }
   }
@@ -1155,7 +1174,7 @@ function renderAddEditQuestion(view) {
     if (apartado === 'parte1') extra.parte = 1;
     else if (apartado === 'parte2') extra.parte = 2;
     else if (apartado === 'avanzado') extra.nivel = 'avanzado';
-    else if (apartado === 'repaso') extra.nivel = 'repaso';
+    else if (apartado && apartado.indexOf('repaso') === 0) extra.nivel = apartado;
 
     if (isCustomEdit) {
       updateCustomQuestion(view.qid, Object.assign({ temaId, enunciado, opciones, correcta, explicacion }, extra));
