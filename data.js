@@ -91493,5 +91493,672 @@ const SIMULACROS = [
         "id": "simulacro-2-q50"
       }
     ]
+  },
+  {
+    "id": "simulacro-3",
+    "titulo": "Simulacro 3: Constitucional - Administrativo - Contabilidad",
+    "categoria": "general",
+    "preguntas": [
+      {
+        "enunciado": "¿Respecto de la amortización?",
+        "opciones": [
+          "El método de amortización, así como vida útil del bien se revisarán, como muy tarde, en la fecha de cierre de cada ejercicio",
+          "El método de amortización, así como vida útil del bien se revisarán, como mínimo, en la fecha de cierre de cada ejercicio",
+          "El valor residual, la vida útil y el método de amortización de los elementos de inmovilizado material se revisarán, como mínimo, en la fecha de cierre de cada ejercicio.",
+          "Todas son falsas."
+        ],
+        "correcta": 2,
+        "explicacion": "La norma de registro y valoración 2ª del PGC establece literalmente que el valor residual, la vida útil y el método de amortización de los elementos del inmovilizado material se revisarán, como mínimo, al cierre de cada ejercicio, y si las nuevas estimaciones difieren de las anteriores el cambio se tratará como un cambio de estimación contable. Las opciones A y B solo mencionan dos de los tres elementos a revisar (método y vida útil), omitiendo el valor residual.",
+        "id": "simulacro-3-q1"
+      },
+      {
+        "enunciado": "Respecto de la ampliación",
+        "opciones": [
+          "Siempre se incurre en costes de destrucción o eliminación de los elementos a ampliar.",
+          "Es el proceso mediante el cual se incorporan nuevos elementos a un inmovilizado, obteniéndose como consecuencia una mayor capacidad productiva.",
+          "Es el conjunto de actividades mediante las que se produce una alteración en un elemento del inmovilizado aumentando su anterior eficacia productiva.",
+          "Solo tiene cabida en el inmovilizado material."
+        ],
+        "correcta": 1,
+        "explicacion": "La ampliación consiste en incorporar nuevos elementos a un inmovilizado ya existente para obtener una mayor capacidad productiva. No debe confundirse con la mejora (opción C), que es la alteración de un elemento ya existente para aumentar su eficacia, sin incorporar elementos nuevos.",
+        "id": "simulacro-3-q2"
+      },
+      {
+        "enunciado": "Se afirma respecto de la vida útil de los intangibles lo siguiente:",
+        "opciones": [
+          "Cuando la vida útil de estos activos no pueda estimarse de manera fiable se amortizarán en un plazo de diez años, sin perjuicio de los plazos establecidos en las normas particulares sobre el inmovilizado intangible.",
+          "Cuando la vida útil de estos activos no pueda estimarse de manera fiable se amortizarán según tablas, sin perjuicio de los plazos establecidos en las normas particulares sobre el inmovilizado intangible.",
+          "Cuando la vida útil de estos activos no pueda estimarse de manera fiable se amortizarán en diez años, sin perjuicio de los plazos establecidos en las normas particulares sobre el inmovilizado intangible.",
+          "Hasta la reforma de 2016 no existían intangibles con vida útil definida."
+        ],
+        "correcta": 0,
+        "explicacion": "La norma de registro y valoración 5ª del PGC fija el plazo supletorio de amortización del inmovilizado intangible de vida útil no estimable de forma fiable en diez años, salvo que una norma particular establezca otro plazo distinto. Las opciones C es prácticamente idéntica en el fondo a la A; ante ese tipo de distractores casi gemelos conviene fijarse en la redacción exacta que usa el propio PGC ('en un plazo de diez años').",
+        "id": "simulacro-3-q3"
+      },
+      {
+        "enunciado": "Cuál de los siguientes elementos no cumple la definición de activo:",
+        "opciones": [
+          "El fondo de comercio.",
+          "Los gastos de primer establecimiento.",
+          "Los gastos de investigación y desarrollo.",
+          "La segunda y tercera opciones."
+        ],
+        "correcta": 3,
+        "explicacion": "Los gastos de primer establecimiento desaparecieron como partida activable con la reforma contable de 2007 (no cumplen la definición de activo: no generan un recurso controlado del que se esperen beneficios económicos futuros identificables). Los gastos de investigación, salvo que cumplan estrictos requisitos de activación como gasto de desarrollo, tampoco cumplen por sí solos la definición de activo al no poder asegurarse razonablemente la generación de beneficios futuros. El fondo de comercio, en cambio, sí es un activo reconocido (solo cuando procede de una combinación de negocios).",
+        "id": "simulacro-3-q4"
+      },
+      {
+        "enunciado": "Señale la incorrecta respecto del valor razonable:",
+        "opciones": [
+          "Es el importe que se recibiría por la venta de un activo o se pagaría para transferir o cancelar un pasivo.",
+          "El valor razonable se estima para una determinada fecha y, puesto que las condiciones de mercado pueden variar con el tiempo, ese valor puede ser inadecuado para otra fecha.",
+          "Con carácter general, el valor razonable se calculará por referencia a un valor fiable de mercado. En este sentido, el precio cotizado en un mercado activo será la mejor referencia del valor razonable.",
+          "Todas las respuestas anteriores son verdaderas menos una."
+        ],
+        "correcta": 0,
+        "explicacion": "El PGC define el valor razonable como el importe por el que puede ser intercambiado un activo o liquidado un pasivo entre partes interesadas y debidamente informadas en una transacción realizada en condiciones de independencia mutua, y no (como plantea la opción A, propia de la definición de la NIIF 13) como un precio de salida hipotético de venta o transferencia. Las opciones B y C sí reproducen fielmente el texto del PGC.",
+        "id": "simulacro-3-q5"
+      },
+      {
+        "enunciado": "En orden a la elección del Presidente del Gobierno, y si no se alcanza la mayoría absoluta en 1ª votación, ¿cuándo se repetirá la misma según lo que se establece en el artículo 99.3 de la Constitución Española?:",
+        "opciones": [
+          "48 horas después.",
+          "24 horas después.",
+          "72 horas después.",
+          "No existe un plazo de tiempo fijado constitucionalmente al respecto."
+        ],
+        "correcta": 0,
+        "explicacion": "El art. 99.3 CE dispone expresamente que, de no obtenerse la mayoría absoluta, se someterá la misma propuesta a nueva votación cuarenta y ocho horas después de la anterior, bastando en esta segunda votación la mayoría simple.",
+        "id": "simulacro-3-q6"
+      },
+      {
+        "enunciado": "El artículo 78 de la Constitución Española prevé la existencia en cada Cámara de una Diputación Permanente compuesta por un mínimo de:",
+        "opciones": [
+          "12 miembros.",
+          "21 miembros.",
+          "34 miembros.",
+          "Todas las respuestas son falsas porque el artículo 78 establece el máximo de miembros y no el mínimo."
+        ],
+        "correcta": 1,
+        "explicacion": "El art. 78.1 CE establece que en cada Cámara habrá una Diputación Permanente compuesta por un mínimo de veintiún miembros, que representarán a los grupos parlamentarios en proporción a su importancia numérica.",
+        "id": "simulacro-3-q7"
+      },
+      {
+        "enunciado": "Según el artículo 149.1 de la Constitución Española, ¿cuál de las siguientes materias no es competencia exclusiva del Estado?",
+        "opciones": [
+          "Fomento y coordinación general de la investigación científica y técnica.",
+          "Régimen de producción, comercio, tenencia y uso de armas y explosivos",
+          "Obras públicas de interés general o cuya realización afecte a más de una Comunidad Autónoma.",
+          "Los puertos de refugio, los puertos y aeropuertos deportivos y, en general, los que no desarrollen actividades comerciales."
+        ],
+        "correcta": 3,
+        "explicacion": "Los puertos de refugio, los puertos y aeropuertos deportivos y, en general, los que no desarrollen actividades comerciales son precisamente una competencia que el art. 148.1.6ª CE permite asumir a las Comunidades Autónomas, por contraposición a los 'puertos de interés general', que sí son competencia exclusiva del Estado ex art. 149.1.20ª CE. Las demás opciones (investigación científica, armas y explosivos, obras públicas de interés general) sí son competencias exclusivas estatales del art. 149.1 CE.",
+        "id": "simulacro-3-q8"
+      },
+      {
+        "enunciado": "Según lo establecido en el artículo 125 de Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, el recurso extraordinario de revisión cabe interponerlo:",
+        "opciones": [
+          "Contra los actos firmes en vía administrativa ante el órgano administrativo que los dictó, que será también el competente para su resolución.",
+          "Contra los actos firmes en vía administrativa ante el superior jerárquico al órgano administrativo que los dictó, que será también el competente para su resolución.",
+          "Contra los actos firmes en vía administrativa ante el órgano administrativo que los dictó, correspondiendo la competencia para su resolución al superior jerárquico.",
+          "Contra los actos que no sean firmes en vía administrativa ante el órgano administrativo que los dictó, que será también el competente para su resolución."
+        ],
+        "correcta": 0,
+        "explicacion": "A diferencia del recurso de alzada, el recurso extraordinario de revisión se interpone y resuelve ante y por el mismo órgano que dictó el acto firme en vía administrativa, no ante su superior jerárquico. Además, solo cabe contra actos firmes (que ya agotaron la vía administrativa), no contra actos no firmes.",
+        "id": "simulacro-3-q9"
+      },
+      {
+        "enunciado": "De conformidad con el artículo 118.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, cuando por motivo de la tramitación de un recurso administrativo hayan de tenerse en cuenta nuevos hechos o documentos no recogidos en el expediente primitivo, se concederá un plazo a los interesados para que hagan alegaciones que será:",
+        "opciones": [
+          "No inferior a diez días hábiles ni superior a veinte.",
+          "No inferior a diez días naturales ni superior a veinte.",
+          "No inferior a diez días naturales ni superior a quince.",
+          "No inferior a diez días hábiles ni superior a quince."
+        ],
+        "correcta": 3,
+        "explicacion": "El plazo de alegaciones en este trámite de audiencia, al igual que el general del art. 82 LPAC, es de no inferior a diez días ni superior a quince; y al tratarse de plazos señalados por días sin otra precisión, se computan en días hábiles por aplicación de la regla general del art. 30.2 LPAC.",
+        "id": "simulacro-3-q10"
+      },
+      {
+        "enunciado": "Según el artículo 78 de la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, ¿cuál es el órgano colegiado de consulta y asesoramiento que sirve de cauce para la participación de las mujeres en la consecución efectiva del principio de igualdad de trato y de oportunidades entre hombres y mujeres, y la lucha contra la discriminación por razón de sexo?:",
+        "opciones": [
+          "El Instituto de la Mujer.",
+          "El Consejo Nacional de la Mujer.",
+          "El Consejo de la Mujer.",
+          "El Consejo de Participación de la Mujer."
+        ],
+        "correcta": 3,
+        "explicacion": "El art. 78 LO 3/2007 crea el Consejo de Participación de la Mujer como órgano colegiado de consulta y asesoramiento, adscrito al ministerio competente en materia de igualdad, que sirve de cauce de participación de las mujeres en la consecución de la igualdad efectiva. No debe confundirse con el Instituto de la Mujer, que es un organismo autónomo con funciones ejecutivas distintas.",
+        "id": "simulacro-3-q11"
+      },
+      {
+        "enunciado": "De conformidad con el artículo 57 de la Constitución Española de 1978, la Corona de España es hereditaria en los sucesores de S.M. Don Juan Carlos I de Borbón, legítimo heredero de la dinastía histórica. La sucesión en el trono seguirá el orden regular de primogenitura y representación, siendo preferida:",
+        "opciones": [
+          "Siempre la línea anterior a las posteriores; en la misma línea, el grado más próximo al más remoto; en el mismo grado, el varón a la mujer, y en el mismo sexo, la persona de menos edad a la de más edad.",
+          "Siempre la línea anterior a las posteriores; en la misma línea, el grado más próximo al más remoto; en el mismo grado, la mujer al varón, y en el mismo sexo, la persona de más edad a la de menos edad.",
+          "Siempre la línea anterior a las posteriores; en la misma línea, el grado más próximo al más remoto; en el mismo grado el varón a la mujer, y en el mismo sexo, la persona de más edad a la de menos.",
+          "Siempre la línea posterior a las anteriores; en la misma línea el grado más próximo al más remoto; en el mismo grado, el varón a la mujer, y en el mismo sexo, la persona de más edad a la de menos."
+        ],
+        "correcta": 2,
+        "explicacion": "El art. 57.1 CE establece el orden exacto: línea anterior preferida a las posteriores; en la misma línea, el grado más próximo al más remoto; en el mismo grado, el varón a la mujer; y en el mismo sexo, la persona de más edad a la de menos edad. Las otras opciones alteran alguno de estos cuatro criterios (edad invertida en A, sexo invertido en B, línea invertida en D).",
+        "id": "simulacro-3-q12"
+      },
+      {
+        "enunciado": "Según el artículo 76.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, los interesados podrán aducir alegaciones y aportar documentos u otros elementos de juicio:",
+        "opciones": [
+          "En cualquier momento del procedimiento anterior al trámite de audiencia.",
+          "En cualquier momento del procedimiento.",
+          "En el plazo de veinte días desde el acuerdo de iniciación del procedimiento.",
+          "En cualquier momento del procedimiento anterior a la formulación de la propuesta de resolución."
+        ],
+        "correcta": 0,
+        "explicacion": "El art. 76.1 LPAC permite a los interesados aducir alegaciones y aportar documentos en cualquier momento del procedimiento anterior al trámite de audiencia, que es el momento procesal reservado específicamente para la vista final del expediente antes de la propuesta de resolución.",
+        "id": "simulacro-3-q13"
+      },
+      {
+        "enunciado": "Según se establece en el artículo 83 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, si el órgano al que corresponde la resolución del procedimiento acuerda un periodo de información pública, éste:",
+        "opciones": [
+          "No podrá ser en ningún caso inferior a veinte días.",
+          "Será de diez días naturales.",
+          "No podrá ser en ningún caso inferior a treinta días.",
+          "Será de un mes."
+        ],
+        "correcta": 0,
+        "explicacion": "El art. 83.2 LPAC fija que el plazo para la información pública no podrá ser en ningún caso inferior a veinte días, durante el cual cualquier persona podrá examinar el expediente y formular alegaciones.",
+        "id": "simulacro-3-q14"
+      },
+      {
+        "enunciado": "Según lo establecido en el artículo 107.3, de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, ¿qué plazo debe transcurrir desde la iniciación del procedimiento de declaración de lesividad para que se produzca la caducidad del mismo?",
+        "opciones": [
+          "Un mes.",
+          "Un año.",
+          "Tres meses.",
+          "Seis meses."
+        ],
+        "correcta": 3,
+        "explicacion": "El art. 107.3 LPAC establece que, transcurrido el plazo de seis meses desde la iniciación del procedimiento de declaración de lesividad sin que se haya declarado ésta, se producirá la caducidad del procedimiento.",
+        "id": "simulacro-3-q15"
+      },
+      {
+        "enunciado": "Según el artículo 8 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, la competencia es irrenunciable y se ejercerá por los órganos administrativos que la tengan atribuida como propia, salvo los casos de:",
+        "opciones": [
+          "Avocación o encomienda de gestión, cuando se efectúen en los términos previstos en esta u otras leyes.",
+          "Delegación de firma y avocación, cuando se efectúen en los términos previstos en esta u otras Leyes.",
+          "Avocación y suplencia, cuando se efectúen términos previstos en esta u otras Leyes.",
+          "Delegación o avocación, cuando se efectúen términos previstos en esta u otras Leyes."
+        ],
+        "correcta": 3,
+        "explicacion": "El art. 8.1 LRJSP establece textualmente que la competencia es irrenunciable y se ejercerá por los órganos que la tengan atribuida como propia, salvo los casos de delegación o avocación, cuando se efectúen en los términos previstos en esta u otras leyes. Las demás opciones combinan incorrectamente estas figuras con la delegación de firma o la suplencia, que son instituciones distintas.",
+        "id": "simulacro-3-q16"
+      },
+      {
+        "enunciado": "Según el artículo 14.2 de la Ley 39/2015, de 1 de octubre del Procedimiento Administrativo Común de las Administraciones Públicas, las entidades sin personalidad jurídica, tienen:",
+        "opciones": [
+          "El derecho de relacionarse electrónicamente con las Administraciones Públicas, pudiendo elegir el medio en cualquier momento del procedimiento, siempre y cuando quede constancia de la decisión.",
+          "El deber de relacionarse con las Administraciones Públicas en cualquier tipo de procedimiento, salvo que lo hagan por medio de representante.",
+          "La obligación de relacionarse con la Administración Pública por medios electrónicos.",
+          "La obligación de relacionarse por cualquier tipo de medio, siempre que quede constancia del mismo."
+        ],
+        "correcta": 2,
+        "explicacion": "El art. 14.2 LPAC incluye expresamente a las entidades sin personalidad jurídica entre los sujetos obligados a relacionarse electrónicamente con las Administraciones Públicas para la realización de cualquier trámite de un procedimiento administrativo, junto con las personas jurídicas, los colectivos de profesionales que requieran colegiación obligatoria, los notarios y registradores, y quienes representen a un interesado obligado.",
+        "id": "simulacro-3-q17"
+      },
+      {
+        "enunciado": "Conforme a lo establecido en el artículo 31.2 de la Ley 39/2015, de 1 de octubre del Procedimiento Administrativo Común de las Administraciones Públicas, ¿cuál de las siguientes no es una de las reglas por las que se rige el registro electrónico de cada Administración u Organismo?:",
+        "opciones": [
+          "El inicio del cómputo de los plazos que hayan de cumplir las Administraciones Públicas vendrá determinado por la fecha y hora de presentación en el registro electrónico de cada Administración u Organismo.",
+          "A los efectos del cómputo de plazo fijado en días hábiles, y en lo que se refiere al cumplimiento de plazos por los interesados, la presentación en un día inhábil se entenderá realizada en la primera hora del primer día hábil siguiente salvo que una norma permita expresamente la recepción en día inhábil.",
+          "Permitirá la presentación de documentos todos los días del año durante las veinticuatro horas.",
+          "Cuando una incidencia técnica haya imposibilitado el funcionamiento ordinario del sistema o aplicación que corresponda, y hasta que se solucione el problema, la Administración podrá determinar una ampliación de los plazos no vencidos, debiendo publicar en la sede electrónica tanto la incidencia técnica acontecida como la ampliación concreta del plazo no vencido."
+        ],
+        "correcta": 3,
+        "explicacion": "La regla sobre ampliación de plazos no vencidos por incidencia técnica no es una de las reglas del registro electrónico del art. 31.2 LPAC, sino que se regula de forma separada en el art. 32.4 LPAC, relativo a la ampliación de plazos. Las opciones A, B y C sí son reglas propias del art. 31.2 LPAC sobre funcionamiento del registro electrónico.",
+        "id": "simulacro-3-q18"
+      },
+      {
+        "enunciado": "Según los arts. 81 y 82 de la Constitución Española, las Leyes que aprueben el régimen electoral general:",
+        "opciones": [
+          "Podrán tener la consideración de Leyes Orgánicas, si así lo decide la mayoría absoluta del Congreso.",
+          "No podrán ser objeto de delegación en el Gobierno por parte de Las Cortes Generales.",
+          "Su aprobación podrá ser delegada por las Cortes Generales en el Gobierno.",
+          "Deberán ser aprobadas en todo caso por las Cortes Generales, por mayoría simple del Congreso, en una votación final sobre el conjunto del proyecto."
+        ],
+        "correcta": 1,
+        "explicacion": "Las leyes relativas al régimen electoral general tienen necesariamente el carácter de Ley Orgánica por mandato directo del art. 81.1 CE (no es una opción que decida el Congreso). Y precisamente por tratarse de materia reservada a Ley Orgánica, el art. 82.1 CE excluye expresamente estas leyes de la delegación legislativa en el Gobierno.",
+        "id": "simulacro-3-q19"
+      },
+      {
+        "enunciado": "Según lo que se establece en el art. 166 de la Constitución Española, la iniciativa de reforma constitucional:",
+        "opciones": [
+          "Sólo corresponderá al Congreso y al Senado.",
+          "No podrá corresponder en ningún caso, ni directa ni indirectamente, a las Comunidades Autónomas.",
+          "Sólo corresponderá al Gobierno.",
+          "No puede proceder de la iniciativa popular."
+        ],
+        "correcta": 3,
+        "explicacion": "El art. 166 CE remite únicamente a los apartados 1 y 2 del art. 87 CE (Gobierno, Congreso, Senado y Asambleas de las Comunidades Autónomas), excluyendo expresamente el apartado 3 de ese mismo artículo, que es el que regula la iniciativa legislativa popular. Por tanto, la reforma constitucional no puede iniciarse por iniciativa popular.",
+        "id": "simulacro-3-q20"
+      },
+      {
+        "enunciado": "Según el tenor literal del artículo 4 de la Ley 39/2015 se considera interesado en el procedimiento administrativo",
+        "opciones": [
+          "Quienes lo promuevan como titulares de derechos o intereses individuales o colectivos.",
+          "Los que habiendo iniciado el procedimiento tengan intereses que resulten afectados.",
+          "Los denunciantes de los hechos.",
+          "Todas las respuestas anteriores son correctas."
+        ],
+        "correcta": 0,
+        "explicacion": "El art. 4.1.a) LPAC considera interesados a quienes promuevan el procedimiento como titulares de derechos o intereses legítimos individuales o colectivos. La mera condición de denunciante no otorga por sí sola la condición de interesado, y la opción B invierte el supuesto legal (que se refiere a quienes NO hayan iniciado el procedimiento pero tengan derechos afectados).",
+        "id": "simulacro-3-q21"
+      },
+      {
+        "enunciado": "Según el artículo 43 de la Ley 39/2015, ¿cuándo se entiende rechazada la notificación electrónica?",
+        "opciones": [
+          "Pasados diez días naturales desde su puesta a disposición sin que se acceda a su contenido.",
+          "Pasados diez días hábiles desde su puesta a disposición sin que se acceda a su contenido.",
+          "Pasados quince días naturales desde su puesta a disposición sin que se acceda a su contenido.",
+          "Pasados quince días hábiles desde su puesta a disposición sin que se acceda a su contenido."
+        ],
+        "correcta": 0,
+        "explicacion": "El art. 43.2 LPAC dispone que las notificaciones por medios electrónicos se entenderán rechazadas cuando hayan transcurrido diez días naturales desde la puesta a disposición de la notificación sin que se acceda a su contenido.",
+        "id": "simulacro-3-q22"
+      },
+      {
+        "enunciado": "Según el artículo 117.3 de la Ley 39/2015, ¿cuándo se entenderá suspendida la ejecución de un acto recurrido, en el que se ha solicitado dicha suspensión?:",
+        "opciones": [
+          "Transcurridos dos meses desde que la solicitud haya tenido entrada en el Registro Electrónico de la Administración u Organismo competente.",
+          "Transcurrido un mes desde que la solicitud haya tenido entrada en el Registro Electrónico de la Administración u Organismo competente.",
+          "Transcurridos diez días desde que la solicitud haya tenido entrada en el Registro Electrónico de la Administración u Organismo competente.",
+          "Transcurridos tres meses desde que la solicitud haya tenido entrada en el Registro Electrónico de la Administración u Organismo competente."
+        ],
+        "correcta": 1,
+        "explicacion": "El art. 117.3 LPAC establece que, transcurrido un mes desde que la solicitud de suspensión haya tenido entrada en el registro electrónico del órgano competente para resolver sin que éste haya dictado resolución expresa, la suspensión se entenderá otorgada.",
+        "id": "simulacro-3-q23"
+      },
+      {
+        "enunciado": "Según el artículo 66 de la Ley 39/2015, no es necesario/obligatorio que la solicitud de inicio contenga:",
+        "opciones": [
+          "Lugar y fecha.",
+          "DNI del interesado.",
+          "Hechos, razones y petición en que se concrete la solicitud.",
+          "Órgano al que se dirige."
+        ],
+        "correcta": 1,
+        "explicacion": "El art. 66.1 LPAC exige que la solicitud contenga nombre y apellidos del interesado, los hechos, razones y petición en que se concrete la solicitud, lugar y fecha, firma del solicitante y órgano al que se dirige, pero no exige expresamente que se consigne el número del DNI.",
+        "id": "simulacro-3-q24"
+      },
+      {
+        "enunciado": "De acuerdo con el artículo 68.4 la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, si una persona que está obligada a relacionarse con la administración por medios electrónicos presenta su solicitud de forma presencial:",
+        "opciones": [
+          "Las Administraciones Públicas requerirán al interesado para que la subsane a través de su presentación electrónica. A estos efectos, se considerará como fecha de presentación de la solicitud aquella en la que haya sido realizada la subsanación.",
+          "Las Administraciones Públicas requerirán al interesado para que la subsane a través de su presentación electrónica. A estos efectos, se considerará como fecha de presentación de la solicitud aquella en la que la presentó presencialmente.",
+          "Las Administraciones Públicas rechazarán la solicitud.",
+          "Las Administraciones Públicas digitalizarán la solicitud convirtiéndola en formato electrónico."
+        ],
+        "correcta": 0,
+        "explicacion": "El art. 68.4 LPAC dispone que, en estos casos, se requerirá al interesado para que subsane la presentación a través de su registro electrónico, y la fecha de presentación válida será precisamente la de esa subsanación electrónica, no la de la presentación presencial original.",
+        "id": "simulacro-3-q25"
+      },
+      {
+        "enunciado": "De conformidad con lo establecido en el artículo 35 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, serán motivados los actos administrativos que:",
+        "opciones": [
+          "Reconozcan derechos subjetivos o intereses legítimos.",
+          "Limiten derechos subjetivos o intereses legítimos.",
+          "Acepten pruebas propuestas por los interesados.",
+          "Acuerden la aplicación de la tramitación de emergencia."
+        ],
+        "correcta": 1,
+        "explicacion": "El art. 35.1.a) LPAC exige motivación, entre otros, para los actos que limiten derechos subjetivos o intereses legítimos, precisamente por su carácter desfavorable para el administrado, a diferencia de los actos que los reconocen o de los puramente de trámite como la aceptación de pruebas.",
+        "id": "simulacro-3-q26"
+      },
+      {
+        "enunciado": "De acuerdo con lo previsto en el Tratado de la Unión Europea señale la respuesta correcta en relación a las instituciones de la Unión:",
+        "opciones": [
+          "El Consejo Europeo elegirá al Presidente de la Comisión.",
+          "El Consejo estará compuesto por un representante de cada Estado miembro, de rango ministerial.",
+          "El número del Parlamento Europeo estará compuesto por representantes de los ciudadanos de la Unión. Su número no excederá de ochocientos cincuenta, más el Presidente.",
+          "El mandato de la Comisión será de 4 años."
+        ],
+        "correcta": 1,
+        "explicacion": "El Consejo de la Unión Europea está compuesto por un representante de cada Estado miembro de rango ministerial, facultado para comprometer al Gobierno de ese Estado. El Consejo Europeo no 'elige' al Presidente de la Comisión sino que propone un candidato que debe ser elegido por el Parlamento Europeo; el Parlamento Europeo no puede exceder de 750 diputados más el Presidente (no 850); y el mandato de la Comisión es de cinco años, no cuatro.",
+        "id": "simulacro-3-q27"
+      },
+      {
+        "enunciado": "Según el art. 140 de la Constitución sobre autonomía de los municipios:",
+        "opciones": [
+          "Los Municipios no gozarán de personalidad jurídica propia.",
+          "Su gobierno y administración corresponde a sus respectivos Ayuntamientos que estarán integrados por los Alcaldes, los Concejales y los Secretarios de Administración Local.",
+          "Los Concejales serán elegidos por los vecinos del municipio, en la forma establecida por la ley.",
+          "Los Alcaldes serán siempre elegidos por los Concejales."
+        ],
+        "correcta": 2,
+        "explicacion": "El art. 140 CE establece que los municipios gozarán de personalidad jurídica plena (contra lo que dice A), que su gobierno corresponde a los Ayuntamientos integrados solo por Alcaldes y Concejales (sin los Secretarios de Administración Local, que menciona erróneamente B), que los Concejales son elegidos por los vecinos del municipio en la forma establecida por la ley, y que los Alcaldes son elegidos por los Concejales o por los vecinos, pudiendo existir el régimen de concejo abierto (no 'siempre' por los Concejales, como dice D).",
+        "id": "simulacro-3-q28"
+      },
+      {
+        "enunciado": "El plazo para interponer recurso contencioso-administrativo contra un acto expreso es de:",
+        "opciones": [
+          "Dos meses",
+          "Un mes",
+          "Tres meses",
+          "Seis meses"
+        ],
+        "correcta": 0,
+        "explicacion": "El art. 46.1 de la Ley de la Jurisdicción Contencioso-Administrativa fija en dos meses el plazo para interponer el recurso contencioso-administrativo contados desde el día siguiente a la notificación o publicación del acto que ponga fin a la vía administrativa.",
+        "id": "simulacro-3-q29"
+      },
+      {
+        "enunciado": "De conformidad con lo dispuesto en el artículo 129 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las AAPP en el ejercicio de la iniciativa legislativa y la potestad reglamentaria, las Administraciones Públicas actuarán de acuerdo con los principios de:",
+        "opciones": [
+          "Necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia, y eficiencia.",
+          "Neutralidad, eficacia, igualdad, legalidad, transparencia, y eficiencia.",
+          "Proporcionalidad, eficacia, igualdad, legalidad, transparencia, seguridad jurídica y eficiencia.",
+          "No es necesario someterse a ningún principio en el ejercicio de la iniciativa legislativa y de la potestad reglamentaria."
+        ],
+        "correcta": 0,
+        "explicacion": "El art. 129.1 LPAC enumera los seis principios de buena regulación: necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia. Las demás opciones sustituyen alguno de estos principios por otros que no forman parte de la lista legal (neutralidad, igualdad, legalidad).",
+        "id": "simulacro-3-q30"
+      },
+      {
+        "enunciado": "De acuerdo con la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, ¿Qué plazo debe transcurrir desde la interposición del recurso extraordinario de revisión sin haberse dictado y notificado la resolución para entenderse desestimado, quedando expedita la vía jurisdiccional contencioso-administrativa?:",
+        "opciones": [
+          "2 meses.",
+          "3 meses.",
+          "6 meses.",
+          "Ninguna de las anteriores es correcta."
+        ],
+        "correcta": 1,
+        "explicacion": "El art. 125.2 LPAC fija en tres meses el plazo máximo para dictar y notificar la resolución del recurso extraordinario de revisión; transcurrido ese plazo sin resolución expresa, el recurso se entiende desestimado y queda expedita la vía contencioso-administrativa.",
+        "id": "simulacro-3-q31"
+      },
+      {
+        "enunciado": "Según el artículo 96.2 de la Ley 39/2015, cuando la Administración acuerde de oficio la tramitación simplificada del procedimiento deberá notificarlo a los interesados. Si alguno de ellos manifestara su oposición expresa:",
+        "opciones": [
+          "Contra el acuerdo no cabrá oposición alguna.",
+          "La Administración deberá seguir la tramitación ordinaria.",
+          "La Administración podrá resolver continuar con la tramitación ordinaria.",
+          "La Administración dará audiencia al resto de los interesados."
+        ],
+        "correcta": 1,
+        "explicacion": "El art. 96.2 LPAC establece que, si algún interesado manifiesta su oposición expresa a la tramitación simplificada acordada de oficio, la Administración deberá seguir la tramitación ordinaria del procedimiento, sin margen de apreciación al respecto.",
+        "id": "simulacro-3-q32"
+      },
+      {
+        "enunciado": "Si los particulares presuntamente lesionados no se personan en el procedimiento de responsabilidad patrimonial, iniciado de oficio, en el plazo establecido al efecto, según la Ley 39/2015:",
+        "opciones": [
+          "Se acordará el archivo de actuaciones.",
+          "Se producirá la prescripción.",
+          "Se producirá la caducidad.",
+          "Se instruirá el procedimiento."
+        ],
+        "correcta": 3,
+        "explicacion": "Al tratarse de un procedimiento iniciado de oficio, su continuidad no depende de que los particulares presuntamente lesionados se personen; si no lo hacen en el plazo concedido, la Administración continuará instruyendo el procedimiento de todos modos, a diferencia de lo que ocurre en los procedimientos iniciados a solicitud del interesado, donde la inactividad de este sí puede dar lugar a la caducidad.",
+        "id": "simulacro-3-q33"
+      },
+      {
+        "enunciado": "Según la Ley 39/2015, ¿qué plazo tiene el Consejo de Estado para emitir dictamen en el seno de un procedimiento de responsabilidad patrimonial, cuando dicho dictamen sea preceptivo?:",
+        "opciones": [
+          "Diez días.",
+          "Veinte días.",
+          "Treinta días.",
+          "Dos meses."
+        ],
+        "correcta": 3,
+        "explicacion": "Dada la especial complejidad que suelen revestir los expedientes de responsabilidad patrimonial sometidos a dictamen preceptivo del Consejo de Estado, el plazo previsto para la emisión de ese dictamen es de dos meses, más amplio que el plazo general de diez días previsto con carácter supletorio para los informes del art. 80 LPAC.",
+        "id": "simulacro-3-q34"
+      },
+      {
+        "enunciado": "En el caso de procedimientos de naturaleza sancionadora, se podrá adoptar la tramitación simplificada del procedimiento cuando el órgano competente para iniciarlo considere que, de acuerdo con su normativa reguladora:",
+        "opciones": [
+          "Existen elementos de juicio suficientes para calificar la infracción de grave.",
+          "Existen elementos de juicio suficientes para calificar la infracción de leve.",
+          "Existen elementos de juicio suficientes para calificar la infracción de muy grave.",
+          "Son correctas las respuestas a) y b) anteriores."
+        ],
+        "correcta": 1,
+        "explicacion": "El art. 96.5 LPAC reserva la tramitación simplificada en el ámbito sancionador a los supuestos en que el órgano competente para iniciar el procedimiento considere que existen elementos de juicio suficientes para calificar la infracción como leve, sin necesidad de realizar actuaciones de instrucción.",
+        "id": "simulacro-3-q35"
+      },
+      {
+        "enunciado": "Según la Ley 40/2015, en ningún caso podrán ser objeto de delegación las competencias relativas a (señale la incorrecta):",
+        "opciones": [
+          "Los asuntos que se refieran a relaciones con la Jefatura del Estado, la Presidencia del Gobierno de la Nación, las Cortes Generales, las Presidencias de los Consejos de Gobierno de las Comunidades Autónomas y las Asambleas Legislativas de las Comunidades Autónomas.",
+          "La resolución de recursos en los órganos administrativos que hayan dictado los actos objeto de recurso.",
+          "La adopción de disposiciones de carácter especial.",
+          "Las materias en que así se determine por norma con rango de Ley."
+        ],
+        "correcta": 2,
+        "explicacion": "El art. 9.2 LRJSP excluye de la delegación la adopción de disposiciones de carácter GENERAL (no 'especial', como dice de forma alterada esta opción), junto con los asuntos relativos a la Jefatura del Estado y altas instituciones, la resolución de recursos en los órganos que dictaron el acto recurrido, y las materias que así determine una norma con rango de ley.",
+        "id": "simulacro-3-q36"
+      },
+      {
+        "enunciado": "Respecto a la delegación de firma, no es correcto según la Ley 40/2015:",
+        "opciones": [
+          "Para su validez deberá ser publicada en el Boletín Oficial del Estado, en el Boletín Oficial de la Comunidad Autónoma o en el de la Provincia, según la Administración delegante.",
+          "En las resoluciones y actos que se firmen por delegación se hará constar esta circunstancia y la autoridad de procedencia.",
+          "Las resoluciones de carácter sancionador no se pueden delegar la firma.",
+          "No alterará la competencia del órgano delegante."
+        ],
+        "correcta": 0,
+        "explicacion": "La exigencia de publicación en el boletín oficial corresponde a la delegación de COMPETENCIAS (art. 9 LRJSP), no a la delegación de FIRMA (art. 12 LRJSP), que es un acto interno que no requiere esa publicidad formal precisamente porque no altera la titularidad de la competencia, solo quién estampa la firma.",
+        "id": "simulacro-3-q37"
+      },
+      {
+        "enunciado": "La sala tercera del Tribunal Supremo es la de lo:",
+        "opciones": [
+          "Penal.",
+          "Civil.",
+          "Social.",
+          "Contencioso-Administrativo."
+        ],
+        "correcta": 3,
+        "explicacion": "El Tribunal Supremo se organiza en cinco Salas: Primera (Civil), Segunda (Penal), Tercera (Contencioso-Administrativo), Cuarta (Social) y Quinta (Militar).",
+        "id": "simulacro-3-q38"
+      },
+      {
+        "enunciado": "La Ley del Patrimonio de las Administraciones Públicas establece que:",
+        "opciones": [
+          "Pertenecen a la Administración General del Estado los inmuebles que carecen de dueño.",
+          "Los bienes patrimoniales de la Administración son inalienables, inembargables e imprescriptibles.",
+          "Los bienes patrimoniales se dedican preferentemente al uso común.",
+          "Se entiende que forman parte del patrimonio de las AA. PP. el dinero y demás recursos financieros de su Hacienda."
+        ],
+        "correcta": 0,
+        "explicacion": "El art. 17 de la Ley 33/2003 atribuye a la Administración General del Estado la propiedad de los inmuebles vacantes que carecen de dueño conocido (bienes mostrencos). La inalienabilidad, inembargabilidad e imprescriptibilidad es una característica de los bienes DEMANIALES, no de los patrimoniales (que sí son, en general, alienables, embargables y prescriptibles); y el dinero y los recursos financieros de la Hacienda Pública quedan expresamente excluidos del ámbito de aplicación de la Ley 33/2003.",
+        "id": "simulacro-3-q39"
+      },
+      {
+        "enunciado": "¿Pueden adquirir bienes las Administraciones Públicas por prescripción adquisitiva?",
+        "opciones": [
+          "Sí, con arreglo a lo establecido en la Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas.",
+          "Sí, con arreglo a lo establecido en el Código Civil y en las leyes especiales.",
+          "Sí, pero únicamente bienes inmuebles.",
+          "En ningún caso."
+        ],
+        "correcta": 1,
+        "explicacion": "La adquisición de bienes por prescripción (usucapión) no es un modo de adquisición regulado específicamente por la Ley 33/2003, sino que se rige, también para las Administraciones Públicas, por las reglas generales del Código Civil y, en su caso, por las leyes especiales que resulten de aplicación.",
+        "id": "simulacro-3-q40"
+      },
+      {
+        "enunciado": "Respecto de los plazos en el procedimiento administrativo señale la incorrecta:",
+        "opciones": [
+          "No es posible una suspensión de plazos de manera puntual derivada de circunstancias excepcionales.",
+          "Es posible fijar los plazos en horas hábiles.",
+          "Los plazos pueden ser ampliados por la Administración sin posibilidad de recurso.",
+          "Los plazos pueden verse recortados hasta la mitad del plazo ordinario."
+        ],
+        "correcta": 0,
+        "explicacion": "El art. 32.5 LPAC sí permite al Consejo de Ministros, a propuesta del ministro competente, acordar de modo motivado la ampliación o la suspensión de los plazos administrativos en caso de circunstancias excepcionales, por lo que la afirmación de que 'no es posible' tal suspensión puntual es falsa. Las demás opciones sí responden a previsiones correctas de la LPAC (plazos en horas hábiles del art. 30.1, ampliación sin recurso del art. 32.3, y reducción a la mitad en tramitación de urgencia del art. 33).",
+        "id": "simulacro-3-q41"
+      },
+      {
+        "enunciado": "Respecto de los plazos que rigen en los recursos contencioso-administrativo es verdad que:",
+        "opciones": [
+          "En vía de hecho, el plazo para interponer el recurso será de diez días desde que se inició la vía de hecho.",
+          "En los supuestos de inactividad de la Administración rige el plazo general de 2 meses sin necesidad de requerimiento.",
+          "En vía de hecho, el plazo para interponer el recurso será de diez días desde que se inició la vía de hecho sin necesidad de requerimiento para que cese en la vía de hecho.",
+          "Todas son falsas."
+        ],
+        "correcta": 3,
+        "explicacion": "Tanto en los supuestos de vía de hecho como de inactividad de la Administración, la LJCA exige con carácter previo un requerimiento a la Administración (para que cese en la vía de hecho o para que cumpla su obligación), de forma que las opciones A, B y C simplifican incorrectamente ese régimen al prescindir de ese paso previo o alterar los plazos reales.",
+        "id": "simulacro-3-q42"
+      },
+      {
+        "enunciado": "Señala la afirmación correcta con respecto a la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres:",
+        "opciones": [
+          "El régimen de acceso, formación, ascensos, destinos y situaciones administrativas relativos al personal de las Fuerzas Armadas es una de las excepciones del principio de igualdad.",
+          "Las normas reguladoras de las Fuerzas y Cuerpos de Seguridad del Estado están excluidas, por motivos de seguridad nacional, de promover la igualdad efectiva entre mujeres y hombres, pudiéndose admitir, con carácter de excepcionalidad, incumplimientos del principio de igualdad en el sistema de acceso, formación, ascensos, destinos y situaciones administrativas del personal de las Fuerzas y Cuerpos de Seguridad del Estado.",
+          "Las normas referidas al personal al servicio de las Administraciones públicas en materia de igualdad, prevención de la violencia de género y conciliación de la vida personal, familiar y profesional serán de aplicación en las Fuerzas y Cuerpos de Seguridad del Estado, adaptándose, en su caso, a las peculiaridades de las funciones que tienen encomendadas, en los términos establecidos por su normativa específica.",
+          "Las normas referidas al personal al servicio de las Administraciones públicas en materia de igualdad, prevención de la violencia de género y conciliación de la vida personal, familiar y profesional no serán de aplicación en las Fuerzas y Cuerpos de Seguridad del Estado."
+        ],
+        "correcta": 2,
+        "explicacion": "La LO 3/2007 opta por la técnica de aplicar con carácter general las normas de igualdad, prevención de la violencia de género y conciliación también al personal de las Fuerzas y Cuerpos de Seguridad del Estado, adaptándolas en su caso a las peculiaridades de sus funciones conforme a su normativa específica, en lugar de excluirlas o admitir incumplimientos del principio de igualdad como sugieren de forma errónea las opciones A, B y D.",
+        "id": "simulacro-3-q43"
+      },
+      {
+        "enunciado": "El artículo 154 de la Constitución Española establece lo siguiente:",
+        "opciones": [
+          "Un Delegado nombrado por el Gobierno dirigirá la Administración del Estado en el territorio de la Comunidad Autónoma y la coordinará, cuando proceda, con la administración propia de la Comunidad.",
+          "Un subdelegado nombrado por el Presidente del Gobierno dirigirá la Administración del Estado en el territorio de la Comunidad Autónoma y la coordinará, cuando proceda, con la administración propia de la Comunidad.",
+          "Un Delegado nombrado por el Presidente del Gobierno dirigirá la Administración del Estado en el territorio de la Comunidad Autónoma y la coordinará, en situaciones de emergencia, con la administración propia de la Comunidad.",
+          "Un Delegado nombrado por el Presidente del Gobierno dirigirá la Administración del Estado en el territorio de la Comunidad Autónoma y la coordinará, cuando proceda, con la administración propia de la Comunidad."
+        ],
+        "correcta": 0,
+        "explicacion": "El art. 154 CE dice literalmente que un Delegado nombrado por el Gobierno (como órgano colegiado, no por su Presidente individualmente) dirigirá la Administración del Estado en el territorio de la Comunidad Autónoma, coordinándola, cuando proceda (no solo 'en situaciones de emergencia'), con la administración propia de la Comunidad.",
+        "id": "simulacro-3-q44"
+      },
+      {
+        "enunciado": "No es verdad respecto del Sector Público Institucional:",
+        "opciones": [
+          "Los Organismos Públicos tienen personalidad jurídica pública diferenciada, potestad expropiatoria, patrimonio y tesorería propios, así como autonomía de gestión en los términos establecidos por la Ley.",
+          "Los Organismos públicos estatales deberán disolverse, entre otras causas, por el transcurso del tiempo de existencia señalado en sus estatutos.",
+          "La disolución se ordenará por acuerdo del Ministro titular del ministerio donde se encuentre adscrito el Organismo Público.",
+          "Todas son falsas."
+        ],
+        "correcta": 3,
+        "explicacion": "La disolución de los organismos públicos estatales no se acuerda por simple orden ministerial, sino mediante Real Decreto del Consejo de Ministros a propuesta del titular del ministerio de adscripción (C es falsa); y la potestad expropiatoria no es una característica genérica de todos los Organismos Públicos, sino que debe estar específicamente atribuida (A, tal y como está formulada de forma genérica, también resulta imprecisa), de modo que ninguna de las tres afirmaciones anteriores resulta plenamente correcta tal y como está formulada.",
+        "id": "simulacro-3-q45"
+      },
+      {
+        "enunciado": "¿Qué actos pueden revocar las Administraciones Públicas?",
+        "opciones": [
+          "Los actos que no hayan sido objeto de ejecución, siempre que tal revocación no constituya dispensa o exención no permitida por las leyes, ni sea contraria al principio de seguridad, al interés público o al ordenamiento jurídico.",
+          "Los actos que no hayan sido objeto de ejecución, siempre que tal revocación no constituya dispensa o exención no permitida por las leyes, ni sea contraria al principio de igualdad, al interés público o al ordenamiento jurídico.",
+          "Los actos de gravamen o desfavorables, siempre que tal revocación no constituya dispensa o exención no permitida por las leyes, ni sea contraria al principio de seguridad, al interés público o al ordenamiento jurídico.",
+          "Los actos de gravamen o desfavorables, siempre que tal revocación no constituya dispensa o exención no permitida por las leyes, ni sea contraria al principio de igualdad, al interés público o al ordenamiento jurídico."
+        ],
+        "correcta": 3,
+        "explicacion": "El art. 109.1 LPAC permite a las Administraciones Públicas revocar, en cualquier momento, sus actos de gravamen o desfavorables (no los que 'no hayan sido objeto de ejecución', como plantean A y B), siempre que tal revocación no constituya dispensa o exención no permitida por las leyes, ni sea contraria al principio de igualdad (no de 'seguridad', como dicen A y C), al interés público o al ordenamiento jurídico.",
+        "id": "simulacro-3-q46"
+      },
+      {
+        "enunciado": "¿En qué plazo se presumen abandonados los saldos de cuentas corrientes, pasando entonces a ser adquiridos por la Administración General del Estado?",
+        "opciones": [
+          "10 años.",
+          "30 años.",
+          "20 años.",
+          "No es posible dicha adquisición"
+        ],
+        "correcta": 2,
+        "explicacion": "El art. 18 de la Ley 33/2003 presume abandonados los saldos y depósitos en entidades de crédito, cuentas corrientes, libretas de ahorro y similares cuando no se haya practicado ninguna gestión por los interesados en el plazo de veinte años, pasando entonces a ser adquiridos por la Administración General del Estado.",
+        "id": "simulacro-3-q47"
+      },
+      {
+        "enunciado": "¿Pueden ser permutados los bienes y derechos públicos?",
+        "opciones": [
+          "Sí, en todo caso.",
+          "Sí, a excepción de los edificios a construir.",
+          "Cuando sea conveniente para el interés público o el interés social.",
+          "Sí, siempre que la diferencia de valor entre los bienes o derechos que se trate de permutar no sea superior al 50 por 100 de los que lo tengan mayor."
+        ],
+        "correcta": 3,
+        "explicacion": "El art. 37 de la Ley 33/2003 permite la permuta de bienes y derechos públicos siempre que la diferencia de valor entre los bienes o derechos que se pretenda permutar no sea superior al 50 por ciento del que lo tenga mayor, siendo este el límite legal exacto, y no una regla de admisión genérica o condicionada solo a la conveniencia de interés público.",
+        "id": "simulacro-3-q48"
+      },
+      {
+        "enunciado": "¿Cómo se denomina la recuperación en vía administrativa de la posesión de los bienes demaniales cuando decaiga o desaparezca el título?",
+        "opciones": [
+          "Potestad de deslinde.",
+          "Potestad de desahucio.",
+          "Potestad de recuperación de oficio.",
+          "Acción reivindicatoria."
+        ],
+        "correcta": 1,
+        "explicacion": "La potestad de desahucio administrativo, regulada en el art. 58 de la Ley 33/2003, permite a la Administración recuperar en vía administrativa la posesión de los bienes de dominio público cuando decaiga o desaparezca el título que legitimaba su ocupación por un particular, sin necesidad de acudir a la vía judicial.",
+        "id": "simulacro-3-q49"
+      },
+      {
+        "enunciado": "Señale la respuesta correcta en relación a los activos no corrientes mantenidos para la venta:",
+        "opciones": [
+          "Su valor contable se recupera fundamentalmente a través de su venta.",
+          "Se valoran según los mismos criterios que el resto del inmovilizado.",
+          "Se amortizan según los criterios del inmovilizado material.",
+          "Figuran en el activo no corriente del balance."
+        ],
+        "correcta": 0,
+        "explicacion": "Un activo (o grupo de activos) se clasifica como 'mantenido para la venta' precisamente cuando su valor se espera recuperar fundamentalmente a través de su venta y no de su uso continuado; desde ese momento deja de amortizarse, se valora por el menor entre su valor contable y su valor razonable menos costes de venta (no con los criterios generales del inmovilizado), y se presenta en el activo CORRIENTE del balance, no en el no corriente.",
+        "id": "simulacro-3-q50"
+      },
+      {
+        "enunciado": "En materia de expropiación forzosa, la relación de bienes y derechos que se consideren de necesaria expropiación:",
+        "opciones": [
+          "Se formulará por el órgano competente de la Administración expropiante.",
+          "Se formulará por el beneficiario de la expropiación.",
+          "Se formulará y aprobará por el beneficiario de la expropiación.",
+          "La formulación de la relación de bienes y derechos es potestativa y no obligatoria."
+        ],
+        "correcta": 1,
+        "explicacion": "Cuando existe un beneficiario de la expropiación distinto de la propia Administración expropiante (lo habitual en obras y servicios concedidos a particulares), es ese beneficiario quien debe formular la relación concreta e individualizada de los bienes y derechos que considere de necesaria expropiación, si bien corresponde después a la Administración expropiante la aprobación de dicha relación (de ahí que la opción C, que atribuye también la aprobación al beneficiario, sea incorrecta).",
+        "id": "simulacro-3-q51"
+      },
+      {
+        "enunciado": "La indemnización por responsabilidad patrimonial de la Administración se calculará:",
+        "opciones": [
+          "Conforme a las tablas de responsabilidad patrimonial que anualmente resulten aprobadas.",
+          "Con arreglo, exclusivamente, a los criterios de valoración establecidos en la legislación de expropiación forzosa.",
+          "Con arreglo a los criterios de valoración establecidos en la legislación de expropiación forzosa, legislación fiscal y demás normas aplicables, ponderándose, en su caso, las valoraciones predominantes en el mercado.",
+          "Únicamente, conforme a las valoraciones predominantes en el mercado."
+        ],
+        "correcta": 2,
+        "explicacion": "El art. 34.2 LPAC establece que la indemnización se calculará con arreglo a los criterios de valoración de la legislación de expropiación forzosa, de la legislación fiscal y demás normas aplicables, ponderando, en su caso, las valoraciones predominantes en el mercado; ninguno de esos criterios opera, por tanto, de forma exclusiva o excluyente de los demás.",
+        "id": "simulacro-3-q52"
+      },
+      {
+        "enunciado": "Respecto a las reclamaciones previas:",
+        "opciones": [
+          "La reclamación en vía administrativa previa al ejercicio de acciones fundadas en derecho privado o laboral contra cualquier Administración Pública es potestativa.",
+          "La reclamación previa a la vía judicial civil se entenderá desestimada si la Administración no notifica su decisión en el plazo de tres meses y la reclamación previa a la vía judicial laboral se entenderá desestimada en el caso de haber transcurrido un mes sin haber notificado resolución alguna.",
+          "La reclamación previa a la vía judicial civil y laboral se entenderá desestimada si la Administración no notifica su decisión en el plazo de tres meses.",
+          "Todas son falsas."
+        ],
+        "correcta": 1,
+        "explicacion": "La reclamación previa a las vías judiciales civil y laboral era, bajo su regulación tradicional, un requisito necesario (no potestativo) para poder acudir después a esas jurisdicciones, con plazos de silencio distintos según la vía: tres meses para la reclamación previa a la vía civil y un mes para la reclamación previa a la vía laboral, transcurridos los cuales se entendía desestimada.",
+        "id": "simulacro-3-q53"
+      },
+      {
+        "enunciado": "Los reglamentos y disposiciones administrativas, sin perjuicio de su función de desarrollo o colaboración con respecto a la ley (señala la incorrecta):",
+        "opciones": [
+          "No podrán tipificar delitos o faltas.",
+          "No podrán establecer penas o sanciones.",
+          "No podrán establecer tributos, exacciones parafiscales u otras cargas o prestaciones personales o patrimoniales de carácter público.",
+          "Ninguna es cierta."
+        ],
+        "correcta": 3,
+        "explicacion": "Los reglamentos y disposiciones administrativas, en su función de desarrollo o colaboración con la ley, no pueden tipificar infracciones ni establecer sanciones, penas o cargas patrimoniales de carácter público de forma autónoma, careciendo de cobertura legal expresa, por lo que las tres primeras afirmaciones responden correctamente a límites materiales reales de la potestad reglamentaria.",
+        "id": "simulacro-3-q54"
+      },
+      {
+        "enunciado": "El principio de legalidad viene establecido en la Constitución en el artículo.",
+        "opciones": [
+          "9",
+          "10",
+          "103",
+          "b y c son correctas"
+        ],
+        "correcta": 0,
+        "explicacion": "El art. 9.3 CE es el precepto que garantiza expresamente el principio de legalidad, junto con la jerarquía normativa, la publicidad de las normas, la irretroactividad de las disposiciones sancionadoras no favorables, la seguridad jurídica, la responsabilidad y la interdicción de la arbitrariedad de los poderes públicos. El art. 10 CE se refiere a la dignidad de la persona, y el art. 103.1 CE, aunque menciona el sometimiento de la Administración a la ley y al Derecho, no es el precepto que consagra con carácter general el principio de legalidad.",
+        "id": "simulacro-3-q55"
+      }
+    ]
   }
 ];

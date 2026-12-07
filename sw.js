@@ -1,4 +1,4 @@
-const CACHE_NAME = 'opotest-v22';
+const CACHE_NAME = 'opotest-v23';
 const ASSETS = [
   './',
   './index.html',
